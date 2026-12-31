@@ -80,7 +80,7 @@ function chest(m){
 }
 function credit(m){
   var c=m.credit;
-  if(!c)return '<p class="src">Recording: Dr. Blissett, PoM 2 class.</p>';
+  if(!c)return '<p class="src">Recording: PoM 2 class.</p>';
   return '<p class="src">Recording: <a href="'+esc(c.src)+'" target="_blank" rel="noopener">'+esc(c.by)+', Wikimedia Commons</a>, <a href="'+esc(c.licurl)+'" target="_blank" rel="noopener">'+esc(c.lic)+'</a>.</p>';
 }
 

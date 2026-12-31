@@ -1,5 +1,5 @@
 /* The auscultation trainer's recordings, one entry each: the twelve heart sounds played in the
-   PoM 2 cardio class (Dr. Blissett), and openly licensed recordings from Wikimedia Commons, each
+   PoM 2 cardio class, and openly licensed recordings from Wikimedia Commons, each
    with its credit. A .ogg recording also has an .m4a copy for browsers without Vorbis. start is
    where the sound begins in the file, in seconds, so play skips the silence at the head. shape
    draws the strip (the cardiac cycle, or the breath for a lung sound); here and spot are the
