@@ -1,5 +1,7 @@
 # Study Hub template
 
+**[Try the live demo](https://schulichmed.github.io/medfriend-demo/)**
+
 A website for a class's lecture notes and practice questions that each year can hand to the next. Readers can report a mistake on any item, each report becomes a proposed fix, and a person approves every change.
 
 It is the code behind Schulich MedFriend, and it comes filled in so you can see what a finished hub looks like: four courses, their notes and interactive charts, clinical skills pages, and trainers for chest imaging, ECGs and heart and lung sounds. The question banks hold a short sample from each block. `starter/` has a tiny made-up course to copy when you begin your own.
