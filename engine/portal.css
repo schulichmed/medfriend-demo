@@ -4311,9 +4311,9 @@ nav.csn .home:first-child::before{content:"\2190";margin-right:6px;}
     nav.csn > *{flex:none;}
 }
 
-/* ---------- the hub, below the course cards ---------- */
+/* ---------- the hub, above the course cards ---------- */
 
-.hub-about{margin-top:56px;}
+.hub-about{margin:0 0 48px;}
 .people{margin-top:44px;}
 .about-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 24px;margin-bottom:18px;}
 .hub-about h2,.people h2{font-family:var(--sans);font-size:clamp(1.6rem,3vw,2.1rem);font-weight:800;font-stretch:112%;letter-spacing:-.02em;line-height:1.1;color:var(--heading);}
