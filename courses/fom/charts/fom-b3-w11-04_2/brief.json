@@ -1,0 +1,104 @@
+{
+ "cols": {
+  "aml": {
+   "head": "Acute myeloid blasts, adults",
+   "clue": [
+    "t",
+    "**Anemia**, bleeding, infection",
+    "**Gum swelling**"
+   ],
+   "inv": [
+    "w",
+    "**Auer rod**, MPO stain",
+    "**DIC** + tumour lysis labs"
+   ],
+   "tx": [
+    "ok",
+    "**7+3** induction",
+    "**Then** chemo or stem cell transplant"
+   ]
+  },
+  "apl": {
+   "head": "AML-M3: bleeding emergency",
+   "clue": [
+    "t",
+    "**DIC**, brain hemorrhage"
+   ],
+   "inv": [
+    "w",
+    "**Many Auer rods**, HLA-DR negative",
+    "**t(15;17):** PML-RARα"
+   ],
+   "tx": [
+    "bad",
+    "**ATRA + arsenic** on suspicion",
+    "**High risk:** add chemo"
+   ]
+  },
+  "all": {
+   "head": "Acute lymphoid blasts, children",
+   "clue": [
+    "t",
+    "**Bruising**, pallor, fever",
+    "**Nodes**, spleen, testicular mass"
+   ],
+   "inv": [
+    "w",
+    "**Blasts without granules**, TdT",
+    "**LP** before chemo",
+    "**Chest X-ray:** mediastinal mass"
+   ],
+   "tx": [
+    "ok",
+    "**Induction**, consolidation",
+    "**Maintenance** 2-3 years",
+    "**CNS** prophylaxis"
+   ]
+  },
+  "cml": {
+   "head": "Chronic myeloid, BCR-ABL",
+   "clue": [
+    "t",
+    "**Often asymptomatic**, big spleen",
+    "**Can turn** into blast crisis"
+   ],
+   "inv": [
+    "w",
+    "**High basophils**, eosinophils",
+    "**Confirm BCR-ABL**"
+   ],
+   "tx": [
+    "ok",
+    "**Imatinib** or other TKI",
+    "**Stem cell** transplant: possible cure"
+   ]
+  },
+  "cll": {
+   "head": "Chronic lymphoid, older people",
+   "clue": [
+    "t",
+    "**Often asymptomatic**, nodes",
+    "**AIHA**, ITP"
+   ],
+   "inv": [
+    "w",
+    "**Smudge** cells",
+    "**Flow:** CD5, CD19, CD23"
+   ],
+   "tx": [
+    "warn",
+    "**Asymptomatic:** do not treat",
+    "**Symptomatic:** chemo, anti-CD20, ibrutinib"
+   ]
+  }
+ },
+ "pres": [
+  [
+   "bad",
+   "**Tumour lysis:** high K, urate, low Ca",
+   "Fluids, rasburicase, allopurinol, dialysis",
+   "**Leukostasis:** dyspnea, confusion",
+   "Fluids, leukapheresis"
+  ]
+ ]
+}

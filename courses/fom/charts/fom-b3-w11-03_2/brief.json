@@ -1,0 +1,56 @@
+{
+ "cols": {
+  "fn": {
+   "head": "Fever with neutropenia: emergency",
+   "clue": [
+    "bad",
+    "**Over 38.3 °C** once",
+    "**38.0 °C** for over 1 hour"
+   ],
+   "inv": [
+    "bad",
+    "**ABCs**, fluids",
+    "**Cultures**, bloods, chest X-ray",
+    "**No rectal exam**"
+   ],
+   "tx": [
+    "bad",
+    "**Antibiotics now:** pip-tazo or imipenem",
+    "**Add vancomycin:** line, skin, unstable"
+   ]
+  },
+  "aq": {
+   "head": "Low neutrophils from an outside cause",
+   "clue": [
+    "t",
+    "**Drugs:** chemo, clozapine, antithyroid",
+    "**Viruses**, sepsis"
+   ],
+   "inv": [
+    "w",
+    "**Autoimmune:** lupus, RA",
+    "**B12, folate, copper**",
+    "**Marrow**, spleen"
+   ],
+   "tx": [
+    "warn",
+    "**Severe:** watch for bacteria, fungi, virus"
+   ]
+  },
+  "cg": {
+   "head": "Inherited or constitutional",
+   "clue": [
+    "t",
+    "**Some ethnic backgrounds:** benign"
+   ],
+   "inv": [
+    "w",
+    "**Rare:** cyclic, Kostmann"
+   ],
+   "tx": [
+    "ok",
+    "**Constitutional:** no added infection risk"
+   ]
+  }
+ }
+}

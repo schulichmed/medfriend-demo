@@ -1,0 +1,113 @@
+{
+ "cols": {
+  "asd": {
+   "head": "Hole between the atria",
+   "clue": [
+    "t",
+    "**Child silent;** adult arrhythmia, HF",
+    "**Wide, fixed split S2**"
+   ],
+   "tx": [
+    "ok",
+    "May close by 2 years",
+    "**Else** patch or device at about 5"
+   ]
+  },
+  "vsd": {
+   "head": "Hole between the ventricles",
+   "clue": [
+    "t",
+    "**Pansystolic** murmur",
+    "**Large:** HF at 6–12 weeks, single S2"
+   ],
+   "tx": [
+    "ok",
+    "May close in 1–2 years",
+    "**Large:** earlier surgery"
+   ]
+  },
+  "pda": {
+   "head": "Ductus stays open: premature babies",
+   "clue": [
+    "t",
+    "**Continuous** murmur, left infraclavicular",
+    "**Bounding pulses**, wide pulse pressure"
+   ],
+   "tx": [
+    "warn",
+    "**Size** decides, like VSD"
+   ]
+  },
+  "coa": {
+   "head": "Narrowed aorta at the ductus",
+   "clue": [
+    "bad",
+    "**Weak femorals**, low leg BP",
+    "**Neonate:** sick, heart failure",
+    "**Older child:** hypertension"
+   ],
+   "tx": [
+    "warn",
+    "**Surgery or stent**"
+   ]
+  },
+  "tof": {
+   "head": "Blue: RV outflow block, VSD, override, RVH",
+   "clue": [
+    "t",
+    "**Harsh ejection** murmur, boot heart",
+    "**Tet spells:** sudden deep cyanosis"
+   ],
+   "tx": [
+    "ok",
+    "**Prostaglandin** if flow is low",
+    "**Surgery** at 4–6 months"
+   ]
+  },
+  "tga": {
+   "head": "Great arteries swapped: blue newborn",
+   "clue": [
+    "bad",
+    "**Profound cyanosis at birth**",
+    "Little distress, little or no murmur"
+   ],
+   "tx": [
+    "bad",
+    "**Surgery** in the first week"
+   ]
+  },
+  "mix": {
+   "head": "Truncus arteriosus or TAPVR",
+   "clue": [
+    "t",
+    "**Truncus:** one artery, congestion",
+    "**TAPVR:** lung veins drain to right",
+    "**Obstructed:** deep cyanosis, edema"
+   ],
+   "tx": [
+    "warn",
+    "**Truncus:** surgery at 1–2 weeks",
+    "**TAPVR:** surgery at 2–3 months",
+    "**Obstructed:** emergency surgery"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**More lung flow:** left-to-right shunt"
+  ],
+  [
+   "t",
+   "**Normal lung flow:** obstruction"
+  ],
+  [
+   "t",
+   "**Less lung flow:** right-to-left"
+  ],
+  [
+   "t",
+   "**Normal or more flow:** mixing"
+  ]
+ ]
+}

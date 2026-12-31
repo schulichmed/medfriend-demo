@@ -1,0 +1,115 @@
+{
+ "cols": {
+  "gs": {
+   "head": "The empty sac: first landmark",
+   "see": [
+    "t",
+    "**From ~32–33 days:** 2–3 mm"
+   ],
+   "read": [
+    "w",
+    "**Age (days):** 30 + mean sac diameter"
+   ],
+   "then": [
+    "warn",
+    "**Stop using:** MSD > 14 mm or embryo seen"
+   ]
+  },
+  "ys": {
+   "head": "First structure inside the sac",
+   "see": [
+    "t",
+    "**From ~5 weeks**",
+    "**Should see:** by MSD 8 mm"
+   ],
+   "read": [
+    "w",
+    "**Confirms:** intrauterine pregnancy"
+   ],
+   "then": [
+    "bad",
+    "**Never** used to date the pregnancy"
+   ]
+  },
+  "crl": {
+   "head": "Embryo length, head to rump",
+   "see": [
+    "t",
+    "**From 5+5 weeks**",
+    "**Fetal heart:** by 6+0 weeks"
+   ],
+   "read": [
+    "w",
+    "**Most accurate:** 3–8 days"
+   ],
+   "then": [
+    "ok",
+    "**Date by:** earliest scan, CRL > 10 mm",
+    "**Stop using:** past 84 mm (14 weeks)"
+   ]
+  },
+  "bio": {
+   "head": "Head and femur measures after 14 weeks",
+   "see": [
+    "t",
+    "**Measure:** BPD, head, abdomen, femur"
+   ],
+   "read": [
+    "w",
+    "**Past CRL 84 mm:** BPD more reliable"
+   ],
+   "then": [
+    "ok",
+    "**Dates** only if not already dated",
+    "**Otherwise:** tracks growth"
+   ]
+  },
+  "num": {
+   "head": "How many fetuses",
+   "see": [
+    "t",
+    "**Best early:** 1st trimester scan"
+   ],
+   "read": [
+    "w",
+    "**Anatomy scan** of each fetus"
+   ],
+   "then": [
+    "t",
+    "**Confirm chorionicity:** type of multiple"
+   ]
+  },
+  "pl": {
+   "head": "Where the placenta sits",
+   "see": [
+    "t",
+    "**Wall:** anterior or posterior"
+   ],
+   "read": [
+    "w",
+    "**Measure:** placental edge to internal os"
+   ],
+   "then": [
+    "bad",
+    "**Reaches os:** placenta previa"
+   ]
+  },
+  "an": {
+   "head": "Screen for major anomalies at 18–22 weeks",
+   "see": [
+    "t",
+    "**Goal:** rule out major anomalies"
+   ],
+   "read": [
+    "w",
+    "**Views:** head, face, spine",
+    "**4-chamber heart** + axis, abdomen"
+   ],
+   "then": [
+    "warn",
+    "**Several defects:** genetic test, detail scan",
+    "**Plan:** delivery place, level of care"
+   ]
+  }
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "cols": {
+  "crao": {
+   "head": "Retinal artery occlusion: emergency",
+   "pres": [
+    "t",
+    "**Sudden, severe** loss",
+    "**Older**, hypertension"
+   ],
+   "inv": [
+    "w",
+    "**RAPD**, white retina",
+    "**Cherry-red spot**"
+   ],
+   "tx": [
+    "bad",
+    "**Ocular massage** now",
+    "**Emergent referral**",
+    "**Find source:** carotid, heart valves"
+   ]
+  },
+  "gca": {
+   "head": "Giant cell arteritis: emergency",
+   "pres": [
+    "t",
+    "**Older**, new headache",
+    "**Jaw claudication**, shoulder pain"
+   ],
+   "inv": [
+    "w",
+    "**RAPD**, swollen disc",
+    "**ESR** usually over 60, CRP"
+   ],
+   "tx": [
+    "bad",
+    "**Vision symptoms:** IV methylprednisolone",
+    "**No vision symptoms:** prednisone",
+    "**Temporal artery biopsy**"
+   ]
+  },
+  "on": {
+   "head": "Optic neuritis",
+   "pres": [
+    "t",
+    "**Young** woman",
+    "**Sudden** drop in acuity"
+   ],
+   "inv": [
+    "w",
+    "**RAPD**, swollen disc",
+    "**Clear** red reflex"
+   ],
+   "tx": [
+    "ok",
+    "**Neuro-ophthalmology**",
+    "**MRI**, maybe IV steroids",
+    "**Rule out MS**"
+   ]
+  },
+  "rd": {
+   "head": "Retinal detachment",
+   "pres": [
+    "t",
+    "**Flashes, floaters**, curtain",
+    "**Peripheral** field loss"
+   ],
+   "inv": [
+    "w",
+    "**Red reflex:** dark mobile spots"
+   ],
+   "tx": [
+    "warn",
+    "**Refer promptly**"
+   ]
+  },
+  "vh": {
+   "head": "Vitreous hemorrhage",
+   "pres": [
+    "t",
+    "**Long-standing diabetes**",
+    "**Hand motion** vision"
+   ],
+   "inv": [
+    "w",
+    "**New vessels** bleeding (proliferative)"
+   ],
+   "tx": [
+    "ok",
+    "**Retina:** laser photocoagulation"
+   ]
+  },
+  "gl": {
+   "head": "Open-angle glaucoma",
+   "pres": [
+    "t",
+    "**Silent**, peripheral field first",
+    "**Acuity** falls last"
+   ],
+   "inv": [
+    "w",
+    "**Pressure** over 21 (can be normal)",
+    "**Cup-to-disc** 0.5 or more"
+   ],
+   "tx": [
+    "ok",
+    "**Drops**, laser, surgery",
+    "**Same-day** referral only if over 30"
+   ],
+   "risk": [
+    "w",
+    "**Open:** Black, myopia, steroids",
+    "**Closure:** Asian, female, hyperopia"
+   ]
+  },
+  "cat": {
+   "head": "Cataract: cloudy lens",
+   "pres": [
+    "t",
+    "**Haze, glare**, halos",
+    "**Second sight:** near vision better"
+   ],
+   "inv": [
+    "w",
+    "**Dull red reflex** if dense",
+    "**Pressure** normal"
+   ],
+   "tx": [
+    "ok",
+    "**Non-urgent** referral",
+    "**Lens** replacement"
+   ],
+   "risk": [
+    "w",
+    "**Age**, diabetes, steroids",
+    "**UV**, radiation, eye surgery"
+   ]
+  },
+  "amd": {
+   "head": "Macular degeneration: central",
+   "pres": [
+    "t",
+    "**Central loss**, distortion",
+    "**Wet:** sudden drop; **dry:** drusen"
+   ],
+   "inv": [
+    "w",
+    "**Amsler grid**",
+    "**Refer:** drusen or blood at macula"
+   ],
+   "tx": [
+    "ok",
+    "**Wet:** anti-VEGF injections",
+    "**Dry:** AREDS2 vitamins, stop smoking"
+   ]
+  }
+ }
+}

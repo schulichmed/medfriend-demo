@@ -1,0 +1,120 @@
+{
+ "bytes": 28934241,
+ "cards": 825,
+ "deck": "PoM2::Block 3",
+ "file": "anki/msk-2.apkg",
+ "label": "rheumatology, weeks 11-12",
+ "notes": 650,
+ "weeks": [
+  {
+   "lectures": [
+    {
+     "cards": 47,
+     "name": "01 - MSK Infections",
+     "notes": 37
+    },
+    {
+     "cards": 43,
+     "name": "02 - Acute Monoarthritis",
+     "notes": 37
+    },
+    {
+     "cards": 46,
+     "name": "03 - Approach to Polyarthritis",
+     "notes": 37
+    },
+    {
+     "cards": 35,
+     "name": "04 - Juvenile Idiopathic Arthritis",
+     "notes": 26
+    },
+    {
+     "cards": 27,
+     "name": "05 - Osteoarthritis",
+     "notes": 16
+    },
+    {
+     "cards": 32,
+     "name": "06 - Seronegative Arthritides",
+     "notes": 23
+    },
+    {
+     "cards": 77,
+     "name": "07 - Connective Tissue Disorders",
+     "notes": 52
+    },
+    {
+     "cards": 55,
+     "name": "08 - Vasculitis",
+     "notes": 45
+    }
+   ],
+   "week": "Week 11"
+  },
+  {
+   "lectures": [
+    {
+     "cards": 24,
+     "name": "01 - Rheumatology Investigations",
+     "notes": 19
+    },
+    {
+     "cards": 50,
+     "name": "02 - Rheumatology Treatments",
+     "notes": 43
+    },
+    {
+     "cards": 26,
+     "name": "03 - Body Pain",
+     "notes": 17
+    },
+    {
+     "cards": 10,
+     "name": "04 - Introduction to Neurology",
+     "notes": 6
+    },
+    {
+     "cards": 24,
+     "name": "05 - Introduction to Neuroanatomy",
+     "notes": 19
+    },
+    {
+     "cards": 64,
+     "name": "06 - Cranial Nerve Anatomy and Function",
+     "notes": 52
+    },
+    {
+     "cards": 33,
+     "name": "07 - Facial Anatomy",
+     "notes": 31
+    },
+    {
+     "cards": 87,
+     "name": "08 - Anatomy of the Cranial Cavity",
+     "notes": 69
+    },
+    {
+     "cards": 40,
+     "name": "09 - Introduction to Neurophysiology",
+     "notes": 32
+    },
+    {
+     "cards": 39,
+     "name": "10 - Orbital Anatomy",
+     "notes": 37
+    },
+    {
+     "cards": 14,
+     "name": "11 - Neurophysiology: Vision",
+     "notes": 7
+    },
+    {
+     "cards": 52,
+     "name": "12 - Neuroanatomy of the Cortex",
+     "notes": 45
+    }
+   ],
+   "week": "Week 12"
+  }
+ ]
+}

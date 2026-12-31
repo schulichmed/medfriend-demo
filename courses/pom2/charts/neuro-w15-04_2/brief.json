@@ -1,0 +1,66 @@
+{
+ "cols": {
+  "mt": {
+   "head": "Mitochondrial DNA: from mother",
+   "pres": [
+    "t",
+    "**Heteroplasmy**, threshold",
+    "**Progressive**, varies by tissue"
+   ]
+  },
+  "nu": {
+   "head": "Mitochondrial disease, nuclear gene",
+   "pres": [
+    "t",
+    "**Mendelian** inheritance",
+    "**E.g.** mtDNA depletion"
+   ]
+  },
+  "hd": {
+   "head": "Huntington: CAG repeat",
+   "pres": [
+    "t",
+    "**Chorea** or psychiatric, age 35-44",
+    "**Caudate atrophy**",
+    "**Juvenile:** rigid, seizures"
+   ],
+   "inv": [
+    "w",
+    "**CAG:** 40 or more will develop it",
+    "**36-39:** reduced penetrance",
+    "**Predictive test:** counsel first"
+   ]
+  },
+  "dm": {
+   "head": "Myotonic dystrophy: CTG repeat",
+   "pres": [
+    "t",
+    "**Grip won't let go**",
+    "**Ptosis, cataracts**, arrhythmia",
+    "**Congenital:** floppy, check mother"
+   ],
+   "inv": [
+    "w",
+    "**CTG:** 100-1000 classic",
+    "**Over 1000:** congenital"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "t",
+   "**High lactate** in blood and CSF",
+   "**MRI**, muscle biopsy, gene panels"
+  ],
+  [
+   "bad",
+   "**No effective treatment**",
+   "**Cocktail:** riboflavin, CoQ10, thiamine"
+  ],
+  [
+   "ok",
+   "**Supportive**, genetic counselling",
+   "**Prenatal or preimplantation** diagnosis"
+  ]
+ ]
+}

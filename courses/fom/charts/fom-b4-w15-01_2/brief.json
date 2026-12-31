@@ -1,0 +1,102 @@
+{
+ "cols": {
+  "tb": {
+   "head": "Airborne mycobacterium",
+   "pres": [
+    "t",
+    "**Cough > 3 weeks**, hemoptysis, sweats",
+    "**Born abroad**, contacts, HIV"
+   ],
+   "inv": [
+    "bad",
+    "**Airborne precautions** now",
+    "**3 sputa:** acid-fast + culture",
+    "**Upper lobe cavities**"
+   ],
+   "tx": [
+    "ok",
+    "**RIPE:** 4 drugs",
+    "**Test for HIV** too"
+   ]
+  },
+  "ma": {
+   "head": "Water-borne, not person to person",
+   "pres": [
+    "t",
+    "**Lung disease:** CF, COPD",
+    "**HIV CD4 < 50:** disseminated"
+   ],
+   "inv": [
+    "w",
+    "**Respiratory culture**",
+    "**Disseminated:** blood + stool"
+   ],
+   "tx": [
+    "ok",
+    "**Azithromycin + rifampin + ethambutol**"
+   ]
+  },
+  "pj": {
+   "head": "Yeast-like fungus, low CD4 or steroids",
+   "pres": [
+    "t",
+    "**Cough + low oxygen**",
+    "**CD4 < 200**, transplant, steroids"
+   ],
+   "inv": [
+    "w",
+    "**High LDH**, ground-glass CT",
+    "**Bronchoscopy:** silver stain"
+   ],
+   "tx": [
+    "ok",
+    "**TMP-SMX**, steroids if severe",
+    "**Else:** clindamycin-primaquine",
+    "**Prophylaxis** while CD4 < 200"
+   ]
+  },
+  "cr": {
+   "head": "Fungus from bird droppings and trees",
+   "pres": [
+    "t",
+    "**Meningitis**: headache, fever",
+    "**Lung** nodules, skin papules"
+   ],
+   "inv": [
+    "w",
+    "**Test for HIV**",
+    "**Serial lumbar punctures:** pressure"
+   ],
+   "tx": [
+    "ok",
+    "**Induction**, consolidation, maintenance",
+    "**HIV:** watch CD4 recovery"
+   ]
+  },
+  "cm": {
+   "head": "Latent virus that reactivates",
+   "pres": [
+    "t",
+    "**Fever, low counts**",
+    "**Retinitis**, colitis, pneumonia"
+   ],
+   "inv": [
+    "w",
+    "**PCR**, owl-eye cells",
+    "**Donor+, recipient−:** highest risk"
+   ],
+   "tx": [
+    "ok",
+    "**Prevent:** PCR monitoring or letermovir"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "w",
+   "**Cough > 3 wk + TB risk:** TB",
+   "**CD4 < 50** or bad lungs: MAC",
+   "**CD4 < 200 + hypoxemia:** PJP"
+  ]
+ ]
+}

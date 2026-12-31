@@ -1,0 +1,150 @@
+{
+ "cols": {
+  "broca": {
+   "head": "Broca's: expressive aphasia",
+   "clue": [
+    "t",
+    "**Non-fluent**, halting",
+    "**Repetition** and naming poor"
+   ],
+   "inv": [
+    "w",
+    "**Inferior frontal** lobe"
+   ]
+  },
+  "tcm": {
+   "head": "Transcortical motor aphasia",
+   "clue": [
+    "t",
+    "**Non-fluent**",
+    "**Repetition** normal"
+   ],
+   "inv": [
+    "w",
+    "**Parasagittal** mid frontal"
+   ]
+  },
+  "cond": {
+   "head": "Conduction aphasia",
+   "clue": [
+    "t",
+    "**Fluent**, comprehends",
+    "**Repetition** poor"
+   ],
+   "inv": [
+    "w",
+    "**Arcuate fasciculus**"
+   ]
+  },
+  "wern": {
+   "head": "Wernicke's: receptive aphasia",
+   "clue": [
+    "t",
+    "**Fluent nonsense**",
+    "**Repetition** and naming poor"
+   ],
+   "inv": [
+    "w",
+    "**Posterior temporal** lobe"
+   ]
+  },
+  "glob": {
+   "head": "Global aphasia: cannot speak or understand",
+   "clue": [
+    "t",
+    "**No verbal output**",
+    "**Repetition** and naming poor"
+   ],
+   "inv": [
+    "w",
+    "**Full MCA** territory"
+   ]
+  },
+  "tcs": {
+   "head": "Transcortical sensory aphasia",
+   "clue": [
+    "t",
+    "**Fluent**",
+    "**Repetition** normal"
+   ],
+   "inv": [
+    "w",
+    "**Parasagittal** parietal"
+   ]
+  },
+  "negl": {
+   "head": "Neglect: ignores one side",
+   "clue": [
+    "t",
+    "**Ignores** touch or sight on one side",
+    "**Denies** own body part or deficit",
+    "**Dressing apraxia**"
+   ],
+   "inv": [
+    "w",
+    "**Non-dominant** hemisphere"
+   ]
+  },
+  "aprax": {
+   "head": "Apraxia: can't do the task despite power",
+   "clue": [
+    "t",
+    "**Can't pretend** to hammer",
+    "**Or** dress, whistle, draw"
+   ],
+   "inv": [
+    "w",
+    "**Parietal or frontal** lobe"
+   ]
+  },
+  "csens": {
+   "head": "Cortical sensory loss",
+   "clue": [
+    "t",
+    "**Graphesthesia** lost",
+    "**Stereognosis** lost",
+    "**Primary sensation** intact"
+   ],
+   "inv": [
+    "w",
+    "**Parietal** lobe"
+   ]
+  },
+  "ext": {
+   "head": "Extinction: misses one of two stimuli",
+   "clue": [
+    "t",
+    "**One side alone:** felt, seen",
+    "**Both at once:** one is missed"
+   ],
+   "inv": [
+    "w",
+    "**Touch:** parietal lobe",
+    "**Vision:** occipital lobe"
+   ]
+  },
+  "notc": {
+   "head": "Signs that point away from cortex",
+   "clue": [
+    "t",
+    "**Pure motor or sensory:** subcortical",
+    "**Vertigo, diplopia:** brainstem",
+    "**Crossed face and body:** brainstem"
+   ],
+   "inv": [
+    "w",
+    "**Subcortical** or brainstem"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "ok",
+   "**Follows** 1 to 3 step motor commands"
+  ],
+  [
+   "bad",
+   "**Cannot follow** commands"
+  ]
+ ]
+}

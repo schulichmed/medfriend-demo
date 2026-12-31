@@ -1,0 +1,130 @@
+{
+ "style": "tree",
+ "cols": {
+  "ac": {
+   "head": "Block angiotensin II",
+   "how": [
+    "w",
+    "**ACEi:** bradykinin builds: cough",
+    "**ARB:** blocks receptor, no cough"
+   ],
+   "use": [
+    "ok",
+    "Hypertension, HFrEF, after MI",
+    "Diabetes with proteinuria"
+   ],
+   "avoid": [
+    "bad",
+    "**Never** in pregnancy, angioedema",
+    "High K+, renal insufficiency, low BP"
+   ]
+  },
+  "mr": {
+   "head": "Aldosterone blockers: keep K+",
+   "how": [
+    "w",
+    "**Spironolactone, eplerenone**",
+    "Less Na+ and water, K+ kept"
+   ],
+   "use": [
+    "ok",
+    "**HFrEF:** lowers mortality",
+    "**Ascites:** add furosemide",
+    "Add-on for hypertension"
+   ],
+   "avoid": [
+    "bad",
+    "**Avoid:** high K+, renal failure, pregnancy",
+    "**Gynecomastia:** switch to eplerenone"
+   ]
+  },
+  "dg": {
+   "head": "Inotrope that also slows the AV node",
+   "how": [
+    "w",
+    "Blocks Na+/K+ ATPase: more force",
+    "Vagal: slows SA and AV node"
+   ],
+   "use": [
+    "ok",
+    "**HFrEF:** fewer admits, no survival gain",
+    "Chronic AF"
+   ],
+   "avoid": [
+    "bad",
+    "**Avoid:** AV block, low K+, high Ca2+",
+    "**Renally cleared:** narrow window"
+   ]
+  },
+  "bb": {
+   "head": "Slow rate and lower force",
+   "how": [
+    "w",
+    "**Metoprolol, bisoprolol, propranolol**",
+    "**β2 block:** bronchospasm"
+   ],
+   "use": [
+    "ok",
+    "Angina, after MI (lowers mortality)",
+    "HFrEF, AF, hypertension"
+   ],
+   "avoid": [
+    "bad",
+    "**Avoid:** severe reactive airways",
+    "Bradycardia, low BP, poorly controlled HF",
+    "**Never** stop abruptly"
+   ]
+  },
+  "nd": {
+   "head": "Verapamil, diltiazem: heart and vessels",
+   "how": [
+    "w",
+    "Ca2+ block: slows SA and AV node",
+    "No reflex tachycardia"
+   ],
+   "use": [
+    "ok",
+    "AF and SVT"
+   ],
+   "avoid": [
+    "bad",
+    "**Never** in systolic heart failure",
+    "Bradycardia, AV block, low BP"
+   ]
+  },
+  "nt": {
+   "head": "Nitric oxide vein and artery dilators",
+   "how": [
+    "w",
+    "NO raises cGMP: less preload, O2 demand"
+   ],
+   "use": [
+    "ok",
+    "Angina, coronary spasm",
+    "MI with pulmonary edema"
+   ],
+   "avoid": [
+    "bad",
+    "**Never** with sildenafil (PDE-5) or low BP",
+    "**Tolerance:** 10-hour nitrate-free gap"
+   ]
+  },
+  "dh": {
+   "head": "Amlodipine, nifedipine: vessels only",
+   "how": [
+    "w",
+    "Lowers afterload: reflex tachycardia"
+   ],
+   "use": [
+    "ok",
+    "Hypertension",
+    "**Not** for rate control"
+   ],
+   "avoid": [
+    "bad",
+    "Severe aortic stenosis",
+    "Liver failure"
+   ]
+  }
+ }
+}

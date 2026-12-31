@@ -1,0 +1,59 @@
+{
+ "cols": {
+  "ac": {
+   "head": "Illness showing only as a fall",
+   "look": [
+    "bad",
+    "**Falls, confusion, decline**",
+    "**Sepsis**, stroke",
+    "**MI:** belly pain, nausea, delirium",
+    "**Rapid AF:** anorexia, fatigue"
+   ],
+   "ask": [
+    "ok",
+    "**Collateral:** preceding symptoms",
+    "**Find and treat** the cause"
+   ]
+  },
+  "in": {
+   "head": "Causes within the body",
+   "look": [
+    "t",
+    "**Poor balance**, weakness",
+    "**Vision** or cognitive impairment"
+   ],
+   "ask": [
+    "w",
+    "**Previous falls**, vision, cognition",
+    "**Function:** ADLs and IADLs"
+   ]
+  },
+  "ex": {
+   "head": "Causes outside the body",
+   "look": [
+    "t",
+    "**Medications**, alcohol",
+    "**Home:** lighting, carpets, stairs"
+   ],
+   "ask": [
+    "w",
+    "**Medication list**, gait aid",
+    "**Where** did it happen?"
+   ]
+  },
+  "fr": {
+   "head": "Lost reserve to stressors",
+   "look": [
+    "t",
+    "**Slow gait** < 1 m/s",
+    "**Weakness**, weight loss, fatigue"
+   ],
+   "ask": [
+    "ok",
+    "**Grade:** Clinical Frailty Scale 1-9",
+    "**Prevent:** exercise, diet with protein",
+    "**Geriatric assessment**"
+   ]
+  }
+ }
+}

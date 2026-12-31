@@ -1,0 +1,70 @@
+{
+ "cols": {
+  "cy": {
+   "head": "Fluid sac or lumpy breast, not a neoplasm",
+   "feel": [
+    "t",
+    "**Cyst:** smooth, well defined",
+    "**Fibrocystic:** lumpy, cyclical tenderness"
+   ],
+   "test": [
+    "w",
+    "**Fine needle aspiration:** cyst collapses"
+   ],
+   "next": [
+    "ok",
+    "**Aspiration** is the treatment"
+   ]
+  },
+  "ab": {
+   "head": "Infection, often with breastfeeding",
+   "feel": [
+    "t",
+    "**Warm, red, tender** swelling"
+   ],
+   "test": [
+    "w",
+    "**Aspirate:** pus, neutrophils"
+   ],
+   "next": [
+    "warn",
+    "**Therapeutic** aspiration",
+    "**Beware** inflammatory cancer mimic"
+   ]
+  },
+  "fa": {
+   "head": "Benign neoplasm",
+   "feel": [
+    "t",
+    "**One** firm, mobile, well-defined lump"
+   ],
+   "test": [
+    "w",
+    "**Image-guided biopsy**"
+   ],
+   "next": [
+    "ok",
+    "**Benign:** not cancer"
+   ]
+  },
+  "ca": {
+   "head": "Malignant breast tumour",
+   "feel": [
+    "t",
+    "**Hard, irregular, fixed**, painless",
+    "**No change** with periods",
+    "**Red or peau d'orange:** urgent"
+   ],
+   "test": [
+    "w",
+    "**Core needle biopsy:** shows invasion",
+    "**Nodes:** FNA or core"
+   ],
+   "next": [
+    "warn",
+    "**Stage** after biopsy",
+    "**MRI:** local disease"
+   ]
+  }
+ }
+}

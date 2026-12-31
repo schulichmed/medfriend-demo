@@ -1,0 +1,69 @@
+{
+ "cols": {
+  "tca": {
+   "head": "Tricyclic antidepressants",
+   "clue": [
+    "ok",
+    "**Amitriptyline**, nortriptyline",
+    "**Choose for:** poor sleep",
+    "**Cheapest:** amitriptyline"
+   ]
+  },
+  "snri": {
+   "head": "SNRI antidepressants",
+   "clue": [
+    "ok",
+    "**Duloxetine**, venlafaxine",
+    "**Choose for:** depression"
+   ]
+  },
+  "gab": {
+   "head": "Gabapentinoids",
+   "clue": [
+    "ok",
+    "**Gabapentin**, pregabalin",
+    "**No deciding issue:** trial one agent"
+   ]
+  },
+  "carb": {
+   "head": "Sodium-channel anticonvulsant",
+   "clue": [
+    "ok",
+    "**Carbamazepine**",
+    "**Choose for:** trigeminal neuralgia"
+   ]
+  },
+  "oth": {
+   "head": "Topicals and cannabinoids",
+   "clue": [
+    "bad",
+    "**Capsaicin**, lidocaine gel or patch",
+    "**Narcotics:** last resort only"
+   ]
+  },
+  "crps": {
+   "head": "Complex regional pain syndrome",
+   "clue": [
+    "t",
+    "**After** focal tissue or nerve injury",
+    "**Pain beyond** the injury, allodynia",
+    "**Swelling**, temperature, colour change"
+   ],
+   "tx": [
+    "bad",
+    "**Hard to treat**",
+    "**Multidisciplinary** pain care"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "warn",
+   "**One drug**, titrate slowly to max",
+   "**Side effects first:** switch",
+   "**No effect after 1 month at max:** switch",
+   "**Treat early:** avoid central sensitization"
+  ]
+ ],
+ "style": "tree"
+}

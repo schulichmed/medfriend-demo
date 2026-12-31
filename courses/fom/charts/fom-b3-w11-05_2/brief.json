@@ -1,0 +1,58 @@
+{
+ "cols": {
+  "pv": {
+   "head": "Primary: clonal marrow, EPO low",
+   "clue": [
+    "t",
+    "**Itch after hot bath**, big spleen",
+    "**Burning** hands and feet"
+   ],
+   "inv": [
+    "w",
+    "**EPO low**",
+    "**JAK2** positive: PV"
+   ],
+   "tx": [
+    "ok",
+    "**ASA 81 mg**, Hct < 0.45",
+    "**Low risk:** phlebotomy",
+    "**High risk:** add hydroxyurea"
+   ]
+  },
+  "hy": {
+   "head": "Secondary: low oxygen",
+   "clue": [
+    "t",
+    "**Smoking**, COPD, sleep apnea, altitude",
+    "**Murmur**, clubbing"
+   ],
+   "inv": [
+    "w",
+    "**EPO normal or high**",
+    "**PFTs**, sleep study, echo"
+   ],
+   "tx": [
+    "bad",
+    "**Treat the cause**",
+    "**Do not phlebotomize**"
+   ]
+  },
+  "tu": {
+   "head": "Secondary: kidney or tumour EPO",
+   "clue": [
+    "t",
+    "**Kidney disease** or transplant",
+    "**Constitutional** symptoms"
+   ],
+   "inv": [
+    "w",
+    "**EPO normal or high**",
+    "**CT** if rest negative"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the cause**"
+   ]
+  }
+ }
+}

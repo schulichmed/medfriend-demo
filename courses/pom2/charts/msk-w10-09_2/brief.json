@@ -1,0 +1,95 @@
+{
+ "cols": {
+  "sep": {
+   "head": "Infection in the joint: emergency",
+   "pres": [
+    "t",
+    "**Fever > 38.5**, can't walk",
+    "**WBC > 12, ESR > 40** (Kocher)"
+   ],
+   "inv": [
+    "t",
+    "**Aspirate:** count, Gram, culture",
+    "Blood cultures"
+   ],
+   "tx": [
+    "bad",
+    "**Surgical drainage**",
+    "**IV cefazolin**, vancomycin if MRSA",
+    "**S. aureus:** 4-6 weeks"
+   ]
+  },
+  "om": {
+   "head": "Bone infection, not in the joint",
+   "pres": [
+    "t",
+    "**Under 12:** metaphysis",
+    "**S. aureus**; Salmonella in sickle cell"
+   ],
+   "inv": [
+    "t",
+    "**Blood cultures**",
+    "**MRI** most sensitive"
+   ],
+   "tx": [
+    "ok",
+    "**Cultures, then IV antibiotics**",
+    "**Dead bone:** debride"
+   ]
+  },
+  "ts": {
+   "head": "Post-viral hip inflammation",
+   "pres": [
+    "t",
+    "**Age 3-10**, sudden after a cold",
+    "**Looks well**, afebrile or low fever"
+   ],
+   "inv": [
+    "w",
+    "**Normal** bloods and imaging",
+    "Rules out septic arthritis"
+   ],
+   "tx": [
+    "ok",
+    "**NSAID and reassure**",
+    "Settles in 7-10 days"
+   ]
+  },
+  "lcp": {
+   "head": "Femoral head loses its blood supply",
+   "pres": [
+    "t",
+    "**Age 4-8**, gradual **painless** limp",
+    "Pain referred to knee"
+   ],
+   "inv": [
+    "w",
+    "**X-ray:** flattened, fragmented head"
+   ],
+   "tx": [
+    "ok",
+    "**Ortho referral**",
+    "Keep motion, off-load",
+    "**Poorly treated:** early arthritis"
+   ]
+  },
+  "scfe": {
+   "head": "Head of femur slips off the neck",
+   "pres": [
+    "t",
+    "**Age 8-15, obese**",
+    "Hip or **knee** pain, external rotation"
+   ],
+   "inv": [
+    "w",
+    "**AP and frog-leg X-ray**",
+    "**Klein's line** misses the head"
+   ],
+   "tx": [
+    "bad",
+    "**Stop weight-bearing:** emergency",
+    "**Fix in situ**, never force reduction"
+   ]
+  }
+ }
+}

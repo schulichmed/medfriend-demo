@@ -1,0 +1,133 @@
+{
+ "cols": {
+  "spr": {
+   "head": "Twisted ankle, mostly lateral ligaments",
+   "pres": [
+    "t",
+    "**Inversion**, ATFL most often",
+    "**Anterior drawer** tests ATFL"
+   ],
+   "inv": [
+    "t",
+    "**Ottawa X-ray:** malleolus tender",
+    "Navicular or 5th MT base tender",
+    "Or can't bear weight"
+   ],
+   "tx": [
+    "ok",
+    "**RICE, early mobilisation**",
+    "**Ongoing instability:** reconstruction",
+    "**Bi/trimalleolar, Maisonneuve:** surgery"
+   ]
+  },
+  "ach": {
+   "head": "Overloaded Achilles tendon",
+   "pres": [
+    "t",
+    "**At or above insertion**",
+    "Worse with passive dorsiflexion"
+   ],
+   "inv": [
+    "w",
+    "**Clinical**",
+    "**Rupture:** surgery or boot, shared choice"
+   ],
+   "tx": [
+    "ok",
+    "**Eccentric** physio, footwear",
+    "NSAIDs, surgery rare"
+   ]
+  },
+  "pf": {
+   "head": "Overworked plantar fascia insertion",
+   "pres": [
+    "t",
+    "**First morning steps** hurt",
+    "Anteromedial **heel**"
+   ],
+   "inv": [
+    "w",
+    "Tender heel, tight Achilles"
+   ],
+   "tx": [
+    "ok",
+    "**Heel pad**, arch support, stretching",
+    "Night splint, NSAIDs",
+    "**Surgery very rare**"
+   ]
+  },
+  "tp": {
+   "head": "Failing tendon drops the arch",
+   "pres": [
+    "t",
+    "**Medial ankle** pain, weakness",
+    "**Flat foot:** flexible, then rigid"
+   ],
+   "inv": [
+    "w",
+    "**Too many toes** sign",
+    "Flexible or rigid?"
+   ],
+   "tx": [
+    "ok",
+    "**RICE, physio, orthosis**",
+    "**Surgery** by severity"
+   ]
+  },
+  "bun": {
+   "head": "Hallux valgus, from footwear",
+   "pres": [
+    "t",
+    "**Medial 1st MTP** pain",
+    "Tight shoes hurt"
+   ],
+   "inv": [
+    "w",
+    "Still **flexible?**"
+   ],
+   "tx": [
+    "ok",
+    "**Early:** wide toe box",
+    "Positioning only if flexible",
+    "**Then:** surgical realignment"
+   ]
+  },
+  "mor": {
+   "head": "Fibrosed digital nerve, 3rd-4th space",
+   "pres": [
+    "t",
+    "**Burning** forefoot",
+    "High heels, narrow shoes"
+   ],
+   "inv": [
+    "w",
+    "**Squeeze** reproduces it",
+    "Sensory only, no motor"
+   ],
+   "tx": [
+    "ok",
+    "**Wide toe box**, metatarsal pad",
+    "Steroid injection",
+    "**Then:** excision"
+   ]
+  },
+  "dm": {
+   "head": "Neuropathy plus poor blood flow",
+   "pres": [
+    "t",
+    "**Can't feel** injuries",
+    "Callus, Charcot joint"
+   ],
+   "inv": [
+    "w",
+    "**Monofilament** test",
+    "**Pulses:** DP and posterior tibial"
+   ],
+   "tx": [
+    "ok",
+    "**Prevent:** daily checks, proper shoes",
+    "**Ulcer:** specialised care"
+   ]
+  }
+ }
+}

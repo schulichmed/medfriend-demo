@@ -1,0 +1,53 @@
+{
+ "cols": {
+  "nd": {
+   "head": "Femoral neck fracture, still in place",
+   "tx": [
+    "ok",
+    "**Screws**, or hemi/total arthroplasty",
+    "**Poor candidate:** maybe no surgery"
+   ]
+  },
+  "dp": {
+   "head": "Displaced neck: head's blood supply at risk",
+   "tx": [
+    "bad",
+    "**Arthroplasty**",
+    "**Hemi:** head only",
+    "**Total:** head and acetabulum"
+   ]
+  },
+  "it": {
+   "head": "Fracture at or below the trochanters",
+   "tx": [
+    "ok",
+    "**Intramedullary nail**",
+    "Essentially all surgical"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "bad",
+   "**Lying still:** VTE, pneumonia, delirium",
+   "**LMWH** for 14-30 days",
+   "**Mobilise early**, rehab",
+   "Prevent the next fall and fracture"
+  ]
+ ],
+ "tiers": [
+  [
+   "t",
+   "**Surgery within 24-48 h** for most",
+   "**X-ray pattern** picks the operation"
+  ]
+ ],
+ "pres": [
+  [
+   "t",
+   "**X-ray** AP pelvis and hip, then CT",
+   "**Stable?** pulses, sciatic nerve",
+   "**Why** the fall and the break?"
+  ]
+ ]
+}

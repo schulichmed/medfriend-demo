@@ -1,0 +1,1217 @@
+[
+ {
+  "qid": "b4-w13-meds2024-q14-14",
+  "num": "14",
+  "week": 13,
+  "weekLabel": "Week 13 - Fever, Microbes & Innate Immunity",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p><em>Extended Match Question: Use the following four options to answer the next FOUR questions</em>.</p>"
+  },
+  "stem": "<p>Which antibody isotype is most involved in Fc Receptor mediated mast cell degranulation?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "IgM"
+   },
+   {
+    "letter": "B",
+    "html": "IgG"
+   },
+   {
+    "letter": "C",
+    "html": "IgE"
+   },
+   {
+    "letter": "D",
+    "html": "IgA"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><strong></strong>(IgE)</p><p><em>From 04 - Adaptive Immunity and 03 - Innate Immunity Refresher.</em> <strong>IgE</strong> circulates at low levels because it is bound to the <strong>high-affinity Fc&epsilon;RI on mast cells</strong> and basophils. When antigen cross-links the surface IgE, the cell degranulates and releases histamine. This is type I hypersensitivity (allergy, asthma, anaphylaxis), and IgE also rises in helminth infection.</p><ul><li><strong>A</strong> IgM is the pentameric complement activator of the primary response.</li><li><strong>B</strong> IgG uses Fc receptors on phagocytes for opsonisation and ADCC, not mast cells.</li><li><strong>D</strong> IgA neutralises at mucosal surfaces.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>04 - Adaptive Immunity</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 13,
+    "n": "04",
+    "t": "Adaptive Immunity"
+   }
+  ],
+  "noteTerms": [
+   [
+    "opsonisation",
+    "b4",
+    "b4-w13-03",
+    13,
+    "Opsonisation"
+   ]
+  ]
+ },
+ {
+  "qid": "b4-w13-meds2024-q15-15",
+  "num": "15",
+  "week": 13,
+  "weekLabel": "Week 13 - Fever, Microbes & Innate Immunity",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p><em>Extended Match Question: Use the following four options to answer the next FOUR questions</em>.</p>"
+  },
+  "stem": "<p>Which antibody isotype is found in circulation and extracellular space and plays a role in Antibody-Dependent Cell Cytotoxicity?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "IgM"
+   },
+   {
+    "letter": "B",
+    "html": "IgG"
+   },
+   {
+    "letter": "C",
+    "html": "IgE"
+   },
+   {
+    "letter": "D",
+    "html": "IgA"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong>(IgG)</p><p><em>From 04 - Adaptive Immunity.</em> <strong>IgG</strong> is the class &ldquo;found within the circulation and in the extracellular space&rdquo;, and the lecture calls it a potent activator of <strong>opsonisation, ADCC, complement and neutralisation</strong>. The refresher adds that it is the most abundant antibody in blood and rapidly leaves the bloodstream into inflamed tissue.</p><ul><li><strong>A</strong> IgM is mainly in the blood, not the extracellular space, and its forte is complement.</li><li><strong>C</strong> IgE is bound to mast cells.</li><li><strong>D</strong> IgA acts on its own at mucosal barriers and does not engage the rest of the immune system.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>04 - Adaptive Immunity</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Key corrected",
+    "html": "<p>The source keyed <strong>D</strong>; the bank now scores <strong>B</strong>.</p><p>The bank's own key text says IgG, and 04 - Adaptive Immunity gives circulation, extracellular space and ADCC to IgG (B). The letters of this question and the next were swapped.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 13,
+    "n": "04",
+    "t": "Adaptive Immunity"
+   }
+  ],
+  "noteTerms": [
+   [
+    "opsonisation",
+    "b4",
+    "b4-w13-03",
+    13,
+    "Opsonisation"
+   ]
+  ],
+  "sourceKey": [
+   "D"
+  ]
+ },
+ {
+  "qid": "b4-w14-meds2024-q23-23",
+  "num": "23",
+  "week": 14,
+  "weekLabel": "Week 14 - Transmission, Antimicrobials & Vaccines",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p><strong>Use the following options to answer the next FOUR questions. </strong></p>"
+  },
+  "stem": "<p>Which bacterial modification leads to enzymatic degradation of the antibiotic?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "“<em>D</em>-Ala-<em>D</em>-Ala” peptide altered to “<em>D</em>-Ala-<em>D</em>-Lactate” peptide"
+   },
+   {
+    "letter": "B",
+    "html": "<em>E. coli </em>uptakes a plasmid which codes for ESBL"
+   },
+   {
+    "letter": "C",
+    "html": "Porins become mutated"
+   },
+   {
+    "letter": "D",
+    "html": "Efflux pumps on the cell surface"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><em>From 11 - Intro to Antimicrobial Resistance.</em> <strong>Enzymatic degradation</strong> means the bacterium makes an enzyme that destroys the drug. <strong>ESBL</strong> (extended-spectrum &beta;-lactamase) inactivates most &beta;-lactams except carbapenems, and ESBL <em>E. coli</em> is the lecture's example. This is a major resistance mechanism in Gram-negatives, and the ESBL gene is often acquired on a plasmid.</p><ul><li><strong>A</strong>: D-Ala-D-Ala &rarr; D-Ala-D-Lac is <em>target alteration</em> (VRE). The drug stays intact but cannot bind.</li><li><strong>C</strong>: porin mutation <em>restricts entry</em> (<em>Klebsiella</em>, <em>Pseudomonas</em>).</li><li><strong>D</strong>: efflux pumps <em>remove</em> the drug (<em>P. aeruginosa</em>).</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>11 - Intro to Antimicrobial Resistance</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 14,
+    "n": "11",
+    "t": "Intro to Antimicrobial Resistance"
+   }
+  ],
+  "noteTerms": [
+   [
+    "ESBL",
+    "b4",
+    "b4-w14-02",
+    14,
+    "ESBL"
+   ]
+  ]
+ },
+ {
+  "qid": "b4-w15-meds2024-q27-27",
+  "num": "27",
+  "week": 15,
+  "weekLabel": "Week 15 - Immunocompromise, Allergy & Autoimmunity",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Tinea versicolor is a fungal infection of the skin resulting in hyper- or hypo-pigmented patches. Bernadette went to her family doctor suspecting Tinea versicolor, and the doctor prescribed Lamisil, a topical cream containing terbinafine. Which organism was the cause of the fungal infection?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Candida spp."
+   },
+   {
+    "letter": "B",
+    "html": "Saccharomyces cerevisiae"
+   },
+   {
+    "letter": "C",
+    "html": "Malassezia furfur"
+   },
+   {
+    "letter": "D",
+    "html": "Aspergillus niger"
+   },
+   {
+    "letter": "E",
+    "html": "Tinea corporis"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><em>From 03 - Important Fungal Infections.</em> The lecture makes the exception explicit: <strong>tinea versicolour is NOT a dermatophyte infection; it is caused by <em>Malassezia furfur</em></strong>. The other &ldquo;tinea&rdquo; conditions (capitis, corporis, cruris, pedis, unguium) are dermatophyte infections.</p><ul><li><strong>A</strong> <em>Candida</em> causes mucocutaneous thrush, vulvovaginal and diaper candidiasis, not pigmented patches.</li><li><strong>B</strong> <em>Saccharomyces cerevisiae</em> is baker's yeast and is not a pathogen in the lecture.</li><li><strong>D</strong> <em>Aspergillus</em> is an invasive or allergic mould of the lungs and sinuses.</li><li><strong>E</strong> tinea corporis is a disease name (a dermatophyte infection of the body), not an organism.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "Not in this year's slides",
+    "html": "<p>Tinea versicolor (Malassezia) is from 03 - Important Fungal Infections. This lecture had no slide deck in 2026-27, so this could not be checked against this year's teaching. Checked against the 2026-27 decks by the FoM rep; verify before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>03 - Important Fungal Infections</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 15,
+    "n": "03",
+    "t": "Important Fungal Infections"
+   }
+  ],
+  "noteTerms": [
+   [
+    "corporis",
+    "b4",
+    "b4-w15-08",
+    15,
+    "corporis"
+   ],
+   [
+    "cruris",
+    "b4",
+    "b4-w15-08",
+    15,
+    "cruris"
+   ],
+   [
+    "pedis",
+    "b4",
+    "b4-w15-08",
+    15,
+    "pedis"
+   ],
+   [
+    "unguium",
+    "b4",
+    "b4-w15-08",
+    15,
+    "unguium"
+   ]
+  ]
+ },
+ {
+  "qid": "b4-w13-new-q7-7",
+  "num": "7",
+  "week": 13,
+  "weekLabel": "Week 13 - Fever, Microbes & Innate Immunity",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Thermoregulation is the homeostatic balance between heat dissipation and heat production.</p><p><strong>Categorize each term below as an effector, thermoreceptors, regulated variable, or feedforward system.</strong></p>",
+  "kind": "pairing",
+  "options": [],
+  "correct": [],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The pairings:</strong></p><table><thead><tr><th>Term</th><th>Category</th></tr></thead><tbody><tr><td>Body temperature at 37C</td><td>Regulated variable</td></tr><tr><td>Primary sensory neurons in the skin, spinal cord, abdominal viscera, and brain</td><td>Thermoreceptors</td></tr><tr><td>Body temperature during hyperthermia</td><td>Feedforward system</td></tr><tr><td>Sweat glands</td><td>Effector</td></tr></tbody></table><p><em>From 01 - Homeostatic Control of Body Temperature.</em> The note frames thermoregulation as a negative-feedback loop: thermoreceptors &rarr; hypothalamus &rarr; effectors, holding the regulated variable at its set point.</p><ul><li><strong>Effector</strong>: sweat glands carry out heat loss.</li><li><strong>Thermoreceptors</strong>: sensory neurons activated by warmth or cold, found in the skin, spinal cord, abdominal viscera and brain.</li><li><strong>Regulated variable</strong>: core temperature held at about 37&deg;C (normal 35.5-37.7&deg;C).</li><li><strong>Feedforward</strong>: body temperature during hyperthermia is left here by elimination. The note defines feedforward as the body acting in <em>anticipation</em> of a thermal change (e.g. responding to a cold breeze before core temperature drops).</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "Option C is a poor fit for feedforward",
+    "html": "<p>01 - Homeostatic Control of Body Temperature defines a feedforward mechanism as acting <em>before</em> the change happens. &ldquo;Body temperature during hyperthermia&rdquo; is a state of the regulated variable, not an anticipatory response, so the fourth pairing only works by elimination. Learn the definition, not this pairing.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>01 - Homeostatic Control of Body Temperature</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 13,
+    "n": "01",
+    "t": "Homeostatic Control of Body Temperature"
+   }
+  ],
+  "pairs": {
+   "leftLabel": "Term",
+   "rightLabel": "Category",
+   "items": [
+    {
+     "left": "Body temperature at 37C",
+     "right": "Regulated variable"
+    },
+    {
+     "left": "Primary sensory neurons in the skin, spinal cord, abdominal viscera, and brain",
+     "right": "Thermoreceptors"
+    },
+    {
+     "left": "Body temperature during hyperthermia",
+     "right": "Feedforward system"
+    },
+    {
+     "left": "Sweat glands",
+     "right": "Effector"
+    }
+   ]
+  },
+  "noteTerms": [
+   [
+    "Thermoreceptors",
+    "b4",
+    "b4-w13-01",
+    13,
+    "Thermoreceptors"
+   ]
+  ]
+ },
+ {
+  "qid": "b4-w14-new-q16-16",
+  "num": "16",
+  "week": 14,
+  "weekLabel": "Week 14 - Transmission, Antimicrobials & Vaccines",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>The following epidemic curve is an example of</p><figure><img loading=\"lazy\" src=\"assets/figures/d30271f4f0dd.jpg\" alt=\"Figure from the question bank, page 53\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Intermittent common-source outbreak"
+   },
+   {
+    "letter": "B",
+    "html": "Propagated outbreak"
+   },
+   {
+    "letter": "C",
+    "html": "Continuous common-source outbreak"
+   },
+   {
+    "letter": "D",
+    "html": "Point common-source"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong>Occurs when transmission is from one person to another; Cases occur over more than one incubation period</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 14,
+    "n": "05",
+    "t": "Approach to Public Health and Outbreak Investigation"
+   }
+  ],
+  "noteTerms": [
+   [
+    "incubation period",
+    "b4",
+    "b4-w14-02",
+    14,
+    "Incubation period"
+   ]
+  ]
+ },
+ {
+  "qid": "b4-w15-new-q6-6",
+  "num": "6",
+  "week": 15,
+  "weekLabel": "Week 15 - Immunocompromise, Allergy & Autoimmunity",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following can cause a breakdown in self-tolerance? Select all that apply.</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Mutation in Fas ligand"
+   },
+   {
+    "letter": "B",
+    "html": "Superantigens"
+   },
+   {
+    "letter": "C",
+    "html": "Release of sequestered self-antigens"
+   },
+   {
+    "letter": "D",
+    "html": "Presentation of self-antigen without B7 costimulation"
+   }
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answers are A, B and C.</strong></p><p><em>From 09 - Autoimmunity.</em> A, B and C are each one of the lecture's mechanisms for breaking tolerance:</p><ul><li>A, defective deletion: peripheral deletion kills self-reactive T cells through a Fas ligand death signal, so mutations in Fas, Fas ligand or their pathway let those cells survive.</li><li>B, infection-driven superantigens link the TCR to MHC II regardless of antigen, giving polyclonal activation that can include self-reactive T cells (Kawasaki disease).</li><li>C, tissue injury releases intracellular self-antigens to ignorant T cells, e.g. uveitis after eye surgery, usually transient.</li></ul><p>D is how tolerance is kept: self-antigen presented without B7 (CD80/86) costimulation makes the T cell anergic.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>09 - Autoimmunity</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Now multiple choice",
+    "html": "<p>The source's answer is that all three listed mechanisms can break self-tolerance, so it is now select-all. Option D, a mechanism that maintains tolerance, was written for the bank.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 15,
+    "n": "09",
+    "t": "Autoimmunity"
+   }
+  ],
+  "noteTerms": [
+   [
+    "polyclonal activation",
+    "b4",
+    "b4-w15-06",
+    15,
+    "Polyclonal activation"
+   ]
+  ],
+  "sourceKey": []
+ },
+ {
+  "qid": "b4-w15-new-q19-19",
+  "num": "19",
+  "week": 15,
+  "weekLabel": "Week 15 - Immunocompromise, Allergy & Autoimmunity",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A 57 year old patient with a previous history of kidney transplant with fever, cough and chest pain. Calcofluor white stain of BAL (Bronchoalveolar lavage) shows an organism with wide irregular hyphae and few separations. Which is the most likely infection causing agent?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Candida"
+   },
+   {
+    "letter": "B",
+    "html": "Cryptococcus"
+   },
+   {
+    "letter": "C",
+    "html": "Mucormycosis"
+   },
+   {
+    "letter": "D",
+    "html": "Dermatophytes"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><em>From 03 - Important Fungal Infections.</em> The lecture gives this exact description for <strong>mucormycosis</strong>: on calcofluor white stain of tissue or BAL, <strong>wide, irregular hyphae (6&ndash;15 &mu;m) with few septations</strong> that twist like a ribbon and branch at 90&deg;. Transplant recipients are a named risk group. So the stain points to C.</p><ul><li><strong>A, B</strong> <em>Candida</em> and <em>Cryptococcus</em> are yeasts; they bud rather than forming wide hyphae (<em>Cryptococcus</em> is diagnosed by CrAg).</li><li><strong>D</strong> dermatophytes are superficial moulds of hair, skin and nails and do not cause pneumonia.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "Not in this year's slides",
+    "html": "<p>Mucormycosis is from 03 - Important Fungal Infections. This lecture had no slide deck in 2026-27, so this could not be checked against this year's teaching. Checked against the 2026-27 decks by the FoM rep; verify before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>03 - Important Fungal Infections</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Key corrected",
+    "html": "<p>The source keyed <strong>D</strong>; the bank now scores <strong>C</strong>.</p><p>03 - Important Fungal Infections: wide, irregular, sparsely septate hyphae on calcofluor white of BAL in a transplant recipient is mucormycosis.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 15,
+    "n": "03",
+    "t": "Important Fungal Infections"
+   }
+  ],
+  "noteTerms": [
+   [
+    "dermatophytes",
+    "b4",
+    "b4-w15-08",
+    15,
+    "Dermatophytes"
+   ]
+  ],
+  "sourceKey": [
+   "D"
+  ]
+ },
+ {
+  "qid": "b4-wb-ii-q5",
+  "num": "5",
+  "week": 13,
+  "weekLabel": "Week 13 - Fever, Microbes & Innate Immunity",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Infection & Immunity",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Infection & Immunity chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following is NOT a cardinal feature of inflammation?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Heat"
+   },
+   {
+    "letter": "B",
+    "html": "Paleness"
+   },
+   {
+    "letter": "C",
+    "html": "Loss of function"
+   },
+   {
+    "letter": "D",
+    "html": "Swelling"
+   },
+   {
+    "letter": "E",
+    "html": "Pain"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p>is correct. Heat (calor) is one of the five cardinal features of inflammation. Paleness is not a cardinal feature of inflammation. Redness (rubor) is a cardinal feature of inflammation. Loss of function (functio laesa) is a cardinal feature of inflammation. Swelling (tumor) is one of the five cardinal features of inflammation. Pain (dolor) is one of the give cardinal features of inflammation.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 13,
+    "n": "14",
+    "t": "Pathology of Acute Inflammation"
+   }
+  ],
+  "noteTerms": [
+   [
+    "calor",
+    "b4",
+    "b4-w13-09",
+    13,
+    "calor"
+   ],
+   [
+    "rubor",
+    "b4",
+    "b4-w13-09",
+    13,
+    "rubor"
+   ],
+   [
+    "dolor",
+    "b4",
+    "b4-w13-09",
+    13,
+    "dolor"
+   ]
+  ]
+ },
+ {
+  "qid": "b4-wb-ii-q6",
+  "num": "6",
+  "week": 13,
+  "weekLabel": "Week 13 - Fever, Microbes & Innate Immunity",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Infection & Immunity",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Infection & Immunity chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following is FALSE?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Infectious agents may be living or non-living."
+   },
+   {
+    "letter": "B",
+    "html": "Gram negative bacteria have two cell membranes."
+   },
+   {
+    "letter": "C",
+    "html": "Lipopolysaccharides may be found in gram negative bacteria."
+   },
+   {
+    "letter": "D",
+    "html": "Bacillus and clostridium are 2 of the few bacteria tha can produce spores."
+   },
+   {
+    "letter": "E",
+    "html": "All bacteria have cell walls that may be targeted by antibiotic therapy."
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p>is correct. Infectious agents can be living (parasites, bacteria) or non-living (prions) or may have a controversial living status (viruses). Gram negative bacteria have two cell membranes with a thin layer of peptidoglycan in between them. Lipopolysaccharides are found associated with the outer cell membrane of gram negative bacteria. Bacillus and Clostridium species are spore producing bacteria. Some bacteria lack cell walls.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 13,
+    "n": "02",
+    "t": "Classification of Different Microbes"
+   }
+  ],
+  "noteTerms": [
+   [
+    "prions",
+    "b4",
+    "b4-w13-16",
+    13,
+    "Prions"
+   ],
+   [
+    "spore",
+    "b4",
+    "b4-w13-15",
+    13,
+    "Spore"
+   ]
+  ]
+ },
+ {
+  "qid": "b4-wb-ii-q21",
+  "num": "21",
+  "week": 15,
+  "weekLabel": "Week 15 - Immunocompromise, Allergy & Autoimmunity",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Infection & Immunity",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Infection & Immunity chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Type II hypersensitivity is characterized by all of the following EXCEPT:</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "IgM and IgG antibodies against cell surface antigens."
+   },
+   {
+    "letter": "B",
+    "html": "Opsonization and phagocytosis of cells."
+   },
+   {
+    "letter": "C",
+    "html": "Creation of free antigen/antibody complexes."
+   },
+   {
+    "letter": "D",
+    "html": "Fc receptor-mediated recruitment and activation of leukocytes."
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p>05 - Approach to Immunodeficiency: type II hypersensitivity is antibody-mediated cell death. IgM or IgG binds antigens on the cell surface or extracellular matrix (A), then recruits complement and Fc receptor-bearing neutrophils and macrophages (D), which opsonise and phagocytose the cell (B). Complexes of circulating antigen and antibody that deposit in vessel walls are <strong>type III</strong> (immune complex) hypersensitivity, so C is the exception.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Re-filed",
+    "html": "<p>Key unchanged. The explanation said free antigen-antibody complexes cause type II hypersensitivity, which contradicts its own key. 05 - Approach to Immunodeficiency gives type II as IgM or IgG against cell-surface antigens with complement, Fc receptor recruitment and phagocytosis, and type III as immune complexes, and the explanation now says so. Re-filed from Week 13 to that Week 15 lecture. Reader report #718.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 15,
+    "n": "05",
+    "t": "Approach to Immunodeficiency"
+   }
+  ],
+  "sourceKey": [
+   "C"
+  ],
+  "refiled": {
+   "from": {
+    "week": 13,
+    "review": []
+   }
+  },
+  "noteTerms": [
+   [
+    "antibody-mediated",
+    "b4",
+    "b4-w15-06",
+    15,
+    "Antibody-mediated"
+   ]
+  ]
+ },
+ {
+  "qid": "b4-wb-ii-q33",
+  "num": "33",
+  "week": 14,
+  "weekLabel": "Week 14 - Transmission, Antimicrobials & Vaccines",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Infection & Immunity",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Infection & Immunity chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which statement regarding vaccination is TRUE?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Vaccination may lead to increased risk of developing autism-spectrum disorder (ASD)."
+   },
+   {
+    "letter": "B",
+    "html": "Pertussis vaccine contains live, attenuated whole organisms."
+   },
+   {
+    "letter": "C",
+    "html": "Pure polysaccharide vaccines can be safe and effective in children under 2 years of age."
+   },
+   {
+    "letter": "D",
+    "html": "Adjuvants in vaccines make them more effective by boosting the immune response."
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p>07 - Vaccine Adverse Effects: adjuvants are added to vaccines to give a stronger immune response, with no significant risk in the tiny amounts used (D).</p><p>B is false: no pertussis vaccine is live. The same lecture lists whole-cell pertussis among the <strong>inactivated</strong> vaccines, and the pertussis vaccine in routine use in Canada today is acellular, made of purified pertussis proteins. A is false: there is no evidence linking vaccination, including MMR, to autism spectrum disorder. C is false: pure polysaccharide vaccines work poorly in children under 2, whose immune systems respond weakly to polysaccharide antigens; joining the polysaccharide to a protein carrier (a conjugate vaccine) overcomes this.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key repaired",
+    "html": "<p>Option B said the pertussis vaccine contains killed whole organisms, which is true of the whole-cell pertussis vaccine that 07 - Vaccine Adverse Effects lists among the inactivated vaccines, so B and D were both true. B now says live, attenuated organisms, which no pertussis vaccine contains, and the explanation no longer calls pertussis a virus. Key unchanged: the same lecture says adjuvants give a stronger immune response. Reader report #623.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 14,
+    "n": "06",
+    "t": "New Vaccine Platforms"
+   }
+  ],
+  "sourceKey": [
+   "D"
+  ],
+  "noteTerms": [
+   [
+    "whole-cell pertussis",
+    "b4",
+    "b4-w14-07",
+    14,
+    "Whole-cell pertussis"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-b4-Q2",
+  "num": "2",
+  "week": 14,
+  "weekLabel": "Week 14 - Transmission, Antimicrobials & Vaccines",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Choosing Antibiotics Wisely Lecture 1",
+  "lectureMeta": "Source: Schulich Reviews - Microbiology (slides acknowledge M3 Ally Welten and the Schulich Reviews M4s; presenter and year not shown), slide 52.",
+  "preamble": null,
+  "stem": "<p>What antibiotic would you use for a patient where you suspect MRSA?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Meropenem"
+   },
+   {
+    "letter": "B",
+    "html": "Amoxicillin"
+   },
+   {
+    "letter": "C",
+    "html": "PipTazo"
+   },
+   {
+    "letter": "D",
+    "html": "Vancomycin"
+   },
+   {
+    "letter": "E",
+    "html": "Cefazolin"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong> Deck's explanation: IV vancomycin is the drug of choice for MRSA infection.</p><p>In the notes, MRSA is resistant to every β-lactam because <em>mecA</em> encodes the low-affinity PBP2a, so meropenem, amoxicillin, piperacillin-tazobactam and cefazolin all miss it; vancomycin covers most Gram-positives including MRSA (Choosing Antibiotics Wisely).</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 14,
+    "n": "02",
+    "t": "Choosing Antibiotics Wisely Lecture 1"
+   }
+  ],
+  "noteTerms": [
+   [
+    "amoxicillin",
+    "b4",
+    "b4-w14-02",
+    14,
+    "amoxicillin"
+   ],
+   [
+    "cefazolin",
+    "b4",
+    "b4-w14-02",
+    14,
+    "cefazolin"
+   ],
+   [
+    "including MRSA",
+    "b4",
+    "b4-w14-02",
+    14,
+    "including MRSA"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-b4-Q12",
+  "num": "12",
+  "week": 13,
+  "weekLabel": "Week 13 - Fever, Microbes & Innate Immunity",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Pathology of Acute Inflammation",
+  "lectureMeta": "Source: Schulich Reviews - Microbiology (slides acknowledge M3 Ally Welten and the Schulich Reviews M4s; presenter and year not shown), slide 62.",
+  "preamble": null,
+  "stem": "<p>How would you treat an abscess caused by S. aureus infection?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Oral antibiotics alone, since S. aureus is susceptible"
+   },
+   {
+    "letter": "B",
+    "html": "Incision and drainage, followed by antibiotics"
+   },
+   {
+    "letter": "C",
+    "html": "IV vancomycin alone until the abscess resolves"
+   },
+   {
+    "letter": "D",
+    "html": "Warm compresses and observation"
+   },
+   {
+    "letter": "E",
+    "html": "Surgical excision of the whole abscess wall with no antibiotics"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong>Deck's answer (slide 77):</strong> Incision + drainage, followed by antibiotics.</p><p><em>From 14 - Pathology of Acute Inflammation.</em> An abscess is walled off, and its pus-filled necrotic centre has <strong>no blood vessels</strong>, so antibiotics struggle to reach it. That is why the definitive treatment is <strong>incision and drainage</strong>: open the skin and clear the contents. Deep organ abscesses may need a more invasive surgical approach.</p><p>In-Class - Fever gives the <em>S. aureus</em>-specific reason. Coagulase and fibrinogen-binding proteins build a fibrin <strong>pseudocapsule</strong> around the abscess community, which keeps leukocytes out and blocks antibiotics. Abscesses therefore will not resolve on antibiotics alone. Antibiotics follow drainage, to treat surrounding cellulitis or spread, and contact precautions apply if the patient is flagged for MRSA.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>14 - Pathology of Acute Inflammation</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Now multiple choice",
+    "html": "<p>The deck asked this as an open prompt; the options were written for the bank and the key is the deck's answer.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 13,
+    "n": "14",
+    "t": "Pathology of Acute Inflammation"
+   }
+  ],
+  "noteTerms": [
+   [
+    "incision and drainage",
+    "b4",
+    "b4-w13-14",
+    13,
+    "incision and drainage"
+   ],
+   [
+    "Coagulase",
+    "b4",
+    "b4-w13-05",
+    13,
+    "Coagulase"
+   ]
+  ],
+  "sourceKey": []
+ },
+ {
+  "qid": "reviews-b4-Q19",
+  "num": "19",
+  "week": 14,
+  "weekLabel": "Week 14 - Transmission, Antimicrobials & Vaccines",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Vaccine Adverse Effects",
+  "lectureMeta": "Source: Schulich Reviews - Immunity (Hana Zhang; year not shown), slide 41.",
+  "preamble": null,
+  "stem": "<p>You are seeing Stacey, 31 yo female who is currently 4 months pregnant. Which of the following vaccines are safe for Stacey to receive?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "MMR"
+   },
+   {
+    "letter": "B",
+    "html": "Rotavirus"
+   },
+   {
+    "letter": "C",
+    "html": "TDap"
+   },
+   {
+    "letter": "D",
+    "html": "Nasal Influenza vaccine"
+   },
+   {
+    "letter": "E",
+    "html": "Yellow fever"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> Reasoning ours, checked against this year's AEFI lecture (live vaccines are a precaution in pregnancy) and the measles outbreak session (MMR contraindicated in pregnancy): MMR, rotavirus, nasal influenza and yellow fever are all live attenuated vaccines (review slide 22), while Tdap is inactivated (toxoid + subunit).</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key read from the bold",
+    "html": "<p>This deck marks each key by setting the correct option in bold on the question slide; it gives no written explanation, so the reasoning below is ours.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 14,
+    "n": "07",
+    "t": "Vaccine Adverse Effects"
+   },
+   {
+    "w": 15,
+    "n": "01",
+    "t": "Approach to the Immunocompromised Host"
+   }
+  ],
+  "noteTerms": [
+   [
+    "toxoid",
+    "b4",
+    "b4-w14-07",
+    14,
+    "Toxoid"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-b4-Q40",
+  "num": "40",
+  "week": 15,
+  "weekLabel": "Week 15 - Immunocompromise, Allergy & Autoimmunity",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Approach to Immunodeficiency",
+  "lectureMeta": "Source: Schulich Reviews - Immunity (Hana Zhang; year not shown), slide 26.",
+  "preamble": null,
+  "stem": "<p>A 3-year-old boy has had a liver abscess, S. aureus skin abscesses and Aspergillus pneumonia. Biopsies show granulomas. Which is the most likely disorder?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Common variable immunodeficiency"
+   },
+   {
+    "letter": "B",
+    "html": "Selective IgA deficiency"
+   },
+   {
+    "letter": "C",
+    "html": "Chronic granulomatous disease"
+   },
+   {
+    "letter": "D",
+    "html": "Terminal complement deficiency"
+   },
+   {
+    "letter": "E",
+    "html": "Severe combined immunodeficiency"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> Phagocytic disorders are the most common primary innate immunodeficiency, and CGD is the most common of them: an NADPH oxidase defect leaves phagocytes unable to kill catalase-positive bacteria and fungi, with abscesses and granulomas. Terminal complement deficiency gives recurrent <em>Neisseria</em>.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on key primary immunodeficiency facts; checked against the Immunodeficiency Foundations slides and Approach to Immunodeficiency notes.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 15,
+    "n": "05",
+    "t": "Approach to Immunodeficiency"
+   }
+  ],
+  "noteTerms": [
+   [
+    "CGD",
+    "b4",
+    "b4-w15-05",
+    15,
+    "CGD"
+   ],
+   [
+    "NADPH oxidase",
+    "b4",
+    "b4-w15-05",
+    15,
+    "NADPH oxidase"
+   ]
+  ]
+ }
+]

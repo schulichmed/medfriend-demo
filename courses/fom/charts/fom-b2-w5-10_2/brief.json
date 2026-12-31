@@ -1,0 +1,73 @@
+{
+ "cols": {
+  "pre": {
+   "head": "Error before the lab: most common",
+   "src": [
+    "t",
+    "**Wrong** tube, order or prep",
+    "**Hemolysis**, under-filled tube",
+    "**Delay** or extreme temperature"
+   ],
+   "eg": [
+    "w",
+    "**High K:** tube system, leukemia, normal ECG",
+    "**Low glucose:** sample 23 h old"
+   ],
+   "act": [
+    "ok",
+    "**Fresh sample** and repeat"
+   ]
+  },
+  "ana": {
+   "head": "Error in the measurement",
+   "src": [
+    "t",
+    "**Random error**, sample mix-up",
+    "**Method** differences, interferences"
+   ],
+   "eg": [
+    "w",
+    "**CA19-9:** two labs, not comparable",
+    "**Very high protein:** sodium 120"
+   ],
+   "act": [
+    "ok",
+    "**Ask** a lab professional",
+    "**Repeat** by another method or lab"
+   ]
+  },
+  "post": {
+   "head": "Human error in the report",
+   "src": [
+    "t",
+    "**Transcription** or patient mix-up",
+    "**Wrong** reference interval"
+   ],
+   "eg": [
+    "w",
+    "**44** typed for 4.4"
+   ],
+   "act": [
+    "ok",
+    "**Check** patient, number, interval"
+   ]
+  },
+  "real": {
+   "head": "The result is true",
+   "src": [
+    "t",
+    "**Patient changed**, despite your diagnosis"
+   ],
+   "eg": [
+    "w",
+    "**Home BP** high over 2 months"
+   ],
+   "act": [
+    "ok",
+    "**Explain** it, address emotions",
+    "**Share** only with patient consent",
+    "**Must report:** child at risk, serious harm"
+   ]
+  }
+ }
+}

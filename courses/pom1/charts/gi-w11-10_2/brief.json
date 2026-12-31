@@ -1,0 +1,77 @@
+{
+ "cols": {
+  "nv": {
+   "head": "Ulcer, erosion, tear or cancer",
+   "pres": [
+    "t",
+    "**Hematemesis or melena**",
+    "**NSAIDs, anticoagulants**, H. pylori",
+    "**Aortic graft:** aortoenteric fistula"
+   ],
+   "inv": [
+    "w",
+    "**Bloods:** CBC, INR, crossmatch",
+    "**Then:** EGD after resuscitation"
+   ],
+   "tx": [
+    "ok",
+    "**IV pantoprazole:** 80 mg + 8 mg/h",
+    "**Endoscopy:** epinephrine, cautery, clips",
+    "**Test** for H. pylori"
+   ]
+  },
+  "va": {
+   "head": "Varices from portal hypertension",
+   "pres": [
+    "t",
+    "**Hematemesis or melena**",
+    "**Liver disease**, alcohol"
+   ],
+   "inv": [
+    "w",
+    "**Urgent EGD:** diagnose and band"
+   ],
+   "tx": [
+    "bad",
+    "**Pantoprazole + octreotide** IV",
+    "**Antibiotics:** lower mortality",
+    "**Band**, then balloon tamponade or TIPS"
+   ]
+  },
+  "ls": {
+   "head": "Hematochezia with normal vitals",
+   "pres": [
+    "t",
+    "**Vitals normal**",
+    "**Ask:** polyps, polypectomy, radiation"
+   ],
+   "inv": [
+    "w",
+    "**First:** colonoscopy after prep",
+    "**No source:** red cell scan, angiography"
+   ],
+   "tx": [
+    "ok",
+    "**Treat** at colonoscopy"
+   ]
+  },
+  "lu": {
+   "head": "Hematochezia with shock",
+   "pres": [
+    "bad",
+    "**Tachycardia, hypotension**",
+    "**May be** a brisk upper bleed"
+   ],
+   "inv": [
+    "bad",
+    "**Upper endoscopy first**",
+    "**Then:** ± angiography"
+   ],
+   "tx": [
+    "bad",
+    "**Embolise** at angiography",
+    "**Surgical** consult"
+   ]
+  }
+ }
+}

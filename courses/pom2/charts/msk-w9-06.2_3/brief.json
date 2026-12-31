@@ -1,0 +1,160 @@
+{
+ "cols": {
+  "acl": {
+   "head": "Torn ACL, mostly non-contact pivot",
+   "pres": [
+    "t",
+    "**Pop**, immediate swelling",
+    "Knee **gives out**"
+   ],
+   "inv": [
+    "w",
+    "**Lachman** best, drawer, pivot shift",
+    "**MRI** if unsure"
+   ],
+   "tx": [
+    "ok",
+    "**First:** RICE, crutches, physio",
+    "**Refer:** reconstruction"
+   ]
+  },
+  "men": {
+   "head": "Torn meniscus: twist or degeneration",
+   "pres": [
+    "t",
+    "**Joint-line** pain",
+    "**Delayed** swelling, ±locking"
+   ],
+   "inv": [
+    "w",
+    "**McMurray**, Thessaly",
+    "**MRI:** large or care fails"
+   ],
+   "tx": [
+    "ok",
+    "**First:** quads, hamstring physio",
+    "**Young, red zone:** repair",
+    "**White zone, degenerative:** resect"
+   ]
+  },
+  "pcl": {
+   "head": "Torn PCL: dashboard blow",
+   "pres": [
+    "t",
+    "Vague pain, **minimal** swelling"
+   ],
+   "inv": [
+    "w",
+    "**Posterior drawer**, sag sign",
+    "**Stress X-ray** grades it"
+   ],
+   "tx": [
+    "ok",
+    "**Physio and PCL brace**",
+    "**Rotatory instability:** reconstruct"
+   ]
+  },
+  "mcl": {
+   "head": "MCL injury from a valgus force",
+   "pres": [
+    "t",
+    "**Medial** pain, little swelling",
+    "**Unhappy triad:** MCL, meniscus, ACL"
+   ],
+   "inv": [
+    "w",
+    "**Valgus stress** opens the joint"
+   ],
+   "tx": [
+    "ok",
+    "**Early motion and bracing**"
+   ]
+  },
+  "lcl": {
+   "head": "LCL injury from a high-energy varus force",
+   "pres": [
+    "t",
+    "**No swelling** if isolated",
+    "Goes with PCL injury"
+   ],
+   "inv": [
+    "w",
+    "**Varus stress** opens the joint"
+   ],
+   "tx": [
+    "ok",
+    "**Bracing**",
+    "**Instability:** surgical repair"
+   ]
+  },
+  "pfps": {
+   "head": "Front knee pain from extensor overload",
+   "pres": [
+    "t",
+    "**Gradual** deep ache, adolescents",
+    "Worse sitting long, stairs",
+    "No swelling"
+   ],
+   "inv": [
+    "w",
+    "**Clinical**, no imaging"
+   ],
+   "tx": [
+    "ok",
+    "**Activity change and physio**",
+    "Balance the vasti, brace or tape"
+   ]
+  },
+  "bur": {
+   "head": "Bursa inflamed by friction",
+   "pres": [
+    "t",
+    "Swelling, tenderness **over the bursa**"
+   ],
+   "inv": [
+    "w",
+    "**Clinical** diagnosis",
+    "**Do not miss** septic bursitis"
+   ],
+   "tx": [
+    "ok",
+    "**PRICE and NSAIDs**"
+   ]
+  },
+  "itb": {
+   "head": "Band rubs the lateral epicondyle",
+   "pres": [
+    "t",
+    "**Lateral** ache running **downhill**",
+    "**Less** with sprinting"
+   ],
+   "inv": [
+    "w",
+    "**Clinical:** Ober's test"
+   ],
+   "tx": [
+    "ok",
+    "**PRICE**, stretch the band"
+   ]
+  },
+  "bak": {
+   "head": "Cyst behind the knee",
+   "pres": [
+    "t",
+    "**Behind the knee** swelling",
+    "May limit flexion, reach mid-calf"
+   ],
+   "inv": [
+    "w",
+    "**Ultrasound** confirms",
+    "**Rule out** aneurysm, DVT, tumour"
+   ],
+   "tx": [
+    "ok",
+    "**First:** 6 weeks PRICE, NSAIDs",
+    "±steroid injection",
+    "**Fails or compresses:** MRI, surgeon"
+   ]
+  }
+ }
+}

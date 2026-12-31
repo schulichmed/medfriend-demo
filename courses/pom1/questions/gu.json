@@ -1,0 +1,1191 @@
+[
+ {
+  "qid": "gu-w15-meds2024-q14-14",
+  "num": "14",
+  "week": 15,
+  "weekLabel": "Week 15 - Renal Function, AKI & Chronic Kidney Disease",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>What is a possible cause for the abnormality shown on the CT scan below?</p><figure><img loading=\"lazy\" src=\"assets/figures/14c6dd77e7a7.jpg\" alt=\"Figure from the question bank, page 40\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Small bowel obstruction"
+   },
+   {
+    "letter": "B",
+    "html": "Splenomegaly"
+   },
+   {
+    "letter": "C",
+    "html": "Liver cirrhosis"
+   },
+   {
+    "letter": "D",
+    "html": "Renal agenesis"
+   },
+   {
+    "letter": "E",
+    "html": "Cloacal fistula"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p><strong></strong>In this CT scan, the patient is missing their right kidney! This is caused by renal agenesis, where the ureteric bud fails to branch off of the metanephros, when there is an absent metanephrogenic blastema, or when the metanephrogenic blastema is not penetrated by the ureteric bud.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 14,
+    "n": "02",
+    "t": "Development of the Urinary Tract"
+   }
+  ],
+  "noteTerms": [
+   [
+    "renal agenesis",
+    "gu",
+    "gu-w14-02",
+    14,
+    "renal agenesis"
+   ]
+  ]
+ },
+ {
+  "qid": "gu-w15-meds2024-q16-16",
+  "num": "16",
+  "week": 15,
+  "weekLabel": "Week 15 - Renal Function, AKI & Chronic Kidney Disease",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Consider the image below of an abdominal aorta. Which statement is true? [Some labels are not as clear as they could be. For clarity, the authors assert that all labels point to blood vessels that branch off of the abdominal aorta.]</p><figure><img loading=\"lazy\" src=\"assets/figures/c7ceb618bf43.jpg\" alt=\"Figure from the question bank, page 40\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "(I) supplies oxygenated blood to the duodenum, jejunum, ileum, and ascending colon"
+   },
+   {
+    "letter": "B",
+    "html": "(II) is the artery primarily affected in the condition nicknamed “nutcracker syndrome”"
+   },
+   {
+    "letter": "C",
+    "html": "(III) is the left gonadal artery, supplying the testes in males and ovaries in females"
+   },
+   {
+    "letter": "D",
+    "html": "(IV) supplies the descending colon, sigmoid colon, and rectum"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p><strong></strong>(I) is the celiac trunk, which supplies fresh blood to the esophagus, stomach, and duodenum. (II) is the renal artery. The left renal vein is affected in renal vein entrapment syndrome, also called Nutcracker syndrome. (III) is the RIGHT gonadal artery, which supplies the testes in biological males and ovaries in biological females. (IV) is the inferior mesenteric artery which supplies the descending colon, sigmoid colon, and rectum.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 15,
+    "n": "01",
+    "t": "Anatomy of the Pelvis"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Nutcracker syndrome",
+    "gu",
+    "gu-w14-01",
+    14,
+    "Nutcracker syndrome"
+   ]
+  ]
+ },
+ {
+  "qid": "gu-w16-meds2024-q10-10",
+  "num": "10",
+  "week": 16,
+  "weekLabel": "Week 16 - Urinary Infection, Obstruction & Urologic Malignancy",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>As a physician you’re currently seeing a patient, Taylor (a 35-year-old female) with severe renal colic and an inability to void for the past 12+ hours. Their BUN/creatinine ratio is significantly elevated, and a renal ultrasound reveals bilateral obstruction of the proximal ureters. Which of the following is the NEXT appropriate management step given the findings?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Insert a urethral foley catheter"
+   },
+   {
+    "letter": "B",
+    "html": "Insert a suprapubic catheter"
+   },
+   {
+    "letter": "C",
+    "html": "Insert a ureteral stent"
+   },
+   {
+    "letter": "D",
+    "html": "Perform a ureteroscopy to remove stones"
+   },
+   {
+    "letter": "E",
+    "html": "Pharmacotherapy (alpha-blockers, finasteride)"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><strong></strong>The patient is experiencing a urinary tract obstruction likely from a stone occluding the proximal ureter. The most immediate management step involves temporarily relieving the obstruction through a ureteral stent placement. Urethral foley catheter or suprapubic catheter are temporizing measures indicated when the patient is experiencing a bladder outlet obstruction. Once the patient is stabilized, stones can be removed through ESWL, ureteroscopy or percutaneous stone removal. Pharmacotherapy can be a definitive treatment to shrink the prostate and relieve obstructions of the urethra for bladder outlet obstructions.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 16,
+    "n": "02",
+    "t": "Urinary Tract Obstruction"
+   }
+  ],
+  "noteTerms": [
+   [
+    "ureteral stent",
+    "gu",
+    "gu-w16-02",
+    16,
+    "ureteral stent"
+   ]
+  ]
+ },
+ {
+  "qid": "gu-w16-meds2024-q22-22",
+  "num": "22",
+  "week": 16,
+  "weekLabel": "Week 16 - Urinary Infection, Obstruction & Urologic Malignancy",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following characteristics of a renal mass on an investigative test (imaging or biopsy) would generally prompt for further investigation/treatment? Choose as many as applicable.</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "A renal mass with internal strictures on ultrasound"
+   },
+   {
+    "letter": "B",
+    "html": "Dromendary humps noted on renal ultrasound"
+   },
+   {
+    "letter": "C",
+    "html": "A renal biopsy confirming papillary renal cell carcinoma Type 2"
+   },
+   {
+    "letter": "D",
+    "html": "A renal mass delineated with a round, smooth, regular borders on ultrasound"
+   },
+   {
+    "letter": "E",
+    "html": "A renal mass with enhancement in the corticomedullary phase of the CT scan"
+   }
+  ],
+  "correct": [
+   "A",
+   "C",
+   "E"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A, C, E.</strong></p><p><strong></strong>A renal mass with internal structures is indicative of a complex cyst which can be malignant (low potential). Dromendary humps are not pathological, they are a variation of normal renal anatomy. Papillary Renal Cell Carcinoma Type 2 is an aggressive type of cancer in contrast with Type 1 which is more indolent. A renal mass with regular borders and a round/smooth appearance on ultrasound is likely a simple cyst and does not require any follow-up. A renal mass with enhancement in the second phase of a 3-part CT scan, is suggestive of a solid enhancing renal mass which can be malignant and requires follow-up. In general, any renal mass that is not a simple cyst or a dromendary hump should be evaluated by a urologist.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 16,
+    "n": "06",
+    "t": "Approach to Renal Masses"
+   }
+  ],
+  "noteTerms": [
+   [
+    "complex cyst",
+    "gu",
+    "gu-w16-06",
+    16,
+    "Complex cyst"
+   ],
+   [
+    "solid enhancing",
+    "gu",
+    "gu-w16-06",
+    16,
+    "Solid enhancing"
+   ],
+   [
+    "urologist",
+    "gu",
+    "gu-w16-05",
+    16,
+    "Urologist"
+   ]
+  ]
+ },
+ {
+  "qid": "gu-w14-new-q22-22",
+  "num": "22",
+  "week": 14,
+  "weekLabel": "Week 14 - Renal Anatomy, Filtration, Sodium, Water & Acid-Base",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following are true regarding the thick ascending limb?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "responsible for the reabsorption of electrolytes from the filtrate"
+   },
+   {
+    "letter": "B",
+    "html": "impervious to the movement of water"
+   },
+   {
+    "letter": "C",
+    "html": "responsive to look diuretics targeting the na-k-2cl transporter"
+   },
+   {
+    "letter": "D",
+    "html": "none of the above, these are the functions of the distal tubule"
+   },
+   {
+    "letter": "E",
+    "html": "A B and C"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p><strong></strong> A, B and C are all correct,</p><p><em>From 06 - Reabsorption and Secretion.</em> The thick ascending limb reabsorbs about 30% of the remaining filtered NaCl through the apical <strong>Na-K-2Cl cotransporter</strong>, and it is <strong>impermeable to water</strong>, which is how it dilutes the filtrate and builds the hypertonic medulla.</p><ul><li><strong>A</strong>: true; NKCC moves Na, K and Cl in, and the K back-leak drives paracellular Ca and Mg reabsorption.</li><li><strong>B</strong>: true; water-impermeable.</li><li><strong>C</strong>: true (&quot;look&quot; is a typo for <em>loop</em>); furosemide blocks NKCC.</li><li><strong>D</strong>: false; the distal tubule's transporter is the thiazide-sensitive Na-Cl cotransporter, not NKCC.</li></ul><p>So <strong>E</strong>.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>06 - Reabsorption and Secretion</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 14,
+    "n": "06",
+    "t": "Reabsorption and Secretion"
+   }
+  ],
+  "noteTerms": [
+   [
+    "thick ascending limb",
+    "gu",
+    "gu-w14-03",
+    14,
+    "thick ascending limb"
+   ],
+   [
+    "Na-K-2Cl cotransporter",
+    "gu",
+    "gu-w14-06",
+    14,
+    "Na-K-2Cl cotransporter"
+   ],
+   [
+    "impermeable to water",
+    "gu",
+    "gu-w14-06",
+    14,
+    "impermeable to water"
+   ],
+   [
+    "hypertonic medulla",
+    "gu",
+    "gu-w14-06",
+    14,
+    "hypertonic medulla"
+   ],
+   [
+    "thiazide-sensitive Na-Cl cotransporter",
+    "gu",
+    "gu-w14-06",
+    14,
+    "Thiazide-sensitive Na-Cl cotransporter"
+   ]
+  ]
+ },
+ {
+  "qid": "gu-w15-new-q11-11",
+  "num": "11",
+  "week": 15,
+  "weekLabel": "Week 15 - Renal Function, AKI & Chronic Kidney Disease",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>What is the most common indication for renal replacement therapy in chronic kidney disease?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Uremia"
+   },
+   {
+    "letter": "B",
+    "html": "Refractory hyperkalemia"
+   },
+   {
+    "letter": "C",
+    "html": "Refractory metabolic acidosis"
+   },
+   {
+    "letter": "D",
+    "html": "Volume overload"
+   },
+   {
+    "letter": "E",
+    "html": "Pericarditis"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p><p><em>From 05 - Chronic Kidney Disease and 03 - Renal Replacement Therapies.</em> The CKD lecture gives the indications for dialysis as AEIOU: Acidosis, Electrolytes (hyperkalemia) or encephalopathy, &quot;itis&quot; (uremic pericarditis), Overload, <strong>Uremia</strong>. In CKD the decline is slow, and hyperkalemia, acidosis and volume are usually managed medically for a long time. What eventually forces dialysis is the <strong>uremic syndrome</strong>: anorexia, nausea, progressive malnutrition and cognitive change. The RRT lecture lists these as the elective indications.</p><ul><li><strong>Refractory hyperkalemia, acidosis and volume overload</strong> are urgent indications, more typical of AKI.</li><li><strong>Pericarditis</strong> is urgent but uncommon.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Not covered by the notes",
+    "html": "<p>The notes list the AEIOU indications but never rank them, so &quot;most common&quot; is reasoned from general principles, not from a lecture. Verify it before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>05 - Chronic Kidney Disease</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 15,
+    "n": "05",
+    "t": "Chronic Kidney Disease"
+   }
+  ],
+  "noteTerms": [
+   [
+    "indications for dialysis",
+    "gu",
+    "gu-w17-03",
+    17,
+    "Indications for dialysis"
+   ]
+  ]
+ },
+ {
+  "qid": "gu-w17-new-q4-4",
+  "num": "4",
+  "week": 17,
+  "weekLabel": "Week 17 - Incontinence, Stones & Renal Replacement",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": {
+   "title": "The case - Judy",
+   "html": "<p><strong>The case.</strong> 55 year old Judy was recently diagnosed with urgency incontinence.</p>"
+  },
+  "stem": "<p>(Continuation of question 3) What type of side effects can be experienced with the drug prescribed for Judy?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Dry mouth"
+   },
+   {
+    "letter": "B",
+    "html": "Dry eyes"
+   },
+   {
+    "letter": "C",
+    "html": "Constipation"
+   },
+   {
+    "letter": "D",
+    "html": "GI upset"
+   },
+   {
+    "letter": "E",
+    "html": "All of the above"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p><strong></strong>Anti-cholinergics are associated with side effects including: dry mouth, dry eyes, constipation, GI upset (think of SLUDGE!).</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 17,
+    "n": "03",
+    "t": "Renal Replacement Therapies"
+   }
+  ],
+  "noteTerms": [
+   [
+    "SLUDGE",
+    "cardio",
+    "cardio-w1-08",
+    1,
+    "SLUDGE"
+   ]
+  ]
+ },
+ {
+  "qid": "gu-w17-new-q10-10",
+  "num": "10",
+  "week": 17,
+  "weekLabel": "Week 17 - Incontinence, Stones & Renal Replacement",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>What is false about hemodialysis?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Urgent indications for hemodialysis include pericarditis and fluid overload"
+   },
+   {
+    "letter": "B",
+    "html": "Elective indications include anorexia and GFR &lt; 5"
+   },
+   {
+    "letter": "C",
+    "html": "A Permacath is optimal as it provides easier access for set-up"
+   },
+   {
+    "letter": "D",
+    "html": "Hemodialysis can often be done at home"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><strong></strong> Fistula is optimal.</p><p><em>From 03 - Renal Replacement Therapies.</em> The <strong>AV fistula</strong> is the optimal access. A permcath is simply a tunnelled line into the internal jugular, and catheters carry the highest infection risk, so ease of set-up does not make it optimal.</p><ul><li><strong>A</strong>: true; pericarditis and uncontrollable fluid overload are urgent indications.</li><li><strong>B</strong>: true; anorexia and GFR &lt;5 mL/min are elective indications.</li><li><strong>D</strong>: true; with a machine, training and tested home water, patients can dialyse at home.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>03 - Renal Replacement Therapies</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 17,
+    "n": "03",
+    "t": "Renal Replacement Therapies"
+   }
+  ],
+  "noteTerms": [
+   [
+    "internal jugular",
+    "ent",
+    "ent-w9-01",
+    9,
+    "Internal jugular"
+   ],
+   [
+    "elective",
+    "gu",
+    "gu-w17-03",
+    17,
+    "Elective"
+   ]
+  ]
+ },
+ {
+  "qid": "gu-wb-gu0-q22",
+  "num": "22",
+  "week": 14,
+  "weekLabel": "Week 14 - Renal Anatomy, Filtration, Sodium, Water & Acid-Base",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Genitourinary",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Genitourinary chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Where does the majority of secretion of K+ take place?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Proximal convoluted tubule"
+   },
+   {
+    "letter": "B",
+    "html": "Cortical collecting duct"
+   },
+   {
+    "letter": "C",
+    "html": "Descending loop of Henle"
+   },
+   {
+    "letter": "D",
+    "html": "Distal convoluted tubule"
+   },
+   {
+    "letter": "E",
+    "html": "Medullary collecting duct"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p>Answer B. Cortical collecting duct, by the principle cell.</p><p><em>From 06 - Reabsorption and Secretion and 12 - Potassium Handling by the Kidney.</em> Net K+ secretion happens in the <strong>cortical collecting duct</strong>, by the <strong>principal cells</strong>: Na+ enters through ENaC, leaving the lumen negative, which pulls K+ out into the urine. The lecture puts 90-95% of the body's ability to excrete K+ here, and aldosterone turns it up.</p><ul><li><strong>PCT</strong>: bulk <em>reabsorption</em> of Na, water, glucose and HCO3, not K+ secretion.</li><li><strong>Descending limb</strong>: water-permeable, little solute transport.</li><li><strong>DCT</strong>: Na-Cl cotransport and active Ca reabsorption.</li><li><strong>Medullary collecting duct</strong>: the lectures place K+ regulation in the <em>cortical</em> segment.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>06 - Reabsorption and Secretion</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Now multiple choice",
+    "html": "<p>The source asked this with options but printed the key only as text in its answer (B), so the bank kept it self-marked. Now scored against that key.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 14,
+    "n": "06",
+    "t": "Reabsorption and Secretion"
+   }
+  ],
+  "sourceKey": [],
+  "noteTerms": [
+   [
+    "cotransport",
+    "gu",
+    "gu-w14-06",
+    14,
+    "cotransport"
+   ]
+  ]
+ },
+ {
+  "qid": "gu-wb-gu0-q91",
+  "num": "91",
+  "week": 14,
+  "weekLabel": "Week 14 - Renal Anatomy, Filtration, Sodium, Water & Acid-Base",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Genitourinary",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Genitourinary chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A 70 year old woman with CKD stage IV experiences gradual loss of bone mass (beyond normal aging). She is diagnosed with osteitis fibrosa cystica – what are your first 3 therapy options? (Choose 3 options)</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Dietary phosphate restriction"
+   },
+   {
+    "letter": "B",
+    "html": "Dietary phosphate supplements"
+   },
+   {
+    "letter": "C",
+    "html": "Dietary calcium restriction"
+   },
+   {
+    "letter": "D",
+    "html": "Dietary calcium supplements"
+   },
+   {
+    "letter": "E",
+    "html": "Dietary activated vitamin D"
+   },
+   {
+    "letter": "F",
+    "html": "encourage outdoor exposure to natural sun"
+   },
+   {
+    "letter": "G",
+    "html": "bisphosphonates"
+   },
+   {
+    "letter": "H",
+    "html": "Hemicolectomy"
+   },
+   {
+    "letter": "I",
+    "html": "Thyroidectomy"
+   }
+  ],
+  "correct": [
+   "A",
+   "D",
+   "E"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A, D, E.</strong></p><p>Osteitis fibrosa cystica is a consequence of CKD. The kidneys play an important metabolic role in the conversion of inactivated Vitamin D (-25 OH) -&gt; activated Vitamin D (1,25 OH) “calcitriol”. CKD causes low calcium and high phosphates, the body responds with parathyroid hormone (PTH) to transfer calcium from the bones to the blood. However bone breakdown also releases phosphate which leads to hyperphosphatemia. A – yes, this would reduce hyperphosphatemia. B – no, this would exacerbate hyperphosphatemia. C – no, this would further stimulate PTH. D – yes, this would reduce the activity of PTH. E – yes, this is the solution to the underlying pathology. F – this is unlikely to have much acute clinical benefit. G – not effective here. H – no role here since the absorption of calcium and phosphate happens in the small intestine not the colon. I- The thyroid produces calcitonin which actually works against PTH, removal would further exacerbate the hyperphosphatemia</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Filed by best guess",
+    "html": "<p>The workbook files by organ system, not by week, and nothing in this question matched the vocabulary of any week in the block strongly enough to place it. It is parked in week 14. The block it sits in is the workbook&rsquo;s own.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 14,
+    "n": "12",
+    "t": "Potassium Handling by the Kidney"
+   }
+  ],
+  "noteTerms": [
+   [
+    "calcitriol",
+    "gu",
+    "gu-w14-03",
+    14,
+    "calcitriol"
+   ]
+  ]
+ },
+ {
+  "qid": "gu-wb-gu0-q94",
+  "num": "94",
+  "week": 15,
+  "weekLabel": "Week 15 - Renal Function, AKI & Chronic Kidney Disease",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Genitourinary",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Genitourinary chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following is NOT a characteristic of nephritic syndrome?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Hyperlipidemia"
+   },
+   {
+    "letter": "B",
+    "html": "RBC casts"
+   },
+   {
+    "letter": "C",
+    "html": "moderate proteinuria"
+   },
+   {
+    "letter": "D",
+    "html": "Hypertension"
+   },
+   {
+    "letter": "E",
+    "html": "Dysmorphic RBCs"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p><p>Hyperlipidemia is characteristic of nephrotic syndrome</p><p><em>From 03 - Hematuria and Proteinuria and 08 - Special Issues in Pediatric Nephrology.</em> Nephritic syndrome is glomerular <strong>inflammation</strong>: hematuria with <strong>dysmorphic RBCs</strong> and <strong>RBC casts</strong>, a modest amount of proteinuria, oliguria, and fluid retention with <strong>hypertension</strong> and edema. <strong>Hyperlipidemia</strong> belongs to nephrotic syndrome: the liver over-produces lipoproteins as it tries to replace the albumin lost in massive proteinuria.</p><ul><li><strong>B, E</strong>: the lecture's markers of glomerular hematuria (RBC casts; 70% or more dysmorphic RBCs).</li><li><strong>C</strong>: proteinuria is present but below the nephrotic range.</li><li><strong>D</strong>: hypertension from salt and water retention.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>03 - Hematuria and Proteinuria</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 15,
+    "n": "03",
+    "t": "Hematuria and Proteinuria"
+   }
+  ],
+  "noteTerms": [
+   [
+    "massive proteinuria",
+    "gu",
+    "gu-w16-08",
+    16,
+    "Massive proteinuria"
+   ]
+  ]
+ },
+ {
+  "qid": "gu-wb-gu0-q117",
+  "num": "117",
+  "week": 16,
+  "weekLabel": "Week 16 - Urinary Infection, Obstruction & Urologic Malignancy",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Genitourinary",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Genitourinary chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p>Use the options below for questions 116-123 to answer the following question: Match each diagnosis with the correct description. </p>"
+  },
+  "stem": "<p>Blood accumulation within the tunica vaginalis</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Inguinal hernia"
+   },
+   {
+    "letter": "B",
+    "html": "Hydrocele"
+   },
+   {
+    "letter": "C",
+    "html": "Varicocele"
+   },
+   {
+    "letter": "D",
+    "html": "Spermatocele"
+   },
+   {
+    "letter": "E",
+    "html": "Hematocele"
+   },
+   {
+    "letter": "F",
+    "html": "Testicular torsion"
+   },
+   {
+    "letter": "G",
+    "html": "Orchitis"
+   },
+   {
+    "letter": "H",
+    "html": "Cryptorchidism"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p><em>From 05 - Approach to Scrotal Pain and Masses.</em> A <strong>hematocele</strong> is blood between the layers of the tunica vaginalis, almost always after trauma, and may involve testicular rupture; scrotal ultrasound confirms it and rules rupture out. The contrast to learn is with a <strong>hydrocele</strong>: the same space, filled with fluid rather than blood, and it transilluminates.</p><ul><li><strong>Other options</strong>: hydrocele = fluid within the tunica vaginalis; hematocele = blood there; varicocele = dilated pampiniform plexus; spermatocele = epididymal cyst; torsion = poorly anchored, twisted cord; orchitis = infection; cryptorchidism = undescended testis; inguinal hernia = bowel in the canal.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>05 - Approach to Scrotal Pain and Masses</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 16,
+    "n": "05",
+    "t": "Approach to Scrotal Pain and Masses"
+   }
+  ],
+  "noteTerms": [
+   [
+    "cryptorchidism",
+    "gu",
+    "gu-w16-05",
+    16,
+    "Cryptorchidism"
+   ],
+   [
+    "undescended testis",
+    "gu",
+    "gu-w16-09",
+    16,
+    "undescended testis"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-gu-Q6",
+  "num": "6",
+  "week": 14,
+  "weekLabel": "Week 14 - Renal Anatomy, Filtration, Sodium, Water & Acid-Base",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Reabsorption and Secretion",
+  "lectureMeta": "Source: Schulich Reviews - Nephrology Week 1 (Schulich Reviews 2024), slide 59.",
+  "preamble": null,
+  "stem": "<p>What is the mechanism of action of potassium-sparing diuretics?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Block Na-K-2Cl symporter"
+   },
+   {
+    "letter": "B",
+    "html": "Block Na-Cl symporter"
+   },
+   {
+    "letter": "C",
+    "html": "Block Na channels in collecting duct"
+   },
+   {
+    "letter": "D",
+    "html": "Increase Na/K ATPase activity"
+   },
+   {
+    "letter": "E",
+    "html": "Increase aldosterone secretion"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p>↓ Na reabsorption → ↓ K secretion → <strong>K retention</strong></p><p><em>From 08 - Diuretics and 06 - Reabsorption and Secretion.</em> Amiloride and triamterene block <strong>ENaC on principal cells of the collecting duct</strong>. With less Na+ entering, the lumen stays less negative, so K+ is not pulled into the urine: modest natriuresis with K+ retention. Spironolactone reaches the same channel indirectly, by blocking aldosterone at the mineralocorticoid receptor.</p><ul><li><strong>A</strong> is the loop diuretic target (NKCC, thick ascending limb).</li><li><strong>B</strong> is the thiazide target (NCC, DCT).</li><li><strong>D</strong> and <strong>E</strong> describe what <em>increases</em> K+ secretion (aldosterone up-regulates ENaC and Na/K ATPase), the opposite of sparing potassium.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Spironolactone works differently",
+    "html": "<p>The key describes amiloride and triamterene, which block the principal-cell Na channel. The lecture (House, Reabsorption and Secretion) notes that spironolactone is an aldosterone antagonist that reaches the cell from the blood side, not a channel blocker. The deck's own diuretic table (slide 15) lists spironolactone as inhibiting Na/K-ATPase, which the lecture does not say.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>06 - Reabsorption and Secretion and 08 - Diuretics</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 14,
+    "n": "06",
+    "t": "Reabsorption and Secretion"
+   },
+   {
+    "w": 15,
+    "n": "08",
+    "t": "Diuretics"
+   }
+  ],
+  "noteTerms": [
+   [
+    "thick ascending limb",
+    "gu",
+    "gu-w14-03",
+    14,
+    "thick ascending limb"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-gu-Q42",
+  "num": "42",
+  "week": 16,
+  "weekLabel": "Week 16 - Urinary Infection, Obstruction & Urologic Malignancy",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Special Issues in Pediatric Urology",
+  "lectureMeta": "Source: Schulich Reviews - GU: weeks 2-4 (Schulich Reviews 2026), slide 105.",
+  "preamble": null,
+  "stem": "<p>A term newborn who appears phenotypically male has no palpable testes on either side. He is otherwise well on day 1.</p><p>Why is this an emergency?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "High risk of immediate testicular torsion"
+   },
+   {
+    "letter": "B",
+    "html": "Testicular cancer risk rises within days"
+   },
+   {
+    "letter": "C",
+    "html": "Urgent orchidopexy is needed within the first 24 hours of life"
+   },
+   {
+    "letter": "D",
+    "html": "High risk of inguinal hernia strangulation"
+   },
+   {
+    "letter": "E",
+    "html": "May be a girl with congenital adrenal hyperplasia"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p><strong>Bilateral non-palpable testes in a phenotypic male (or ambiguous genitalia) is an emergency</strong>: the baby may be a <strong>genetic female with congenital adrenal hyperplasia</strong>, at risk of salt wasting and adrenal crisis. Next steps are an endocrinology consult, karyotype and Müllerian inhibiting substance. Isolated UDT is not urgent: most descend by 3-6 months, and surgery is by 18 months.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on bilateral non-palpable testes; checked against Special Issues in Pediatric Urology.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 16,
+    "n": "09",
+    "t": "Special Issues in Pediatric Urology"
+   }
+  ],
+  "noteTerms": [
+   [
+    "non-palpable",
+    "gu",
+    "gu-w16-09",
+    16,
+    "Non-palpable"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-gu-Q44",
+  "num": "44",
+  "week": 17,
+  "weekLabel": "Week 17 - Incontinence, Stones & Renal Replacement",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Nephrolithiasis",
+  "lectureMeta": "Source: Schulich Reviews - GU: weeks 2-4 (Schulich Reviews 2026), slide 93.",
+  "preamble": null,
+  "stem": "<p>A 40-year-old with a 6 mm obstructing left ureteric stone on CT now has a temperature of 39.2°C and rigors.</p><p>What is the most appropriate management?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Tamsulosin and oral antibiotics at home"
+   },
+   {
+    "letter": "B",
+    "html": "IV antibiotics and urgent drainage (nephrostomy or stent)"
+   },
+   {
+    "letter": "C",
+    "html": "Shockwave lithotripsy the same day"
+   },
+   {
+    "letter": "D",
+    "html": "IV fluids and analgesia alone, with a repeat CT scan in 48 hours"
+   },
+   {
+    "letter": "E",
+    "html": "Oral antibiotics and outpatient urology follow-up"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong>Fever with an obstructing stone is an indication for urgent intervention</strong>: there is a high, potentially rapid and fatal risk of sepsis. The goal is to <strong>establish urinary drainage</strong> (percutaneous nephrostomy or stent) so IV antibiotics can work. Definitive stone treatment comes later.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on fever with an obstructing stone; checked against Razvi and Nephrolithiasis.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 17,
+    "n": "02",
+    "t": "Nephrolithiasis"
+   }
+  ],
+  "noteTerms": [
+   [
+    "percutaneous nephrostomy",
+    "gu",
+    "gu-w16-02",
+    16,
+    "percutaneous nephrostomy"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-gu-Q45",
+  "num": "45",
+  "week": 17,
+  "weekLabel": "Week 17 - Incontinence, Stones & Renal Replacement",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Nephrolithiasis",
+  "lectureMeta": "Source: Schulich Reviews - GU: weeks 2-4 (Schulich Reviews 2026), slide 91.",
+  "preamble": null,
+  "stem": "<p>A 45-year-old with recurrent calcium oxalate stones has read online that he should cut all dairy out of his diet.</p><p>What dietary advice is most appropriate?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Eliminate dietary calcium"
+   },
+   {
+    "letter": "B",
+    "html": "Increase dietary protein"
+   },
+   {
+    "letter": "C",
+    "html": "Maintain a normal calcium intake"
+   },
+   {
+    "letter": "D",
+    "html": "Increase salt intake"
+   },
+   {
+    "letter": "E",
+    "html": "Eat more spinach, nuts and other leafy greens"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><strong>Low calcium intake is a predisposing factor</strong> for stones: dietary calcium binds oxalate in the gut, so a normal calcium intake reduces oxalate absorption. Other dietary risks are low fluid, low potassium (fruit and vegetables), high salt and high protein; spinach and nuts are high-oxalate foods. If hypercalciuria persists despite diet, a thiazide reduces urinary calcium.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on dietary calcium and calcium oxalate stones; checked against Razvi and Nephrolithiasis.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 17,
+    "n": "02",
+    "t": "Nephrolithiasis"
+   }
+  ]
+ }
+]

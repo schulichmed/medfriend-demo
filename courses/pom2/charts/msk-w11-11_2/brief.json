@@ -1,0 +1,67 @@
+{
+ "cols": {
+  "fm": {
+   "head": "Central pain amplification",
+   "clue": [
+    "t",
+    "**Widespread pain** 3 months or more",
+    "Fatigue, fog, unrefreshing sleep",
+    "**Markers and exam** normal"
+   ],
+   "tx": [
+    "ok",
+    "**First:** education and exercise",
+    "**Drug:** duloxetine, pregabalin, TCA",
+    "**Never opioids**"
+   ]
+  },
+  "pmr": {
+   "head": "Proximal stiffness over age 50",
+   "clue": [
+    "t",
+    "**Shoulder, hip** morning stiffness",
+    "**No weakness**, ESR and CRP high",
+    "**Headache or jaw pain:** think GCA"
+   ],
+   "tx": [
+    "ok",
+    "**Prednisone 15-20 mg**, fast response",
+    "**No response in 3 days:** rethink",
+    "**Taper** slowly, protect bone"
+   ]
+  },
+  "myo": {
+   "head": "Muscle weakness with high CK",
+   "clue": [
+    "w",
+    "**Proximal weakness**, CK up"
+   ]
+  },
+  "ia": {
+   "head": "Inflamed distal joints",
+   "clue": [
+    "w",
+    "**Swollen** distal joints"
+   ]
+  },
+  "oa": {
+   "head": "Activity-related joint pain",
+   "clue": [
+    "w",
+    "**Worse** with activity"
+   ]
+  },
+  "ci": {
+   "head": "Must exclude before steroids",
+   "clue": [
+    "t",
+    "**Asymmetric**, other symptoms",
+    "**Infection:** warm swollen joint"
+   ],
+   "tx": [
+    "bad",
+    "**Treat the cause** before any steroid"
+   ]
+  }
+ }
+}

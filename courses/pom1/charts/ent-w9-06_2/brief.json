@@ -1,0 +1,78 @@
+{
+ "cols": {
+  "tg": {
+   "head": "Midline cyst: most common congenital",
+   "pres": [
+    "t",
+    "**Rises with tongue** protrusion",
+    "**Appears after a cold**, ages 3-5"
+   ],
+   "inv": [
+    "w",
+    "**Ultrasound:** solid or cystic"
+   ],
+   "tx": [
+    "ok",
+    "**Sistrunk:** cyst, tract, mid hyoid",
+    "**Not** during acute infection",
+    "**Simple cystectomy:** 20% recur"
+   ]
+  },
+  "bc": {
+   "head": "Lateral cyst, usually right side",
+   "pres": [
+    "t",
+    "**Lateral neck** swelling",
+    "**Swells with colds**, lower neck discharge"
+   ],
+   "inv": [
+    "w",
+    "**Ultrasound ± CT**"
+   ],
+   "tx": [
+    "ok",
+    "**Completely excise** sinus and tract",
+    "**Do not drain** first: more recurrence"
+   ]
+  },
+  "lm": {
+   "head": "Seen at birth, grows with the child",
+   "pres": [
+    "t",
+    "**Soft, fluctuant**, lobulated",
+    "**Posterior triangle**, changes size",
+    "**Risk:** airway obstruction, dysphagia"
+   ],
+   "inv": [
+    "w",
+    "**Superficial:** ultrasound",
+    "**Extent:** CT",
+    "**Best detail:** MRI (needs sedation)"
+   ],
+   "tx": [
+    "ok",
+    "**Complete surgical excision**",
+    "**Or sclerotherapy**"
+   ]
+  },
+  "ln": {
+   "head": "Node over 2 cm: find out why",
+   "pres": [
+    "t",
+    "**Slow:** benign; **fluctuant:** abscess",
+    "**Fixed or B symptoms:** malignancy",
+    "**Cat scratch, TB, travel:** infection"
+   ],
+   "inv": [
+    "w",
+    "**First:** CBC, cat-scratch serology, VMA",
+    "**Then:** chest X-ray",
+    "**Then:** ultrasound, CT with contrast"
+   ],
+   "tx": [
+    "w",
+    "**Treat** the cause found"
+   ]
+  }
+ }
+}

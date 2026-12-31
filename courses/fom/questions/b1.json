@@ -1,0 +1,1152 @@
+[
+ {
+  "qid": "b1-w2-meds2024-q3-3",
+  "num": "3",
+  "week": 2,
+  "weekLabel": "Week 2 - Cells, Tissues & Homeostasis",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which option <strong>incorrectly </strong>identifies the unique features of smooth, skeletal, and cardiac muscle cells?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Cardiac muscle and smooth muscle are uni-nucleated."
+   },
+   {
+    "letter": "B",
+    "html": "Only skeletal muscle is voluntary."
+   },
+   {
+    "letter": "C",
+    "html": "Skeletal muscles are striated; smooth muscle and cardiac muscle are non- striated."
+   },
+   {
+    "letter": "D",
+    "html": "T-tubules are found only in skeletal and cardiac muscle cells."
+   },
+   {
+    "letter": "E",
+    "html": "Only cardiac muscle cells possess intercalated discs."
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><strong></strong> Cardiac muscle is striated, like skeletal muscles.</p><p><em>From 05 - Muscle Tissue.</em> The question asks for the incorrect statement. The lecture's table has skeletal <strong>and cardiac</strong> muscle as striated; only smooth muscle is not, so C is wrong.</p><ul><li><strong>A</strong> correct: cardiac and smooth muscle each have a single central nucleus (skeletal is a multinucleated syncytium with peripheral nuclei).</li><li><strong>B</strong> correct: skeletal is voluntary; cardiac and smooth are involuntary.</li><li><strong>D</strong> correct: T-tubules are in skeletal (triads) and cardiac (wider, at the Z line, diads); smooth muscle uses caveolae instead.</li><li><strong>E</strong> correct: intercalated discs (gap junctions, adherens junctions, desmosomes) are unique to cardiac muscle.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>05 - Muscle Tissue</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 2,
+    "n": "05",
+    "t": "Muscle Tissue"
+   }
+  ],
+  "noteTerms": [
+   [
+    "multinucleated",
+    "b1",
+    "b1-w2-05",
+    2,
+    "Multinucleated"
+   ],
+   [
+    "T-tubules",
+    "b1",
+    "b1-w2-08",
+    2,
+    "T-tubules"
+   ],
+   [
+    "adherens junctions",
+    "b1",
+    "b1-w2-08",
+    2,
+    "Adherens junctions"
+   ],
+   [
+    "desmosomes",
+    "b1",
+    "b1-w2-08",
+    2,
+    "Desmosomes"
+   ]
+  ]
+ },
+ {
+  "qid": "b1-w2-meds2024-q14-14",
+  "num": "14",
+  "week": 2,
+  "weekLabel": "Week 2 - Cells, Tissues & Homeostasis",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which scenarios below depict the phenomenon of the dominant negative effect in genetics?</p><ol class=\"match-items\"><li>The mutated alpha chain prevents the orderly coiling of collagen</li><li>A mutated CFTR gene leads to decreased reuptake of the chloride ions from sweat</li><li>The disease progression of prions</li></ol>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "i"
+   },
+   {
+    "letter": "B",
+    "html": "i, iii"
+   },
+   {
+    "letter": "C",
+    "html": "i, ii"
+   },
+   {
+    "letter": "D",
+    "html": "ii, iii"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><em>From 02 - Genetics (Week 3), with prions from 16 - How Viruses Work.</em> A dominant negative effect is a mutant protein that <strong>disrupts the normal protein</strong> from the other allele, usually by interacting with it - &ldquo;better to have no neighbour than a bad one&rdquo;.</p><ul><li><strong>i</strong> fits: the lecture's own example is severe osteogenesis imperfecta, where the mutated alpha chain is incorporated and ruins orderly collagen coiling.</li><li><strong>iii</strong> fits by the same logic: a prion is a misfolded protein that transmits its misfolded shape onto normal copies of the same protein.</li><li><strong>ii</strong> fails: the CFTR defect in cystic fibrosis is autosomal recessive loss of function - carriers are fine because the normal copy is a backup, so nothing is poisoning it.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Numbering lost from the stem",
+    "html": "<p>The roman numerals in this question were stripped when it was transcribed; the three scenarios are i (collagen), ii (CFTR), iii (prions) in the order the stem lists them.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>02 - Genetics</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 3,
+    "n": "02",
+    "t": "Genetics"
+   }
+  ],
+  "noteTerms": [
+   [
+    "osteogenesis imperfecta",
+    "b1",
+    "b1-w4-07",
+    4,
+    "Osteogenesis imperfecta"
+   ]
+  ]
+ },
+ {
+  "qid": "b1-w3-meds2024-q20-20",
+  "num": "20",
+  "week": 3,
+  "weekLabel": "Week 3 - Genetics, the Newborn & Nutrition",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p><strong>The following stem applies to the following 2 question: </strong></p><p><em>Mr. and Mrs. Smith, who have recently found out that they are pregnant, visit a genetic </em></p><p><em>counsellor to discuss a genetic condition that runs in both of their families. After taking a family </em></p><p><em>history, you draw their family pedigree, as shown. Use the pedigree to answer the next TWO </em></p><p><em>questions. </em></p>"
+  },
+  "stem": "<figure><img loading=\"lazy\" src=\"assets/figures/128b07d9d181.png\" alt=\"Figure from the question bank, page 85\"></figure><p>Analyze the above pedigree. Which statement below is true?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Mrs. Smith’s niece died at the age of 6 months."
+   },
+   {
+    "letter": "B",
+    "html": "One of Mr. Smith’s nieces was adopted into the family."
+   },
+   {
+    "letter": "C",
+    "html": "Mr. Smith’s nephew is affected."
+   },
+   {
+    "letter": "D",
+    "html": "Mrs. Smith’s father was affected and passed away from the condition in his 60’s."
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong> A is incorrect - Mrs. Smith’s niece was still-born at 6 months gestation. C is incorrect – his niece is affected. D is incorrect - while Mrs. Smith’s father passed away in his 60’s, he did not have the condition.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key repaired",
+    "html": "<p>The pedigree that both Smith questions depend on sits above Q20 in the bank and was dropped when the bank was read in; it is back in the stem. With it in view the key stands: Mr. Smith's niece (15) is drawn in brackets on a dashed line, the pedigree sign for adoption into a family, and Mrs. Smith's niece (17) is marked SB at 24 weeks, a stillbirth (04 - Family History and Pedigrees), not a death at 6 months. Option B also said \"One or\" for \"One of\". Reader reports #381, #321, #295, #272.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 3,
+    "n": "02",
+    "t": "Genetics"
+   }
+  ],
+  "sourceKey": [
+   "B"
+  ]
+ },
+ {
+  "qid": "b1-w3-meds2024-q21-21",
+  "num": "21",
+  "week": 3,
+  "weekLabel": "Week 3 - Genetics, the Newborn & Nutrition",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p><strong>The following stem applies to the following 2 question: </strong></p><p><em>Mr. and Mrs. Smith, who have recently found out that they are pregnant, visit a genetic </em></p><p><em>counsellor to discuss a genetic condition that runs in both of their families. After taking a family </em></p><p><em>history, you draw their family pedigree, as shown. Use the pedigree to answer the next TWO </em></p><p><em>questions. </em></p>"
+  },
+  "stem": "<figure><img loading=\"lazy\" src=\"assets/figures/128b07d9d181.png\" alt=\"Figure from the question bank, page 85\"></figure><p>Analyze the pedigree above to deduce the mode of inheritance (autosomal dominant, autosomal recessive, X-linked). ASSUME 100% PENETRANCE. What is the probability that Mr. and Mrs. Smith’s child will be affected by the condition?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "0%"
+   },
+   {
+    "letter": "B",
+    "html": "25%"
+   },
+   {
+    "letter": "C",
+    "html": "50%"
+   },
+   {
+    "letter": "D",
+    "html": "100%"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong> The inheritance pattern is autosomal recessive, since the condition can appear “spontaneously”. It cannot be X-linked recessive, or else individual 6 would necessarily be affected. Since both Mr. and Mrs. Smith have at least one affected parent, they must both be carriers of the condition. This means their child has a 25% chance (½ * ½) of having the condition.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key repaired",
+    "html": "<p>The pedigree this question depends on was dropped when the bank was read in; it is back in the stem, so the question can be answered when it comes up on its own. With it in view the key stands (02 - Genetics; 04 - Family History and Pedigrees): an affected daughter (14) of unaffected parents means autosomal recessive and rules out X-linked recessive, each of Mr. and Mrs. Smith has an affected parent and so is a carrier, and two carriers have a 1 in 4 chance of an affected child. Reader reports #382, #342, #293, #282, #273.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 3,
+    "n": "02",
+    "t": "Genetics"
+   }
+  ],
+  "sourceKey": [
+   "B"
+  ]
+ },
+ {
+  "qid": "b1-w4-meds2024-q19-19",
+  "num": "19",
+  "week": 4,
+  "weekLabel": "Week 4 - Child & Adolescent Health, Immunity & Vaccines",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following explains the phenomena of a 16-year-old immigrant from Syria rejecting her Syrian heritage and being rejected from Canadian culture?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Assimilation"
+   },
+   {
+    "letter": "B",
+    "html": "Integration"
+   },
+   {
+    "letter": "C",
+    "html": "Separation"
+   },
+   {
+    "letter": "D",
+    "html": "Marginalization"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p><strong></strong>Marginalization involves rejecting the receiving and heritage culture. Integration involves accepting the receiving culture and their heritage culture. Assimilation involves accepting the receiving culture and rejecting their heritage culture. Separation involves rejecting their receiving culture and maintain their heritage culture.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 4,
+    "n": "06",
+    "t": "Adolescent Development"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Marginalization",
+    "b1",
+    "b1-w4-06",
+    4,
+    "marginalization"
+   ],
+   [
+    "Assimilation",
+    "b1",
+    "b1-w4-06",
+    4,
+    "Assimilation"
+   ]
+  ]
+ },
+ {
+  "qid": "b1-w4-meds2024-q21-21",
+  "num": "21",
+  "week": 4,
+  "weekLabel": "Week 4 - Child & Adolescent Health, Immunity & Vaccines",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Below are several descriptions of acculturation of recently immigrated persons to Canada. Which description is correctly matched with an acculturation style?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "A 15-year-old Iranian immigrant chooses to completely reject her Iranian culture and adapt to Canadian culture. This is an example of Assimilation."
+   },
+   {
+    "letter": "B",
+    "html": "A 47-year-old Chinese immigrant maintains his heritage culture but refuses to adapt to Canadian culture. This is an example of Marginalization."
+   },
+   {
+    "letter": "C",
+    "html": "A 22-year-old Mexican immigrant no longer relates to his family and friends back at home, and due to his immigrant status cannot form meaningful relationships with Canadians. This is an example of Separation."
+   },
+   {
+    "letter": "D",
+    "html": "A 35-year-old Irish immigrant celebrates Canadian culture at the expense of her heritage culture. This is an example of Integration."
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p><p><strong></strong>This is an example of assimilation. Option B is an example of separation. Option C is an example of marginalization. Option D is another example of assimilation. The last category is integration, where the heritage culture is retained and the receiving culture is accepted.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 4,
+    "n": "06",
+    "t": "Adolescent Development"
+   }
+  ],
+  "noteTerms": [
+   [
+    "assimilation",
+    "b1",
+    "b1-w4-06",
+    4,
+    "Assimilation"
+   ],
+   [
+    "marginalization",
+    "b1",
+    "b1-w4-06",
+    4,
+    "marginalization"
+   ]
+  ]
+ },
+ {
+  "qid": "b1-w1-new-q6-6",
+  "num": "6",
+  "week": 1,
+  "weekLabel": "Week 1 - Physicianship, Ethics & Population Health",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following is false regarding imaging modalities:</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "X-rays image the body based on tissue density"
+   },
+   {
+    "letter": "B",
+    "html": "MRI allows great contrast between soft tissues"
+   },
+   {
+    "letter": "C",
+    "html": "Ultrasound is a form of dynamic imaging that uses the doppler effect"
+   },
+   {
+    "letter": "D",
+    "html": "Bones appear grey on radiographs"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p><strong></strong> Bones appear white on radiographs.</p><p><em>From 10 - Body System Organization (Week 2), which holds the imaging material.</em> The question asks for the false statement. The lecture's density table runs air (black) &rarr; water (charcoal) &rarr; soft tissue (grey) &rarr; <strong>bone (white)</strong> &rarr; metal (white with beam hardening), so bone appearing grey is false.</p><ul><li><strong>A</strong> true: radiographs separate structures by tissue opacity (silhouetting), which follows density.</li><li><strong>B</strong> true: MRI weighting (T1 for fat, T2 for fluid, proton density for cartilage and tendon) distinguishes soft tissues x-ray cannot.</li><li><strong>C</strong> true: ultrasound uses high-frequency sound in real time; the Doppler detail is not in the note but is standard.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>10 - Body System Organization</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 2,
+    "n": "10",
+    "t": "Body System Organization"
+   }
+  ],
+  "noteTerms": [
+   [
+    "silhouetting",
+    "b1",
+    "b1-w2-10",
+    2,
+    "Silhouetting"
+   ]
+  ]
+ },
+ {
+  "qid": "b1-w1-new-q16-16",
+  "num": "16",
+  "week": 1,
+  "weekLabel": "Week 1 - Physicianship, Ethics & Population Health",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following are true with respect to refugee health? Select all that apply.</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "They can face challenges premigration, during migration, and postmigration"
+   },
+   {
+    "letter": "B",
+    "html": "Challenges refugees may face postmigration are access to services and finding secure housing"
+   },
+   {
+    "letter": "C",
+    "html": "Mental health and chronic disease are often not an issue of concern for refugees"
+   },
+   {
+    "letter": "D",
+    "html": "Children without guardians are especially vulnerable"
+   }
+  ],
+  "correct": [
+   "A",
+   "B",
+   "D"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A, B, D.</strong></p><p><em>From 10 - Cultural Competence in Health Care and the Care of Refugees.</em></p><ul><li><strong>A</strong> true: the lecture organizes refugee health issues into pre-migration (trauma, violence), migration (dangerous journey, camps, family separation) and post-migration stages.</li><li><strong>B</strong> true: post-migration issues include securing housing and financial stability and difficult access to services.</li><li><strong>D</strong> true: children without parents or a guardian are especially vulnerable (a WHO point).</li><li><strong>C</strong> false: mental health (PTSD, repeated losses) and chronic disease (untreated through health-system breakdown or a long journey) are two of the WHO's five areas of refugee health.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>10 - Cultural Competence in Health Care and the Care of Refugees</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 1,
+    "n": "10",
+    "t": "Cultural Competence in Health Care and the Care of Refugees"
+   }
+  ],
+  "noteTerms": [
+   [
+    "PTSD",
+    "b1",
+    "b1-w1-10",
+    1,
+    "PTSD"
+   ]
+  ]
+ },
+ {
+  "qid": "b1-w2-new-q10-10",
+  "num": "10",
+  "week": 2,
+  "weekLabel": "Week 2 - Cells, Tissues & Homeostasis",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p><strong>Match the following bone cell types to its description.</strong></p>",
+  "kind": "pairing",
+  "options": [],
+  "correct": [],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The pairings:</strong></p><table><thead><tr><th>Description</th><th>Bone cell type</th></tr></thead><tbody><tr><td>Bone marrow derived mesenchymal stem cells</td><td>Osteoprogenitor cells</td></tr><tr><td>Actively secrete bone matrix</td><td>Osteoblast</td></tr><tr><td>Interconnected cellular network within the bone matrix and maintain its calcification</td><td>Osteocyte</td></tr><tr><td>Multinucleated cells which resorb bone and cartilage matrix</td><td>Osteoclasts</td></tr></tbody></table><p><em>From 06 - Connective Tissue.</em> The four bone cells form a lineage plus one outsider.</p><ul><li>Marrow-derived mesenchymal stem cells = <strong>osteoprogenitor cells</strong>, in the periosteum and endosteum, which differentiate into osteoblasts during repair.</li><li>Actively secrete matrix = <strong>osteoblasts</strong>, which also start mineralization with alkaline phosphatase.</li><li>Interconnected network that maintains calcification = <strong>osteocytes</strong>: osteoblasts walled into matrix, linked by canaliculi, and mechanosensory.</li><li>Multinucleated cells that resorb matrix = <strong>osteoclasts</strong>, the outsider, fused from blood monocytes/macrophages rather than the mesenchymal line.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>06 - Connective Tissue</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 2,
+    "n": "06",
+    "t": "Connective Tissue"
+   }
+  ],
+  "pairs": {
+   "leftLabel": "Description",
+   "rightLabel": "Bone cell type",
+   "items": [
+    {
+     "left": "Bone marrow derived mesenchymal stem cells",
+     "right": "Osteoprogenitor cells"
+    },
+    {
+     "left": "Actively secrete bone matrix",
+     "right": "Osteoblast"
+    },
+    {
+     "left": "Interconnected cellular network within the bone matrix and maintain its calcification",
+     "right": "Osteocyte"
+    },
+    {
+     "left": "Multinucleated cells which resorb bone and cartilage matrix",
+     "right": "Osteoclasts"
+    }
+   ]
+  },
+  "noteTerms": [
+   [
+    "Osteoprogenitor",
+    "b1",
+    "b1-w2-10",
+    2,
+    "Osteoprogenitor"
+   ],
+   [
+    "Osteocyte",
+    "b1",
+    "b1-w2-10",
+    2,
+    "Osteocyte"
+   ],
+   [
+    "Multinucleated",
+    "b1",
+    "b1-w2-05",
+    2,
+    "Multinucleated"
+   ],
+   [
+    "canaliculi",
+    "b1",
+    "b1-w2-10",
+    2,
+    "canaliculi"
+   ]
+  ]
+ },
+ {
+  "qid": "b1-w3-new-q6-6",
+  "num": "6",
+  "week": 3,
+  "weekLabel": "Week 3 - Genetics, the Newborn & Nutrition",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which correctly matches the term with the definition?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Pleiotropy – proportion of individuals with a mutation who show clinical signs of the disorder"
+   },
+   {
+    "letter": "B",
+    "html": "Reduced penetrance – some individuals who have the mutation do not show ANY signs of the disorder"
+   },
+   {
+    "letter": "C",
+    "html": "Dominant negative – a single functioning allele of a gene is not sufficient to produce a normal phenotype"
+   },
+   {
+    "letter": "D",
+    "html": "None of the above"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong> Pleiotropy is when a pathogenic variant in one gene can cause multiple effects in different organs, and dominant negative is when a mutant protein is produced and adversely affects the function of the normal protein produced by the other allele, usually by interacting with it</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 3,
+    "n": "02",
+    "t": "Genetics"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Pleiotropy",
+    "b1",
+    "b1-w3-02",
+    3,
+    "Pleiotropy"
+   ]
+  ]
+ },
+ {
+  "qid": "b1-w4-new-q10-10",
+  "num": "10",
+  "week": 4,
+  "weekLabel": "Week 4 - Child & Adolescent Health, Immunity & Vaccines",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Classify each of the following immune effector mechanisms as innate, adaptive, or both (innate and adaptive).</p><ol class=\"match-items\"><li>NK cells simultaneously secrete perforin/granzyme and initiate antibody-dependent cell cytotoxicity (ADCC).</li><li>Macrophages and neutrophils recognize PAMPs through PRRs.</li><li>CD8+ T-cells induce apoptosis after detecting viral proteins presented on MHC I.</li><li>Tissue resident cells secrete cytokines, pro-inflammatory agents, and vasoactive factors.</li></ol>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "i innate; ii innate; iii adaptive; iv innate"
+   },
+   {
+    "letter": "B",
+    "html": "i adaptive; ii innate; iii adaptive; iv both"
+   },
+   {
+    "letter": "C",
+    "html": "i both; ii innate; iii adaptive; iv innate"
+   },
+   {
+    "letter": "D",
+    "html": "i both; ii both; iii adaptive; iv innate"
+   },
+   {
+    "letter": "E",
+    "html": "i innate; ii innate; iii both; iv innate"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C (i both, ii innate, iii adaptive, iv innate).</strong></p><p><em>From 08 - Immune System.</em></p><ul><li><strong>i both</strong>: perforin and granzyme are the NK cell's own innate killing, but ADCC needs antibody, which only the adaptive response (B cells) makes.</li><li><strong>ii innate</strong>: recognizing PAMPs through PRRs such as Toll-like receptors is the innate system's antigen-independent pattern recognition.</li><li><strong>iii adaptive</strong>: CD8+ T cells are lymphocytes and respond to a specific antigen presented on MHC I.</li><li><strong>iv innate</strong>: tissue resident sentinel cells such as macrophages release cytokines and vasoactive factors to start inflammation, before any adaptive response.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key corrected",
+    "html": "<p>The source keyed <strong>A</strong>; the bank now scores <strong>C</strong>.</p><p>The source asked readers to match each mechanism to innate, adaptive or both, but the bank had turned the four mechanisms into options A to D and keyed A, so there was no way to answer as asked. The mechanisms are now listed i to iv and each option is a full matching; the key is the source's own (both, innate, adaptive, innate). 08 - Immune System: phagocytes, NK cells and PRR recognition are innate, and lymphocytes responding to a specific antigen are adaptive; ADCC depends on antibody, which is why the NK item is both. Reader reports #407, #354, #299.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 4,
+    "n": "08",
+    "t": "Immune System"
+   }
+  ],
+  "sourceKey": [
+   "A"
+  ]
+ },
+ {
+  "qid": "b1-wb-fom-q8",
+  "num": "8",
+  "week": 1,
+  "weekLabel": "Week 1 - Physicianship, Ethics & Population Health",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Foundations of Medicine",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Foundations of Medicine chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [
+   "thinking like a physician"
+  ],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p>*Use the options below for questions 2-10 to answer the following question: What is the best category of differential diagnosis for </p><p>each patient presentation/diagnosis? Each question has one correct answer, and answer choices may be used more than once.* </p>"
+  },
+  "stem": "<p>A man presents to the ER with large dark purple marks on his skin suggesting massive internal bleeding. On further questioning, he reports he was struck by a motorcycle downtown.</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Vascular"
+   },
+   {
+    "letter": "B",
+    "html": "Infection / Inflammation"
+   },
+   {
+    "letter": "C",
+    "html": "Trauma"
+   },
+   {
+    "letter": "D",
+    "html": "Autoimmune / Allergic"
+   },
+   {
+    "letter": "E",
+    "html": "Metabolic"
+   },
+   {
+    "letter": "F",
+    "html": "Iatrogenic"
+   },
+   {
+    "letter": "G",
+    "html": "Neoplastic"
+   },
+   {
+    "letter": "H",
+    "html": "Congenital"
+   },
+   {
+    "letter": "I",
+    "html": "Degenerative"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p>Classic example of mechanical trauma.</p><p><em>From 02 - Tasks of a Physician 1 - Patient-Centered Approach.</em> VITAMIN C&amp;D classifies by <strong>cause</strong>, and the cause here is a motorcycle striking him: the <strong>T</strong> of VITAMIN, traumatic/toxic (C). The bruising and internal bleeding are the <em>result</em>, not the category.</p><ul><li><strong>A (vascular)</strong> is the tempting distractor, since bleeding involves vessels, but vascular means a primary vessel problem such as an aneurysm or infarct, not a vessel torn by impact.</li><li><strong>B, D, E</strong>: nothing infectious, autoimmune or metabolic is suggested.</li><li><strong>F, G, H, I</strong>: no medical intervention, tumour, congenital lesion or degeneration explains an acute injury after a collision.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>02 - Tasks of a Physician 1 - Patient-Centered Approach</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 1,
+    "n": "02",
+    "t": "Tasks of a Physician 1 - Patient-Centered Approach"
+   }
+  ]
+ },
+ {
+  "qid": "b1-wb-fom-q39",
+  "num": "39",
+  "week": 2,
+  "weekLabel": "Week 2 - Cells, Tissues & Homeostasis",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Foundations of Medicine",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Foundations of Medicine chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [
+   "cellular physiology"
+  ],
+  "preamble": null,
+  "stem": "<p>Kip Legat has been training for a marathon. Part of his daily training regimen involves running 30 km with only 1 break for refueling and water. At the end of the 30 km he has a net loss of water. Which of the following Darrow-Yannet diagrams best illustrate this scenario after the body reaches equilibrium.</p><figure><img loading=\"lazy\" src=\"assets/figures/f4bd2705f1b0.png\" alt=\"Figure from the Pre-Clerkship Workbook, page 14\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Diagram A"
+   },
+   {
+    "letter": "B",
+    "html": "Diagram B"
+   },
+   {
+    "letter": "C",
+    "html": "Diagram C"
+   },
+   {
+    "letter": "D",
+    "html": "Diagram D"
+   },
+   {
+    "letter": "E",
+    "html": "Diagram E"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p>Kip loses water in excess of solute (sweat is hypotonic), so ECF osmolality rises first. Water then moves out of the cells into the ECF until the two compartments are at the same, higher osmolality. At equilibrium both the ICF and the ECF are smaller and osmolality is higher: diagram C.</p><p>B (both larger, osmolality lower) is drinking pure water; D (ECF larger at unchanged osmolality) is an isotonic saline infusion; E (ICF larger, ECF smaller, osmolality lower) is a loss of salt.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Now multiple choice",
+    "html": "<p>Reasoned key. The workbook printed B, but in this figure B shows both compartments larger with osmolality lower, which is water gain. Its own explanation (net water loss, solute concentration up, ICF giving water to the ECF) describes C: both compartments smaller and osmolality higher.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 2,
+    "n": "02",
+    "t": "Osmosis"
+   }
+  ],
+  "sourceKey": []
+ },
+ {
+  "qid": "b1-wb-fom-q141",
+  "num": "141",
+  "week": 1,
+  "weekLabel": "Week 1 - Physicianship, Ethics & Population Health",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Foundations of Medicine",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Foundations of Medicine chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [
+   "critical appraisal"
+  ],
+  "preamble": null,
+  "stem": "<p>A 60-year-old man with a history of smoking and high blood pressure presents to his healthcare provider for a routine checkup. His blood pressure is found to be elevated, and he is advised to make lifestyle changes to lower his blood pressure. The healthcare provider also recommends routine screening for colorectal cancer. Based on this scenario, which of the following is an example of primary prevention, secondary prevention, or tertiary prevention?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "The advice to make lifestyle changes to lower blood pressure is an example of primary prevention."
+   },
+   {
+    "letter": "B",
+    "html": "The recommendation for routine screening for colorectal cancer is an example of secondary prevention."
+   },
+   {
+    "letter": "C",
+    "html": "Both A and B are correct."
+   },
+   {
+    "letter": "D",
+    "html": "None are correct."
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><em>From 06 - Introduction to Epidemiology &amp; Population Health.</em> Primary prevention stops a disease from developing by targeting a risk factor. High blood pressure is the risk factor here and the diseases prevented are stroke and MI, so lifestyle advice to lower it is primary prevention. It is tempting to call it secondary prevention because he already has high blood pressure, but the lecture classifies by the disease being prevented, not by the risk factor: its own example of primary prevention is getting smokers to quit, a risk factor the person already has. Secondary prevention catches disease that is already present at an early stage, and the lecture's own example is cancer screening, so colorectal cancer screening is secondary prevention. Both statements are correct. Tertiary prevention would be reducing the complications of a disease that is already established and symptomatic.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Re-filed",
+    "html": "<p>The source asked this with options but printed the key only as text in its answer, so the bank showed it as self-marked. Now scored against that key. Option D and the answer had the workbook's unrelated extra questions run into them; both are trimmed. The key matches 06 - Introduction to Epidemiology &amp; Population Health: primary prevention targets a risk factor before disease develops, and cancer screening is the lecture's example of secondary prevention. The workbook files by subject and this sat in Week 2 with no lecture link; it is now filed under that Week 1 lecture. Reader report #266. A later report read the blood pressure advice as secondary prevention because he already has high blood pressure; the lecture's own example of primary prevention, getting smokers to quit, also targets a risk factor the person already has, so the key stands. Report #680.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 1,
+    "n": "06",
+    "t": "Introduction to Epidemiology & Population Health"
+   }
+  ],
+  "sourceKey": [],
+  "refiled": {
+   "from": {
+    "week": 2,
+    "review": []
+   }
+  },
+  "noteTerms": [
+   [
+    "Tertiary",
+    "b1",
+    "b1-w1-02",
+    1,
+    "Tertiary"
+   ]
+  ]
+ },
+ {
+  "qid": "b1-wb-fom-q27",
+  "num": "27",
+  "week": 3,
+  "weekLabel": "Week 3 - Genetics, the Newborn & Nutrition",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Foundations of Medicine",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Foundations of Medicine chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [
+   "genetics"
+  ],
+  "preamble": null,
+  "stem": "<p>A variety of different mutations in the dystrophin locus cause Duchene Muscular Dystrophy (DMD), an X-linked disorder. What principle best describes this phenomenon?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Allelic heterogeneity"
+   },
+   {
+    "letter": "B",
+    "html": "Locus heterogeneity"
+   },
+   {
+    "letter": "C",
+    "html": "Variable expression"
+   },
+   {
+    "letter": "D",
+    "html": "Pleiotropy"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p><p><em>From 02 - Genetics.</em> Allelic heterogeneity is <strong>different variants within the same gene</strong>. The lecture adds that these variants can give different phenotypes, but its own example, beta thalassemia from several different mutations in the beta globin gene, is one disease from many variants. What defines it is one gene with many variants, and DMD from many different dystrophin mutations fits that.</p><ul><li><strong>B</strong> Locus heterogeneity: variants in <em>different</em> genes at different loci cause the same phenotype (retinitis pigmentosa, over 70 genes).</li><li><strong>C</strong> Variable expression: the same genotype shows to different degrees in different people.</li><li><strong>D</strong> Pleiotropy: one gene affects several seemingly unrelated traits.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key repaired",
+    "html": "<p>The key stands, but the old answer said allelic heterogeneity gives the same phenotype. 02 - Genetics defines it as different variants within the same gene, which can give different phenotypes; its example, beta thalassemia from several beta globin mutations, is one disease from many variants, as DMD is here. Only A names one gene with many variants. Report #724.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 3,
+    "n": "02",
+    "t": "Genetics"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Allelic heterogeneity",
+    "b1",
+    "b1-w3-02",
+    3,
+    "Allelic heterogeneity"
+   ],
+   [
+    "DMD",
+    "b1",
+    "b1-w4-07",
+    4,
+    "DMD"
+   ],
+   [
+    "Locus heterogeneity",
+    "b1",
+    "b1-w3-02",
+    3,
+    "Locus heterogeneity"
+   ],
+   [
+    "Pleiotropy",
+    "b1",
+    "b1-w3-02",
+    3,
+    "Pleiotropy"
+   ]
+  ],
+  "sourceKey": [
+   "A"
+  ]
+ },
+ {
+  "qid": "b1-wb-fom-q60",
+  "num": "60",
+  "week": 4,
+  "weekLabel": "Week 4 - Child & Adolescent Health, Immunity & Vaccines",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Foundations of Medicine",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Foundations of Medicine chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [
+   "pediatrics"
+  ],
+  "preamble": null,
+  "stem": "<p>In terms of adolescent development, which timeline is incorrect?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Females: Breast development, Pubic hair, Menarche"
+   },
+   {
+    "letter": "B",
+    "html": "Males: Testicular size, Penile growth, Pubic hair"
+   },
+   {
+    "letter": "C",
+    "html": "Viewing adults as all good or bad, Peer opinion more valued than adult opinion, Gradual return to family/adults/parents"
+   },
+   {
+    "letter": "D",
+    "html": "Large group friendships with shared activities, Mature ambivalent relationships: similar but not identical values, Quality of friendships become more important"
+   },
+   {
+    "letter": "E",
+    "html": "All timelines are correct."
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p>A) This is how puberty is staged in females. B) This is how puberty is staged in males. C) This is how adults are viewed by adolescents as they progress from early to late adolescence. D) This timeline is incorrect and thus is the answer to the question stem. In early adolescence, there are large group friendships with shared activities. In mid adolescence, the quality of friendships becomes more important. At the end of adolescence, relationships with friends is more mature and ambivalent with values being similar but not identical. E)This is incorrect.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 4,
+    "n": "06",
+    "t": "Adolescent Development"
+   }
+  ]
+ }
+]

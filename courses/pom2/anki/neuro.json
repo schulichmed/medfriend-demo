@@ -1,0 +1,199 @@
+{
+ "bytes": 37221429,
+ "cards": 941,
+ "deck": "PoM2::Block 4",
+ "file": "anki/neuro.apkg",
+ "notes": 814,
+ "weeks": [
+  {
+   "lectures": [
+    {
+     "cards": 66,
+     "name": "01 - Neuroanatomy of the Brainstem, Basal Ganglia, and Diencephalon",
+     "notes": 59
+    },
+    {
+     "cards": 30,
+     "name": "02 - Neuroanatomy of the Spinal Tracts and Cerebellum",
+     "notes": 23
+    },
+    {
+     "cards": 14,
+     "name": "03 - Neurophysiology of Sensation",
+     "notes": 12
+    },
+    {
+     "cards": 15,
+     "name": "04 - Neurophysiology of the Cerebellum and Basal Ganglia",
+     "notes": 14
+    },
+    {
+     "cards": 21,
+     "name": "05 - Neurophysiology of Reflexes",
+     "notes": 15
+    },
+    {
+     "cards": 46,
+     "name": "06 - Spinal Cord",
+     "notes": 40
+    },
+    {
+     "cards": 40,
+     "name": "07 - Neurophthalmology",
+     "notes": 38
+    },
+    {
+     "cards": 28,
+     "name": "08 - Cortical Syndromes",
+     "notes": 26
+    },
+    {
+     "cards": 30,
+     "name": "09 - Approach to Weakness",
+     "notes": 29
+    },
+    {
+     "cards": 25,
+     "name": "10 - Approach to Localization",
+     "notes": 23
+    },
+    {
+     "cards": 23,
+     "name": "11 - Neuroembryology",
+     "notes": 19
+    },
+    {
+     "cards": 38,
+     "name": "12 - Autonomic Nervous System",
+     "notes": 24
+    },
+    {
+     "cards": 17,
+     "name": "13 - Neuroradiology",
+     "notes": 12
+    }
+   ],
+   "week": "Week 13"
+  },
+  {
+   "lectures": [
+    {
+     "cards": 38,
+     "name": "01 - Approach to Head Injuries",
+     "notes": 32
+    },
+    {
+     "cards": 31,
+     "name": "02 - Multiple Sclerosis",
+     "notes": 28
+    },
+    {
+     "cards": 51,
+     "name": "03 - Approach to Stroke",
+     "notes": 44
+    },
+    {
+     "cards": 23,
+     "name": "04 - Approach to Sensory Symptoms",
+     "notes": 23
+    },
+    {
+     "cards": 13,
+     "name": "05 - Neuropathic Pain",
+     "notes": 12
+    },
+    {
+     "cards": 35,
+     "name": "06 - Approach to Headache",
+     "notes": 29
+    },
+    {
+     "cards": 20,
+     "name": "07 - Approach to Altered Level of Consciousness",
+     "notes": 15
+    },
+    {
+     "cards": 19,
+     "name": "08 - Approach to Seizures",
+     "notes": 18
+    },
+    {
+     "cards": 9,
+     "name": "09 - Recovery in the Nervous System",
+     "notes": 7
+    },
+    {
+     "cards": 10,
+     "name": "10 - Neurosurgical Emergencies",
+     "notes": 9
+    },
+    {
+     "cards": 38,
+     "name": "11 - Neuroinfections",
+     "notes": 35
+    }
+   ],
+   "week": "Week 14"
+  },
+  {
+   "lectures": [
+    {
+     "cards": 19,
+     "name": "01 - Multidisciplinary Care in ALS",
+     "notes": 18
+    },
+    {
+     "cards": 33,
+     "name": "02 - Brain Tumors",
+     "notes": 28
+    },
+    {
+     "cards": 36,
+     "name": "03 - Movement Disorders",
+     "notes": 32
+    },
+    {
+     "cards": 18,
+     "name": "04 - Non-Mendelian Genetics",
+     "notes": 17
+    },
+    {
+     "cards": 38,
+     "name": "05 - Pediatric Neurology",
+     "notes": 34
+    },
+    {
+     "cards": 23,
+     "name": "06 - Monocular Vision Impairment",
+     "notes": 20
+    },
+    {
+     "cards": 19,
+     "name": "07 - Red Eye and Ocular Trauma",
+     "notes": 18
+    },
+    {
+     "cards": 19,
+     "name": "08 - Pediatric Ophthalmology",
+     "notes": 16
+    },
+    {
+     "cards": 25,
+     "name": "09 - Hearing Loss",
+     "notes": 21
+    },
+    {
+     "cards": 19,
+     "name": "10 - Vertigo",
+     "notes": 14
+    },
+    {
+     "cards": 12,
+     "name": "11 - Integration of Medicine and Neurology",
+     "notes": 10
+    }
+   ],
+   "week": "Week 15"
+  }
+ ]
+}

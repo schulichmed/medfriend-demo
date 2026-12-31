@@ -1,0 +1,112 @@
+{
+ "cols": {
+  "cr": {
+   "head": "Exercise and risk program after an event",
+   "pres": [
+    "t",
+    "**Every** patient: less death, readmission"
+   ],
+   "inv": [
+    "w",
+    "**Treadmill first**",
+    "Train 10 bpm below ischemic threshold"
+   ],
+   "tx": [
+    "ok",
+    "**Frequency:** aerobic 3–5×/week",
+    "**Intensity:** 40–80% HR reserve",
+    "**Time:** 20–40 min, add resistance"
+   ]
+  },
+  "sp": {
+   "head": "Discharge drugs after MI",
+   "pres": [
+    "t",
+    "**Every** post-MI patient",
+    "**Dual antiplatelet** 1 year or more"
+   ],
+   "inv": [
+    "w",
+    "**Ejection fraction** decides beta blocker"
+   ],
+   "tx": [
+    "ok",
+    "**All:** ACE inhibitor (or ARB) + statin",
+    "**Beta blocker** only if EF < 40%",
+    "**CCB, ivabradine:** angina only"
+   ]
+  },
+  "em": {
+   "head": "Embolus: no collaterals, catastrophic",
+   "pres": [
+    "bad",
+    "**Sudden white leg**, neuro deficit",
+    "**Other leg pulses normal**",
+    "**Source:** AF, MI, mechanical valve"
+   ],
+   "inv": [
+    "t",
+    "**Duration:** necrosis in 6–8 h",
+    "Ultrasound, CT angiogram"
+   ]
+  },
+  "th": {
+   "head": "Clot on plaque: collaterals, milder",
+   "pres": [
+    "t",
+    "**Known claudication**, subtler onset",
+    "Or hypercoagulable, graft occlusion"
+   ],
+   "inv": [
+    "t",
+    "Same urgency: how long?",
+    "Ultrasound, CT angiogram"
+   ]
+  },
+  "cl": {
+   "head": "Exertional leg pain, stable disease",
+   "pres": [
+    "t",
+    "**Exercise pain**, rest relieves",
+    "**Calf:** femoral; **buttock:** aortic"
+   ],
+   "inv": [
+    "w",
+    "**ABI < 0.9**, ultrasound"
+   ],
+   "tx": [
+    "ok",
+    "**Stop smoking** (most important)",
+    "Exercise, antiplatelet, statin, BP, sugar",
+    "**Revascularize** if disabling: debated"
+   ]
+  },
+  "ci": {
+   "head": "Rest pain or tissue loss",
+   "pres": [
+    "bad",
+    "**Foot pain at rest**",
+    "Ulcer or gangrene"
+   ],
+   "inv": [
+    "w",
+    "**ABI < 0.5:** rest pain",
+    "**ABI < 0.3:** tissue loss",
+    "CT angiogram or angiography"
+   ],
+   "tx": [
+    "bad",
+    "**Revascularize:** bypass or endovascular",
+    "**Amputate** if saving it threatens life"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "bad",
+   "**Heparin now**, fluids, analgesia",
+   "**Revascularize:** endovascular or open",
+   "**Compartment syndrome:** fasciotomy"
+  ]
+ ]
+}

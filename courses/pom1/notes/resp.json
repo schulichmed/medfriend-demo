@@ -1,0 +1,5046 @@
+{
+ "block": "resp",
+ "weeks": [
+  {
+   "n": 6,
+   "label": "Week 6 - Lung Mechanics, Obstructive Disease & the Upper Airway",
+   "lectures": [
+    {
+     "id": "resp-w6-01",
+     "num": "01",
+     "name": "Histology of the Lungs and Airway",
+     "hasNote": false,
+     "coveredBy": {
+      "num": "02",
+      "name": "Gas Exchange and Hypoxia",
+      "key": "resp-w7-02"
+     }
+    },
+    {
+     "id": "resp-w6-02",
+     "num": "02",
+     "name": "Anatomy of the Lungs and Thorax",
+     "hasNote": false
+    },
+    {
+     "id": "resp-w6-03",
+     "num": "03",
+     "name": "Lung Physiology - Ventilation",
+     "hasNote": true,
+     "title": "Ventilation, Lung Mechanics, Gas Transport and ABGs",
+     "framing": "<p>How air gets in and out (compliance, surface tension), how much of it reaches gas exchange (dead space, V/Q), and how the result is measured — <strong>PFTs</strong> for the mechanics and the <strong>ABG</strong> for the gases. The organising idea: <strong>obstruction traps air (↓ FEV1/FVC, ↑ volumes); restriction shrinks the lung (normal/↑ ratio, ↓ volumes)</strong>.</p>",
+     "keypoints": "<p><strong>FEV1/FVC &lt; 0.7 = obstruction</strong>; static volumes then split hyperinflation (&gt; 120%) from restriction (&lt; 80%), and <strong>DLCO separates parenchymal (↓) from extraparenchymal (normal) restriction</strong>. <strong>Shunt (V/Q = 0) does NOT correct with 100% O2; dead space (V/Q = ∞, e.g. PE) does.</strong> Surfactant ↓ surface tension (Laplace ΔP = 2Υ/r) so small alveoli do not collapse. <strong>Right shift = ↓ affinity, ↑ unloading</strong> (↑ H+, temperature, PCO2, 2,3-BPG). CO2 travels mostly as <strong>bicarbonate (70%)</strong>. The body never overcompensates; lungs compensate in minutes, kidneys in a day.</p>",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/61d9acfbdeb4.svg",
+       "alt": "pulmonary function tests overview.svg",
+       "w": 1124,
+       "h": 872,
+       "interactive": "charts/resp-w6-03_2/",
+       "flow": {
+        "take": "Ratio first, then volumes, then DLCO.",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Unexplained dyspnea or cough",
+          "q": "What do you read first?",
+          "p": [
+           "Read **FEV1/FVC** first",
+           "**Avoid** with pneumothorax or recent MI"
+          ],
+          "m": [
+           [
+            "Who should not have lung function tests?",
+            [
+             [
+              "Aneurysm",
+              "cerebral more than thoracic or abdominal"
+             ],
+             [
+              "Lung",
+              "pneumothorax"
+             ],
+             [
+              "Recent surgery",
+              "brain or eye"
+             ],
+             [
+              "Blood pressure",
+              "over 200/120"
+             ],
+             [
+              "Heart",
+              "recent MI or arrhythmia"
+             ],
+             [
+              "Syncope",
+              "brought on by stress or strain"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "FEV1/FVC under 0.7?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Asthma",
+            "q": "How much must it improve?",
+            "p": [
+             "FEV1 rises **12% or more** after bronchodilator"
+            ],
+            "w": "Yes, and a bronchodilator reverses it"
+           },
+           {
+            "k": "go",
+            "t": "COPD",
+            "q": "What happens to the volumes?",
+            "p": [
+             "**Trapped air**: residual volume and TLC rise",
+             "Hyperinflation is **over 120%**"
+            ],
+            "w": "Yes, and it does not reverse",
+            "m": [
+             [
+              "Obstruction: which number moves which way?",
+              [
+               [
+                "FEV1",
+                "falls most"
+               ],
+               [
+                "FVC",
+                "falls"
+               ],
+               [
+                "FEV1/FVC",
+                "falls below 0.7"
+               ],
+               [
+                "FRC, RV, TLC",
+                "rise"
+               ]
+              ]
+             ],
+             [
+              "Which diseases obstruct?",
+              [
+               [
+                "COPD",
+                "emphysema, chronic bronchitis"
+               ],
+               [
+                "Asthma",
+                "reverses with a bronchodilator"
+               ],
+               [
+                "Also obstructive",
+                "bronchiectasis, cystic fibrosis"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: ratio normal or high"
+         },
+         {
+          "k": "ask",
+          "t": "Total lung capacity under 80%?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Parenchymal restriction",
+            "q": "Where is the problem, and name one cause?",
+            "p": [
+             "The **lung itself**: interstitial disease",
+             "Examples: **pulmonary fibrosis**, sarcoidosis"
+            ],
+            "w": "Yes, and DLCO is low",
+            "m": [
+             [
+              "Low DLCO restriction: which causes?",
+              [
+               [
+                "Interstitial disease",
+                "IPF, sarcoidosis, GPA"
+               ],
+               [
+                "Drugs",
+                "drug toxicity"
+               ],
+               [
+                "Acute",
+                "pneumonia, ARDS"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           },
+           {
+            "k": "go",
+            "t": "Extraparenchymal restriction",
+            "q": "Where is the problem, and name one cause?",
+            "p": [
+             "**Muscles or chest wall**, not the lung",
+             "Examples: **myasthenia gravis**, scoliosis, obesity"
+            ],
+            "w": "Yes, but DLCO is normal",
+            "m": [
+             [
+              "Normal DLCO restriction: which causes?",
+              [
+               [
+                "Neuromuscular",
+                "polio, myasthenia gravis, Guillain-Barré, ALS"
+               ],
+               [
+                "Chest wall",
+                "scoliosis, severe obesity, ascites"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: volumes normal"
+         },
+         {
+          "k": "ask",
+          "t": "Only the DLCO is low?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Isolated low DLCO",
+            "q": "Name one blood and one vessel cause.",
+            "p": [
+             "Blood: **anemia**",
+             "Vessels: **PE**, pulmonary hyper­tension"
+            ],
+            "m": [
+             [
+              "Isolated low DLCO: which cause, and why?",
+              [
+               [
+                "Anemia",
+                "no red cells to take up CO"
+               ],
+               [
+                "PE, pulmonary hypertension",
+                "pulmonary vascular disorder"
+               ],
+               [
+                "Early interstitial disease",
+                "not enough to cause restriction"
+               ],
+               [
+                "Non-obstructive emphysema",
+                "(no reason given in the lecture)"
+               ],
+               [
+                "Early pneumonia",
+                "(no reason given in the lecture)"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: DLCO normal"
+         },
+         {
+          "k": "end",
+          "t": "Normal lung function",
+          "q": "What is a normal ratio?",
+          "p": [
+           "Normal **FEV1/FVC** is about 0.8",
+           "Normal **KCO** is over 75%"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "t": "note",
+       "html": "<h5>Ventilation — moving air in and out of the lung</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Breathing in takes muscle. Breathing out at rest is elastic recoil."
+      },
+      {
+       "t": "list",
+       "html": "<p><mark class=\"lo\"><strong>Inspiration</strong> — active; contraction of the inspiratory muscles</mark></p><ul><li><mark class=\"lo\"><strong>Diaphragm</strong> — phrenic nerves (C3-5); referred pain to shoulder and trapezius ridge</mark></li><li><mark class=\"lo\"><strong>External intercostals</strong> — intercostal nerves</mark></li><li><mark class=\"lo\">↑ thoracic cavity volume → ↑ negative intrapleural pressure → lung expands → intrapulmonary pressure -1 mm Hg → <strong>air flows in</strong></mark></li></ul><p><mark class=\"lo\"><strong>Expiration</strong> — <strong>passive</strong>; elastic recoil of lung and chest wall to their equilibrium positions</mark></p><ul><li>Becomes <strong>active</strong> during exercise and voluntary hyperventilation, using:</li><li>Abdominal wall muscles (rectus abdominis, internal and external obliques, transversus abdominis)</li><li>Internal intercostals</li></ul>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Compliance and surface tension</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Surfactant lowers surface tension, so the lung fills easily and small alveoli stay open."
+      },
+      {
+       "t": "list",
+       "html": "<p><mark class=\"lo\"><strong>Pulmonary compliance = ΔV / ΔP</strong>; normal = 22 mL/cm H2O</mark></p><ul><li><mark class=\"lo\"><strong>↑ compliance</strong> = lung easier to fill — emphysema, older adults</mark></li><li><mark class=\"lo\"><strong>↓ compliance</strong> = lung harder to fill — pulmonary fibrosis, pneumonia, pulmonary edema, ARDS</mark></li></ul><p><strong>Pressure-volume (PV) curves</strong> — non-linear; lungs most compliant between 10-20 mm Hg</p><p><mark class=\"lo\"><strong>Law of Laplace: ΔP = 2Υ / r</strong> (Υ = surface tension, r = radius)</mark></p><ul><li>When surface tension is high, alveoli collapse easily, especially when the radius is small</li><li><mark class=\"lo\"><strong>Surfactant</strong> forms a lipid film at the air-liquid interface → ↓ surface tension → ↓ alveolar collapse, ↓ lung recoil, ↑ compliance</mark> <a class=\"hy\" data-q=\"resp-wb-resp0-q12\" href=\"qbank.html#block=resp&amp;q=resp-wb-resp0-q12\" target=\"_blank\" rel=\"noopener\" title=\"In 2 practice questions. Opens the first of them\" aria-label=\"In 2 practice questions\">★</a></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Volume or capacity",
+        "Definition"
+       ],
+       "rows": [
+        [
+         "<strong>Volumes</strong>",
+         "<mark class=\"lo\">Inspiratory reserve volume (IRV)</mark>",
+         "<mark class=\"lo\">Air that can be forcibly inhaled after a normal inspiration</mark>"
+        ],
+        [
+         "",
+         "<mark class=\"lo\">Tidal volume (TV, VT)</mark>",
+         "<mark class=\"lo\">Air inhaled with each quiet breath; <strong>normal = 500 mL</strong></mark>"
+        ],
+        [
+         "",
+         "<mark class=\"lo\">Expiratory reserve volume (ERV)</mark>",
+         "<mark class=\"lo\">Air that can be forcibly exhaled after a normal expiration</mark>"
+        ],
+        [
+         "",
+         "<mark class=\"lo\">Residual volume (RV)</mark>",
+         "<mark class=\"lo\">Air remaining in the lungs after maximal expiration</mark>"
+        ],
+        [
+         "<strong>Capacities</strong><br>(sum of ≥ 2 volumes)",
+         "<mark class=\"lo\">Inspiratory capacity (IC) = <strong>IRV + TV</strong></mark>",
+         "<mark class=\"lo\">Air that can be breathed in after a normal expiration</mark>"
+        ]
+       ],
+       "lead": "<p><strong>Lung volumes and capacities</strong></p>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/2c78c2254316.png",
+       "alt": "Spirogram showing IRV, TV, ERV and RV with the capacities IC, FRC, VC and TLC",
+       "cap": "Spirogram of the lung volumes. Read the capacities off the bars: FRC = ERV + RV, VC = IRV + TV + ERV, TLC = VC + RV."
+      },
+      {
+       "t": "more",
+       "title": "Hysteresis and lung radius",
+       "blocks": [
+        {
+         "t": "list",
+         "html": "<ul><li><strong>Hysteresis</strong>: inflation and deflation curves differ because of surface tension forces during inflation — ↑ volume during deflation</li><li>1/3 of the pressure to fill the lung overcomes elastic forces; <strong>2/3 overcomes surface tension</strong> at the air-liquid interface</li><li>Small lung volumes = small r = small Υ; large lung volumes = large r = large Υ</li></ul>"
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Minute and alveolar ventilation</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Only air that reaches the alveoli counts. Dead space is wasted."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Minute ventilation (VE)</strong> — air entering the lungs per minute: <strong>VE = VT × RR</strong>; normal = 500 × 12 = 6000 mL</mark></li><li><mark class=\"lo\"><strong>Alveolar ventilation (VA)</strong> — air entering the respiratory zone per minute:</mark><br><mark class=\"lo\">VA = (VT − VD) × RR</mark><br>VA = VE × (1 − VD/VT)<br>VA = (VCO2 × 0.863) / PACO2</li><li>VA changes with changes in VT and RR <strong>even at the same minute ventilation</strong></li></ul><h5>Physiologic dead space (VD) — inspired air that does NOT take part in gas exchange</h5><ul><li><mark class=\"lo\">Anatomic dead space + alveolar dead space; normal = 150 mL</mark></li><li>Equals anatomic dead space in normal lungs; may be greater in lung disease with V/Q mismatch</li><li>The <strong>apex</strong> of healthy lungs is the largest contributor of alveolar dead space</li><li><strong>Bohr equation: VD = VT × (PaCO2 − PECO2) / PaCO2</strong>, where PECO2 = expired air PCO2</li></ul>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Ventilation-perfusion (V/Q)</h5>"
+      },
+      {
+       "t": "main",
+       "html": "No ventilation is a shunt. No perfusion is dead space."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Ventilation (V)</strong> — gas going into the alveoli; <strong>perfusion (Q)</strong> — blood flow to the alveoli</li><li>Ideal V/Q = 1; <strong>normal V/Q = 0.8</strong></li><li><strong>V/Q = 0 — airway obstruction (shunt)</strong>: V = 0, so 100% O2 does NOT improve PaO2</li><li><strong>V/Q = ∞ — blood obstruction (physiological dead space)</strong>: Q = 0, 100% O2 improves PaO2 — pulmonary embolism</li></ul>"
+      },
+      {
+       "t": "callout",
+       "kind": "note",
+       "title": "Shunt vs dead space on 100% O2",
+       "html": "<p><strong>Shunt (V/Q = 0) does not respond to supplemental O2</strong> — the added oxygen never reaches the unventilated alveoli. Dead space (V/Q = ∞, e.g. PE) does improve.</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Zone",
+        "Pressures",
+        "V and Q",
+        "V/Q",
+        "Alveoli"
+       ],
+       "rows": [
+        [
+         "<strong>Zone 1</strong> (apex)",
+         "PA &gt; Pa &gt; Pv",
+         "↓ V, ↓↓ Q",
+         "<strong>↑ V/Q = 3</strong> — wasted ventilation, lack of perfusion",
+         "Large"
+        ],
+        [
+         "<strong>Zone 2</strong> (middle)",
+         "Pa &gt; PA &gt; Pv",
+         "—",
+         "V/Q = 1",
+         "—"
+        ],
+        [
+         "<strong>Zone 3</strong> (base)",
+         "Pa &gt; Pv &gt; PA",
+         "↑ V, ↑↑ Q",
+         "<strong>↓ V/Q = 0.6</strong> — wasted perfusion, lack of ventilation",
+         "Small"
+        ]
+       ],
+       "lead": "<p><strong>West zones of the lung</strong> (PA = alveolar, Pa = arterial, Pv = venous pressure)</p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Pulmonary function tests</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Three measurements: airflow, static volumes and diffusion."
+      },
+      {
+       "t": "list",
+       "html": "<p><mark class=\"lo\"><strong>Spirometry</strong> measures lung volumes and function; <strong>body plethysmography</strong> (body box) is based on Boyle's law (P1V1 = P2V2)</mark></p><ul><li><strong>Indications</strong>: diagnosis of <strong>dyspnea or cough NYD</strong>, prognosis and severity (obstructive, restrictive), monitoring treatment response</li></ul><h5>What is measured</h5><ul><li><mark class=\"lo\"><strong>FEV1</strong> — fraction of VC expired in 1 second; normal = 80% VC</mark></li><li><mark class=\"lo\"><strong>FVC</strong> — maximum volume forcibly exhaled after maximal inspiration</mark></li><li><mark class=\"lo\"><strong>FEV1/FVC (Tiffeneau-Pinelli index)</strong> — defines obstructive lung disease</mark></li><li><mark class=\"lo\"><strong>Static lung volumes</strong>: most people breathe at 50% (highest compliance); <strong>hyperinflation &gt; 120%</strong> (↑ RV, gas trapping); <strong>restriction &lt; 80%</strong> — parenchymal (lung) or extraparenchymal (diaphragm, chest wall, pleura)</mark></li><li><mark class=\"lo\"><strong>Diffusion capacity (DLCO)</strong> — conductance of CO from inspired gas to RBCs (CO has a much higher affinity than O2)</mark></li></ul><h5>DLCO details</h5><ul><li><mark class=\"lo\">KCO = DLCO/VA; normal &gt; 75%</mark></li><li><mark class=\"lo\"><strong>↓ CO uptake = parenchymal pathology</strong>; <strong>↓ perfusion, thickened membrane, ↓ volume, ↓ surface area</strong></mark> <a class=\"hy\" data-q=\"resp-w6-meds2024-q26-26\" href=\"qbank.html#block=resp&amp;q=reviews-resp-Q2\" target=\"_blank\" rel=\"noopener\" title=\"In 3 practice questions. Opens the first of them\" aria-label=\"In 3 practice questions\">★</a></li><li><mark class=\"lo\"><strong>Isolated DLCO abnormalities</strong>: anemia (no RBCs to take up CO), pulmonary vascular disorders (PE, pulmonary hypertension), early ILD (not enough to cause restriction), non-obstructive emphysema, early pneumonia</mark></li></ul>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/6dd0be16021e.png",
+       "alt": "Spirometry volume-time curve with FEV1 4 L and FVC 5 L",
+       "cap": "Volume-time curve: FEV1 = 4 L of an FVC of 5 L gives FEV1/FVC = 0.8 (normal)."
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/36613af2acf8.png",
+       "alt": "Normal flow-volume loop",
+       "cap": "Normal flow-volume loop: peak expiratory flow (PEF) early, expiratory curve down to FVC, inspiratory curve below the axis."
+      },
+      {
+       "t": "more",
+       "title": "Before the test: contraindications and technique",
+       "blocks": [
+        {
+         "t": "list",
+         "html": "<ul><li><strong>Contraindications</strong>: aneurysms (cerebral &gt; thoracic, abdominal), pneumothorax, recent brain or eye surgery, severe hypertension (&gt; 200/120), recent MI/arrhythmias, stress/strain syncope</li><li><mark class=\"lo\"><strong>Effort-dependent</strong>: maximal inspiration (FVC) and rapid expiration (FEV1) with prolonged expiratory effort; nose clipped</mark></li><li>Standardized by age, sex, height and ethnicity</li></ul>"
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>PFT interpretation — three steps</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Ratio first, then volumes, then DLCO."
+      },
+      {
+       "t": "list",
+       "html": "<ol><li><strong>Spirometry</strong>: FEV1/FVC ratio — look at the actual values</li><li><strong>Static lung volumes</strong>: hyperinflated (&gt; 120%) or restricted (&lt; 80%) — parenchymal or extraparenchymal</li><li><strong>Diffusion capacity</strong>: reduced or preserved — localizes the anatomical restriction</li></ol>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Obstructive",
+        "Restrictive"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Volumes</strong></mark>",
+         "<mark class=\"lo\">↑ FRC, ↑ RV (gas trapping, breath stacking, hyperinflation), ↑ TLC</mark>",
+         "<mark class=\"lo\">↓ FRC, ↓ RV, ↓ TLC</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Spirometry</strong></mark>",
+         "<mark class=\"lo\">↓↓ FEV1, ↓ FVC, <strong>↓ FEV1/FVC &lt; 0.7</strong></mark>",
+         "<mark class=\"lo\">↓ FEV1, ↓ FVC, <strong>normal or ↑ FEV1/FVC</strong></mark>"
+        ],
+        [
+         "<strong>Consequence</strong>",
+         "V/Q mismatch",
+         "Short, shallow breaths"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Examples</strong></mark>",
+         "<mark class=\"lo\"><strong>COPD</strong> (emphysema, chronic bronchitis), bronchiectasis, asthma, cystic fibrosis</mark>",
+         "<mark class=\"lo\"><strong>Pulmonary = ILD (↓ DLCO)</strong>: IPF, sarcoidosis, GPA, drug toxicity, pneumonia, ARDS</mark><br><mark class=\"lo\"><strong>Extrapulmonary = altered mechanics (normal DLCO)</strong>: neuromuscular (polio, myasthenia gravis, Guillain-Barré, ALS); chest wall (scoliosis, severe obesity, ascites)</mark>"
+        ]
+       ],
+       "lead": "<p><strong>Obstructive vs restrictive lung disease</strong></p>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/c7fe26e40ac3.jpg",
+       "alt": "Obstructive, normal and restrictive flow-volume loops",
+       "cap": "Flow-volume loops: obstruction scoops the expiratory limb and shifts the loop left (higher volumes); restriction makes a narrow loop shifted right (lower volumes)."
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Compartment",
+        "PO2 (mm Hg)",
+        "PCO2 (mm Hg)"
+       ],
+       "rows": [
+        [
+         "<strong>Inspired gas</strong>",
+         "158",
+         "0.3"
+        ],
+        [
+         "<strong>Alveolar gas</strong> (H2O added, dilution with FRC)",
+         "100",
+         "40"
+        ],
+        [
+         "<strong>Expired gas</strong> (dilution with dead space)",
+         "116",
+         "32"
+        ],
+        [
+         "<strong>Arteries</strong>",
+         "95",
+         "40"
+        ],
+        [
+         "<strong>Veins</strong> (plasma), after tissue O2 uptake",
+         "40",
+         "46"
+        ]
+       ],
+       "lead": "<p><strong>Partial pressures along the path</strong> — O2 and CO2 diffuse down these gradients between alveoli and blood, and blood and tissue.</p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Oxygen transport</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Nearly all oxygen rides on hemoglobin. A right shift lets it go."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Bound to Hb (major)</strong> — 4 subunits (2 α, 2 β), each heme binds 1 O2 (4 O2 total)<ul><li>Oxygenated Hb: high affinity (relaxed configuration) — positive cooperativity</li><li>Deoxygenated Hb: low affinity (tense configuration)</li></ul></li></ul><h5>O2-Hb dissociation curve — sigmoidal</h5><ul><li>Lung PO2 = 100 mm Hg, saturation = 97.5%; a small drop in alveolar PO2 still allows adequate saturation</li><li>The steep portion lets tissue extract large amounts of O2 with a relatively small drop in PO2</li><li><strong>Right shift</strong>: ↓ affinity, ↑ unloading — ↓ pH (↑ H+), ↑ temperature, ↑ PCO2, ↑ 2,3-BPG; exercise</li><li><strong>Left shift</strong>: ↑ affinity, ↓ unloading — ↑ pH (↓ H+), ↓ temperature, ↓ PCO2, ↓ 2,3-BPG; pregnancy (fetal Hb has ↑ O2 affinity)</li></ul>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/6cd7993a096c.png",
+       "alt": "Oxygen binding curves for myoglobin, normal Hb, 50% CO-Hb and anemia",
+       "cap": "O2 content curves: myoglobin saturates at very low PO2; anemia (50% Hb) halves capacity but keeps the shape; 50% CO-Hb both halves capacity and shifts the curve left."
+      },
+      {
+       "t": "more",
+       "title": "Hemoglobin numbers and myoglobin",
+       "blocks": [
+        {
+         "t": "list",
+         "html": "<ul><li><strong>1 g Hb = 1.34 mL O2</strong>; 15 g Hb/100 mL → 20.1 mL O2 bound to Hb</li><li>Myoglobin: higher affinity than Hb; monomer with 1 heme</li><li><strong>Dissolved (minor)</strong> — Henry's law: concentration = pressure × solubility; <strong>0.3 mL O2/100 mL</strong>, not adequate for tissue demand</li></ul>"
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Carbon dioxide transport</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Most carbon dioxide travels as bicarbonate."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Bicarbonate (70%)</strong> — HCO3- diffuses into plasma; Cl- enters the RBC to maintain electroneutrality (chloride shift)</li><li><strong>Bound to Hb (20%)</strong> — in the RBC, H+ binds deoxygenated Hb (HHb), which binds CO2 → carbamino-Hb</li><li><strong>Dissolved (10%)</strong> — Henry's law; CO2 is 20× more soluble in blood than O2</li></ul>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/1f3372ae4b87.jpg",
+       "alt": "CO2 transport in the red blood cell",
+       "cap": "CO2 from tissue: most is converted by carbonic anhydrase to H+ + HCO3- (HCO3- exits in exchange for Cl-), some binds Hb, a little stays dissolved."
+      },
+      {
+       "t": "note",
+       "html": "<h5>Hypoxia vs hypoxemia</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Hypoxemia is low oxygen in blood. Hypoxia is too little reaching tissue."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Hypoxia</strong> — ↓ O2 delivery to tissues; SpO2 = 88-92% (normal SpO2 = 95+%)</li><li><strong>Hypoxemia</strong> — <strong>↓ PaO2 (&lt; 80 mm Hg)</strong>, insufficient oxygenation of blood; O2 is not reaching the alveoli or not diffusing from alveoli to blood</li><li><strong>Hyperventilation = low PaCO2</strong>; <strong>hypoventilation = high PaCO2</strong></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Step",
+        "Look at",
+        "Normal"
+       ],
+       "rows": [
+        [
+         "1",
+         "History and physical",
+         "—"
+        ],
+        [
+         "2",
+         "<strong>pH</strong>: acidemia (↓) or alkalemia (↑)",
+         "7.4 (7.38-7.42)"
+        ],
+        [
+         "3",
+         "<strong>PaO2</strong>: hypoxemia (↓)",
+         "80-100"
+        ],
+        [
+         "4",
+         "<strong>PaCO2</strong>: hypoventilation (↑) or hyperventilation (↓); respiratory or metabolic",
+         "40 (38-42)"
+        ],
+        [
+         "5",
+         "<strong>HCO3-</strong>: respiratory or metabolic",
+         "24 (22-26)"
+        ],
+        [
+         "6",
+         "<strong>Compensation ratio</strong>: acute or chronic",
+         "—"
+        ]
+       ],
+       "lead": "<p><strong>ABG interpretation</strong> — acid-base status + oxygenation</p>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/0a286dae0820.jpg",
+       "alt": "Assessment of acid-base disturbances flowchart",
+       "cap": "Acid-base algorithm with the expected compensation ratios for each primary disorder, acute and chronic."
+      },
+      {
+       "t": "note",
+       "html": "<h5>Compensation rules</h5>"
+      },
+      {
+       "t": "main",
+       "html": "PaCO2 and pH move the same way: metabolic. Opposite ways: respiratory."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li>The body <strong>never overcompensates</strong></li><li><strong>Lungs compensate faster (5-10 min) than kidneys (24 h)</strong></li><li><strong>SMORE</strong> (compare PaCO2 and pH): same direction = metabolic, opposite direction = respiratory</li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Disorder",
+        "Causes"
+       ],
+       "rows": [
+        [
+         "<strong>Respiratory acidosis</strong> (hypoventilation)",
+         "COPD, asthma, sleep apnea, scoliosis, cardio exercise"
+        ],
+        [
+         "<strong>Respiratory alkalosis</strong> (hyperventilation)",
+         "Panic/anxiety attacks, trauma, pulmonary embolism"
+        ],
+        [
+         "<strong>Metabolic acidosis</strong>",
+         "Alcohol poisoning, liver failure, hypoglycemia, diabetic ketoacidosis"
+        ],
+        [
+         "<strong>Metabolic alkalosis</strong>",
+         "Prolonged emesis, diuretics/dehydration, hypokalemia"
+        ]
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Regulation of respiration</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Carbon dioxide drives breathing. Oxygen matters once it falls below 60."
+      },
+      {
+       "t": "list",
+       "html": "<p>Spontaneous respiration comes from rhythmic discharges of the motor neurons to the respiratory muscles.</p><ul><li><strong>Voluntary control</strong> — influences ventilation within limits: cerebral cortex → corticospinal tract → spinal neurons</li><li><strong>Automatic control</strong> — keeps blood PO2 and PCO2 in the normal range; three parts:</li></ul><p><strong>1. Respiratory muscles</strong> — receive impulses from the controller</p><p><strong>2. Central controller</strong> — coordinates and responds to receptor input</p><p><strong>3. Receptors</strong> — report blood gases and other factors</p><ul><li><mark class=\"lo\"><strong>Central chemoreceptors</strong>: medulla; respond to <strong>blood PCO2</strong> (via change in H+)</mark></li><li><mark class=\"lo\"><strong>Peripheral chemoreceptors</strong>: carotid and aortic bodies; respond to <strong>blood PO2</strong> (&lt; 60 mm Hg = ↑ RR and VT)</mark></li></ul><h5>Responses</h5><ul><li><mark class=\"lo\">Responses to <strong>PaCO2 are rapid and sensitive</strong> — ↑ PaCO2 = ↑ ventilation; ↓ PaCO2 = ↓ ventilation</mark></li><li><mark class=\"lo\">Responses to PaO2 are less marked — important at high altitude and in certain clinical conditions</mark></li><li>Combined PaCO2 + PaO2 changes can exceed the sum of the individual responses</li><li>During exercise, arterial PCO2, PO2 and pH stay relatively constant</li></ul>"
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li><strong>Bases are more compliant</strong> than the apex at FRC (apical alveoli already distended) → <strong>bases take most of the tidal volume</strong></li><li>Obstruction on spirometry: <strong>reverses with bronchodilator (FEV1 ↑ ≥ 12%) = asthma</strong>; does not reverse = COPD</li></ul>"
+      },
+      {
+       "t": "more",
+       "title": "Brainstem centres and other reflexes",
+       "blocks": [
+        {
+         "t": "list",
+         "html": "<ul><li><strong>Inspiratory area</strong>: dorsal medulla; inspiratory drive — inherent rhythmic excitability</li><li><strong>Pneumotaxic center</strong>: pons; limits the duration of the inspiratory drive — inhibits inspiration</li><li><strong>Apneustic center</strong>: lower pons; prevents termination of the inspiratory drive — stimulates inspiration</li><li><strong>Expiratory area</strong>: ventral medulla; dormant during quiet breathing — forced expiration</li><li><strong>Lung receptors</strong>: pulmonary stretch (overdistention = ↓ RR), irritant (dust, cigarette smoke)</li><li><strong>Other</strong>: nose and upper airway (chemical, mechanical), joint and muscle (exercise), pain and temperature</li></ul>"
+        }
+       ]
+      }
+     ],
+     "covers": [
+      {
+       "num": "04",
+       "name": "Pulmonary Function Testing",
+       "key": "resp-w6-04"
+      }
+     ],
+     "kpgrid": [
+      [
+       "Obstruction",
+       "FEV1/FVC < 0.7",
+       ""
+      ],
+      [
+       "Then static volumes",
+       "Too high or too low",
+       [
+        [
+         "> 120%",
+         "hyperinflation"
+        ],
+        [
+         "< 80%",
+         "restriction"
+        ]
+       ]
+      ],
+      [
+       "Restriction: which type?",
+       "DLCO decides",
+       [
+        [
+         "DLCO ↓",
+         "parenchymal"
+        ],
+        [
+         "DLCO normal",
+         "extraparenchymal"
+        ]
+       ]
+      ],
+      [
+       "Does 100% O2 help?",
+       "Shunt no, dead space yes",
+       [
+        [
+         "Shunt",
+         "V/Q = 0, does NOT correct"
+        ],
+        [
+         "Dead space (e.g. PE)",
+         "V/Q = ∞, corrects"
+        ]
+       ]
+      ],
+      [
+       "Surfactant",
+       "↓ surface tension",
+       "Laplace ΔP = 2Υ/r, so small alveoli do not collapse"
+      ],
+      [
+       "Right shift",
+       "↓ affinity, ↑ unloading",
+       "↑ H+, temperature, PCO2, 2,3-BPG"
+      ],
+      [
+       "CO2 travels as",
+       "Bicarbonate (70%)",
+       "Mostly"
+      ],
+      [
+       "Compensation",
+       "Never too much",
+       [
+        [
+         "The body",
+         "never overcompensates"
+        ],
+        [
+         "Lungs",
+         "minutes"
+        ],
+        [
+         "Kidneys",
+         "a day"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "resp-w6-04",
+     "num": "04",
+     "name": "Pulmonary Function Testing",
+     "hasNote": false,
+     "coveredBy": {
+      "num": "03",
+      "name": "Lung Physiology - Ventilation",
+      "key": "resp-w6-03"
+     }
+    },
+    {
+     "id": "resp-w6-05",
+     "num": "05",
+     "name": "Anatomy of the Upper Respiratory System",
+     "hasNote": false
+    },
+    {
+     "id": "resp-w6-06",
+     "num": "06",
+     "name": "Obstructive Lung Disease",
+     "hasNote": true,
+     "title": "Obstructive and Restrictive Lung Disease",
+     "framing": "<p>A disease-by-disease comparison of the <strong>obstructive</strong> lungs (emphysema, chronic bronchitis, asthma, bronchiectasis, CF) and the <strong>restrictive</strong> ones (IPF, sarcoidosis, GPA, ARDS, neuromuscular and chest wall). Read each column the same way — cause → pathology → presentation → diagnosis → treatment → prognosis — and the discriminating feature usually sits in the pathology row.</p>",
+     "keypoints": "<p><strong>Pink puffer (emphysema) = matched V/Q, ↓ DLCO; blue bloater (chronic bronchitis) = V/Q mismatch, normal DLCO.</strong> Chronic bronchitis = productive cough &gt; 3 months/year for &gt; 2 consecutive years. <strong>Asthma is reversible</strong> (≥ 12% FEV1 rise after bronchodilator); <strong>bronchiectasis is irreversible dilation</strong>. <strong>CF sweat Cl- &gt; 60 mmol/L</strong> (&gt; 30 under 3 months), confirmed by a second sweat test + mutation analysis. <strong>IPF: corticosteroids are NOT effective</strong> — antifibrotics slow it. ARDS = <strong>PaO2/FIO2 &lt; 300</strong>, not due to HF.</p>",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/ddedc07e9ec6.svg",
+       "alt": "obstructive lung disease overview.svg",
+       "w": 1084,
+       "h": 1362,
+       "interactive": "charts/resp-w6-06_2/",
+       "flow": {
+        "take": "Does it reverse? Reversible is asthma, fixed is COPD.",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Wheeze, cough, dyspnea",
+          "q": "Which test comes first?",
+          "p": [
+           "**Spirometry** before and after a bronchodilator",
+           "FEV1/FVC **under 0.7** is obstruction"
+          ],
+          "m": [
+           [
+            "Which obstructive disease has which clue?",
+            [
+             [
+              "Emphysema",
+              "pink puffer: thin, pursed lips, low DLCO"
+             ],
+             [
+              "Chronic bronchitis",
+              "blue bloater: productive cough, normal DLCO"
+             ],
+             [
+              "Asthma",
+              "sudden dyspnea, wheeze, chest tightness"
+             ],
+             [
+              "Bronchiectasis",
+              "daily purulent sputum, hemoptysis"
+             ],
+             [
+              "Cystic fibrosis",
+              "nasal polyps, clubbing, thick mucus"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "FEV1 rises 12% or more?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Asthma",
+            "q": "What does everyone get, and what is never given alone?",
+            "p": [
+             "**Inhaled corticosteroid** for everyone",
+             "**Never** a LABA alone"
+            ],
+            "w": "Yes, not yet on treatment",
+            "m": [
+             [
+              "Asthma is controlled when each of these is true",
+              [
+               [
+                "Daytime symptoms",
+                "under 4 days a week"
+               ],
+               [
+                "Night symptoms",
+                "under 1 night a week"
+               ],
+               [
+                "Reliever",
+                "under 4 doses a week"
+               ],
+               [
+                "Exacerbations",
+                "mild, infrequent"
+               ],
+               [
+                "Activity, school, work",
+                "normal, none missed"
+               ],
+               [
+                "FEV1 or PEF",
+                "over 90% of personal best"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           },
+           {
+            "k": "go",
+            "t": "Uncontrolled asthma",
+            "q": "What do you check, then what decides the drug?",
+            "p": [
+             "Recheck **diagnosis, technique, adherence**",
+             "Then **phenotype**: IgE or eosinophils"
+            ],
+            "w": "Yes, but treatment is not enough",
+            "m": [
+             [
+              "Severe asthma: which phenotype gets which drug?",
+              [
+               [
+                "Allergic, high IgE",
+                "omalizumab (anti-IgE)"
+               ],
+               [
+                "Eosinophilic",
+                "mepolizumab, reslizumab or benralizumab"
+               ],
+               [
+                "Neutrophilic (non-Th2)",
+                "no biologic"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: little or no rise"
+         },
+         {
+          "k": "ask",
+          "t": "Normal today, but it comes and goes?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Methacholine challenge",
+            "q": "Which result means asthma?",
+            "p": [
+             "FEV1 **falls 20%** or more: asthma"
+            ]
+           }
+          ],
+          "no": "No: obstruction is fixed"
+         },
+         {
+          "k": "ask",
+          "t": "Worse than usual for over 2 days?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "COPD exacerbation",
+            "q": "What does everyone get, and who needs antibiotics?",
+            "p": [
+             "Give **SABA + ipratropium**, then prednisone",
+             "All 3 signs: add **antibiotics**"
+            ],
+            "m": [
+             [
+              "What are the 3 signs (Winnipeg criteria)?",
+              [
+               [
+                "Dyspnea",
+                "worse"
+               ],
+               [
+                "Sputum volume",
+                "more"
+               ],
+               [
+                "Sputum colour",
+                "purulent"
+               ]
+              ]
+             ],
+             [
+              "COPD exacerbation: which drug for what?",
+              [
+               [
+                "Bronchospasm",
+                "salbutamol (SABA) + ipratropium (SAMA)"
+               ],
+               [
+                "Inflammation",
+                "oral prednisone"
+               ],
+               [
+                "All 3 signs",
+                "ceftriaxone + azithromycin"
+               ],
+               [
+                "Breathing support",
+                "oxygen and BiPAP as needed"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: stable COPD"
+         },
+         {
+          "k": "end",
+          "t": "Stable COPD",
+          "q": "What comes first, then which drugs?",
+          "p": [
+           "**Stop smoking** first",
+           "Then LAMA or LABA, then **both**"
+          ],
+          "m": [
+           [
+            "Stable COPD: which patient gets what added?",
+            [
+             [
+              "Symptoms despite bronchodilators",
+              "inhaled corticosteroid"
+             ],
+             [
+              "Frequent exacerbations",
+              "inhaled corticosteroid"
+             ],
+             [
+              "Asthma overlap",
+              "inhaled corticosteroid"
+             ],
+             [
+              "Severe, with chronic bronchitis",
+              "roflumilast"
+             ],
+             [
+              "On oxygen",
+              "aim for 88–92%"
+             ]
+            ]
+           ],
+           [
+            "How severe is it? FEV1, % predicted",
+            [
+             [
+              "80 or more",
+              "mild"
+             ],
+             [
+              "50 or more",
+              "moderate"
+             ],
+             [
+              "30 or more",
+              "severe"
+             ],
+             [
+              "Under 30",
+              "very severe"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         }
+        ]
+       }
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Emphysema",
+        "Chronic bronchitis",
+        "Asthma",
+        "Bronchiectasis",
+        "Cystic fibrosis"
+       ],
+       "rows": [
+        [
+         "<strong>Causes</strong>",
+         "<mark class=\"lo\"><strong>Smoking</strong> → centriacinar (proximal acinus)</mark><br><mark class=\"lo\"><strong>Hereditary α1-antitrypsin deficiency</strong> → panacinar (entire acinus)</mark>",
+         "<strong>Smoking</strong><br><strong>Viral</strong> &gt; bacterial",
+         "<strong>Risk factors</strong>: FHx of atopic dermatitis, asthma, allergic rhinitis; smoking/second-hand smoke<br><strong>Triggers</strong>: viral URIs, allergens, stress",
+         "Infection — <em>Pseudomonas aeruginosa</em><br>Obstruction<br>Smoking<br>Primary ciliary dyskinesia",
+         "<mark class=\"lo\">Autosomal recessive defect in <strong>CFTR</strong> gene, long arm of chromosome 7</mark><br><strong>ΔF508 in 80%</strong>; ~2000 mutations<br><mark class=\"lo\">Carrier rate = 1 in 25-30</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Pathology</strong></mark>",
+         "<mark class=\"lo\">Excess elastase or deficient α1-antitrypsin</mark><br><mark class=\"lo\"><strong>Progressive destruction of alveolar walls and surrounding interstitium</strong></mark><br><mark class=\"lo\">Loss of elastic recoil, <strong>↑ compliance</strong></mark>",
+         "<mark class=\"lo\">Hyperplasia and hypertrophy of bronchial mucous glands</mark><br><mark class=\"lo\"><strong>Excessive mucus production</strong></mark><br><mark class=\"lo\">↑ goblet cells (Reid index &gt; 50%)</mark><br><mark class=\"lo\">Damaged cilia → impaired mucus clearance</mark><br><mark class=\"lo\">Airway inflammation</mark>",
+         "<mark class=\"lo\">Hyperplasia and hypertrophy of smooth muscle</mark><br><mark class=\"lo\"><strong>Hyperresponsive bronchi; reversible</strong></mark><br><mark class=\"lo\"><strong>Chronic airway inflammation</strong></mark><br><strong>Type 1 hypersensitivity</strong><br>Curschmann spirals; mucus plugs<br>Charcot-Leyden crystals; eosinophilic",
+         "<mark class=\"lo\"><strong>Irreversible dilation of the airways</strong></mark><br><mark class=\"lo\">Repeated infection/inflammation destroys bronchi and bronchiole walls</mark>",
+         "<mark class=\"lo\">CFTR = ATP-gated Cl- channel: secretes Cl- in lungs and GI tract, reabsorbs Cl- in sweat glands</mark><br><mark class=\"lo\">↑ intracellular Cl- → compensatory ↑ Na+ reabsorption → ↑ H2O reabsorption, dehydration</mark><br><mark class=\"lo\"><strong>Impaired ciliary clearance</strong></mark>"
+        ],
+        [
+         "<strong>Presentation</strong>",
+         "<strong>\"Pink puffer\"</strong> — matched V/Q<br>Chronic dyspnea ± cough<br>Tripoding, pursed-lip breathing<br>Prolonged expiration, wheezing",
+         "<strong>\"Blue bloater\"</strong> — V/Q mismatch<br>Productive cough with copious mucus and sputum<br>Dyspnea",
+         "Sudden-onset dyspnea<br>Wheezing, coughing<br>Chest tightness, chest pain",
+         "Cough<br>Daily purulent sputum<br>Recurrent infections<br>Hemoptysis",
+         "<strong>Inspissated mucus</strong><br>Allergic bronchopulmonary aspergillosis (ABPA)<br>Chronic bronchitis, bronchiectasis"
+        ],
+        [
+         "<strong>Dx</strong>",
+         "PEx: thin, resonant to percussion<br>CXR: ↑ AP diameter (barrel chest), flattened diaphragm<br><strong>↓ DLCO</strong><br><strong>Winnipeg criteria</strong> (COPD exacerbation): ↑ sputum volume, pus, dyspnea for &gt; 2 days",
+         "<mark class=\"lo\"><strong>Productive cough &gt; 3 months/year for &gt; 2 consecutive years</strong></mark><br>PEx: obese, clubbing<br>CXR: increased airway markings<br><strong>Normal DLCO</strong>",
+         "PEx: tachypnea<br>Spirometry<br>Methacholine challenge test<br>Normal or ↑ DLCO",
+         "PEx: localized crackles, clubbing<br>CXR: nonspecific abnormal findings",
+         "NBS: <strong>↑ immunoreactive trypsinogen</strong><br>PEx: nasal polyps, clubbing, RHF, DIOS/hepatobiliary disease, nutrition<br><strong>Pilocarpine sweat test</strong> (50-100 mg) — see below"
+        ],
+        [
+         "<strong>Tx</strong>",
+         "<mark class=\"lo\"><strong>Smoking cessation</strong></mark><br><mark class=\"lo\">Bronchodilators: <strong>LABA</strong>, <strong>LAMA</strong>, dual bronchodilators</mark><br><mark class=\"lo\"><strong>Inhaled corticosteroids</strong></mark><br><mark class=\"lo\">Supplemental O2 (88-92%)</mark><br>Lung transplant, palliative care",
+         "<mark class=\"lo\">Smoking cessation</mark><br><mark class=\"lo\"><strong>Bronchodilators</strong></mark><br><mark class=\"lo\"><strong>Inhaled corticosteroids</strong></mark><br><mark class=\"lo\">Chest physiotherapy</mark><br>Supplemental O2/BiPAP PRN",
+         "<mark class=\"lo\"><strong>Inhaled corticosteroids</strong></mark><br><mark class=\"lo\">Beta agonists</mark><br><mark class=\"lo\">Muscarinic antagonists</mark><br><mark class=\"lo\">Antileukotrienes</mark><br><mark class=\"lo\">Monoclonal antibodies: anti-IgE, anti-IL-5</mark>",
+         "<mark class=\"lo\">Removal of foreign body/tumour</mark><br><mark class=\"lo\">Bronchodilators — obstruction</mark><br><mark class=\"lo\"><strong>Antibiotics</strong> — infection</mark><br><mark class=\"lo\">Bronchopulmonary drainage</mark><br><mark class=\"lo\">Chest physiotherapy</mark><br>DNase — CF patients",
+         "<mark class=\"lo\">Chest physiotherapy</mark><br><mark class=\"lo\">DNase — aerosolized dornase alfa</mark><br><mark class=\"lo\">Inhaled hypertonic saline</mark><br><mark class=\"lo\">Antibiotics — azithromycin</mark><br><mark class=\"lo\"><strong>Trikafta = ivacaftor + tezacaftor + elexacaftor</strong> ($450 000/year)</mark><br><strong>Lung transplant (FEV1 &lt; 30%)</strong><br>mRNA therapy, gene transfer/editing"
+        ],
+        [
+         "<strong>Px</strong>",
+         "Lifelong and chronic<br>May coexist with chronic bronchitis",
+         "Hypoxemia ↑ risk of pulmonary hypertension and cor pulmonale<br>Secondary polycythemia",
+         "Lifelong or may improve with age<br>Avoid triggers<br><strong>Status asthmaticus can lead to death</strong>",
+         "Cor pulmonale can develop",
+         "<mark class=\"lo\">Life expectancy = mid-50s; M &gt; F</mark><br>Death most often from lung complications"
+        ]
+       ],
+       "lead": "<p><strong>Obstructive lung diseases</strong></p>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/a62787629d97.jpg",
+       "alt": "FEV1 as percent of value at age 25 against age, for never-smokers, smokers and quitters",
+       "cap": "FEV1 decline with age: a susceptible smoker falls toward disability and death; stopping at 45 or 65 restores a near-normal rate of decline but does not recover lost function."
+      },
+      {
+       "t": "note",
+       "html": "<h5>Asthma — diagnosis and control</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Aged 6 or older: prove it with lung function. Younger: document obstruction that reverses."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\">Adults and children ≥ 6: spirometry showing <strong>reversible</strong> obstruction, or PEF variability, or a positive challenge test (see table)</mark></li><li>Children 1-5: documented airflow obstruction + documented reversibility + no alternative diagnosis</li></ul>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/f4263f64c0be.jpg",
+       "alt": "Table of pulmonary function criteria for the diagnosis of asthma in children 6 and over and adults",
+       "cap": "Pulmonary function criteria for asthma: reduced FEV1/FVC AND ≥ 12% FEV1 rise after bronchodilator (adults also ≥ 200 mL); alternatives are PEF variability or methacholine PC20 &lt; 4 mg/mL."
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/51d2bbceb84c.jpg",
+       "alt": "Operational diagnostic criteria for asthma in children one to five years of age",
+       "cap": "Children 1-5 years: diagnosis rests on documented obstruction and its reversibility (to SABA ± oral steroids, or a 3-month ICS trial), with no alternative diagnosis."
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Characteristic",
+        "Frequency/value"
+       ],
+       "rows": [
+        [
+         "Daytime symptoms",
+         "&lt; 4 days/week"
+        ],
+        [
+         "Night-time symptoms",
+         "&lt; 1 night/week"
+        ],
+        [
+         "Physical activity",
+         "Normal"
+        ],
+        [
+         "Exacerbations",
+         "Mild, infrequent"
+        ],
+        [
+         "Absence from work or school",
+         "None"
+        ],
+        [
+         "Need for fast-acting β2-agonist",
+         "&lt; 4 doses/week"
+        ],
+        [
+         "FEV1 or PEF",
+         "&gt; 90% personal best"
+        ],
+        [
+         "PEF diurnal variation",
+         "&lt; 10-15%"
+        ]
+       ],
+       "lead": "<p><strong>Asthma control criteria (Canadian Thoracic Society)</strong></p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Asthma predictive index — children 1-3 years</h5>"
+      },
+      {
+       "t": "main",
+       "html": "It predicts who will still wheeze at school age. It does not diagnose asthma."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>≥ 4 wheezing episodes</strong> (&gt; 24 h) in the past year, at least 1 physician-confirmed, <strong>+ 1 major or 2 minor criteria</strong></li><li><strong>Major</strong>: parent with asthma; atopic dermatitis; allergic sensitization to ≥ 1 aeroallergen</li><li><strong>Minor</strong>: wheezing apart from colds; eosinophilia (≥ 4%); allergic sensitization to milk, egg or peanuts</li><li>It is <strong>NOT</strong> a test for who has asthma now or who should be treated — it predicts who will keep wheezing into school age</li></ul><h5>Pediatric respiratory red flags</h5><ul><li>Symptoms before 6 months of age</li><li>Productive daily cough</li><li>No benefit from medications</li><li>Acute onset with no previous history</li><li>Stridor</li><li>Coughing with drinking/eating — risk of aspiration</li><li>Asymmetric sounds and imaging — foreign body</li><li>Family history of CF</li><li>Constitutional symptoms — failure to thrive, digital clubbing</li></ul>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Cystic fibrosis — mechanism</h5>"
+      },
+      {
+       "t": "main",
+       "html": "A broken chloride channel leaves mucus too dry to clear."
+      },
+      {
+       "t": "list",
+       "html": "<p><mark class=\"lo\">CFTR (ATP-gated Cl- channel) is defective, so mucus is dehydrated and cannot be cleared.</mark></p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Cystic fibrosis — diagnosis</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Positive screen, then sweat test, then confirm with a second one and genetics."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li>Newborn screen: <strong>↑ immunoreactive trypsinogen</strong></li><li><strong>Pilocarpine sweat test</strong> (50-100 mg): <strong>[Cl-] &gt; 60 mmol/L</strong> positive; <strong>&lt; 3 months: &gt; 30 mmol/L</strong>; <strong>borderline 30-60 mmol/L</strong></li><li>A positive test must be <strong>confirmed by another sweat test and a mutation analysis</strong></li></ul>"
+      },
+      {
+       "t": "more",
+       "title": "Mutation classes I to VI",
+       "blocks": [
+        {
+         "t": "table",
+         "cols": [
+          "Class",
+          "CFTR defect"
+         ],
+         "rows": [
+          [
+           "I",
+           "No functional CFTR is made"
+          ],
+          [
+           "II",
+           "Protein misfolds and does not move to the cell surface"
+          ],
+          [
+           "III",
+           "Channel gate does not open properly"
+          ],
+          [
+           "IV",
+           "Function of the channel is faulty"
+          ],
+          [
+           "V",
+           "Insufficient quantities of CFTR protein; increased uptake/recycling"
+          ],
+          [
+           "VI",
+           "CFTR is off a lot"
+          ]
+         ],
+         "lead": "<p><strong>CF mutation classes</strong> — <strong>theratyping</strong> matches therapies to specific mutation types. <strong>Not much working CFTR is needed to prevent CF complications.</strong></p>"
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>CF complications</h5>"
+      },
+      {
+       "t": "main",
+       "html": "It blocks more than the lungs: pancreas, liver, gut and vas deferens."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Pancreatic insufficiency</strong> → <strong>malabsorption + maldigestion</strong>, fat-soluble vitamin deficiencies (A, D, E, K)</li><li>GERD</li><li>CF-related diabetes <a class=\"hy\" data-q=\"resp-wb-resp0-q35\" href=\"qbank.html#block=resp&amp;q=resp-wb-resp0-q35\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a></li><li>Biliary cirrhosis, liver disease</li><li><strong>Meconium ileus</strong> in newborns; distal intestinal obstruction syndrome (DIOS)</li><li>Males: infertility — <strong>absence of vas deferens</strong>; females: subfertility — amenorrhea, thick cervical mucus <a class=\"hy\" data-q=\"resp-wb-resp0-q35\" href=\"qbank.html#block=resp&amp;q=resp-wb-resp0-q35\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a></li></ul><h5>Other conditions with a positive sweat test</h5>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "IPF",
+        "Sarcoidosis",
+        "GPA (Wegener)",
+        "ARDS",
+        "Neuromuscular / chest wall"
+       ],
+       "rows": [
+        [
+         "<strong>Causes</strong>",
+         "Unknown etiology<br><strong>Known ILD etiologies ruled out</strong><br>Associated with smoking, environmental pollutants, genetic defects",
+         "Unknown initial exposure<br>Often found in <strong>asymptomatic patients</strong> with large LNs on CXR",
+         "Unknown etiology",
+         "<strong>Sepsis</strong> (most common)<br>Aspiration pneumonia<br>Trauma<br>Pancreatitis<br>Transfusion-related acute lung injury",
+         "<strong>Neuromuscular</strong>: polio, myasthenia gravis, Guillain-Barré, ALS, diaphragmatic diseases<br><strong>Chest wall</strong>: scoliosis, severe obesity"
+        ],
+        [
+         "<strong>Pathology</strong>",
+         "Cytokine release → repeated cycles of inflammatory lung injury and wound healing<br>Collagen, scar tissue and inflammatory cells accumulate",
+         "Immune-mediated, widespread <strong>noncaseating granulomas</strong><br>Lungs involved in &gt; 90%",
+         "<strong>Autoimmune vasculitis</strong> of small and medium vessels, with surrounding granulomas — mainly upper respiratory tract, lungs, kidneys; also joints, skin, eyes, nervous system",
+         "Acute diffuse alveolar damage (type I pneumocytes, capillary endothelium)<br>Protein-rich fluid leaks into interstitium and alveoli<br>Hypoxemia — shunt, V/Q mismatch<br>Loss of surfactant, alveolar collapse",
+         "Diaphragm and accessory muscles fatigue → hypoventilation: more frequent shallow breaths, ↓ VA, ↑ PaCO2<br>Ineffective cough → ↓ secretion clearance, atelectasis, recurrent infections"
+        ],
+        [
+         "<strong>Presentation</strong>",
+         "Often <strong>40-70 years</strong><br><strong>Insidious onset</strong><br><strong>Progressive dyspnea</strong><br>Fatigue",
+         "African-American female in her <strong>30s</strong> with <strong>progressive dyspnea</strong> and <strong>non-productive cough</strong><br><strong>Constitutional symptoms</strong> common",
+         "Extremely varied<br>Cough, dyspnea, hemoptysis<br>Persistent rhinorrhea, bloody/purulent nasal discharge, nasal pain<br>Nephritic syndrome, eye/ear symptoms, arthritis",
+         "Acute-onset dyspnea<br>Tachypnea<br>Hypoxemia",
+         "Hypoxemia secondary to hypoventilation<br>Dyspnea, especially with exertion"
+        ],
+        [
+         "<strong>Dx</strong>",
+         "PEx: <strong>non-productive cough</strong>, <strong>bibasilar inspiratory crackles</strong>, <strong>clubbing</strong><br>CXR: <strong>honeycombing</strong>, peripheral reticular opacities<br><strong>Biopsy = gold standard</strong>: chronic inflammation; dilated bronchioles proximal to fibrotic alveoli; interstitial fibrosis",
+         "PEx: <strong>often normal lung function</strong><br>CXR: diffuse reticular densities, <strong>bilateral hilar lymphadenopathy</strong><br>Lab: hypercalcemia, hypercalciuria, hypergammaglobulinemia, ↑ serum ACE, ↑ CD4/CD8 in BAL fluid<br><strong>Biopsy required</strong> — lung, LN",
+         "CT: one or several nodules and infiltrates, often cavitating<br><strong>c-ANCA positive</strong> (anti-proteinase 3)<br>Biopsy: necrotizing granulomatous vasculitis",
+         "<strong>ARDS</strong>:<br><strong>A</strong>bnormal CXR — bilateral infiltrates, air bronchograms<br><strong>R</strong>espiratory failure within 1 week<br><strong>D</strong>ecreased PaO2/FIO2 &lt; 300<br><strong>S</strong>ymptoms of respiratory failure NOT due to HF/fluid overload",
+         "—"
+        ],
+        [
+         "<strong>Tx</strong>",
+         "<strong>Lung transplant</strong> — younger patients<br><strong>Antifibrotics: pirfenidone, nintedanib</strong> slow progression<br><strong>Corticosteroids are NOT effective</strong>",
+         "<strong>Many do NOT need treatment</strong><br><strong>Corticosteroids</strong> if symptomatic<br>Other immunosuppressants",
+         "<strong>Prednisone</strong><br>Cytotoxic agents: cyclophosphamide",
+         "Treat the underlying cause<br>Mechanical ventilation: ↓ TV, ↑ PEEP",
+         "Treat the underlying cause<br>Supplemental O2<br>Mechanical ventilation"
+        ],
+        [
+         "<strong>Px</strong> <a class=\"hy\" data-q=\"resp-w7-new-q11-11\" href=\"qbank.html#block=resp&amp;q=resp-w7-new-q11-11\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a>",
+         "Rapid progression; <strong>mean survival 4-5 years</strong><br>Respiratory failure, pulmonary hypertension, cor pulmonale",
+         "Varies widely: spontaneous resolution, persistent non-progressive symptoms, or widespread pulmonary fibrosis",
+         "Complete, long-term remission with proper treatment",
+         "<strong>High mortality (30-50%)</strong>, mostly from the underlying cause rather than the lung injury",
+         "Pulmonary hypertension and cor pulmonale<br>Progressive disease → chronic respiratory acidosis"
+        ]
+       ],
+       "lead": "<p><strong>Restrictive lung diseases</strong> — the first four are parenchymal (ILD, ↓ DLCO); the last is extraparenchymal (normal DLCO).</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Stage",
+        "CXR"
+       ],
+       "rows": [
+        [
+         "I",
+         "Bilateral hilar and mediastinal lymphadenopathy, <strong>no infiltrates</strong>"
+        ],
+        [
+         "II",
+         "Bilateral hilar lymphadenopathy <strong>+ lung infiltrates</strong>"
+        ],
+        [
+         "III",
+         "Lung infiltrates alone"
+        ],
+        [
+         "IV",
+         "End-stage upper lobe interstitial fibrosis"
+        ]
+       ],
+       "lead": "<p><strong>Radiographic stages of sarcoidosis</strong></p>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/4c732cd3a233.jpg",
+       "alt": "Chest X-ray, sarcoidosis example 1",
+       "cap": "Sarcoidosis CXR, first of four examples in stage order (I): bilateral hilar lymphadenopathy."
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/74e7d696c1fe.jpg",
+       "alt": "Chest X-ray, sarcoidosis example 2",
+       "cap": "Sarcoidosis CXR, second example (II): hilar lymphadenopathy with lung infiltrates."
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/67fb0fb606dd.png",
+       "alt": "Chest X-ray, sarcoidosis example 3",
+       "cap": "Sarcoidosis CXR, third example (III): infiltrates without adenopathy."
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/731ec8f37b68.jpg",
+       "alt": "Chest X-ray, sarcoidosis example 4",
+       "cap": "Sarcoidosis CXR, fourth example (IV): upper-lobe fibrosis."
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li><mark class=\"lo\">AECOPD, <strong>Anthonisen (Winnipeg) criteria</strong>: ↑ dyspnea, ↑ sputum volume, ↑ sputum purulence → <strong>all 3 = antibiotics</strong> (high likelihood of bacterial infection)</mark></li></ul>"
+      },
+      {
+       "t": "more",
+       "title": "Other conditions with a positive sweat test",
+       "blocks": [
+        {
+         "t": "list",
+         "html": "<ul><li>Adrenal insufficiency</li><li>Anorexia</li><li>Atopic dermatitis, ectodermal dysplasia</li><li>Celiac disease</li><li>Environmental deprivation — failure to thrive</li><li>Familial cholestasis</li><li>G6P deficiency</li><li>Glycogen storage disease, mucopolysaccharidosis type 1</li><li>Hypoparathyroidism, hypothyroidism</li><li>Nephrogenic diabetes insipidus</li><li>Klinefelter syndrome</li></ul>"
+        }
+       ]
+      }
+     ],
+     "covers": [
+      {
+       "num": "05",
+       "name": "Interstitial Causes of Dyspnea",
+       "key": "resp-w7-05"
+      }
+     ],
+     "kpgrid": [
+      [
+       "Emphysema",
+       "Pink puffer",
+       [
+        [
+         "V/Q",
+         "matched"
+        ],
+        [
+         "DLCO",
+         "↓"
+        ]
+       ]
+      ],
+      [
+       "Chronic bronchitis",
+       "Blue bloater",
+       [
+        [
+         "V/Q",
+         "mismatch"
+        ],
+        [
+         "DLCO",
+         "normal"
+        ],
+        [
+         "Definition",
+         "productive cough > 3 months/year for > 2 consecutive years"
+        ]
+       ],
+       1
+      ],
+      [
+       "Asthma",
+       "Reversible",
+       "FEV1 rises ≥ 12% after bronchodilator"
+      ],
+      [
+       "Bronchiectasis",
+       "Irreversible dilation",
+       ""
+      ],
+      [
+       "Cystic fibrosis: sweat Cl-",
+       "> 60 mmol/L",
+       [
+        [
+         "Under 3 months old",
+         "> 30"
+        ],
+        [
+         "Confirm with",
+         "a second sweat test + mutation analysis"
+        ]
+       ]
+      ],
+      [
+       "IPF",
+       "Antifibrotics slow it",
+       "Corticosteroids are NOT effective"
+      ],
+      [
+       "ARDS",
+       "PaO2/FIO2 < 300",
+       "Not due to HF"
+      ]
+     ]
+    },
+    {
+     "id": "resp-w6-07",
+     "num": "07",
+     "name": "Respiratory Pharmacology",
+     "hasNote": true,
+     "title": "Other Common Respiratory Pathologies",
+     "framing": "<p>A tour of the conditions that round out respirology — hemoptysis, DVT/PE, mediastinal and pleural disease, atelectasis, pneumothorax and the Pancoast tumour. Two of them are <strong>algorithms worth knowing cold</strong>: hemoptysis (stabilize → investigate → treat the cause) and pleural effusion (Light's criteria split exudate from transudate).</p>",
+     "keypoints": "<p><strong>Hemoptysis: bleeding side DOWN</strong>, then find the source — <strong>bronchoscopy is the gold standard</strong>. The <strong>bronchial</strong> circulation is the high-pressure one. <strong>Light's criteria</strong>: fluid/serum protein &gt; 0.5, fluid/serum LDH &gt; 0.6, fluid LDH &gt; 2/3 upper limit of normal serum LDH → exudate. <strong>Tension pneumothorax</strong>: air enters but cannot exit → needle decompression. Mesothelioma = <strong>asbestos, not smoking</strong>. Anterior mediastinal masses = <strong>5 Ts</strong>. Pancoast tumour → Horner syndrome, hoarseness, SVC syndrome.</p>",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/ddedc07e9ec6.svg",
+       "alt": "obstructive lung disease overview.svg",
+       "w": 1084,
+       "h": 1362,
+       "interactive": "charts/resp-w6-06_2/",
+       "flow": {
+        "take": "Does it reverse? Reversible is asthma, fixed is COPD.",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Wheeze, cough, dyspnea",
+          "q": "Which test comes first?",
+          "p": [
+           "**Spirometry** before and after a bronchodilator",
+           "FEV1/FVC **under 0.7** is obstruction"
+          ],
+          "m": [
+           [
+            "Which obstructive disease has which clue?",
+            [
+             [
+              "Emphysema",
+              "pink puffer: thin, pursed lips, low DLCO"
+             ],
+             [
+              "Chronic bronchitis",
+              "blue bloater: productive cough, normal DLCO"
+             ],
+             [
+              "Asthma",
+              "sudden dyspnea, wheeze, chest tightness"
+             ],
+             [
+              "Bronchiectasis",
+              "daily purulent sputum, hemoptysis"
+             ],
+             [
+              "Cystic fibrosis",
+              "nasal polyps, clubbing, thick mucus"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "FEV1 rises 12% or more?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Asthma",
+            "q": "What does everyone get, and what is never given alone?",
+            "p": [
+             "**Inhaled corticosteroid** for everyone",
+             "**Never** a LABA alone"
+            ],
+            "w": "Yes, not yet on treatment",
+            "m": [
+             [
+              "Asthma is controlled when each of these is true",
+              [
+               [
+                "Daytime symptoms",
+                "under 4 days a week"
+               ],
+               [
+                "Night symptoms",
+                "under 1 night a week"
+               ],
+               [
+                "Reliever",
+                "under 4 doses a week"
+               ],
+               [
+                "Exacerbations",
+                "mild, infrequent"
+               ],
+               [
+                "Activity, school, work",
+                "normal, none missed"
+               ],
+               [
+                "FEV1 or PEF",
+                "over 90% of personal best"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           },
+           {
+            "k": "go",
+            "t": "Uncontrolled asthma",
+            "q": "What do you check, then what decides the drug?",
+            "p": [
+             "Recheck **diagnosis, technique, adherence**",
+             "Then **phenotype**: IgE or eosinophils"
+            ],
+            "w": "Yes, but treatment is not enough",
+            "m": [
+             [
+              "Severe asthma: which phenotype gets which drug?",
+              [
+               [
+                "Allergic, high IgE",
+                "omalizumab (anti-IgE)"
+               ],
+               [
+                "Eosinophilic",
+                "mepolizumab, reslizumab or benralizumab"
+               ],
+               [
+                "Neutrophilic (non-Th2)",
+                "no biologic"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: little or no rise"
+         },
+         {
+          "k": "ask",
+          "t": "Normal today, but it comes and goes?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Methacholine challenge",
+            "q": "Which result means asthma?",
+            "p": [
+             "FEV1 **falls 20%** or more: asthma"
+            ]
+           }
+          ],
+          "no": "No: obstruction is fixed"
+         },
+         {
+          "k": "ask",
+          "t": "Worse than usual for over 2 days?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "COPD exacerbation",
+            "q": "What does everyone get, and who needs antibiotics?",
+            "p": [
+             "Give **SABA + ipratropium**, then prednisone",
+             "All 3 signs: add **antibiotics**"
+            ],
+            "m": [
+             [
+              "What are the 3 signs (Winnipeg criteria)?",
+              [
+               [
+                "Dyspnea",
+                "worse"
+               ],
+               [
+                "Sputum volume",
+                "more"
+               ],
+               [
+                "Sputum colour",
+                "purulent"
+               ]
+              ]
+             ],
+             [
+              "COPD exacerbation: which drug for what?",
+              [
+               [
+                "Bronchospasm",
+                "salbutamol (SABA) + ipratropium (SAMA)"
+               ],
+               [
+                "Inflammation",
+                "oral prednisone"
+               ],
+               [
+                "All 3 signs",
+                "ceftriaxone + azithromycin"
+               ],
+               [
+                "Breathing support",
+                "oxygen and BiPAP as needed"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: stable COPD"
+         },
+         {
+          "k": "end",
+          "t": "Stable COPD",
+          "q": "What comes first, then which drugs?",
+          "p": [
+           "**Stop smoking** first",
+           "Then LAMA or LABA, then **both**"
+          ],
+          "m": [
+           [
+            "Stable COPD: which patient gets what added?",
+            [
+             [
+              "Symptoms despite bronchodilators",
+              "inhaled corticosteroid"
+             ],
+             [
+              "Frequent exacerbations",
+              "inhaled corticosteroid"
+             ],
+             [
+              "Asthma overlap",
+              "inhaled corticosteroid"
+             ],
+             [
+              "Severe, with chronic bronchitis",
+              "roflumilast"
+             ],
+             [
+              "On oxygen",
+              "aim for 88–92%"
+             ]
+            ]
+           ],
+           [
+            "How severe is it? FEV1, % predicted",
+            [
+             [
+              "80 or more",
+              "mild"
+             ],
+             [
+              "50 or more",
+              "moderate"
+             ],
+             [
+              "30 or more",
+              "severe"
+             ],
+             [
+              "Under 30",
+              "very severe"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         }
+        ]
+       }
+      },
+      {
+       "t": "note",
+       "html": "<h5>Approach to hemoptysis</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Bleeding side down, ventilate the other lung, then stop the bleeding."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li>Amount/rate is variable: 100-650 mL over 24 hours; <strong>massive = 100 cc/hour</strong></li><li><strong>Pulmonary artery</strong> circulation = <strong>low-pressure</strong> — supplies lung parenchyma</li><li><strong>Bronchial artery</strong> circulation = <strong>high-pressure</strong> — supplies bronchi and visceral pleura</li></ul><p><strong>1. Stabilize the patient</strong> — vitals, IV access, group and screen; reverse anticoagulation (tranexamic acid)</p><ul><li>Position <strong>lateral decubitus, bleeding side down</strong></li><li>Endotracheal tube to place an endobronchial blocker; ventilate the elevated side</li><li>Control bleeding with argon plasma coagulation or catheter embolization</li></ul><p><strong>2. Investigate the cause</strong> — CXR, chest CT, arteriography, <strong>bronchoscopy = gold standard</strong> (direct visualization, sampling, biopsy)</p><p><strong>3. Treat the cause</strong> — see table</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Cause",
+        "Treatment"
+       ],
+       "rows": [
+        [
+         "Neoplasm",
+         "Radiation, surgery, chemotherapy"
+        ],
+        [
+         "Bronchitis",
+         "Rest, hydration, NSAIDs (<strong>no antibiotics</strong>)"
+        ],
+        [
+         "Bronchiectasis",
+         "Oral antibiotics for most cases"
+        ],
+        [
+         "Pneumonia",
+         "Antibiotics, antivirals, antifungals"
+        ],
+        [
+         "Pulmonary abscess",
+         "Antibiotics (1st line); incision/surgery if very large"
+        ],
+        [
+         "TB",
+         "<strong>RIPE</strong>: rifampin, isoniazid, pyrazinamide, ethambutol"
+        ],
+        [
+         "Pulmonary vasculitis",
+         "Prednisone"
+        ]
+       ],
+       "lead": "<p><strong>Treating the cause of hemoptysis</strong></p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Deep vein thrombosis",
+        "Pulmonary embolism"
+       ],
+       "rows": [
+        [
+         "<strong>Definition</strong>",
+         "Clot within a deep vein (iliac, femoral, popliteal)",
+         "Obstruction of the pulmonary artery or its branches by material that originated elsewhere"
+        ],
+        [
+         "<strong>Cause</strong>",
+         "<strong>Virchow triad (SHE)</strong>: stasis, hypercoagulability, endothelial damage",
+         "—"
+        ],
+        [
+         "<strong>Presentation</strong>",
+         "Swelling, redness, warmth, pain",
+         "<strong>Sudden-onset dyspnea</strong>, pleuritic chest pain, tachypnea, tachycardia, hypoxemia, respiratory alkalosis"
+        ],
+        [
+         "<strong>Ix</strong>",
+         "<strong>D-dimer to rule out</strong>; compression ultrasound with Doppler",
+         "Pulmonary angiography; ECG (sinus tachycardia)"
+        ],
+        [
+         "<strong>Tx</strong>",
+         "Prophylaxis/acute: unfractionated heparin, LMWH (enoxaparin)<br>Long-term: DOACs (rivaroxaban, apixaban)",
+         "Anticoagulation: heparin, direct thrombin/factor Xa inhibitors"
+        ]
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Mediastinum and pleura</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Anterior masses are the 5 Ts. Asbestos causes mesothelioma, smoking does not."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Anterior mediastinal masses — 5 Ts</strong>: thyroid, thymus, thoracic aorta, terrible lymphoma, teratoma and germ cell tumours</mark></li><li><mark class=\"lo\"><strong>Mesothelioma</strong> — cancer of the mesothelium lining the lungs; may cause hemorrhagic pleural effusion or pleural thickening; associated with <strong>inhaled asbestos</strong>; <strong>tobacco smoking is NOT a risk factor</strong></mark></li></ul><h5>Atelectasis — alveolar collapse</h5>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Type",
+        "Mechanism",
+        "Examples"
+       ],
+       "rows": [
+        [
+         "<strong>Obstructive</strong>",
+         "Airway obstruction stops new air reaching distal airways",
+         "Foreign body, mucus plug, tumour"
+        ],
+        [
+         "<strong>Compressive</strong>",
+         "External compression ↓ lung volumes",
+         "Space-occupying lesion, pleural effusion"
+        ],
+        [
+         "<strong>Contraction</strong>",
+         "Scarring of parenchyma distorts alveoli",
+         "Sarcoidosis"
+        ],
+        [
+         "<strong>Adhesive</strong>",
+         "Lack of surfactant",
+         "NRDS in premature babies"
+        ]
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Pleural effusion — excess fluid in the pleural space</h5>"
+      },
+      {
+       "t": "main",
+       "html": "High protein or LDH is an exudate. Clear fluid points to heart failure or cirrhosis."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Light's criteria</strong>: pleural fluid protein / serum protein &gt; 0.5; pleural fluid LDH / serum LDH &gt; 0.6; pleural fluid LDH &gt; 2/3 upper limit of normal serum LDH</mark></li><li><mark class=\"lo\"><strong>Exudate</strong>: cloudy (cellular) — infection, malignancy, connective tissue disease, lymphatic, trauma</mark></li><li><mark class=\"lo\"><strong>Transudate</strong>: clear (hypocellular) — ↑ hydrostatic pressure (HF, Na+ retention), ↓ oncotic pressure (cirrhosis)</mark></li><li><strong>Tx</strong>: serial thoracentesis, indwelling pleural catheter, chest tube and talc pleurodesis (irritant to stick lung to chest wall)</li></ul>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Pneumothorax — air in the pleural space</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Air gets in and the lung collapses. If it cannot get out, decompress now."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Signs</strong>: dyspnea, uneven chest expansion, chest pain, ↓ tactile fremitus, <strong>hyperresonance</strong>, diminished breath sounds on the affected side</li><li><mark class=\"lo\"><strong>Primary spontaneous</strong>: rupture of apical subpleural bleb or cysts</mark></li><li><mark class=\"lo\"><strong>Secondary spontaneous</strong>: diseased lung; mechanical ventilation at high pressures (barotrauma)</mark></li><li><mark class=\"lo\"><strong>Traumatic</strong>: blunt (rib fracture), penetrating (gunshot), iatrogenic (central line placement, lung biopsy, barotrauma)</mark></li><li><mark class=\"lo\"><strong>Tension</strong>: any of the above; air enters the pleural space but cannot exit, so trapped air increases</mark></li><li><strong>Tx</strong>: needle decompression, chest tube placement</li></ul>"
+      },
+      {
+       "t": "callout",
+       "kind": "red",
+       "title": "Tension pneumothorax",
+       "html": "<p>A one-way valve: air enters the pleural space and cannot leave. Treat with <strong>needle decompression</strong>, then a chest tube.</p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Pancoast (superior sulcus) tumour — carcinoma at the lung apex</h5>"
+      },
+      {
+       "t": "main",
+       "html": "A tumour at the lung apex presses on nerves and veins."
+      },
+      {
+       "t": "list",
+       "html": "<p>Pancoast syndrome from invasion/compression of local structures:</p><ul><li>Recurrent laryngeal nerve → hoarseness</li><li>Stellate ganglion → <strong>Horner syndrome</strong></li><li>SVC syndrome; brachiocephalic vein</li><li>Brachial plexus</li><li>Phrenic nerve → hemidiaphragm paralysis</li></ul>"
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li><strong>Spacer</strong> on an MDI: ↑ lung deposition, <strong>↓ systemic absorption</strong></li><li><strong>DPI</strong>: breath-actuated, less coordination, but needs a <strong>deep, forceful inspiration (≥ 60 L/min)</strong></li></ul>"
+      }
+     ],
+     "covers": [
+      {
+       "num": "05",
+       "name": "Pleura and Mediastinum Pathology",
+       "key": "resp-w8-05"
+      }
+     ],
+     "kpgrid": [
+      [
+       "Hemoptysis: first move",
+       "Bleeding side DOWN",
+       [
+        [
+         "Then",
+         "find the source"
+        ],
+        [
+         "Gold standard",
+         "bronchoscopy"
+        ]
+       ]
+      ],
+      [
+       "High-pressure circulation",
+       "Bronchial",
+       ""
+      ],
+      [
+       "Light's criteria: exudate",
+       "Protein and LDH",
+       [
+        [
+         "Fluid/serum protein",
+         "> 0.5"
+        ],
+        [
+         "Fluid/serum LDH",
+         "> 0.6"
+        ],
+        [
+         "Fluid LDH",
+         "> 2/3 upper limit of normal serum LDH"
+        ]
+       ],
+       1
+      ],
+      [
+       "Tension pneumothorax",
+       "Needle decom­pression",
+       "Air enters but cannot exit"
+      ],
+      [
+       "Mesothelioma",
+       "Asbestos, not smoking",
+       ""
+      ],
+      [
+       "Anterior mediastinal masses",
+       "5 Ts",
+       ""
+      ],
+      [
+       "Pancoast tumour",
+       "Three effects",
+       [
+        [
+         "Eye",
+         "Horner syndrome"
+        ],
+        [
+         "Voice",
+         "hoarseness"
+        ],
+        [
+         "Veins",
+         "SVC syndrome"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "resp-w6-08",
+     "num": "08",
+     "name": "Allergic Rhinitis",
+     "hasNote": false,
+     "coveredBy": {
+      "num": "07",
+      "name": "Radiology",
+      "key": "resp-w7-07"
+     }
+    },
+    {
+     "id": "resp-w6-09",
+     "num": "09",
+     "name": "Acute Rhinosinusitis",
+     "hasNote": false,
+     "coveredBy": {
+      "num": "07",
+      "name": "Radiology",
+      "key": "resp-w7-07"
+     }
+    },
+    {
+     "id": "resp-w6-10",
+     "num": "10",
+     "name": "Chronic Sinusitis",
+     "hasNote": false,
+     "coveredBy": {
+      "num": "07",
+      "name": "Radiology",
+      "key": "resp-w7-07"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "label": "Week 7 - Gas Exchange, Hypoxia & Interstitial Disease",
+   "lectures": [
+    {
+     "id": "resp-w7-01",
+     "num": "01",
+     "name": "Alveolar Causes of Dyspnea",
+     "hasNote": true,
+     "title": "DDx for Dyspnea",
+     "framing": "<p>The differential for dyspnea is organised by <strong>tempo first</strong> — acute (minutes to hours) vs chronic — and then by <strong>system</strong>: cardiac, pulmonary, other. Within the lung, localise by compartment: airway, parenchyma (alveoli, interstitium), vessels, pleura, pump.</p>",
+     "keypoints": "<p><strong>Acute dyspnea: rule out the life-threatening causes first</strong> — MI, tamponade, tension pneumothorax, PE, asthma/AECOPD, aspiration, anaphylaxis. <strong>Wheeze = lower airway; stridor = upper airway.</strong> Chronic pulmonary causes split into <strong>airways</strong> (asthma, COPD, bronchiectasis), <strong>parenchyma</strong> (abnormal CXR), <strong>vessels</strong> (PE, pulmonary hypertension) and <strong>pump</strong> (chest wall, neuromuscular, pleura). Don't forget the non-cardiopulmonary causes: anemia, anxiety, deconditioning, hyperthyroidism, metabolic acidosis.</p>",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/4faf47bfbb6c.svg",
+       "alt": "dyspnea overview.svg",
+       "w": 1164,
+       "h": 1132,
+       "interactive": "charts/resp-w7-01_2/",
+       "flow": {
+        "take": "How fast? What noise? Is the X-ray abnormal?",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Short of breath",
+          "q": "What do you do first?",
+          "p": [
+           "Acute means **minutes to hours**",
+           "Acute: exclude the **life-threatening** causes"
+          ],
+          "m": [
+           [
+            "Which life-threatening cause sits where?",
+            [
+             [
+              "Heart",
+              "myocardial infarction, cardiac tamponade"
+             ],
+             [
+              "Pleura",
+              "tension pneumothorax"
+             ],
+             [
+              "Vessels",
+              "pulmonary embolism"
+             ],
+             [
+              "Lower airway",
+              "asthma, COPD flare"
+             ],
+             [
+              "Upper airway",
+              "aspiration, anaphylaxis"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "Stridor?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Upper airway",
+            "q": "Which two causes?",
+            "p": [
+             "Think **aspiration** or **anaphylaxis**"
+            ]
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Wheeze?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Lower airway",
+            "q": "Which causes do you exclude first?",
+            "p": [
+             "Exclude first: **asthma or COPD flare**",
+             "**Heart failure** and ARDS wheeze too"
+            ],
+            "m": [
+             [
+              "Lower airway disease: acute or chronic?",
+              [
+               [
+                "Acute",
+                "asthma, COPD flare, heart failure, ARDS"
+               ],
+               [
+                "Chronic",
+                "asthma, COPD, bronchiectasis"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Abnormal chest X-ray?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Alveoli",
+            "q": "What can fill them?",
+            "p": [
+             "Filled with **fluid, pus, blood** or tumour",
+             "Pus means **pneumonia**"
+            ],
+            "w": "Yes, the alveoli are filled"
+           },
+           {
+            "k": "go",
+            "t": "Interstitium",
+            "q": "Which causes?",
+            "p": [
+             "Causes: **fibrosis**, sarcoidosis, heart failure",
+             "Also **hypersensitivity pneumonitis**"
+            ],
+            "w": "Yes, the interstitium is affected"
+           }
+          ],
+          "no": "No: X-ray does not explain it"
+         },
+         {
+          "k": "ask",
+          "t": "Heart disease?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Cardiac",
+            "q": "Which causes do you exclude first?",
+            "p": [
+             "Exclude first: **MI and tamponade**",
+             "Then **heart failure**, valves, rhythm"
+            ],
+            "m": [
+             [
+              "Chronic cardiac dyspnea: which part, which cause?",
+              [
+               [
+                "Pericardium",
+                "effusion, tamponade, constriction"
+               ],
+               [
+                "Muscle",
+                "systolic or diastolic dysfunction, restrictive cardiomyopathy"
+               ],
+               [
+                "Valves",
+                "stenosis, regurgitation, sub-valvular disease"
+               ],
+               [
+                "Coronaries",
+                "stable angina, acute coronary syndrome"
+               ],
+               [
+                "Rhythm",
+                "atrial fibrillation, brady- or tachyarrhythmia"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Which part has failed?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Vessels",
+            "q": "Which cause is deadly?",
+            "p": [
+             "Exclude first: **pulmonary embolism**",
+             "Chronic: **pulmonary hyper­tension**"
+            ],
+            "w": "A clot or high lung pressure"
+           },
+           {
+            "k": "stop",
+            "t": "Pleura",
+            "q": "Which cause is deadly?",
+            "p": [
+             "Exclude first: **tension pneumothorax**"
+            ],
+            "w": "Air in the pleural space"
+           },
+           {
+            "k": "go",
+            "t": "Pump",
+            "q": "Which two groups of cause?",
+            "p": [
+             "Causes: **neuromuscular** or chest wall"
+            ],
+            "w": "Weak muscles or chest wall"
+           }
+          ],
+          "no": "None of these",
+          "lab": ""
+         },
+         {
+          "k": "end",
+          "t": "Neither heart nor lungs",
+          "q": "Name the five causes.",
+          "p": [
+           "Think **anemia**, anxiety, deconditioning",
+           "Think **hyperthyroidism**, metabolic acidosis"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "t": "note",
+       "html": "<h5>Acute dyspnea (minutes to hours)</h5>"
+      },
+      {
+       "t": "main",
+       "html": "<mark class=\"lo\">Exclude the starred causes first: they can kill.</mark>"
+      },
+      {
+       "t": "list",
+       "html": "<p><mark class=\"lo\">* = acutely life-threatening</mark></p><ul><li><strong>Cardiovascular</strong>: myocardial infarction*, cardiac tamponade*, CHF</li><li><strong>Respiratory</strong><ul><li>Pleural: pneumothorax (tension*)</li><li>Parenchymal: pneumonia</li><li>Vascular: pulmonary embolism*</li><li><mark class=\"lo\">Lower airway (<strong>wheeze</strong>): asthma*, AECOPD*, CHF, ARDS</mark></li><li><mark class=\"lo\">Upper airway (<strong>stridor</strong>): aspiration*, anaphylaxis*</mark></li></ul></li></ul>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/5847554b4235.png",
+       "alt": "Flowchart of acute dyspnea causes, cardiovascular and respiratory",
+       "cap": "Acute dyspnea tree: asterisks mark the acutely life-threatening causes to exclude first."
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Chronic cardiac",
+        "Causes"
+       ],
+       "rows": [
+        [
+         "<strong>Pericardial</strong>",
+         "Effusion, cardiac tamponade*, constriction"
+        ],
+        [
+         "<strong>Myocardial</strong>",
+         "Systolic dysfunction, diastolic dysfunction, restrictive cardiomyopathy"
+        ],
+        [
+         "<strong>Valvular</strong>",
+         "Stenosis, regurgitation, sub-valvular disease"
+        ],
+        [
+         "<strong>Coronary artery disease</strong>",
+         "Stable angina, acute coronary syndrome*"
+        ],
+        [
+         "<strong>Arrhythmia</strong>",
+         "Atrial fibrillation, bradyarrhythmia, tachyarrhythmia"
+        ]
+       ],
+       "lead": "<p><strong>Chronic dyspnea — cardiac</strong></p>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/9cd2321b4c41.jpg",
+       "alt": "Flowchart of chronic dyspnea, cardiac causes",
+       "cap": "Chronic dyspnea, cardiac branch: pericardial, myocardial, valvular, coronary and rhythm causes."
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Category",
+        "Compartment",
+        "Causes"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Airways</strong></mark>",
+         "—",
+         "<mark class=\"lo\">Asthma, COPD, bronchiectasis</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Parenchyma</strong> (abnormal CXR)</mark>",
+         "<mark class=\"lo\">Alveoli</mark>",
+         "<mark class=\"lo\">Pneumonia</mark>"
+        ],
+        [
+         "",
+         "Interstitium",
+         "Interstitial pulmonary fibrosis, hypersensitivity pneumonitis, CHF, sarcoidosis"
+        ],
+        [
+         "",
+         "Vessels",
+         "Pulmonary embolism*, pulmonary hypertension"
+        ],
+        [
+         "<strong>Pump</strong>",
+         "—",
+         "Chest wall, neuromuscular, pleura"
+        ],
+        [
+         "<strong>Other</strong>",
+         "—",
+         "Anemia, anxiety, deconditioning, hyperthyroidism, metabolic acidosis"
+        ]
+       ],
+       "lead": "<p><strong>Chronic dyspnea — pulmonary and other</strong></p>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/549810701fbe.png",
+       "alt": "Flowchart of chronic dyspnea, pulmonary and other causes",
+       "cap": "Chronic dyspnea, pulmonary and other branches: an abnormal CXR points to the parenchyma (alveoli, interstitium, vessels)."
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li><mark class=\"lo\">Pneumonia in the <strong>immunocompromised host</strong>: many unusual organisms → often needs <strong>invasive testing (bronchoscopy)</strong>; empiric therapy has to be very broad</mark></li></ul>"
+      }
+     ],
+     "kpgrid": [
+      [
+       "Acute dyspnea: exclude first",
+       "The killers",
+       [
+        [
+         "Heart",
+         "MI, tamponade"
+        ],
+        [
+         "Pleura",
+         "tension pneumothorax"
+        ],
+        [
+         "Vessels",
+         "PE"
+        ],
+        [
+         "Lower airway",
+         "asthma/AECOPD"
+        ],
+        [
+         "Upper airway",
+         "aspiration, anaphylaxis"
+        ]
+       ],
+       1
+      ],
+      [
+       "Which noise?",
+       "Wheeze or stridor",
+       [
+        [
+         "Wheeze",
+         "lower airway"
+        ],
+        [
+         "Stridor",
+         "upper airway"
+        ]
+       ]
+      ],
+      [
+       "Chronic, from the lungs",
+       "Which compartment?",
+       [
+        [
+         "Airways",
+         "asthma, COPD, bronchiectasis"
+        ],
+        [
+         "Parenchyma",
+         "abnormal CXR"
+        ],
+        [
+         "Vessels",
+         "PE, pulmonary hyper­tension"
+        ],
+        [
+         "Pump",
+         "chest wall, neuromuscular, pleura"
+        ]
+       ],
+       1
+      ],
+      [
+       "Not heart, not lungs",
+       "Do not forget",
+       [
+        [
+         "Blood",
+         "anemia"
+        ],
+        [
+         "Mind",
+         "anxiety"
+        ],
+        [
+         "Fitness",
+         "deconditioning"
+        ],
+        [
+         "Thyroid",
+         "hyperthyroidism"
+        ],
+        [
+         "Acid-base",
+         "metabolic acidosis"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "resp-w7-02",
+     "num": "02",
+     "name": "Gas Exchange and Hypoxia",
+     "hasNote": true,
+     "title": "Structure and Function of the Lung — Gas Exchange",
+     "covers": [
+      {
+       "num": "03",
+       "name": "Pulmonary Hypertension",
+       "key": "resp-w7-03"
+      },
+      {
+       "num": "01",
+       "name": "Histology of the Lungs and Airway",
+       "key": "resp-w6-01"
+      }
+     ],
+     "framing": "<p>Gas exchange happens across the thin, vast blood-gas barrier, and Fick's law says what speeds or slows it. The clinical tool that falls out of this is the <strong>A-a gradient</strong>: it tells you whether hypoxemia comes from <strong>too little O2 reaching the alveoli</strong> (normal gradient) or <strong>O2 failing to cross into blood</strong> (increased gradient).</p>",
+     "keypoints": "<p><strong>PIO2 = FIO2 × (Patm − PH2O) = 0.21 × (760 − 47) = 150 mm Hg.</strong> <strong>PAO2 = PIO2 − PaCO2/0.8.</strong> <strong>Normal A-a gradient = (age/4) + 4.</strong> Normal gradient: <strong>high altitude, hypoventilation</strong>. Increased gradient: <strong>shunt, V/Q mismatch, diffusion impairment</strong>. Diffusion is fast with large area, large gradient and a thin interface — emphysema cuts area, fibrosis and pneumonia thicken the barrier. Hypoxic vasoconstriction can lead to pulmonary hypertension.</p>",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/5d4133c8cc21.svg",
+       "alt": "hypoxemia overview.svg",
+       "w": 1544,
+       "h": 912,
+       "interactive": "charts/resp-w7-02_2/",
+       "flow": {
+        "take": "Gradient first. Then try 100% oxygen.",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Low oxygen",
+          "q": "How do you get the A-a gradient?",
+          "p": [
+           "Room air: **PAO2 = 150 − (PaCO2 × 1.25)**",
+           "Normal gradient: **age/4 + 4**"
+          ],
+          "m": [
+           [
+            "How to work out the gradient",
+            [
+             [
+              "Step 1",
+              "PAO2 = 150 − (PaCO2 × 1.25) on room air"
+             ],
+             [
+              "Step 2",
+              "A-a = PAO2 − PaO2"
+             ],
+             [
+              "Step 3",
+              "compare with age/4 + 4"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "PaO2 normal, but tissues hypoxic?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Carbon monoxide poisoning",
+            "q": "Why is it missed?",
+            "p": [
+             "PaO2 and **pulse oximetry** both look normal",
+             "O2 dissociation curve shifts **left**"
+            ]
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "A-a gradient normal?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Hypoventilation",
+            "q": "Name two causes.",
+            "p": [
+             "Causes: **CNS depression**, weak muscles, obesity"
+            ],
+            "w": "Yes, and PaCO2 is high"
+           },
+           {
+            "k": "go",
+            "t": "High altitude",
+            "q": "Which acid-base change?",
+            "p": [
+             "Causes **respiratory alkalosis**",
+             "**Risk**: altitude sickness"
+            ],
+            "w": "Yes, and PaCO2 is low"
+           }
+          ],
+          "no": "No: gradient increased"
+         },
+         {
+          "k": "ask",
+          "t": "Does 100% oxygen fail to help?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Right-to-left shunt",
+            "q": "What is happening, and where?",
+            "p": [
+             "Blood passes **unventilated** lung",
+             "Causes: **ARDS**, intracardiac shunt"
+            ],
+            "m": [
+             [
+              "Shunt: which type, which cause?",
+              [
+               [
+                "Anatomic",
+                "intracardiac shunt, such as tetralogy of Fallot"
+               ],
+               [
+                "Physiologic",
+                "perfused but non-ventilated alveoli in ARDS"
+               ],
+               [
+                "Lung vessels",
+                "pulmonary arteriovenous fistula"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: oxygen helps"
+         },
+         {
+          "k": "ask",
+          "t": "Low DLCO with fibrosis?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Diffusion limitation",
+            "q": "When does it get worse?",
+            "p": [
+             "Hypoxemia worsens with **exercise**",
+             "Cause: **interstitial lung disease**"
+            ]
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "end",
+          "t": "V/Q mismatch",
+          "q": "How common, and does oxygen help?",
+          "p": [
+           "The **most common** cause",
+           "**Improves** with 100% oxygen"
+          ],
+          "m": [
+           [
+            "V/Q mismatch: which side has failed?",
+            [
+             [
+              "Too little ventilation",
+              "asthma, chronic bronchitis, pneumonia, pulmonary edema"
+             ],
+             [
+              "Too little perfusion",
+              "pulmonary embolism, COPD with lost capillaries"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         }
+        ]
+       }
+      },
+      {
+       "t": "note",
+       "html": "<h5>Airway structure</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Tubes carry air to the respiratory bronchioles, where gas exchange starts."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li>Gas exchange takes place at the <strong>blood-gas barrier (BGB)</strong> in the alveoli — large area, thin interface</li><li>23 generations of airway branching</li><li>Large airways: nose → pharynx → larynx → trachea → bronchi</li><li><mark class=\"lo\"><strong>Conducting zone</strong>: trachea → bronchi → bronchioles → terminal bronchioles; pseudostratified ciliated columnar cells; <strong>NO gas exchange</strong> — anatomic dead space; warms and humidifies air</mark></li><li><mark class=\"lo\"><strong>Respiratory zone (acinus)</strong>: respiratory bronchioles → alveolar ducts → alveolar sacs; cuboidal cells, simple squamous cells</mark></li><li><strong>Right lung = 3 lobes</strong>; more common site for inhaled foreign bodies (R main bronchus is wider, shorter and more vertical)</li><li><strong>Left lung = 2 lobes</strong>; lingula (homolog of R middle lobe)</li></ul>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/7212c45daf1d.png",
+       "alt": "Respiratory tract anatomy and bronchial tree",
+       "cap": "Airway tree: trachea → main (primary) → lobar (secondary) → segmental (tertiary) bronchi."
+      },
+      {
+       "t": "note",
+       "html": "<h5>Alveolar cells</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Type I cells exchange gas. Type II cells make surfactant and repair."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Type I pneumocytes</strong> — squamous; <strong>97% of alveolar surface</strong>; thinly line the alveoli for optimal gas exchange</mark></li><li><mark class=\"lo\"><strong>Type II pneumocytes</strong> — cuboidal, clustered; <strong>stem cell precursors</strong> for type I and II (proliferate after lung damage); <strong>secrete surfactant</strong> from lamellar bodies</mark></li><li><mark class=\"lo\"><strong>Alveolar macrophages</strong> — phagocytose foreign material</mark></li></ul><h5>Circulation and pleura</h5><ul><li>Pulmonary artery branches into a dense capillary network wrapped around the alveoli; in the capillaries blood sees the <strong>largest surface area and lowest velocity</strong></li><li><strong>Intrapleural space</strong>: between lung and chest wall; <strong>negative pressure (-5 mm Hg)</strong> from elastic properties — lungs tend to collapse inward, chest wall to spring outward</li><li>Pressure becomes atmospheric if a pneumothorax (air in the pleural cavity) is created — the lung collapses</li></ul>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Diffusion — Fick's law</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Work out alveolar oxygen, then compare it with arterial oxygen."
+      },
+      {
+       "t": "list",
+       "html": "<p><strong>V_gas = (A / T) × D × (P1 − P2)</strong> — A = area, T = thickness, D = diffusion constant, P1 − P2 = partial pressure gradient</p><ul><li><strong>Fast</strong>: large area, large pressure gradient, thin interface</li><li><mark class=\"lo\"><strong>Slow</strong>: small area (emphysema), small gradient, thick interface (pneumonia, pulmonary fibrosis)</mark> <a class=\"hy\" data-q=\"resp-wb-resp0-q10\" href=\"qbank.html#block=resp&amp;q=resp-wb-resp0-q10\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a></li></ul><h5>Partial pressures</h5><ul><li><mark class=\"lo\"><strong>Inspired PO2: PIO2 = FIO2 × (Patm − PH2O) = 0.21 × (760 − 47) = 150 mm Hg</strong> (FIO2 = 21%; sea-level pressure = 760 mm Hg; water-saturated air = 47 mm Hg)</mark></li><li><mark class=\"lo\"><strong>PAO2</strong> = alveolar partial pressure of O2; <strong>PaO2</strong> = arterial partial pressure of O2</mark></li><li><strong>PACO2 = PaCO2</strong>; normal = 40 mm Hg</li><li><mark class=\"lo\"><strong>Alveolar gas equation: PAO2 = PIO2 − (PaCO2 / 0.8)</strong></mark></li></ul><h5>A-a gradient = PAO2 − PaO2</h5><ul><li><mark class=\"lo\">Difference between alveolar and arterial O2</mark></li><li><mark class=\"lo\"><strong>Normal = (age/4) + 4</strong>; lower is better</mark></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Cause",
+        "Mechanism / examples"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Normal A-a gradient</strong></mark>",
+         "<mark class=\"lo\"><strong>↓ PIO2</strong> — high altitude</mark>",
+         "<mark class=\"lo\">↓ PB → ↑ ventilation, ↓ PaCO2, respiratory alkalosis, altitude sickness</mark>"
+        ],
+        [
+         " <a class=\"hy\" data-q=\"resp-w7-meds2024-q9-9\" href=\"qbank.html#block=resp&amp;q=resp-w7-meds2024-q9-9\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a>",
+         "<mark class=\"lo\"><strong>↑ PaCO2</strong> — hypoventilation</mark>",
+         "<mark class=\"lo\">CNS depression, obesity hypoventilation syndrome, muscular weakness</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Increased A-a gradient</strong></mark>",
+         "<mark class=\"lo\"><strong>R to L shunt</strong> (normal Q, no V)</mark>",
+         "<mark class=\"lo\">Anatomic (intracardiac shunt); physiologic (Q of non-ventilated alveoli in ARDS)</mark>"
+        ],
+        [
+         "",
+         "<mark class=\"lo\"><strong>V/Q mismatch</strong></mark>",
+         "<mark class=\"lo\">Normal Q, ↓ V</mark>"
+        ],
+        [
+         "",
+         "<mark class=\"lo\"><strong>Impaired diffusion</strong></mark>",
+         "<mark class=\"lo\">Fibrosis, ILD; hypoxemia with exercise</mark>"
+        ]
+       ],
+       "lead": "<p><strong>Causes of hypoxemia by A-a gradient</strong></p>"
+      },
+      {
+       "t": "more",
+       "title": "Partial pressure: two definitions",
+       "blocks": [
+        {
+         "t": "list",
+         "html": "<ul><li><strong>Partial pressure</strong> = pressure exerted by one gas in a mixture = total pressure × fractional concentration</li><li>Partial pressure of a gas in solution = partial pressure of the gas in equilibrium with that solution</li></ul>"
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Hypoxic vasoconstriction</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Blood is steered away from poorly ventilated lung."
+      },
+      {
+       "t": "list",
+       "html": "<p><mark class=\"lo\">↓ PAO2 causes hypoxic arterial vasoconstriction, shifting blood away from poorly ventilated lung toward alveoli that can oxygenate it — <strong>which can lead to pulmonary hypertension</strong>.</mark></p>"
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li>Room-air shortcut: <strong>PAO2 = 150 − (PaCO2 × 1.25)</strong>, then A-a = PAO2 − PaO2 vs age/4 + 4</li></ul>"
+      }
+     ],
+     "kpgrid": [
+      [
+       "Inspired PO2 (PIO2)",
+       "150 mm Hg",
+       "FIO2 × (Patm − PH2O) = 0.21 × (760 − 47)"
+      ],
+      [
+       "Alveolar PO2 (PAO2)",
+       "PIO2 − PaCO2/0.8",
+       ""
+      ],
+      [
+       "Normal A-a gradient",
+       "(age/4) + 4",
+       ""
+      ],
+      [
+       "Low oxygen: check the gradient",
+       "Normal or increased?",
+       [
+        [
+         "Normal",
+         "high altitude, hypoventilation"
+        ],
+        [
+         "Increased",
+         "shunt, V/Q mismatch, diffusion impairment"
+        ]
+       ],
+       1
+      ],
+      [
+       "Fast diffusion",
+       "Large, steep, thin",
+       "Large area, large gradient, thin interface"
+      ],
+      [
+       "Slow diffusion",
+       "Area or barrier",
+       [
+        [
+         "Emphysema",
+         "cuts area"
+        ],
+        [
+         "Fibrosis, pneumonia",
+         "thicken the barrier"
+        ]
+       ]
+      ],
+      [
+       "Hypoxic vasoconstriction",
+       "Can harm",
+       "Can lead to pulmonary hyper­tension"
+      ]
+     ]
+    },
+    {
+     "id": "resp-w7-03",
+     "num": "03",
+     "name": "Pulmonary Hypertension",
+     "hasNote": false,
+     "coveredBy": {
+      "num": "02",
+      "name": "Gas Exchange and Hypoxia",
+      "key": "resp-w7-02"
+     }
+    },
+    {
+     "id": "resp-w7-04",
+     "num": "04",
+     "name": "Blood Gases Interpretation",
+     "hasNote": true,
+     "title": "Blood Gases Interpretation",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/295a573edcf7.svg",
+       "alt": "blood gas overview.svg",
+       "w": 1204,
+       "h": 780,
+       "interactive": "charts/resp-w7-04_2/",
+       "flow": {
+        "take": "pH first. Then see which value moved.",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Arterial blood gas",
+          "q": "What do you read first?",
+          "p": [
+           "Read **pH** first: normal is 7.38–7.42",
+           "Then ask: **PaCO2 or HCO3**?"
+          ]
+         },
+         {
+          "k": "ask",
+          "t": "pH under 7.38?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Respiratory acidosis",
+            "q": "What is the cause, and who compensates?",
+            "p": [
+             "Cause: **hypoventilation**",
+             "**Kidneys** retain HCO3, over about 24 hours"
+            ],
+            "w": "Yes, and PaCO2 is high",
+            "m": [
+             [
+              "For every 10 rise in PaCO2, HCO3 should rise by",
+              [
+               [
+                "Acute",
+                "1"
+               ],
+               [
+                "Chronic",
+                "3"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           },
+           {
+            "k": "go",
+            "t": "Metabolic acidosis",
+            "q": "Who compensates, and what next?",
+            "p": [
+             "**Lungs** hyperventilate (Kussmaul breathing)",
+             "Next: check the **anion gap**"
+            ],
+            "w": "Yes, and HCO3 is low",
+            "m": [
+             [
+              "Metabolic acidosis: what do you expect?",
+              [
+               [
+                "HCO3 falls by 1",
+                "PaCO2 falls by 1"
+               ],
+               [
+                "Example",
+                "diabetic ketoacidosis"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: not acidotic"
+         },
+         {
+          "k": "ask",
+          "t": "pH over 7.42?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Respiratory alkalosis",
+            "q": "What is the cause, and who compensates?",
+            "p": [
+             "Cause: **hyperventilation**",
+             "**Kidneys** excrete HCO3, over about 24 hours"
+            ],
+            "w": "Yes, and PaCO2 is low",
+            "m": [
+             [
+              "For every 10 fall in PaCO2, HCO3 should fall by",
+              [
+               [
+                "Acute",
+                "2"
+               ],
+               [
+                "Chronic",
+                "5"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           },
+           {
+            "k": "go",
+            "t": "Metabolic alkalosis",
+            "q": "Who compensates, and what next?",
+            "p": [
+             "**Lungs** hypoventilate",
+             "Next: check **extracellular fluid** volume"
+            ],
+            "w": "Yes, and HCO3 is high",
+            "m": [
+             [
+              "Metabolic alkalosis: what do you expect?",
+              [
+               [
+                "HCO3 rises by 1",
+                "PaCO2 rises by 0.5"
+               ],
+               [
+                "Fluid volume high",
+                "primary hyperaldosteronism"
+               ],
+               [
+                "Fluid volume low",
+                "secondary hyperaldosteronism"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: pH is normal"
+         },
+         {
+          "k": "end",
+          "t": "Check the compensation anyway",
+          "q": "Which disorders have an acute and a chronic rule?",
+          "p": [
+           "**Respiratory**: acute and chronic differ",
+           "**Metabolic**: one rule, lungs act fast"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li><mark class=\"lo\">Expected compensation — <strong>respiratory acidosis</strong>: ↑ 10 PaCO2 → HCO3 ↑ 1 <strong>acute</strong>, ↑ 3 <strong>chronic</strong></mark></li><li><mark class=\"lo\"><strong>Respiratory alkalosis</strong>: ↓ 10 PaCO2 → HCO3 ↓ 2 <strong>acute</strong>, ↓ 5 <strong>chronic</strong></mark></li><li><mark class=\"lo\"><strong>Metabolic acidosis</strong>: ↓ 1 HCO3 → PaCO2 ↓ 1; <strong>metabolic alkalosis</strong>: ↑ 1 HCO3 → PaCO2 ↑ 0.5</mark></li><li><mark class=\"lo\">Metabolic acidosis (e.g. DKA) → lungs compensate by <strong>hyperventilating</strong> (Kussmaul) → ↓ PaCO2</mark></li></ul>"
+      }
+     ],
+     "kpgrid": []
+    },
+    {
+     "id": "resp-w7-05",
+     "num": "05",
+     "name": "Interstitial Causes of Dyspnea",
+     "hasNote": false,
+     "coveredBy": {
+      "num": "06",
+      "name": "Obstructive Lung Disease",
+      "key": "resp-w6-06"
+     }
+    },
+    {
+     "id": "resp-w7-06",
+     "num": "06",
+     "name": "Obstructive Sleep Apnea and Sleep Disordered Breathing",
+     "hasNote": false
+    },
+    {
+     "id": "resp-w7-07",
+     "num": "07",
+     "name": "Radiology",
+     "hasNote": true,
+     "title": "Chest Radiology and Rhinology",
+     "framing": "<p>Two halves: a <strong>systematic CXR read (DRS. ABCDE)</strong> with the pattern of each common abnormality, and the <strong>rhinology</strong> comparison — allergic rhinitis, acute and chronic rhinosinusitis, epistaxis. The CXR half is about never skipping a zone; the rhinology half turns on <strong>duration</strong> (10 days, 4 weeks, 8-12 weeks).</p>",
+     "keypoints": "<p><strong>Do NOT miss</strong>: deviated trachea, pneumothorax, subdiaphragmatic free air. <strong>Adequate inspiration</strong> = anterior ribs 5-6 / posterior ribs 8-10 reach the diaphragm. Pulmonary edema = <strong>Kerley B-lines</strong>, peribronchial cuffing, cardiomegaly; LLL collapse = <strong>sail sign</strong>. Acute rhinosinusitis = <strong>10+ days or double-worsening, &lt; 4 weeks</strong> — watch and wait 7-10 days first; chronic = <strong>8-12 weeks</strong> with endoscopic/CT evidence. <strong>Decongestants 3-7 days only</strong> (rhinitis medicamentosa). Anterior epistaxis (90%) comes from <strong>Kiesselbach's plexus</strong>; <strong>do NOT biopsy</strong> a juvenile nasal angiofibroma.</p>",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/df70ce7301d7.svg",
+       "alt": "chest x-ray overview.svg",
+       "w": 1700,
+       "h": 774,
+       "interactive": "charts/resp-w7-07_2/",
+       "flow": {
+        "take": "Black, white, or lines and spots?",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Reading a chest X-ray",
+          "q": "Which order, and is the breath deep enough?",
+          "p": [
+           "Follow **DRS. ABCDE** every time",
+           "Deep enough: **anterior ribs 5–6** reach the diaphragm"
+          ],
+          "m": [
+           [
+            "DRS. ABCDE: what do you check at each letter?",
+            [
+             [
+              "D",
+              "details: patient, film type, date"
+             ],
+             [
+              "R",
+              "RIPE: rotation, inspiration, picture, exposure"
+             ],
+             [
+              "S",
+              "soft tissues and bones"
+             ],
+             [
+              "A",
+              "airway and mediastinum: trachea"
+             ],
+             [
+              "B",
+              "breathing: lung fields, pleura"
+             ],
+             [
+              "C",
+              "circulation: heart size on a PA film"
+             ],
+             [
+              "D",
+              "diaphragm: angles, free air"
+             ],
+             [
+              "E",
+              "extra: tubes, lines, pacemaker"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "Black, with no lung markings?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Pneumothorax",
+            "q": "Which sign means tension?",
+            "p": [
+             "Trachea deviated: **tension**"
+            ]
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "One whole side white?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Effusion or tumour",
+            "q": "What is it doing to the chest?",
+            "p": [
+             "Fluid or tumour **takes up space**"
+            ],
+            "w": "Yes, midline pushed away"
+           },
+           {
+            "k": "stop",
+            "t": "Collapse or lung removed",
+            "q": "Which sign is left lower lobe collapse?",
+            "p": [
+             "The lung has **lost volume**",
+             "Left lower lobe collapse: **sail sign**"
+            ],
+            "w": "Yes, midline pulled toward it"
+           }
+          ],
+          "no": "No: not a whole side"
+         },
+         {
+          "k": "ask",
+          "t": "White in part of the lung?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Airspace disease",
+            "q": "What does it look like?",
+            "p": [
+             "**Fluffy**, merging into consolidation",
+             "In one lobe: **pneumonia**"
+            ],
+            "w": "Yes, with air bronchograms"
+           },
+           {
+            "k": "go",
+            "t": "Pulmonary edema",
+            "q": "Name two more signs.",
+            "p": [
+             "Look for **peribronchial cuffing**, cardiomegaly"
+            ],
+            "w": "Yes, with Kerley B lines"
+           },
+           {
+            "k": "go",
+            "t": "Pleural effusion",
+            "q": "How do you confirm it?",
+            "p": [
+             "Confirm: **lateral decubitus** or ultrasound"
+            ],
+            "w": "Yes, costophrenic angle blunted"
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Lines or spots?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Interstitial lung disease",
+            "q": "Which test makes the diagnosis?",
+            "p": [
+             "**CT** diagnoses it"
+            ],
+            "w": "Yes, lines and nets"
+           },
+           {
+            "k": "go",
+            "t": "Nodule or mass",
+            "q": "What do one and many suggest?",
+            "p": [
+             "One large mass: **primary tumour**",
+             "Many round spots: **metastases**"
+            ],
+            "w": "Yes, round spots"
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "end",
+          "t": "Looks normal: check again",
+          "q": "What must you never miss?",
+          "p": [
+           "Recheck **trachea, pneumothorax, free air**",
+           "Judge heart size on a **PA film** only"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "t": "note",
+       "html": "<h5>CXR — bones, soft tissues, cardiac silhouette, pleura, diaphragm, airways, lung parenchyma</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Each view answers a different question. Lateral localizes, decubitus shows fluid."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Posteroanterior</strong> (back to front)</mark></li><li><mark class=\"lo\"><strong>Lateral</strong> (R to L) — mediastinal and hilar structures, costophrenic recesses, localizes pathology</mark></li><li><mark class=\"lo\"><strong>Lateral decubitus</strong> — effusions, pneumothorax, abnormality hidden by fluid</mark></li><li><mark class=\"lo\"><strong>Lordotic</strong> — apices</mark></li></ul>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/579f13a9c715.jpg",
+       "alt": "Normal PA and lateral chest X-rays",
+       "cap": "Normal upright PA (left) and lateral (right) chest films."
+      },
+      {
+       "t": "note",
+       "html": "<h5>Systematic read — DRS. ABCDE</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Same order every time, so nothing is missed."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>D</strong>etails: patient ID — name, DoB, type of film, date/time</mark></li><li><mark class=\"lo\"><strong>R</strong>IPE: <strong>rotation</strong> (clavicle ends equidistant from spinous process), <strong>inspiration</strong> (anterior ribs 5-6 or posterior ribs 8-10 reach the diaphragm dome), <strong>picture</strong> (angulation, lung fields), <strong>exposure</strong> (vertebral discs visible through cardiac silhouette)</mark></li><li><mark class=\"lo\"><strong>S</strong>oft tissues and bones: ribs, sternum, spine, clavicles, breast shadows, calcification</mark></li><li><mark class=\"lo\"><strong>A</strong>irway and mediastinum: trachea, mediastinal width, aortic knob — <strong>do NOT miss deviated trachea</strong></mark></li><li><mark class=\"lo\"><strong>B</strong>reathing: lung field outlines, symmetry, pleura — <strong>do NOT miss pneumothorax</strong></mark></li><li><mark class=\"lo\"><strong>C</strong>irculation: heart size on PA film, heart borders, heart shape</mark></li><li><mark class=\"lo\"><strong>D</strong>iaphragm: hemidiaphragm levels, contour, sharp costophrenic angles — <strong>do NOT miss subdiaphragmatic free air</strong></mark></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Abnormality",
+        "CXR findings"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\">Airspace disease</mark>",
+         "<mark class=\"lo\">Fluffy opacities (air bronchograms); filled acini coalesce into consolidation</mark>"
+        ],
+        [
+         "Left lung consolidation",
+         "Tracheal deviation, volume loss, opacified hemithorax, air bronchograms"
+        ],
+        [
+         "<mark class=\"lo\">ILD</mark>",
+         "<mark class=\"lo\">Reticular (lines and nets), nodules</mark>"
+        ],
+        [
+         "<mark class=\"lo\">Pleural effusion</mark>",
+         "<mark class=\"lo\"><strong>Blunted costophrenic angle</strong>; compare supine vs sitting and POCUS</mark>"
+        ],
+        [
+         "<mark class=\"lo\">Pulmonary edema</mark>",
+         "<mark class=\"lo\"><strong>Kerley B-lines</strong>, peribronchial cuffing, vascular redistribution/enlargement, pleural effusion, cardiomegaly</mark>"
+        ],
+        [
+         "<mark class=\"lo\">LLL collapse (atelectasis)</mark>",
+         "<mark class=\"lo\"><strong>Sail sign</strong> (dense opacity), volume loss</mark>"
+        ],
+        [
+         "Nodule or mass",
+         "Solitary or multiple space-occupying lesion(s)"
+        ],
+        [
+         "<mark class=\"lo\">Tension pneumothorax</mark>",
+         "<mark class=\"lo\">No lung markings lateral to a shrunken lung, tracheal deviation</mark>"
+        ],
+        [
+         "<mark class=\"lo\">Pulmonary embolism</mark>",
+         "<mark class=\"lo\">Peripheral wedge opacity</mark>"
+        ],
+        [
+         "TB",
+         "Ill-defined, patchy opacity; nodular pattern possible"
+        ]
+       ],
+       "lead": "<p><strong>Common CXR abnormalities</strong></p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Allergic rhinitis",
+        "Acute rhinosinusitis",
+        "Chronic rhinosinusitis",
+        "Epistaxis"
+       ],
+       "rows": [
+        [
+         "<strong>Definition</strong>",
+         "<strong>Inflammation of the nasal mucosa</strong><br><strong>Seasonal</strong>: certain months<br><strong>Perennial</strong>: all year<br><strong>Intermittent</strong>: &lt; 4 days/wk, &lt; 4 wks/yr<br><strong>Persistent</strong>: &gt; 4 days/wk, &gt; 4 wks/yr<br><strong>Episodic</strong>: atypical settings<br><strong>Non-allergic rhinitis</strong>: similar symptoms, triggered by microbes, chemical irritants, or humidity/temperature change",
+         "Symptoms for <strong>10+ days</strong>, or initially improved then worsened, lasting <strong>&lt; 4 weeks</strong><br><strong>Recurrent ABRS</strong>: ≥ 4 attacks/year with well periods between",
+         "<strong>Inflammation of nasal mucosa and paranasal sinuses ± nasal polyps</strong><br><strong>Symptoms + endoscopic or CT evidence</strong> for <strong>at least 8-12 weeks</strong><br>Quality of life (bodily pain, social functioning) lower than CHF, COPD and back pain",
+         "<strong>Local causes</strong>: trauma, foreign body, tumour, drugs (cocaine), inflammation, barometric change, nasal dryness<br><strong>Systemic causes</strong>: coagulopathy, hypertension, atherosclerosis, HHT, Wegener's granulomatosis"
+        ],
+        [
+         "<strong>Pathology</strong>",
+         "Antigen on MHC II → Th2 differentiation → IgE binds mast cells → degranulation (histamine, prostaglandins, leukotrienes) on re-exposure",
+         "<strong>Viral</strong> (most)<br>Bacterial: <em><strong>Streptococcus pneumoniae</strong></em>, <em><strong>Haemophilus influenzae</strong></em>, <em>Moraxella catarrhalis</em>, <em>Staphylococcus aureus</em>",
+         "Bacterial: <em><strong>Staphylococcus aureus</strong></em>, <strong>Enterobacteriaceae</strong>, <strong><em>Pseudomonas</em></strong>",
+         "<strong>Anterior (90%)</strong>: <strong>Kiesselbach's plexus</strong> in <strong>Little's area</strong> of the septum — anastomosis of anterior ethmoid, superior labial and sphenopalatine arteries<br><strong>Posterior</strong>: entry of sphenopalatine artery"
+        ],
+        [
+         "<strong>Presentation</strong>",
+         "Sneezing, runny nose, <strong>nasal congestion</strong>, post-nasal drip, clear drainage<br>Itchy, congested ears<br>Watery/itchy eyes, <strong>allergic shiners</strong> (dark circles)<br>Midfacial pressure/headache, fatigue",
+         "Purulent rhinorrhea (middle meatus drainage)<br>Nasal obstruction and congestion<br>Facial pressure<br>Intermittent fevers",
+         "Nasal congestion<br>Facial pressure<br>Yellow nasal discharge<br>Post-nasal drip sensation<br>Anosmia",
+         "—"
+        ],
+        [
+         "<strong>Hx</strong> <a class=\"hy\" data-q=\"reviews-resp-Q35\" href=\"qbank.html#block=resp&amp;q=reviews-resp-Q35\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a>",
+         "<strong>FHx: eczema, asthma, allergies</strong><br>Symptoms + frequency<br>Triggers: foods, allergens, place<br>QoL: sleep, daily activities, social",
+         "Post-nasal drip, infections, loss of smell, sinus surgery, sick contacts, medications, smoking, allergies<br>Fever, headache, photophobia",
+         "Antibiotics for sinusitis",
+         "<strong>Adolescent males: juvenile nasal angiofibroma</strong> — recurrent ipsilateral obstruction; <strong>do NOT biopsy</strong> (highly vascular, hemorrhage)"
+        ],
+        [
+         "<strong>PEx</strong>",
+         "<strong>Nose</strong>: pale mucosa, swollen/boggy turbinates, allergic salute crease<br><strong>Throat</strong>: hard palate erythema, cobblestoning<br><strong>Eyes</strong>: red/watery, allergic shiners, Dennie-Morgan lines<br><strong>TM</strong>: serous otitis media",
+         "Rhinoscopy",
+         "Rhinoscopy — yellow mucus in middle meatus bilaterally<br><strong>Nasal polyps = polyposis</strong>: CT to exclude intracranial extension, biopsy<br><strong>Samter's triad</strong>: nasal polyposis, asthma, aspirin sensitivity",
+         "PPE (gown, mask, gloves); headlamp; nasal speculum; bayonet forceps for packing<br>Patient leans forward, nose to the floor, to find the bleeding side"
+        ],
+        [
+         "<strong>Dx</strong>",
+         "<strong>Clinical</strong>: Hx, symptoms<br><strong>Lab</strong>: serum eosinophils, total IgE<br><strong>Skin prick tests</strong> for the source<br>Imaging NOT usually done",
+         "<strong>2+ major symptoms, including O or D</strong><br><strong>Major (PODS)</strong>: facial Pain/pressure, nasal Obstruction, purulent Discharge, Smell disturbance<br><strong>Minor</strong>: headache, halitosis, fatigue, toothache, cough, ear pain/pressure",
+         "<strong>2+ major symptoms, including O or D</strong><br><strong>Major (PODS + C)</strong>: as acute, plus facial congestion<br><strong>Minor</strong>: as acute",
+         "—"
+        ],
+        [
+         "<strong>Tx</strong> <a class=\"hy\" data-q=\"reviews-resp-Q31 reviews-resp-Q32\" href=\"qbank.html#block=resp&amp;q=reviews-resp-Q31\" target=\"_blank\" rel=\"noopener\" title=\"In 4 practice questions. Opens the first of them\" aria-label=\"In 4 practice questions\">★</a>",
+         "Prophylaxis: allergen avoidance<br><strong>Intranasal corticosteroids (&gt; age 2)</strong><br>Epinephrine (EpiPen)<br>Antihistamines, mast cell stabilizers<br>Decongestants — risk of <strong>rhinitis medicamentosa</strong>; <strong>3-7 days ONLY</strong><br>Immunotherapy (allergen shots)<br>Surgery: turbinate reduction",
+         "<strong>Watch and wait 7-10 days</strong> (1st line)<br>Symptom management (1st line): <strong>intranasal corticosteroids</strong>, <strong>saline irrigation</strong><br>Antibiotics (&gt; 7 days or systemically unwell): <strong>amoxicillin</strong>; azithromycin; TMP-SMX",
+         "<strong>Intranasal corticosteroids</strong><br>Saline irrigation<br>FESS: remove obstruction, restore mucociliary function, improve aeration<br><strong>+ polyposis: oral corticosteroids</strong>",
+         "See algorithm below"
+        ],
+        [
+         "<strong>Referral</strong> <a class=\"hy\" data-q=\"resp-w7-new-q4-4\" href=\"qbank.html#block=resp&amp;q=resp-w7-new-q4-4\" target=\"_blank\" rel=\"noopener\" title=\"In 2 practice questions. Opens the first of them\" aria-label=\"In 2 practice questions\">★</a>",
+         "Persistent/severe symptoms, asthma<br>Sinusitis, otitis media, surgery",
+         "Systemic toxicity, altered mental status, severe headache, orbital swelling or ↓ visual acuity",
+         "Acute sinusitis with severe symptoms/systemic toxicity, suspected orbital/intracranial involvement, immunosuppression",
+         "Severe/refractory bleeding, nasal trauma, packing complications, suspected tumour, predisposing conditions, recurrence"
+        ]
+       ],
+       "lead": "<p><strong>Rhinology</strong></p>"
+      },
+      {
+       "t": "more",
+       "title": "Extra objects on the film",
+       "blocks": [
+        {
+         "t": "list",
+         "html": "<ul><li><strong>E</strong>xtra: NG tube, pacemaker, ECG electrodes, PICC line, foreign body, ET tube, jewelry</li></ul>"
+        }
+       ]
+      },
+      {
+       "t": "more",
+       "title": "CT, nuclear medicine, ultrasound and MRI",
+       "blocks": [
+        {
+         "t": "table",
+         "cols": [
+          "Modality",
+          "Use"
+         ],
+         "rows": [
+          [
+           "<strong>CT</strong>",
+           "<mark class=\"lo\">More detail than CXR but high radiation dose; diagnoses ILD</mark>"
+          ],
+          [
+           "<mark class=\"lo\"><strong>Nuclear medicine</strong></mark>",
+           "<mark class=\"lo\">Lung function; V/Q scan</mark>"
+          ],
+          [
+           "<mark class=\"lo\"><strong>Ultrasound</strong></mark>",
+           "<mark class=\"lo\">Limited by air in the lungs; POCUS for effusions, consolidation, pleura</mark>"
+          ],
+          [
+           "<mark class=\"lo\"><strong>MRI</strong></mark>",
+           "<mark class=\"lo\">Limited by air in the lungs; Pancoast tumours, brachial plexus, vascular, cardiac</mark>"
+          ]
+         ],
+         "lead": "<p><strong>Other imaging</strong></p>"
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Epistaxis — stepwise management</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Pressure first, then cautery, packing, surgery or embolization."
+      },
+      {
+       "t": "list",
+       "html": "<ol><li><strong>ABCs</strong> — simple first aid, ATLS, ACLS</li><li><strong>Reverse coagulopathy</strong></li><li><strong>Anterior nasal pressure</strong> (10-15 min) <a class=\"hy\" data-q=\"reviews-resp-Q34\" href=\"qbank.html#block=resp&amp;q=resp-w8-new-q2-2\" target=\"_blank\" rel=\"noopener\" title=\"In 2 practice questions. Opens the first of them\" aria-label=\"In 2 practice questions\">★</a></li><li><strong>Unilateral silver nitrate cautery</strong> — outside in</li><li><strong>Packing</strong>: nasal tampon, ribbon gauze, posterior</li><li><strong>Topical hemostatic agents</strong>: Floseal, tranexamic acid</li><li><strong>Surgery</strong> — ligate anterior ethmoid and sphenopalatine arteries</li><li><strong>Interventional radiology</strong> — embolize external carotid branches, <strong>NOT the anterior ethmoid</strong></li></ol>"
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li><mark class=\"lo\"><strong>AP (portable) film magnifies the heart</strong> → judge heart size on a <strong>PA</strong> film (heart closest to the film)</mark></li><li><mark class=\"lo\">Lateral view <strong>localizes pathology</strong>; posterior lungs should <strong>get darker going down</strong></mark></li><li>Epistaxis: <strong>anterior</strong> (Kiesselbach's) = most common, controlled by pressure/cautery; <strong>posterior</strong> (sphenopalatine) = more severe, <strong>elderly and hypertensive</strong>, needs packing or IR</li></ul>"
+      }
+     ],
+     "covers": [
+      {
+       "num": "08",
+       "name": "Allergic Rhinitis",
+       "key": "resp-w6-08"
+      },
+      {
+       "num": "09",
+       "name": "Acute Rhinosinusitis",
+       "key": "resp-w6-09"
+      },
+      {
+       "num": "10",
+       "name": "Chronic Sinusitis",
+       "key": "resp-w6-10"
+      }
+     ],
+     "kpgrid": [
+      [
+       "Chest X-ray: do NOT miss",
+       "Three things",
+       [
+        [
+         "Trachea",
+         "deviated"
+        ],
+        [
+         "Pleura",
+         "pneumothorax"
+        ],
+        [
+         "Below the diaphragm",
+         "free air"
+        ]
+       ]
+      ],
+      [
+       "Adequate inspiration",
+       "Count the ribs",
+       [
+        [
+         "Anterior",
+         "ribs 5-6 reach the diaphragm"
+        ],
+        [
+         "Posterior",
+         "ribs 8-10 reach the diaphragm"
+        ]
+       ]
+      ],
+      [
+       "Pulmonary edema",
+       "Kerley B-lines",
+       "Peribronchial cuffing, cardiomegaly"
+      ],
+      [
+       "LLL collapse",
+       "Sail sign",
+       ""
+      ],
+      [
+       "Acute rhinosinusitis",
+       "10+ days or double-worsening",
+       [
+        [
+         "Lasts",
+         "< 4 weeks"
+        ],
+        [
+         "First",
+         "watch and wait 7-10 days"
+        ]
+       ]
+      ],
+      [
+       "Chronic rhinosinusitis",
+       "8-12 weeks",
+       "With endoscopic/CT evidence"
+      ],
+      [
+       "Decongestants",
+       "3-7 days only",
+       "Longer: rhinitis medicamentosa"
+      ],
+      [
+       "Anterior epistaxis",
+       "Kiesselbach's plexus",
+       "90% of nosebleeds"
+      ],
+      [
+       "Juvenile nasal angiofibroma",
+       "Do NOT biopsy",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "label": "Week 8 - Pneumonia, Tuberculosis & Pulmonary Masses",
+   "lectures": [
+    {
+     "id": "resp-w8-01",
+     "num": "01",
+     "name": "Hemoptysis",
+     "hasNote": false,
+     "coveredBy": {
+      "num": "04",
+      "name": "Approach to Pulmonary Nodules and Masses",
+      "key": "resp-w8-04"
+     }
+    },
+    {
+     "id": "resp-w8-02",
+     "num": "02",
+     "name": "Pneumonia",
+     "hasNote": true,
+     "title": "Pneumonia, Tuberculosis and Upper Respiratory Infections",
+     "framing": "<p><strong>Pneumonia = inflammation of the lung parenchyma with alveolar filling by exudate.</strong> The organising split is <strong>typical vs atypical vs hospital-acquired vs TB</strong> — but because typical and atypical are hard to tell apart clinically, <strong>empiric therapy covers both</strong>, chosen by the patient's comorbidities.</p>",
+     "keypoints": "<p><strong>CXR = gold standard</strong> for diagnosing and classifying pneumonia; <strong>atypicals do NOT show on Gram stain</strong>. Empiric CAP: <strong>no comorbidities → 1st macrolide (if local pneumococcal resistance &lt; 25%), 2nd doxycycline, 3rd amoxicillin; elderly/comorbid → fluoroquinolone (levofloxacin), or amoxicillin-clavulanate or a cephalosporin PLUS a macrolide or doxycycline</strong>. Hospital-acquired (<em>Pseudomonas</em>) → <strong>piperacillin/tazobactam + vancomycin</strong>. TB: <strong>6 months INH + B6 + rifampin, plus pyrazinamide + ethambutol for the first 2</strong>; secondary TB favours the apices. PCP prophylaxis when <strong>CD4 &lt; 200</strong>. Treat strep throat promptly to prevent <strong>rheumatic fever</strong>.</p>",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/f37bb1d4348f.svg",
+       "alt": "pneumonia overview.svg",
+       "w": 1304,
+       "h": 1426,
+       "interactive": "charts/resp-w8-02_2/",
+       "flow": {
+        "take": "Who is the host, and where was it caught?",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Suspected pneumonia",
+          "q": "Which test confirms it, and what does Gram stain miss?",
+          "p": [
+           "**Chest X-ray** is the gold standard",
+           "Gram stain **misses atypicals**"
+          ],
+          "m": [
+           [
+            "Typical or atypical: which clue?",
+            [
+             [
+              "Typical",
+              "abrupt, purulent sputum, consolidation"
+             ],
+             [
+              "Atypical",
+              "insidious, dry cough, diffuse infiltrates"
+             ],
+             [
+              "Elderly patient",
+              "may have no cough or fever; confusion, falls"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "Immunocompromised?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Immunocompromised host",
+            "q": "Which test, and who needs prophylaxis?",
+            "p": [
+             "**Bronchoscopy**: the list of bugs is too broad",
+             "HIV with **CD4 under 200**: PCP prophylaxis"
+            ],
+            "m": [
+             [
+              "Which bug or patient gets which drug?",
+              [
+               [
+                "PCP prophylaxis",
+                "TMP-SMX, pentamidine, dapsone or atovaquone"
+               ],
+               [
+                "Endemic mycoses",
+                "itraconazole or fluconazole"
+               ],
+               [
+                "Disseminated fungal",
+                "amphotericin B, newer azoles"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "In hospital 48 hours or more?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Hospital-acquired",
+            "q": "Which two drugs, and which bug?",
+            "p": [
+             "Give **pip-tazo + vancomycin**",
+             "Cover **Pseudomonas** and gram-negative rods"
+            ]
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Aspiration risk, or a chronic cough?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Aspiration pneumonia",
+            "q": "Which drugs?",
+            "p": [
+             "Give **pip-tazo or amox-clav** for anaerobes",
+             "Empyema: **drain** it"
+            ],
+            "w": "Yes, reduced consciousness or dysphagia"
+           },
+           {
+            "k": "stop",
+            "t": "Tuberculosis",
+            "q": "How long, and which drugs?",
+            "p": [
+             "**6 months**: isoniazid + B6 + rifampin",
+             "**First 2 months** add pyrazinamide, ethambutol"
+            ],
+            "w": "Yes, with weight loss and night sweats",
+            "m": [
+             [
+              "Primary or secondary TB?",
+              [
+               [
+                "Primary",
+                "mostly asymptomatic; lower lobe infiltrate, hilar nodes, effusion"
+               ],
+               [
+                "Secondary",
+                "cavities and scarring at the apices; hemoptysis, weight loss"
+               ],
+               [
+                "Definitive test",
+                "organism culture"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: community-acquired"
+         },
+         {
+          "k": "ask",
+          "t": "Sick enough to admit?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Ward",
+            "q": "Which drugs?",
+            "p": [
+             "**Fluoroquinolone** alone",
+             "Or IV **beta-lactam + macrolide**"
+            ],
+            "w": "Yes, but not severe"
+           },
+           {
+            "k": "stop",
+            "t": "Intensive care",
+            "q": "Which drugs?",
+            "p": [
+             "IV **beta-lactam** plus a second drug",
+             "Second drug: **macrolide** or fluoroquinolone"
+            ],
+            "w": "Yes, and severe"
+           }
+          ],
+          "no": "No: treat at home"
+         },
+         {
+          "k": "ask",
+          "t": "Elderly or comorbidities?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Outpatient with comorbidities",
+            "q": "Which drug?",
+            "p": [
+             "Give **levofloxacin**, a fluoroquinolone",
+             "Or **amox-clav or cephalosporin** + macrolide or doxycycline"
+            ]
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "end",
+          "t": "Outpatient, otherwise healthy",
+          "q": "Which drugs?",
+          "p": [
+           "**Macrolide** first, or doxycycline"
+          ],
+          "m": [
+           [
+            "No comorbidities: which drug comes in which order?",
+            [
+             [
+              "1st",
+              "macrolide, if local pneumococcal resistance is under 25%"
+             ],
+             [
+              "2nd",
+              "doxycycline"
+             ],
+             [
+              "3rd",
+              "amoxicillin"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         }
+        ]
+       }
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Typical (bacterial)",
+        "Atypical",
+        "Hospital-acquired",
+        "Tuberculosis"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Causes</strong></mark>",
+         "<mark class=\"lo\"><strong>Lobar</strong>: <em>S. pneumoniae</em>, <em>Legionella</em>, <em>Klebsiella</em></mark><br><mark class=\"lo\"><strong>Bronchopneumonia</strong>: <em>S. pneumoniae</em>, <em>S. aureus</em>, <em>H. influenzae</em>, <em>Klebsiella</em></mark>",
+         "<mark class=\"lo\"><em><strong>Mycoplasma</strong></em>, <em><strong>Chlamydia</strong></em>, <em><strong>Legionella</strong></em></mark><br><mark class=\"lo\">Viruses: COVID-19, influenza, RSV, adenovirus</mark>",
+         "<mark class=\"lo\"><em>Pseudomonas aeruginosa</em></mark><br><mark class=\"lo\">Risk factors: <strong>extended hospital stay</strong>, decreased consciousness</mark><br>Usually from <strong>microaspiration</strong> of oropharyngeal contents",
+         "<mark class=\"lo\"><em>Mycobacterium tuberculosis</em></mark><br><mark class=\"lo\">Airborne droplet transmission</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Presentation</strong></mark> <a class=\"hy\" data-q=\"resp-wb-resp0-q17\" href=\"qbank.html#block=resp&amp;q=resp-w7-new-q10-10\" target=\"_blank\" rel=\"noopener\" title=\"In 2 practice questions. Opens the first of them\" aria-label=\"In 2 practice questions\">★</a>",
+         "<mark class=\"lo\"><strong>Acute onset</strong></mark><br><mark class=\"lo\">Fever, dyspnea, productive cough</mark><br><mark class=\"lo\"><strong>Purulent sputum</strong>, may be blood-tinged or \"rusty\" (ruptured pulmonary microvasculature)</mark><br><mark class=\"lo\">Pleuritic chest pain</mark><br>Epigastric pain (elderly)",
+         "<mark class=\"lo\"><strong>Insidious onset</strong></mark><br><mark class=\"lo\"><strong>Non-productive cough</strong>; mucoid sputum</mark>",
+         "<mark class=\"lo\">Similar to typical pneumonia</mark>",
+         "<mark class=\"lo\">Chronic productive cough</mark><br><mark class=\"lo\">Hemoptysis</mark><br>Respiratory function generally well preserved<br><mark class=\"lo\">Weight loss, fever, night sweats</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>CXR pattern</strong></mark>",
+         "<mark class=\"lo\"><strong>Lobar</strong>: consolidation of an entire lobe; can involve 1+ lobes</mark><br><mark class=\"lo\"><strong>Bronchopneumonia</strong>: patchy consolidation around bronchioles and adjacent alveoli; often multifocal and bilateral</mark>",
+         "<mark class=\"lo\"><strong>Interstitial</strong>: diffuse patchy inflammation in the interstitium at alveolar walls; sometimes very subtle on CXR</mark>",
+         "—",
+         "<mark class=\"lo\"><strong>Primary</strong>: nonspecific, often lower lobe infiltrate, hilar node enlargement, pleural effusion</mark><br><mark class=\"lo\"><strong>Secondary</strong>: infiltrates, cavities, nodules, scarring, contraction; <strong>apices</strong> or superior segment of a lower lobe</mark>"
+        ],
+        [
+         "<strong>Tx</strong>",
+         "Empiric — see below",
+         "Empiric — see below",
+         "<mark class=\"lo\">Tailor to <strong>gram-negative rods</strong>: cephalosporins (pseudomonal), carbapenems, <strong>piperacillin/tazobactam + vancomycin</strong></mark>",
+         "<mark class=\"lo\"><strong>6 months</strong>: isoniazid (INH), pyridoxine (B6), rifampin</mark><br><mark class=\"lo\"><strong>First 2 months</strong> add: pyrazinamide, ethambutol</mark>"
+        ],
+        [
+         "<strong>Px</strong>",
+         "Complete recovery without sequelae in most with appropriate Tx",
+         "As typical",
+         "—",
+         "<mark class=\"lo\">Most primary TB is asymptomatic</mark><br><mark class=\"lo\"><strong>10% reactivation risk</strong> in immunocompetent patients</mark>"
+        ]
+       ],
+       "lead": "<p><strong>Pneumonia by type</strong></p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Diagnosis — all pneumonia</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Chest X-ray makes the diagnosis. Cultures find the bug."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Hx</strong>: host risk factors, travel, animal/environmental exposures</mark></li><li><strong>PEx</strong>: vitals, chest exam</li><li><strong>Bloodwork</strong>: CBC, electrolytes, BUN, creatinine</li><li><mark class=\"lo\"><strong>ABG</strong>: ↓ PaO2 (hypoxemia); normal or ↓ PaCO2 from tachypnea</mark></li><li><mark class=\"lo\"><strong>CXR = gold standard</strong> — classifies the pneumonia</mark></li><li><mark class=\"lo\"><strong>Sputum Gram stain and culture</strong>: identifies the pathogen; <strong>atypical organisms do NOT show up on Gram stain</strong></mark></li><li><strong>CT thorax</strong> if worried about complications</li></ul><h5>Diagnosis — TB</h5><ul><li><strong>Primary TB</strong>: PEx — fever, chest pain, otherwise normal</li><li><mark class=\"lo\"><strong>Secondary TB</strong>: cough (hemoptysis), weight loss, wasting, night sweats; crackles over affected area</mark></li><li><mark class=\"lo\">TB skin test (PPD / Mantoux)</mark></li><li><mark class=\"lo\"><strong>Organism culture for definitive diagnosis</strong></mark></li></ul>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Treatment</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Start before you know the bug. Comorbidities and hospital stay choose the drug."
+      },
+      {
+       "t": "list",
+       "html": "<p><mark class=\"lo\"><strong>Bacterial and atypical etiologies are hard to differentiate, so start empiric therapy based on likely pathogens.</strong></mark></p><ul><li><mark class=\"lo\">No comorbidities: 1st <strong>macrolide</strong> (azithromycin, if local pneumococcal resistance is under 25%); 2nd <strong>doxycycline</strong>; 3rd <strong>amoxicillin</strong></mark></li><li><mark class=\"lo\">Elderly and comorbid: <strong>fluoroquinolone (levofloxacin)</strong>, or <strong>amoxicillin-clavulanate or a cephalosporin PLUS a macrolide or doxycycline</strong></mark></li><li><mark class=\"lo\">Hospital-acquired: <strong>piperacillin/tazobactam + vancomycin</strong></mark></li><li><strong>HIV with CD4+ &lt; 200 cells/mm3</strong>: prophylaxis against <em>Pneumocystis jirovecii</em> (PCP) — TMP-SMX, pentamidine, dapsone, atovaquone</li></ul><h5>Complications</h5><ul><li><mark class=\"lo\"><strong>Lung abscess</strong> — localized pus within the parenchyma; unresponsive to antibiotics</mark></li><li><mark class=\"lo\"><strong>Empyema</strong> — pus in the pleural space; requires drainage</mark></li></ul>"
+      },
+      {
+       "t": "more",
+       "title": "Fungal and viral pneumonia: treatment",
+       "blocks": [
+        {
+         "t": "list",
+         "html": "<ul><li><strong>Fungal</strong>: endemic mycoses — itraconazole or fluconazole; disseminated — amphotericin B and newer-generation azoles</li><li><strong>Viral</strong>: supportive care; antivirals (oseltamivir, zanamivir) ↓ duration by 24 hours</li></ul>"
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Upper respiratory tract infections (URTI)</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Painful nodes and exudate suggest bacteria. Drooling is an airway emergency."
+      },
+      {
+       "t": "list",
+       "html": "<p>Fever, sore throat and reddened oropharynx.</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Viral pharyngitis",
+        "Bacterial pharyngitis"
+       ],
+       "rows": [
+        [
+         "<strong>Organisms</strong>",
+         "Rhinovirus, <strong>COVID-19</strong>, influenza, parainfluenza, EBV, CMV",
+         "<strong>GAS</strong>, GCS, GGS, gonorrhea, chlamydia, fusobacterium"
+        ],
+        [
+         "<strong>Exudate</strong>",
+         "None",
+         "Tonsillar exudate"
+        ],
+        [
+         "<strong>Lymph nodes</strong>",
+         "Painless lymphadenopathy",
+         "Painful lymphadenopathy"
+        ],
+        [
+         "<strong>Other</strong>",
+         "URTI symptoms",
+         "Systemic symptoms; <strong>test for strep throat</strong> — timely penicillin prevents <strong>rheumatic fever</strong>"
+        ]
+       ],
+       "lead": "<p><strong>Pharyngitis</strong> — inflammation of the pharynx; presents as sore throat</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Epiglottitis",
+        "Croup"
+       ],
+       "rows": [
+        [
+         "<strong>Who</strong>",
+         "Young children",
+         "Common illness in children"
+        ],
+        [
+         "<strong>Organism</strong>",
+         "<em><strong>H. influenzae</strong></em><strong> type B (Hib)</strong>; ↓ incidence with Hib vaccine",
+         "Parainfluenza, influenza, RSV"
+        ],
+        [
+         "<strong>Features</strong>",
+         "Pain, airway obstruction, <strong>uncontrollable drooling</strong>",
+         "Fever, <strong>barking cough</strong>, stridor, hoarseness"
+        ]
+       ]
+      }
+     ],
+     "covers": [
+      {
+       "num": "03",
+       "name": "Tuberculosis and NTM",
+       "key": "resp-w8-03"
+      }
+     ],
+     "kpgrid": [
+      [
+       "Diagnose and classify pneumonia",
+       "CXR",
+       "The gold standard. Atypicals do NOT show on Gram stain."
+      ],
+      [
+       "Community-acquired: empiric drugs",
+       "Any comorbidities?",
+       [
+        [
+         "No comorbidities",
+         "1st macrolide (local resistance < 25%), 2nd doxycycline, 3rd amoxicillin"
+        ],
+        [
+         "Elderly or comorbid",
+         "fluoroquinolone (levofloxacin), or amoxicillin-clavulanate or a cephalosporin + macrolide or doxycycline"
+        ]
+       ],
+       1
+      ],
+      [
+       "Hospital-acquired (Pseudomonas)",
+       "Pip-tazo + vancomycin",
+       "Piperacillin/tazobactam"
+      ],
+      [
+       "Tuberculosis treatment",
+       "6 months",
+       [
+        [
+         "All 6 months",
+         "INH + B6 + rifampin"
+        ],
+        [
+         "First 2 months add",
+         "pyrazinamide + ethambutol"
+        ]
+       ]
+      ],
+      [
+       "Secondary TB",
+       "Favours the apices",
+       ""
+      ],
+      [
+       "PCP prophylaxis",
+       "CD4 < 200",
+       ""
+      ],
+      [
+       "Strep throat",
+       "Treat promptly",
+       "To prevent rheumatic fever"
+      ]
+     ]
+    },
+    {
+     "id": "resp-w8-03",
+     "num": "03",
+     "name": "Tuberculosis and NTM",
+     "hasNote": false,
+     "coveredBy": {
+      "num": "02",
+      "name": "Pneumonia",
+      "key": "resp-w8-02"
+     }
+    },
+    {
+     "id": "resp-w8-04",
+     "num": "04",
+     "name": "Approach to Pulmonary Nodules and Masses",
+     "hasNote": true,
+     "title": "Lung Nodules and Masses",
+     "covers": [
+      {
+       "num": "01",
+       "name": "Hemoptysis",
+       "key": "resp-w8-01"
+      }
+     ],
+     "framing": "<p>One question for every lung lump: <strong>benign or malignant, and what test decides it?</strong> Size and risk set the follow-up of a nodule. Staging then decides between resection, radiation, chemoradiation and palliation.</p>",
+     "keypoints": "<p><strong>Mass &gt; 3 cm; nodule &lt; 3 cm</strong>; &lt; 7 mm likely benign. <strong>Pleural or pericardial effusion = stage IV.</strong> Lung cancer: stage I-II resect or radiate, III chemoradiation, IV palliative. Thyroid nodules and head and neck masses now sit in the ENT block.</p>",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/1ff482391be1.svg",
+       "alt": "pulmonary nodule overview.svg",
+       "w": 862,
+       "h": 1484,
+       "interactive": "charts/resp-w8-04_2/",
+       "flow": {
+        "take": "One or many? Then size and risk.",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Spot on the lung",
+          "q": "Where is the cutoff between nodule and mass?",
+          "p": [
+           "Mass: **over 3 cm**. Nodule: under 3 cm",
+           "**Risk** rises with size, smoking and spiculation"
+          ],
+          "m": [
+           [
+            "Which feature changes the cancer risk?",
+            [
+             [
+              "Patient",
+              "age, smoking, emphysema, family history raise it"
+             ],
+             [
+              "Size",
+              "bigger is worse"
+             ],
+             [
+              "Edge",
+              "spiculated raises it"
+             ],
+             [
+              "Position",
+              "upper lobe raises it"
+             ],
+             [
+              "Density",
+              "semisolid > solid > ground glass"
+             ],
+             [
+              "Calcification",
+              "lowers it"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "More than one nodule?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Benign causes",
+            "q": "Name one of each kind.",
+            "p": [
+             "Causes: **infection**, inflam­mation, inhaled dust"
+            ],
+            "w": "Yes, and no cancer is found",
+            "m": [
+             [
+              "Multiple benign nodules: which kind, which cause?",
+              [
+               [
+                "Infection",
+                "histoplasmosis, tuberculosis"
+               ],
+               [
+                "Inflammatory",
+                "vasculitis"
+               ],
+               [
+                "Inhaled",
+                "silicosis, asbestosis"
+               ],
+               [
+                "Idiopathic",
+                "sarcoidosis"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           },
+           {
+            "k": "stop",
+            "t": "Metastases",
+            "q": "From where?",
+            "p": [
+             "Spread from a **tumour elsewhere**"
+            ],
+            "w": "Yes, with a primary tumour"
+           }
+          ],
+          "no": "No: a single nodule"
+         },
+         {
+          "k": "ask",
+          "t": "Small and low risk?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Watch",
+            "q": "Which size needs no routine follow-up?",
+            "p": [
+             "Under **6 mm**: no routine follow-up",
+             "Likely **benign**: hamartoma, granuloma"
+            ],
+            "m": [
+             [
+              "Single nodule: which size gets what follow-up?",
+              [
+               [
+                "Under 6 mm, low risk",
+                "no routine follow-up"
+               ],
+               [
+                "6 to 8 mm",
+                "CT at 6–12 months"
+               ],
+               [
+                "Over 8 mm",
+                "CT at 3 months, PET/CT or tissue sampling"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: over 8 mm or high risk"
+         },
+         {
+          "k": "do",
+          "t": "Look for spread",
+          "q": "Which two scans?",
+          "p": [
+           "**PET** for the body",
+           "**MRI brain**: PET cannot see brain metastases"
+          ]
+         },
+         {
+          "k": "ask",
+          "t": "Where is the lesion?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "CT-guided needle biopsy",
+            "q": "What can go wrong?",
+            "p": [
+             "**Risk**: pneumothorax"
+            ],
+            "w": "Peripheral"
+           },
+           {
+            "k": "go",
+            "t": "Bronchoscopy or EBUS",
+            "q": "Why pick the site with care?",
+            "p": [
+             "One biopsy for **stage and diagnosis**"
+            ],
+            "w": "Central"
+           }
+          ],
+          "no": "Then stage it",
+          "lab": ""
+         },
+         {
+          "k": "ask",
+          "t": "Metastasis or malignant effusion?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Stage IV",
+            "q": "What is the treatment?",
+            "p": [
+             "**Palliative** chemotherapy, with or without radiation",
+             "Pleural or pericardial **effusion** counts"
+            ]
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "end",
+          "t": "Stages I to III",
+          "q": "Which treatment for which stage?",
+          "p": [
+           "Stages I–II: **resect**, or radiation",
+           "Stage III: **chemotherapy + radiation**"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "t": "note",
+       "html": "<h5>Pulmonary nodules and masses</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Size first: over 3 cm is a mass."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Mass &gt; 3 cm; nodule &lt; 3 cm</strong></mark></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Benign",
+        "Malignant"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Solitary</strong></mark><br><mark class=\"lo\">(<strong>&lt; 7 mm likely benign, &gt; 7 mm likely malignant</strong>)</mark>",
+         "<mark class=\"lo\">Hamartoma, granuloma, abscess, rheumatoid nodule, infarction</mark>",
+         "<mark class=\"lo\">Lung cancer, lymphoid, carcinoid tumour (airway-centric)</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Multiple</strong></mark> <a class=\"hy\" data-q=\"resp-w8-new-q12-12\" href=\"qbank.html#block=resp&amp;q=resp-w8-new-q12-12\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a>",
+         "<mark class=\"lo\">Infection (fungal histoplasmosis, TB); inflammatory (vasculitis); inhalational (silicosis, asbestosis); idiopathic (sarcoidosis)</mark>",
+         "<mark class=\"lo\">Metastatic &gt; benign</mark><br><mark class=\"lo\"><strong>Pleural effusion = stage IV</strong></mark><br><mark class=\"lo\"><strong>Pericardial effusion = stage IV</strong></mark>"
+        ]
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Lung cancer</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Adenocarcinoma is commonest. Small cell and squamous sit centrally and cause symptoms."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Non-small cell</strong>: adenocarcinoma (most common), squamous cell carcinoma, large cell carcinoma</li><li><strong>Small cell</strong> (most common in smokers)</li><li><strong>\"S\" cancers are central</strong> — bulky and symptomatic</li><li><strong>Presentation</strong>: cough, dyspnea, chest pain, hemoptysis, constitutional symptoms, clubbing — or <strong>ASYMPTOMATIC</strong></li><li><mark class=\"lo\"><strong>Risk factors</strong>: age, smoking, emphysema, FHx; nodule size, spiculation, upper lobe; CT density (semisolid &gt; solid &gt; ground glass); <strong>calcification (↓ risk)</strong></mark></li><li><strong>Metastatic sites</strong>: pleura, liver (jaundice, hepatomegaly), bone (pathologic fracture), brain, adrenals</li><li><strong>Important presentations</strong>: central airway obstruction, SVC obstruction, Pancoast tumour, paraneoplastic syndromes (SIADH, hypercalcemia, Lambert-Eaton, hypertrophic osteoarthropathy)</li></ul>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/0fdcfbea5ae1.png",
+       "alt": "Single pulmonary nodule follow-up table by size and risk",
+       "cap": "Follow-up of a single nodule by size and risk: &lt; 6 mm low risk needs no routine follow-up; &gt; 8 mm warrants CT at 3 months, PET/CT or tissue sampling."
+      },
+      {
+       "t": "note",
+       "html": "<h5>Workup and treatment</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Look for metastases, then one biopsy for both stage and diagnosis."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>PET / MRI brain</strong> — rule out metastasis</mark></li><li><mark class=\"lo\"><strong>Biopsy</strong> — stage and diagnose</mark></li><li><mark class=\"lo\">Stages I-II: surgical resection or radiation</mark></li><li><mark class=\"lo\">Stage III: chemotherapy + radiotherapy</mark></li><li><mark class=\"lo\">Stage IV: palliative chemotherapy ± radiation</mark></li></ul>"
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li><mark class=\"lo\">Biopsy route: <strong>peripheral → CT-guided transthoracic needle</strong> (pneumothorax risk); <strong>central → bronchoscopy / EBUS</strong></mark></li><li>Pick the biopsy site that gives <strong>stage and diagnosis in one procedure</strong></li></ul>"
+      }
+     ],
+     "kpgrid": [
+      [
+       "Mass or nodule?",
+       "3 cm divides them",
+       [
+        [
+         "Mass",
+         "> 3 cm"
+        ],
+        [
+         "Nodule",
+         "< 3 cm"
+        ],
+        [
+         "Likely benign",
+         "< 7 mm"
+        ]
+       ]
+      ],
+      [
+       "Pleural or pericardial effusion",
+       "Stage IV",
+       ""
+      ],
+      [
+       "Lung cancer treatment",
+       "By stage",
+       [
+        [
+         "Stage I-II",
+         "resect or radiate"
+        ],
+        [
+         "Stage III",
+         "chemoradiation"
+        ],
+        [
+         "Stage IV",
+         "palliative"
+        ]
+       ]
+      ],
+      [
+       "Thyroid nodules, head and neck masses",
+       "In the ENT block",
+       "They now sit there"
+      ]
+     ]
+    },
+    {
+     "id": "resp-w8-05",
+     "num": "05",
+     "name": "Pleura and Mediastinum Pathology",
+     "hasNote": false,
+     "coveredBy": {
+      "num": "07",
+      "name": "Respiratory Pharmacology",
+      "key": "resp-w6-07"
+     }
+    },
+    {
+     "id": "resp-w8-06",
+     "num": "06",
+     "name": "Pediatric Asthma",
+     "hasNote": true,
+     "title": "Asthma Drugs, Pediatric Asthma and Treatment Review",
+     "covers": [
+      {
+       "num": "07",
+       "name": "Cystic Fibrosis",
+       "key": "resp-w8-07"
+      },
+      {
+       "num": "—",
+       "name": "In Class - Epistaxis",
+       "key": "resp-w8-in-class-epistaxis"
+      }
+     ],
+     "framing": "<p>The respiratory drug classes, organised by <strong>what they do to airway tone and inflammation</strong> (↑ cAMP to relax, block M3 to stop constriction, suppress inflammation), then the <strong>stepwise asthma plan by age</strong>. The page closes with a treatment review across the block. The pediatric airway and neck material is in the ENT block.</p>",
+     "keypoints": "<p><strong>ICS is 1st-line for asthma; never LABA monotherapy</strong>, always with ICS. SABA/LABA work through <strong>↑ cAMP</strong>; methylxanthines and roflumilast stop its breakdown; <strong>ipratropium/tiotropium block M3</strong>. Theophylline has a <strong>narrow therapeutic index</strong> (CYP1A2). Rinse after ICS to prevent <strong>thrush</strong>. <strong>A spacer raises MDI deposition from 2-10% to 30%.</strong></p>",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/776f12f639b1.svg",
+       "alt": "pediatric asthma overview.svg",
+       "w": 1152,
+       "h": 1374,
+       "interactive": "charts/resp-w8-06_2/",
+       "flow": {
+        "take": "Red flag? If not, age decides the test and the next step.",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Child who wheezes",
+          "q": "What do you look for first?",
+          "p": [
+           "**Not every wheeze** is asthma",
+           "Look for a **red flag** first"
+          ]
+         },
+         {
+          "k": "ask",
+          "t": "Acute attack?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Asthma exacerbation",
+            "q": "Which drugs, and what oxygen target?",
+            "p": [
+             "Nebulized **SABA + ipratropium**, oral steroids",
+             "Keep oxygen saturation at **93-95%** (children 94-98%)"
+            ],
+            "m": [
+             [
+              "During an attack: what do you follow or avoid?",
+              [
+               [
+                "Follow",
+                "peak expiratory flow, for improvement"
+               ],
+               [
+                "Avoid",
+                "NSAIDs, beta blockers, sedatives"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Any red flag?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Probably not asthma",
+            "q": "Name three red flags.",
+            "p": [
+             "Red flags: **before 6 months**, stridor, clubbing",
+             "Also **daily productive cough**, failure to thrive"
+            ],
+            "m": [
+             [
+              "Which red flag suggests what?",
+              [
+               [
+                "Asymmetric sounds or imaging",
+                "foreign body"
+               ],
+               [
+                "Cough with eating or drinking",
+                "aspiration"
+               ],
+               [
+                "Family history",
+                "cystic fibrosis"
+               ],
+               [
+                "No benefit from medications",
+                "(no single cause named in the lecture)"
+               ],
+               [
+                "Sudden onset, no history",
+                "(no single cause named in the lecture)"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Aged 1 to 5?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Preschool asthma",
+            "q": "How is it diagnosed, and what is added after ICS?",
+            "p": [
+             "Document **obstruction that reverses**, no spirometry",
+             "After medium-dose ICS: **add LTRA**"
+            ],
+            "m": [
+             [
+              "Under 5: what comes at each step?",
+              [
+               [
+                "Step 1",
+                "environmental control"
+               ],
+               [
+                "Step 2",
+                "low-dose ICS, 200 mcg/day"
+               ],
+               [
+                "Step 3",
+                "medium-dose ICS, 201–400 mcg/day"
+               ],
+               [
+                "Step 4",
+                "add a leukotriene receptor antagonist (LTRA)"
+               ],
+               [
+                "Avoid",
+                "combination inhalers, oral prednisone if possible"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: 6 or older"
+         },
+         {
+          "k": "do",
+          "t": "Prove it with lung function",
+          "q": "What counts as proof?",
+          "p": [
+           "FEV1 rises **12% or more** after bronchodilator",
+           "Or a positive **methacholine** challenge"
+          ]
+         },
+         {
+          "k": "ask",
+          "t": "Uncontrolled on low-dose ICS?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Raise the ICS dose",
+            "q": "What comes after that?",
+            "p": [
+             "Go to **medium dose**, 201–400 mcg/day",
+             "Then add a **LABA or LTRA**, then prednisone"
+            ],
+            "w": "Yes, aged 6 to 11"
+           },
+           {
+            "k": "go",
+            "t": "Add a LABA",
+            "q": "What must it be given with?",
+            "p": [
+             "**Never** a LABA without an ICS",
+             "Next: **medium-dose ICS**, with or without LTRA"
+            ],
+            "w": "Yes, aged 12 or over",
+            "m": [
+             [
+              "Aged 12 or over: what comes after the LABA?",
+              [
+               [
+                "Step 4",
+                "medium-dose ICS and/or add LTRA"
+               ],
+               [
+                "Step 5",
+                "prednisone"
+               ],
+               [
+                "Step 6",
+                "consider anti-IgE"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: well controlled"
+         },
+         {
+          "k": "end",
+          "t": "Keep it controlled",
+          "q": "What do you check before any step up?",
+          "p": [
+           "Before a step up: check **technique and adherence**",
+           "Use a **spacer** with every metered-dose inhaler"
+          ],
+          "m": [
+           [
+            "Controlled asthma: what is the limit for each sign?",
+            [
+             [
+              "Daytime symptoms",
+              "under 4 days a week"
+             ],
+             [
+              "Night symptoms",
+              "under 1 night a week"
+             ],
+             [
+              "Reliever",
+              "under 4 doses a week"
+             ],
+             [
+              "FEV1 or peak flow",
+              "over 90% of personal best"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         }
+        ]
+       }
+      },
+      {
+       "t": "note",
+       "html": "<h5>Autonomic control of the airway</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Inflammation and parasympathetic tone narrow the airway. Beta-2 opens it."
+      },
+      {
+       "t": "list",
+       "html": "<p><mark class=\"lo\">Bronchoconstriction is mediated by <strong>inflammatory processes and parasympathetic tone</strong>.</mark></p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Class",
+        "Examples",
+        "Mechanism",
+        "Indications",
+        "Adverse effects"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Inhaled β2-agonists</strong></mark>",
+         "<mark class=\"lo\"><strong>SABA</strong>: <strong>salbutamol/albuterol</strong> (MDI, DPI), terbutaline (DPI)</mark><br><mark class=\"lo\"><strong>LABA</strong>: <strong>formoterol</strong> (DPI), <strong>salmeterol</strong> (DPI)</mark>",
+         "<mark class=\"lo\">Facilitate conversion of adenylate cyclase (AC) to cAMP → relaxes bronchial smooth muscle</mark><br>Vasodilation; enhance mucociliary clearance; inhibit mast cell mediator release; respiratory stimulant",
+         "Acute or recurrent bronchospasm<br>Exercise-induced bronchospasm prophylaxis<br><mark class=\"lo\"><strong>Do NOT use LABA monotherapy for asthma — combine with ICS</strong></mark>",
+         "<mark class=\"lo\">Hypoxemia; <strong>tremors</strong>; nervousness, anxiety, insomnia; <strong>palpitations, tachycardia, arrhythmias</strong>; flushing, hypotension; hypokalemia; <strong>tachyphylaxis</strong> (tolerance)</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Muscarinic antagonists</strong> (anticholinergics)</mark>",
+         "<mark class=\"lo\"><strong>Ipratropium</strong> (MDI, nebulized; 4-6 h)</mark><br><mark class=\"lo\"><strong>Tiotropium</strong> (24 h)</mark><br>Atropine",
+         "<mark class=\"lo\">Competitively inhibit the <strong>M3 muscarinic receptor</strong>, preventing bronchoconstriction</mark>",
+         "COPD<br>Acute and chronic asthma",
+         "<mark class=\"lo\"><strong>Dry mouth</strong>; ↑ intraocular pressure, urinary retention, tachycardia</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Methylxanthines</strong></mark>",
+         "<mark class=\"lo\"><strong>Theophylline</strong></mark><br>Caffeine (&lt; 5 mg/kg; 2-4 h)",
+         "<mark class=\"lo\">Inhibit phosphodiesterase (which hydrolyzes cAMP) → ↑ cAMP</mark><br>Block adenosine A1 and A2 receptors; prostaglandin antagonist; inhibit Ca2+ influx into smooth muscle",
+         "<strong>Limited use — narrow therapeutic index</strong><br>COPD (3rd line), asthma (3rd line)",
+         "<mark class=\"lo\">Neurotoxicity (seizures, tremor); cardiotoxicity (tachycardia, arrhythmias); LES reflux, nausea; diuretic</mark><br><mark class=\"lo\"><strong>Metabolized by CYP1A2</strong></mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Inhaled corticosteroids</strong></mark>",
+         "<mark class=\"lo\"><strong>Budesonide</strong>, <strong>fluticasone</strong>, beclomethasone, mometasone</mark>",
+         "<mark class=\"lo\">Anti-inflammatory; inhibit cytokine synthesis (IL-1, IL-2); inactivate NF-κB, which induces TNF-α</mark>",
+         "COPD<br><strong>Acute and chronic asthma (1st line)</strong><br><strong>Reverse β2-agonist tachyphylaxis</strong>",
+         "<mark class=\"lo\">Sore mouth, hoarseness</mark><br><mark class=\"lo\"><strong>Oral thrush — rinse after use</strong></mark><br><mark class=\"lo\"><strong>Metabolized by CYP3A4</strong></mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Leukotriene receptor antagonists</strong></mark>",
+         "<mark class=\"lo\"><strong>Montelukast</strong>, <strong>zafirlukast</strong>, zileuton (5-lipoxygenase inhibitor, not a receptor antagonist)</mark>",
+         "<mark class=\"lo\">Anti-inflammatory; block leukotriene receptors (CysLT1); inhibit bronchoconstriction</mark>",
+         "Allergic rhinitis; exercise-induced bronchoconstriction; <strong>aspirin-induced asthma</strong>; post-viral bronchial hyperreactivity",
+         "<mark class=\"lo\">Nausea</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>PDE-4 inhibitors</strong></mark>",
+         "<mark class=\"lo\"><strong>Roflumilast</strong></mark>",
+         "<mark class=\"lo\">Anti-inflammatory; inhibit PDE-4 → ↑ cAMP</mark>",
+         "Severe COPD with chronic bronchitis",
+         "<mark class=\"lo\">N/V/D</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Anti-IgE mAb</strong></mark>",
+         "<mark class=\"lo\"><strong>Omalizumab</strong> — SC every 2-4 weeks</mark>",
+         "<mark class=\"lo\">Binds free serum IgE at the Fc region; targets the Th2 pathway</mark>",
+         "Severe allergic asthma with ↑ IgE",
+         "<mark class=\"lo\">Generally well tolerated, but very expensive</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Anti-IL-5 mAb</strong></mark>",
+         "<mark class=\"lo\"><strong>Mepolizumab</strong> (IL-5 itself) — SC every 4 weeks</mark><br><mark class=\"lo\"><strong>Reslizumab</strong> (IL-5 itself) — IV every 4 weeks</mark><br><mark class=\"lo\"><strong>Benralizumab</strong> (IL-5 receptor α)</mark>",
+         "<mark class=\"lo\">Prevent IL-5-mediated eosinophil differentiation, maturation, activation and survival</mark>",
+         "Severe eosinophilic asthma",
+         "—"
+        ]
+       ],
+       "lead": "<p><strong>Respiratory drug classes</strong></p>"
+      },
+      {
+       "t": "more",
+       "title": "Adrenergic and cholinergic receptors",
+       "blocks": [
+        {
+         "t": "table",
+         "cols": [
+          "",
+          "Adrenergic receptors (GPCRs)",
+          "Cholinergic receptors"
+         ],
+         "rows": [
+          [
+           "<strong>Ligands</strong>",
+           "Epinephrine, dopamine, norepinephrine",
+           "Acetylcholine"
+          ],
+          [
+           "<strong>Location</strong>",
+           "<strong>Effector organs of the SNS</strong>",
+           "<strong>All ganglia of the SNS and PSNS</strong>; <strong>effector organs of the PSNS</strong>; sweat glands in the SNS<br><strong>Muscarinic</strong>: GPCRs on effector organs (PSNS, sweat glands) and in the brain"
+          ],
+          [
+           "<strong>Termination</strong>",
+           "Neuronal reuptake (avoids resynthesis); breakdown by <strong>monoamine oxidase</strong>; degradation by <strong>COMT</strong>",
+           "—"
+          ],
+          [
+           "<strong>Airway-relevant receptor</strong>",
+           "<strong>β2: vasodilation, bronchodilation, uterine relaxation, glycolysis, direct effect on skeletal muscle</strong>",
+           "<strong>M3: mucus production and bronchoconstriction</strong>"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Inhaled delivery</h5>"
+      },
+      {
+       "t": "main",
+       "html": "A spacer gets more drug into the lung."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Inhalation gives the best lung delivery with limited systemic effects</strong></li><li>Most effective drugs: <strong>1-5 μm</strong> diameter, moderate lipophilicity, low systemic activity, high therapeutic ratio</li><li>&gt; 10 μm deposit in the mouth/pharynx; &lt; 0.5 μm are inhaled and exhaled without depositing</li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Device",
+        "Lung deposition"
+       ],
+       "rows": [
+        [
+         "<strong>Metered dose inhaler (MDI)</strong>",
+         "2-10% — improved with a spacer"
+        ],
+        [
+         "<strong>Spacer / aerochamber</strong> — slows particles; recommended for all MDIs",
+         "<strong>30%</strong>"
+        ],
+        [
+         "<strong>Dry powder inhaler (DPI)</strong> — breath-actuated, less coordination needed",
+         "20-30%"
+        ],
+        [
+         "<strong>Nebulizer</strong> — elderly, cognitive impairment, hospitalized; not used under COVID-19 protocols",
+         "2-12% — poor delivery"
+        ]
+       ]
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Step",
+        "Children &lt; 5",
+        "Children 6-11",
+        "Children &gt; 12"
+       ],
+       "rows": [
+        [
+         "1",
+         "<mark class=\"lo\">Environmental control</mark>",
+         "<mark class=\"lo\">Environmental control</mark>",
+         "<mark class=\"lo\">Environmental control</mark>"
+        ],
+        [
+         "2",
+         "<mark class=\"lo\">Low-dose ICS (200 mcg/day)</mark>",
+         "<mark class=\"lo\">Low-dose ICS (200 mcg/day)</mark>",
+         "<mark class=\"lo\">Low-dose ICS</mark>"
+        ],
+        [
+         "3",
+         "<mark class=\"lo\">Medium-dose ICS (201-400 mcg/day)</mark>",
+         "<mark class=\"lo\">Medium-dose ICS (201-400 mcg/day)</mark>",
+         "<mark class=\"lo\">Add LABA</mark>"
+        ],
+        [
+         "4",
+         "<mark class=\"lo\">Add LTRA</mark>",
+         "<mark class=\"lo\">Add <strong>LABA</strong> or LTRA</mark>",
+         "<mark class=\"lo\">Medium-dose ICS and/or add LTRA</mark>"
+        ],
+        [
+         "5",
+         "—",
+         "<mark class=\"lo\"><strong>Prednisone</strong></mark>",
+         "<mark class=\"lo\">Prednisone</mark>"
+        ],
+        [
+         "6",
+         "—",
+         "—",
+         "<mark class=\"lo\">Consider anti-IgE</mark>"
+        ]
+       ],
+       "lead": "<p><strong>Pediatric asthma — stepwise management</strong>. Under 5: <strong>avoid combination inhalers and oral prednisone if possible</strong>.</p>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/137fe1688a3e.jpg",
+       "alt": "2021 Asthma Management Continuum for preschoolers, children and adults",
+       "cap": "2021 asthma continuum: confirm the diagnosis, then SABA or budesonide/formoterol as needed on top of ICS by dose, adding LABA/LTRA by age; reassess control, technique and adherence at every step."
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/a8020f50715c.jpg",
+       "alt": "2017 Severe Asthma Management Continuum",
+       "cap": "Severe asthma: after high-dose ICS + LABA, assess the phenotype, then consider omalizumab (allergic, IgE 30-1300 IU/mL), anti-IL-5 (eosinophils ≥ 150-300 cells/μL) or chronic prednisone."
+      },
+      {
+       "t": "more",
+       "title": "Combination inhalers and their colours",
+       "blocks": [
+        {
+         "t": "table",
+         "cols": [
+          "Product",
+          "ICS + LABA",
+          "Colour"
+         ],
+         "rows": [
+          [
+           "<strong>Advair</strong>",
+           "Fluticasone + salmeterol",
+           "Purple"
+          ],
+          [
+           "<strong>Symbicort</strong>",
+           "Budesonide + formoterol",
+           "Red"
+          ],
+          [
+           "<strong>Zenhale</strong>",
+           "Mometasone + formoterol",
+           "Blue"
+          ]
+         ],
+         "lead": "<p><strong>Combination asthma products</strong></p>"
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Using an inhaler with spacer + mouthpiece</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Shake, press, breathe in slowly, hold for 10 seconds."
+      },
+      {
+       "t": "list",
+       "html": "<ol><li>Open</li><li>Shake</li><li>Insert</li><li>Press down</li><li>Slow deep breath in, hold for 10 s</li><li>If another puff is needed, wait 30 s and repeat steps 2-5</li><li>Drink or brush teeth</li></ol><h5>Asthma exacerbation</h5><ul><li>Target <strong>SpO2 93-95%</strong> (children 94-98%); nebulizers (SABA, SAMA); oral steroids; monitor PEF for improvement</li><li><strong>Avoid: NSAIDs, beta blockers, sedatives</strong></li></ul>"
+      },
+      {
+       "t": "callout",
+       "kind": "warning",
+       "title": "Never LABA alone in asthma",
+       "html": "<p><mark class=\"lo\">LABA monotherapy is contraindicated in asthma — it must be combined with an ICS (as in Advair, Symbicort, Zenhale).</mark></p>"
+      },
+      {
+       "t": "more",
+       "title": "Treatment review: chest conditions",
+       "blocks": [
+        {
+         "t": "table",
+         "cols": [
+          "Condition",
+          "Treatment"
+         ],
+         "rows": [
+          [
+           "High altitude",
+           "Rapid descent to sea level, supplemental O2, bedrest"
+          ],
+          [
+           "Obesity hypoventilation syndrome",
+           "Weight loss, positive airway pressure (bi-level PAP)"
+          ],
+          [
+           "COPD",
+           "Palliative care; O2 = 88-92%; LABA, LAMA, dual bronchodilators, inhaled corticosteroids<br><strong>Exacerbation</strong>: bronchodilators (SABA, SAMA), oral prednisone, antibiotics (ceftriaxone + azithromycin), O2 and BiPAP PRN"
+          ],
+          [
+           "<mark class=\"lo\">Cystic fibrosis</mark>",
+           "<mark class=\"lo\"><strong>Nutrition</strong>: fat-soluble vitamins, pancreatic enzymes, calories (NG feeds, G tube, TPN)</mark><br><mark class=\"lo\"><strong>Mechanical</strong>: percussion, postural drainage, positive expiratory physiotherapy, oscillating devices, thAIRapy vest, BiPAP, exercise</mark><br><mark class=\"lo\"><strong>Airway clearance</strong>: slow inhale, long open-mouth exhale; coughing</mark><br><mark class=\"lo\">DNase (aerosolized dornase alfa); inhaled hypertonic saline; azithromycin</mark><br><mark class=\"lo\"><strong>CF modulators — Trikafta = ivacaftor (potentiator; opens Cl- channels) + tezacaftor (corrector; chaperones misfolded protein) + elexacaftor</strong></mark><br><mark class=\"lo\">Lung transplant — <strong>FEV1 &lt; 30%</strong>, severe hypoxemia and/or hypercapnia, multiple admissions, major hemoptysis</mark><br><mark class=\"lo\">Gene therapy: mRNA, gene transfer, gene editing</mark>"
+          ],
+          [
+           "Idiopathic pulmonary fibrosis",
+           "<strong>Lung transplant</strong> — younger patients; <strong>antifibrotics (pirfenidone, nintedanib)</strong> slow progression; <strong>corticosteroids are NOT effective</strong>"
+          ],
+          [
+           "Sarcoidosis",
+           "<strong>Stages I-II: can resolve spontaneously</strong>; stages III-IV: corticosteroids, other immunosuppressants"
+          ],
+          [
+           "Pneumonia",
+           "CAP, no comorbidities: 1st <strong>macrolide</strong> (if local pneumococcal resistance &lt; 25%), 2nd <strong>doxycycline</strong>, 3rd <strong>amoxicillin</strong><br>CAP, elderly or comorbid: <strong>fluoroquinolone (levofloxacin)</strong>, or <strong>amoxicillin-clavulanate or a cephalosporin PLUS a macrolide or doxycycline</strong><br>Nosocomial: <strong>piperacillin/tazobactam + vancomycin</strong><br>Fungal: endemic — itraconazole or fluconazole; disseminated — amphotericin B, newer azoles<br>HIV, CD4+ &lt; 200: <em>P. jirovecii</em> prophylaxis — TMP-SMX, pentamidine, dapsone, atovaquone<br>Viral: supportive; oseltamivir, zanamivir ↓ duration by 24 h"
+          ],
+          [
+           "Hemoptysis",
+           "Treat the cause: neoplasm — radiation, surgery, chemo; bronchitis — rest, hydration, NSAIDs (no antibiotics); bronchiectasis — oral antibiotics; pneumonia — antimicrobials; abscess — antibiotics, surgery if very large; TB — RIPE; vasculitis — prednisone"
+          ],
+          [
+           "DVT",
+           "Prophylaxis/acute: unfractionated heparin, LMWH (enoxaparin); long-term: DOACs (rivaroxaban, apixaban)"
+          ],
+          [
+           "PE",
+           "Anticoagulation: heparin, direct thrombin/factor Xa inhibitors"
+          ],
+          [
+           "Pleural effusion",
+           "Serial thoracentesis, indwelling pleural catheter, chest tube and talc pleurodesis"
+          ],
+          [
+           "Pneumothorax",
+           "Needle decompression, chest tube"
+          ],
+          [
+           "Lung cancer",
+           "Stages I-II: resection or radiation; III: chemo + radiotherapy; IV: palliative chemo ± radiation"
+          ]
+         ],
+         "lead": "<p><strong>Treatment review — lower respiratory</strong></p>"
+        },
+        {
+         "t": "figure",
+         "src": "assets/figures/2d9f2ef0e2b1.jpg",
+         "alt": "COPD management continuum",
+         "cap": "COPD treatment layers build as impairment worsens: integrated care + vaccines + prn short-acting bronchodilator for all, then long-acting inhalers, rehab, oral therapies, long-term O2, transplant."
+        }
+       ]
+      },
+      {
+       "t": "more",
+       "title": "Treatment review: ear, nose, throat and neck",
+       "blocks": [
+        {
+         "t": "table",
+         "cols": [
+          "Condition",
+          "Treatment"
+         ],
+         "rows": [
+          [
+           "Thyroid nodules",
+           "Bethesda system; total thyroidectomy → levothyroxine for life"
+          ],
+          [
+           "Sialolithiasis",
+           "Gland massage, bimanual stone expression, hydration, sialagogues, antibiotics, surgical excision"
+          ],
+          [
+           "Sialadenitis",
+           "Gland massage, <strong>warm compress</strong>, hydration, sialagogues, <strong>antibiotics</strong>; reassess in 3 days"
+          ],
+          [
+           "Salivary gland tumours",
+           "Surgical excision (diagnostic + therapeutic), preserve facial nerve; radiation"
+          ],
+          [
+           "Head and neck cancer",
+           "Early: excision, radiation; advanced: excision + radiation, chemo + radiation"
+          ],
+          [
+           "Allergic rhinitis",
+           "Allergen avoidance; <strong>intranasal corticosteroids (&gt; age 2)</strong>; EpiPen; antihistamines, mast cell stabilizers; decongestants — <strong>rhinitis medicamentosa, 3-7 days ONLY</strong>; immunotherapy; turbinate reduction"
+          ],
+          [
+           "Acute bacterial rhinosinusitis",
+           "<strong>Watch and wait 7-10 days</strong> (1st line); <strong>intranasal corticosteroids, saline irrigation</strong> (1st line); antibiotics if &gt; 7 days or unwell — <strong>amoxicillin</strong>, azithromycin, TMP-SMX"
+          ],
+          [
+           "Chronic rhinosinusitis",
+           "<strong>Intranasal corticosteroids</strong>, saline irrigation, FESS; <strong>+ polyposis</strong> (more aggressive): <strong>oral corticosteroids</strong>"
+          ],
+          [
+           "Epistaxis",
+           "ABCs; reverse coagulopathy; <strong>anterior nasal pressure</strong> (10-15 min); unilateral silver nitrate cautery (outside in); packing (tampon, <strong>ribbon gauze</strong>, posterior); Floseal, tranexamic acid; surgery (ligate anterior ethmoid and sphenopalatine arteries); IR (embolize external carotid branches, NOT anterior ethmoid arteries)"
+          ]
+         ],
+         "lead": "<p><strong>Treatment review — ENT and head and neck</strong> (conditions treated above — hoarseness, croup, foreign body, tonsillitis, congenital cysts, dysphagia, Lemierre's, mucormycosis — are not repeated)</p>"
+        }
+       ]
+      }
+     ],
+     "kpgrid": [
+      [
+       "Asthma: 1st line",
+       "ICS",
+       "Inhaled corticosteroid"
+      ],
+      [
+       "LABA in asthma",
+       "Never alone",
+       "Always with ICS"
+      ],
+      [
+       "↑ cAMP",
+       "Two ways",
+       [
+        [
+         "SABA/LABA",
+         "work through ↑ cAMP"
+        ],
+        [
+         "Methylxanthines, roflumilast",
+         "stop its breakdown"
+        ]
+       ]
+      ],
+      [
+       "Ipratropium, tiotropium",
+       "Block M3",
+       ""
+      ],
+      [
+       "Theophylline",
+       "Narrow therapeutic index",
+       "CYP1A2"
+      ],
+      [
+       "After an ICS",
+       "Rinse",
+       "Prevents thrush"
+      ],
+      [
+       "Spacer on an MDI",
+       "2-10% becomes 30%",
+       "Lung deposition"
+      ]
+     ]
+    },
+    {
+     "id": "resp-w8-07",
+     "num": "07",
+     "name": "Cystic Fibrosis",
+     "hasNote": false,
+     "coveredBy": {
+      "num": "06",
+      "name": "Pediatric Asthma",
+      "key": "resp-w8-06"
+     }
+    },
+    {
+     "id": "resp-w8-in-class-epistaxis",
+     "num": "—",
+     "name": "In Class - Epistaxis",
+     "hasNote": false,
+     "coveredBy": {
+      "num": "06",
+      "name": "Pediatric Asthma",
+      "key": "resp-w8-06"
+     }
+    }
+   ]
+  }
+ ],
+ "curated": "hand-edited 2026-09-27; do not regenerate blindly from the PDFs"
+}

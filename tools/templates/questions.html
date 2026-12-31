@@ -1,0 +1,108 @@
+<div class="q-shell q-flow" id="panel-questions" role="tabpanel" aria-labelledby="tab-questions" data-view="stream" data-mode="tutor"{hidden}>
+
+<div class="qbar" id="qbar">
+
+<div class="qbar-filters">
+<div class="qsel"{blockhidden} id="f-block-wrap">
+<span id="f-block-lab">Block</span>
+<div class="msel">
+<button class="msel-btn" id="f-block" type="button" aria-haspopup="true" aria-expanded="false" aria-labelledby="f-block-lab f-block-val"><span class="msel-val" id="f-block-val">Block</span><span class="msel-caret" aria-hidden="true">&#9662;</span></button>
+<div class="msel-pop" id="f-block-pop" role="group" aria-labelledby="f-block-lab" hidden></div>
+</div>
+</div>
+<div class="qsel" id="f-week-wrap">
+<span id="f-week-lab">Week</span>
+<div class="msel">
+<button class="msel-btn" id="f-week" type="button" aria-haspopup="true" aria-expanded="false" aria-labelledby="f-week-lab f-week-val"><span class="msel-val" id="f-week-val">Week</span><span class="msel-caret" aria-hidden="true">&#9662;</span></button>
+<div class="msel-pop" id="f-week-pop" role="group" aria-labelledby="f-week-lab" hidden></div>
+</div>
+</div>
+<div class="qsel" id="f-family-wrap">
+<span id="f-family-lab">Question set</span>
+<div class="msel">
+<button class="msel-btn" id="f-family" type="button" aria-haspopup="true" aria-expanded="false" aria-labelledby="f-family-lab f-family-val"><span class="msel-val" id="f-family-val">Question set</span><span class="msel-caret" aria-hidden="true">&#9662;</span></button>
+<div class="msel-pop" id="f-family-pop" role="group" aria-labelledby="f-family-lab" hidden></div>
+</div>
+</div>
+<div class="qsel"{taghidden} id="f-tag-wrap">
+<span id="f-tag-lab">Show only</span>
+<div class="msel">
+<button class="msel-btn" id="f-tag" type="button" aria-haspopup="true" aria-expanded="false" aria-labelledby="f-tag-lab f-tag-val"><span class="msel-val" id="f-tag-val">Everything</span><span class="msel-caret" aria-hidden="true">&#9662;</span></button>
+<div class="msel-pop" id="f-tag-pop" role="group" aria-labelledby="f-tag-lab" hidden></div>
+</div>
+</div>
+<div class="qsel" id="f-status-wrap">
+<span id="f-status-lab">Status</span>
+<div class="msel">
+<button class="msel-btn" id="f-status" type="button" aria-haspopup="true" aria-expanded="false" aria-labelledby="f-status-lab f-status-val"><span class="msel-val" id="f-status-val">Status</span><span class="msel-caret" aria-hidden="true">&#9662;</span></button>
+<div class="msel-pop" id="f-status-pop" role="group" aria-labelledby="f-status-lab" hidden></div>
+</div>
+</div>
+<div class="qsel qsearch" id="f-search-wrap">
+<span id="f-search-lab"><label for="bank-q">Search</label></span>
+<div class="notesearch">
+<input type="search" id="bank-q" placeholder="Search every question" autocomplete="off" spellcheck="false" title="Every word must appear somewhere in the question; the best matches come first. Put &quot;quotes&quot; round words that belong together. Press / to jump here, Escape to clear.">
+<button class="ns-clear" id="bank-q-clear" type="button" title="Clear the search" aria-label="Clear the search" hidden>&times;</button>
+</div>
+</div>
+</div>
+
+<div class="qbar-modes">
+<div class="qseg-field">
+<span id="view-lab">View</span>
+<div class="qseg" id="view-seg" role="group" aria-labelledby="view-lab">
+<button type="button" data-view="stream" aria-pressed="true">Continuous</button>
+<button type="button" data-view="paged" aria-pressed="false">One at a time</button>
+</div>
+</div>
+<div class="qseg-field">
+<span id="order-lab">Order</span>
+<div class="qseg" id="order-seg" role="group" aria-labelledby="order-lab">
+<button type="button" data-order="bank" aria-pressed="true">In order</button>
+<button type="button" data-order="shuffle" aria-pressed="false" title="Shuffle the questions. Pick it again to deal a new order.">Shuffled</button>
+</div>
+</div>
+<div class="qseg-field">
+<span id="mode-lab">Mode</span>
+<div class="qseg" id="mode-seg" role="group" aria-labelledby="mode-lab">
+<button type="button" data-mode="tutor" aria-pressed="true">Tutor</button>
+<button type="button" data-mode="test" aria-pressed="false">Test</button>
+<button type="button" data-mode="recall" aria-pressed="false" title="The question without its options. Tap to see the answer.">Recall</button>
+</div>
+</div>
+</div>
+
+<div class="applied" id="applied" hidden></div>
+
+</div>
+
+<div class="howto-parts" hidden>
+<p class="storenote" id="storenote" hidden></p>
+<div class="resets">
+<button class="backup-btn" id="export-progress" type="button">Download all my progress</button>
+<button class="backup-btn" id="import-progress" type="button">Restore from a file</button>
+<input type="file" id="import-file" accept="application/json,.json" hidden>
+<button class="danger" id="reset-shown" type="button" disabled>Reset the questions shown (0)</button>
+<button class="danger" id="reset-all" type="button">Reset all progress</button>
+</div>
+</div>
+
+<div class="testbar" id="testbar" hidden></div>
+
+<div class="stream" id="stream">
+<div class="q-loading">Loading {questions} questions&hellip;</div>
+</div>
+
+<div class="pagebar" id="pagebar" hidden></div>
+
+<div class="posbar" id="posbar" hidden>
+<span class="pb-where" id="pb-where"></span>
+<span class="pb-count" id="pb-count"></span>
+<span class="pb-steps">
+<button class="pb-step pb-top" id="pb-top" type="button" title="Back to the top" aria-label="Back to the top">Top</button>
+<button class="pb-step" id="pb-prev" type="button" title="Previous question (k)" aria-label="Previous question">&uarr;</button>
+<button class="pb-step" id="pb-next" type="button" title="Next question (j)" aria-label="Next question">&darr;</button>
+</span>
+<button class="pb-mark" id="pb-mark" type="button" hidden></button>
+</div>
+</div>

@@ -1,0 +1,46 @@
+{
+ "style": "tree",
+ "cols": {
+  "ac": {
+   "head": "Prevent stroke",
+   "clue": [
+    "w",
+    "**CHADS2:** CHF, HTN, age, diabetes (1)",
+    "**Stroke or TIA:** 2"
+   ],
+   "tx": [
+    "ok",
+    "**CHADS2 ≥ 1:** anticoagulate",
+    "**Apixaban** 5 mg twice daily, or warfarin",
+    "**Unless** strong contraindication"
+   ]
+  },
+  "rc": {
+   "head": "Slow the ventricles",
+   "clue": [
+    "w",
+    "**Fast rate** with palpitations, dyspnea"
+   ],
+   "tx": [
+    "ok",
+    "**Metoprolol, diltiazem** or digoxin",
+    "**Acute:** IV, then oral"
+   ]
+  },
+  "rh": {
+   "head": "Restore sinus rhythm",
+   "clue": [
+    "w",
+    "Young, symptomatic, recent onset",
+    "**Never** in permanent AF"
+   ],
+   "tx": [
+    "warn",
+    "**< 48 h or anticoagulated:** cardiovert",
+    "**> 48 h or unknown:** 3 weeks first",
+    "**DC shock** 50–200 J",
+    "**Flecainide, sotalol, amiodarone**"
+   ]
+  }
+ }
+}

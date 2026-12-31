@@ -1,0 +1,131 @@
+{
+ "cols": {
+  "ni": {
+   "head": "Screen: fetal DNA in maternal blood",
+   "when": [
+    "w",
+    "**After 9 weeks**"
+   ],
+   "det": [
+    "t",
+    "**Aneuploidy:** detects 99%",
+    "**Offer:** age 40+, prior trisomy, positive eFTS"
+   ],
+   "next": [
+    "warn",
+    "**Positive:** confirm by CVS or amnio",
+    "**Negative:** avoids invasive test"
+   ],
+   "risk": [
+    "w",
+    "**No** miscarriage risk",
+    "**Placental DNA:** not a diagnosis"
+   ]
+  },
+  "nt": {
+   "head": "Screen: neck scan plus serum markers",
+   "when": [
+    "w",
+    "**11 to 13w6d**"
+   ],
+   "det": [
+    "t",
+    "**Trisomy 21, 18:** eFTS 85-90%",
+    "**NT over 3.5 mm:** heart defect, Noonan"
+   ],
+   "next": [
+    "warn",
+    "**Positive:** NIPT or CVS",
+    "**Negative:** reassuring only"
+   ],
+   "risk": [
+    "w",
+    "**No** miscarriage risk",
+    "**False positive** 3-6%"
+   ]
+  },
+  "ms": {
+   "head": "Screen: serum only, no ultrasound",
+   "when": [
+    "w",
+    "**16-20 weeks**"
+   ],
+   "det": [
+    "t",
+    "**Trisomy 21, 18**",
+    "**For:** too late for eFTS, or no NT scan"
+   ],
+   "next": [
+    "warn",
+    "**Positive:** NIPT or amniocentesis",
+    "**Negative:** reassuring only"
+   ],
+   "risk": [
+    "w",
+    "**No** miscarriage risk",
+    "**Later** result than eFTS"
+   ]
+  },
+  "an": {
+   "head": "Screen: detailed fetal ultrasound",
+   "when": [
+    "w",
+    "**18-20 weeks**"
+   ],
+   "det": [
+    "t",
+    "**Major structural** anomalies",
+    "**Soft markers**"
+   ],
+   "next": [
+    "warn",
+    "**One soft marker:** check serum screen",
+    "**Multiple anomalies:** NIPT or amnio"
+   ],
+   "risk": [
+    "w",
+    "**No** miscarriage risk"
+   ]
+  },
+  "cv": {
+   "head": "Diagnostic: samples placenta, earliest",
+   "when": [
+    "w",
+    "**11-13 weeks**"
+   ],
+   "det": [
+    "t",
+    "**Karyotype**, microarray, single gene"
+   ],
+   "next": [
+    "ok",
+    "**Counsel** all options without judging"
+   ],
+   "risk": [
+    "bad",
+    "**Miscarriage** about 1%",
+    "**Placental mosaicism** can mislead"
+   ]
+  },
+  "am": {
+   "head": "Diagnostic: samples fluid, later",
+   "when": [
+    "w",
+    "**15-20 weeks**"
+   ],
+   "det": [
+    "t",
+    "**Karyotype**, microarray, single gene"
+   ],
+   "next": [
+    "ok",
+    "**Counsel** all options without judging",
+    "**Translocation:** test the parents"
+   ],
+   "risk": [
+    "bad",
+    "**Miscarriage** about 0.5%"
+   ]
+  }
+ }
+}

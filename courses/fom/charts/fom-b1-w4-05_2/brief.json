@@ -1,0 +1,65 @@
+{
+ "cols": {
+  "ina": {
+   "head": "ADHD, inattentive",
+   "cnt": [
+    "t",
+    "**Inattention:** 6+ of 9",
+    "Hyperactive: fewer than 6"
+   ],
+   "sx": [
+    "w",
+    "Careless mistakes, loses things",
+    "Not listening or finishing, forgetful"
+   ]
+  },
+  "com": {
+   "head": "ADHD, combined",
+   "cnt": [
+    "t",
+    "**Both lists:** 6+ of 9 each"
+   ],
+   "sx": [
+    "w",
+    "Inattention **and** hyperactivity"
+   ]
+  },
+  "hyp": {
+   "head": "ADHD, hyperactive-impulsive",
+   "cnt": [
+    "t",
+    "**Hyperactive:** 6+ of 9",
+    "Inattention: fewer than 6"
+   ],
+   "sx": [
+    "w",
+    "Fidgets, leaves seat, \"driven by a motor\"",
+    "Blurts out, interrupts, can't wait"
+   ]
+  },
+  "not": {
+   "head": "Not ADHD: exclude other causes",
+   "cnt": [
+    "warn",
+    "**Typical** for age? Any impairment?"
+   ],
+   "sx": [
+    "w",
+    "Mood, anxiety, personality, substance",
+    "Only during psychosis"
+   ],
+   "tx": [
+    "w",
+    "Criteria not met: **no ADHD**"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "ok",
+   "**All:** education, parent training, school",
+   "**Stimulants:** if one fails, try the other",
+   "**Or** non-stimulants"
+  ]
+ ]
+}

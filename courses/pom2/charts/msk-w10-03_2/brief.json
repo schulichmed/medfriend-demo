@@ -1,0 +1,80 @@
+{
+ "cols": {
+  "rad": {
+   "head": "Lesion at a nerve root",
+   "clue": [
+    "w",
+    "**Fuzzy borders**, paraspinals involved"
+   ]
+  },
+  "mono": {
+   "head": "One named nerve compressed",
+   "clue": [
+    "t",
+    "**Clear-bordered** patch",
+    "**Weakness** only in that nerve's muscles"
+   ],
+   "inv": [
+    "w",
+    "**EMG:** that nerve only",
+    "**Paraspinals** normal"
+   ],
+   "tx": [
+    "w",
+    "**Numb thumb:** carpal tunnel",
+    "**Foot drop:** common peroneal"
+   ]
+  },
+  "npx": {
+   "head": "Myelin hurt only, axon intact",
+   "clue": [
+    "t",
+    "Conduction **slowed or blocked**",
+    "Saturday night palsy"
+   ],
+   "inv": [
+    "w",
+    "**NCS:** speed down",
+    "**EMG:** no denervation"
+   ],
+   "tx": [
+    "ok",
+    "**Recovers** in 6-12 weeks",
+    "Once the cause is removed"
+   ]
+  },
+  "axo": {
+   "head": "Axon cut, outer sheath intact",
+   "clue": [
+    "t",
+    "**Crush or stretch**",
+    "**Intact tube** guides regrowth"
+   ],
+   "inv": [
+    "w",
+    "**NCS:** size down",
+    "**EMG:** denervation at rest"
+   ],
+   "tx": [
+    "warn",
+    "**Regrows slowly:** 1 mm a day"
+   ]
+  },
+  "nts": {
+   "head": "Whole nerve cut, discontinuous",
+   "clue": [
+    "t",
+    "**No tube** to guide regrowth"
+   ],
+   "inv": [
+    "w",
+    "Looks like axonotmesis at first",
+    "**Recovery** or none tells them apart"
+   ],
+   "tx": [
+    "bad",
+    "**No spontaneous recovery**"
+   ]
+  }
+ }
+}

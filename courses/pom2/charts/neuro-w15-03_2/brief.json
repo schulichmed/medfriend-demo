@@ -1,0 +1,47 @@
+{
+ "cols": {
+  "et": {
+   "head": "Essential tremor: action, symmetric",
+   "pres": [
+    "t",
+    "**Posture or action** tremor, both sides",
+    "**Better with alcohol**",
+    "**Large shaky** handwriting"
+   ],
+   "tx": [
+    "ok",
+    "**Mild:** no treatment",
+    "**Beta-blocker** or primidone",
+    "**Refractory:** deep brain stimulation"
+   ]
+  },
+  "pd": {
+   "head": "Parkinson's disease: asymmetric",
+   "pres": [
+    "t",
+    "**Rest tremor**, one side first",
+    "**Rigidity, bradykinesia**",
+    "**Small writing**, postural instability"
+   ],
+   "tx": [
+    "ok",
+    "**Not limiting:** no treatment",
+    "**Limiting:** levodopa + carbidopa",
+    "**Never stop** suddenly"
+   ]
+  },
+  "oth": {
+   "head": "Parkinsonism from another cause",
+   "pres": [
+    "t",
+    "**Drugs:** antipsychotics, antiemetics",
+    "**PSP:** vertical gaze palsy, early falls",
+    "**MSA:** autonomic failure"
+   ],
+   "tx": [
+    "bad",
+    "**Do not** call it Parkinson's"
+   ]
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "cols": {
+  "rf": {
+   "head": "Cancer or a blockage until ruled out",
+   "pres": [
+    "bad",
+    "**Blood, anemia**, weight loss",
+    "**Over 50** with a new bowel habit",
+    "**Family history** of colorectal cancer"
+   ],
+   "inv": [
+    "bad",
+    "**Colonoscopy**",
+    "**Under 50:** only if history or alarm"
+   ],
+   "tx": [
+    "warn",
+    "**Treat** what is found"
+   ]
+  },
+  "sec": {
+   "head": "A drug or disease slows the bowel",
+   "pres": [
+    "t",
+    "**Drugs:** opioids, iron, calcium",
+    "**Disease:** hypothyroid, hypercalcemia",
+    "**Nerves:** Parkinson, MS"
+   ],
+   "inv": [
+    "w",
+    "**Calcium + TSH**",
+    "**CBC:** anemia"
+   ],
+   "tx": [
+    "ok",
+    "**Remove or treat** the cause",
+    "**Opioids:** not stool softeners alone"
+   ]
+  },
+  "fn": {
+   "head": "Rome IV met, normal transit",
+   "pres": [
+    "t",
+    "**Straining, hard stool**, < 3 a week",
+    "**Normal** rectal exam, no red flags"
+   ],
+   "inv": [
+    "w",
+    "**Clinical** diagnosis"
+   ],
+   "tx": [
+    "ok",
+    "**First:** fibre, fluid, activity",
+    "**Then:** PEG (osmotic)",
+    "**Then:** senna or bisacodyl",
+    "**Last:** linaclotide, prucalopride"
+   ]
+  },
+  "st": {
+   "head": "Colon moves stool too slowly",
+   "pres": [
+    "t",
+    "**Fails** medical treatment"
+   ],
+   "inv": [
+    "w",
+    "**Transit study:** radio-opaque markers",
+    "**X-ray** on day 5"
+   ],
+   "tx": [
+    "ok",
+    "**Laxatives** first",
+    "**Refractory:** subtotal colectomy"
+   ]
+  },
+  "dd": {
+   "head": "The pelvic outlet fails to open",
+   "pres": [
+    "t",
+    "**Anismus:** sphincter contracts",
+    "**Dyssynergia** or rectocele"
+   ],
+   "inv": [
+    "w",
+    "**Manometry + balloon expulsion**",
+    "**Proctogram:** rectocele"
+   ],
+   "tx": [
+    "ok",
+    "**Biofeedback**",
+    "**Rectocele:** repair"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Fails fibre + laxatives:** test transit",
+   "**Test** the pelvic floor too",
+   "**Refer** to a motility specialist first"
+  ]
+ ]
+}

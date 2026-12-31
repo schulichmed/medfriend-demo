@@ -1,0 +1,85 @@
+{
+ "cols": {
+  "cortex": {
+   "head": "Cortex: cortical signs present",
+   "look": [
+    "t",
+    "**Any one:** aphasia, neglect",
+    "**Homonymous hemianopia**"
+   ],
+   "where": [
+    "w",
+    "**MCA:** face + arm more than leg",
+    "**Frontal:** motor; **parietal:** sensory"
+   ]
+  },
+  "subcortex": {
+   "head": "Subcortex: white matter tracts",
+   "look": [
+    "t",
+    "**No cortical signs**",
+    "**Pure motor** or **pure sensory**",
+    "**Ataxic hemiparesis**"
+   ],
+   "where": [
+    "w",
+    "**Internal capsule:** motor and/or sensory"
+   ]
+  },
+  "stem": {
+   "head": "Brainstem lesion",
+   "look": [
+    "t",
+    "**No cortical signs**",
+    "**Vertigo or diplopia** plus another",
+    "**Crossed:** face vs body"
+   ],
+   "where": [
+    "w",
+    "**Weakness** with cranial nerve signs",
+    "**Or** with cerebellar signs"
+   ]
+  },
+  "legs": {
+   "head": "Both legs weak",
+   "look": [
+    "t",
+    "**Parasagittal** cortex or cord",
+    "**Anterior horn**, roots, nerve, muscle"
+   ],
+   "where": [
+    "w",
+    "**UMN signs:** spinal cord",
+    "**Find a sensory level**, then image"
+   ]
+  },
+  "dys": {
+   "head": "Dysarthria: slurred speech",
+   "look": [
+    "t",
+    "**Language normal**",
+    "**Any language lost:** aphasia"
+   ],
+   "where": [
+    "w",
+    "**Cortex** to brainstem, cerebellum",
+    "**Nerve**, junction or muscle",
+    "**Other signs** decide which"
+   ]
+  },
+  "cereb": {
+   "head": "Cerebellar system: coordination",
+   "look": [
+    "t",
+    "**Nystagmus**, dysarthria",
+    "**Finger-nose, heel-shin** ataxia",
+    "**Dysdiadochokinesia**, poor tandem gait"
+   ],
+   "where": [
+    "w",
+    "**Right arm ataxia:** right cerebellum",
+    "**Or** its pathway: capsule, thalamus, pons"
+   ]
+  }
+ }
+}

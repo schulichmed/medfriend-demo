@@ -1,0 +1,104 @@
+{
+ "style": "tree",
+ "cols": {
+  "gu": {
+   "head": "Stomach ulcer: defences down",
+   "clue": [
+    "w",
+    "**Burning pain during** a meal",
+    "**NSAIDs** more than H. pylori, older"
+   ],
+   "inv": [
+    "bad",
+    "**Endoscopy + biopsy:** can be malignant",
+    "**Re-scope** until healed"
+   ],
+   "tx": [
+    "ok",
+    "**PPI**",
+    "**H. pylori:** antibiotics + PPI",
+    "**Prostaglandin analogue:** more mucus"
+   ]
+  },
+  "du": {
+   "head": "Duodenal ulcer: acid damage up",
+   "clue": [
+    "w",
+    "**Pain 2-3 h after** a meal",
+    "**Eating relieves** it",
+    "**H. pylori** more than NSAIDs"
+   ],
+   "inv": [
+    "w",
+    "**Endoscopy**",
+    "**Almost never** malignant"
+   ],
+   "tx": [
+    "ok",
+    "**PPI**",
+    "**H. pylori:** antibiotics + PPI"
+   ]
+  },
+  "ppi": {
+   "head": "'-prazole': blocks the H+/K+ pump, strongest",
+   "clue": [
+    "ok",
+    "**Ulcer, GERD**, esophagitis, Barrett",
+    "**H. pylori**, Zollinger-Ellison",
+    "**Stress ulcer** prevention"
+   ],
+   "inv": [
+    "w",
+    "**Take** 30-60 min before breakfast",
+    "**Severe liver disease:** adjust dose"
+   ],
+   "tx": [
+    "warn",
+    "**Clopidogrel:** less effect (CYP2C19)",
+    "**Long term:** C. difficile, fractures",
+    "**Long term:** low B12, Mg, Ca",
+    "**Taper:** rebound acid"
+   ]
+  },
+  "h2": {
+   "head": "'-tidine': blocks histamine, weaker than PPI",
+   "clue": [
+    "ok",
+    "**Uncomplicated** GERD, dyspepsia",
+    "**Liver disease:** nizatidine"
+   ],
+   "inv": [
+    "w",
+    "**Renal or elderly:** adjust dose",
+    "**Tachyphylaxis:** poor long term"
+   ],
+   "tx": [
+    "bad",
+    "**Cimetidine:** CYP inhibitor (warfarin)",
+    "**Cimetidine:** gynecomastia",
+    "**Elderly:** confusion, dizziness"
+   ]
+  },
+  "ant": {
+   "head": "Neutralise acid: fast, short",
+   "clue": [
+    "ok",
+    "**Symptom relief** only",
+    "**Does not heal** the mucosa"
+   ],
+   "inv": [
+    "w",
+    "**Take** after a meal",
+    "**2 h apart:** levothyroxine, tetracycline",
+    "**2 h apart:** bisphosphonates"
+   ],
+   "tx": [
+    "warn",
+    "**Magnesium:** diarrhea",
+    "**Aluminum:** constipation",
+    "**Calcium:** milk-alkali, high calcium",
+    "**Bicarbonate:** care in heart failure"
+   ]
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "cols": {
+  "br": {
+   "head": "Upper motor neuron: brain",
+   "clue": [
+    "t",
+    "**Half body + face**",
+    "**Cortex:** language problem, neglect"
+   ]
+  },
+  "sc": {
+   "head": "Upper motor neuron: spinal cord",
+   "clue": [
+    "t",
+    "**Face spared**, bladder symptoms",
+    "**4 limbs:** cervical",
+    "**Legs:** thoracic or lumbar roots",
+    "**No head CT** for a cord problem"
+   ]
+  },
+  "rt": {
+   "head": "Lower motor neuron: root",
+   "clue": [
+    "t",
+    "**One myotome**",
+    "**Usually painful**"
+   ]
+  },
+  "nv": {
+   "head": "Lower motor neuron: nerve",
+   "clue": [
+    "t",
+    "**One nerve** or several",
+    "**Confirm:** nerve conduction study"
+   ]
+  },
+  "nmj": {
+   "head": "Neuromuscular junction",
+   "clue": [
+    "t",
+    "**Eyes + swallowing**",
+    "**Sensation spared**"
+   ]
+  },
+  "mu": {
+   "head": "Muscle disease",
+   "clue": [
+    "t",
+    "**Generalized, proximal**",
+    "**Sensation spared**",
+    "**Confirm:** EMG"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "warn",
+   "**Seconds to minutes:** stroke, aura, trauma",
+   "**Hours to weeks:** inflammation, infection",
+   "**Days to weeks:** also tumour, toxic",
+   "**Months to years:** degenerative, hereditary"
+  ]
+ ]
+}

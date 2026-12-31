@@ -1,0 +1,126 @@
+{
+ "cols": {
+  "diz": {
+   "head": "Dizziness, not vertigo",
+   "sx": [
+    "t",
+    "**Lightheaded, unsteady**",
+    "**Faint**, arrhythmia, anemia",
+    "**Anxiety**, depression, panic"
+   ],
+   "inv": [
+    "w",
+    "**Cardiac or neuro** symptoms, LOC"
+   ],
+   "tx": [
+    "w",
+    "**Not** a vestibular problem"
+   ]
+  },
+  "bppv": {
+   "head": "BPPV: loose crystals",
+   "sx": [
+    "t",
+    "**10-30 s** with head movement",
+    "**Hearing normal**"
+   ],
+   "inv": [
+    "w",
+    "**Dix-Hallpike**",
+    "**Latency**, torsional, fades"
+   ],
+   "tx": [
+    "ok",
+    "**Epley** or Semont"
+   ]
+  },
+  "scd": {
+   "head": "Superior canal dehiscence",
+   "sx": [
+    "t",
+    "**Loud sound or pressure** triggers",
+    "**Hears own voice**, eye movements"
+   ],
+   "inv": [
+    "w",
+    "**Audiometry**",
+    "**Temporal bone CT**"
+   ],
+   "tx": [
+    "ok",
+    "**Avoid triggers** or surgery"
+   ]
+  },
+  "men": {
+   "head": "Ménière's: endolymphatic hydrops",
+   "sx": [
+    "t",
+    "**Attacks** lasting minutes to hours",
+    "**Low-frequency** fluctuating loss",
+    "**Tinnitus**, fullness"
+   ],
+   "inv": [
+    "w",
+    "**Exclude:** syphilis, trauma"
+   ],
+   "tx": [
+    "ok",
+    "**Low salt**, no caffeine or alcohol",
+    "**Attacks:** suppressant, diuretic",
+    "**Failing:** ear steroids, gentamicin",
+    "**Last:** surgery"
+   ]
+  },
+  "neu": {
+   "head": "Neuronitis or labyrinthitis (viral)",
+   "sx": [
+    "t",
+    "**Days** of vertigo",
+    "**Nystagmus** away from bad ear"
+   ],
+   "inv": [
+    "w",
+    "**Hearing kept:** neuronitis",
+    "**Hearing lost:** labyrinthitis"
+   ],
+   "tx": [
+    "ok",
+    "**Short-term** antiemetics, sedatives",
+    "**Oral steroids** within 72 h"
+   ]
+  },
+  "ami": {
+   "head": "Aminoglycoside toxicity",
+   "sx": [
+    "t",
+    "**Drops:** one-ear vertigo",
+    "**Systemic:** disequilibrium, oscillopsia"
+   ],
+   "inv": [
+    "w",
+    "**Diagnosed** after the fact"
+   ],
+   "tx": [
+    "bad",
+    "**Stop** the drug",
+    "**Usually permanent**"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Seconds:** BPPV, dehiscence",
+   "**Hours:** Ménière's, migraine",
+   "**Days:** labyrinthitis, neuronitis"
+  ]
+ ],
+ "pres": [
+  [
+   "t",
+   "**Peripheral:** fixed direction",
+   "**Fixation** suppresses it",
+   "**COWS:** cold opposite, warm same"
+  ]
+ ]
+}

@@ -1,0 +1,1192 @@
+[
+ {
+  "qid": "reviews-endo-Q1",
+  "num": "1",
+  "week": 1,
+  "weekLabel": "Week 1 - Diabetes, Insulin & Endocrine Principles",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Acute and Chronic Complications of Diabetes",
+  "lectureMeta": "Source: Schulich Reviews - Endo Review Questions (Rhidita & Hana), slide 3. The lab table is a picture on the slide and is shown as a cropped image. Keyed on slide 4, which repeats the question with the correct option's text changed from white to dark.",
+  "preamble": null,
+  "stem": "<p>A 22-year-old woman with a history of type 1 diabetes mellitus presents to the emergency department with nausea, vomiting, and abdominal pain for the past 12 hours. She reports missing her last two insulin doses because of a viral illness. On examination, she appears dehydrated and tachypneic, with a respiratory rate of 28 breaths/min and fruity-smelling breath.</p><figure><img loading=\"lazy\" src=\"assets/figures/7059ef86e31b.jpg\" alt=\"Initial labs table: glucose 26.0 mmol/L, sodium 130, potassium 5.5, bicarbonate 12, anion gap 22, arterial pH 7.18, beta-hydroxybutyrate 5.8 mmol/L, urinalysis positive for ketones and glucose\"></figure><p>Based on the above findings, which of the following best explains the laboratory abnormalities confirming a diagnosis of diabetic ketoacidosis (DKA)?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Severe hyperglycemia with a normal anion gap metabolic acidosis"
+   },
+   {
+    "letter": "B",
+    "html": "Hyperglycemia with elevated anion gap metabolic acidosis and ketosis"
+   },
+   {
+    "letter": "C",
+    "html": "Hypoglycemia with non–anion gap metabolic acidosis"
+   },
+   {
+    "letter": "D",
+    "html": "Hyperglycemia with respiratory alkalosis and ketonuria"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> The deck's next slide lists the T1D high-yield points (diagnostic criteria, DKA presentation and treatment, monitoring K, lowering BG slowly) but gives no written rationale, so the reasoning here is ours, checked against Acute and Chronic Complications of Diabetes.</p><p>DKA is <strong>hyperglycemia (often &gt; 15 mmol/L) + an elevated anion gap metabolic acidosis (low pH, low bicarbonate) + serum and urine ketones</strong>. Her labs fit exactly: glucose 26, pH 7.18, bicarbonate 12, anion gap 22, beta-hydroxybutyrate 5.8. The gap is raised because the unmeasured anions are ketoacids, so A and C (normal or non-gap acidosis) are wrong; she is tachypneic from Kussmaul compensation for a metabolic acidosis, not a primary respiratory alkalosis (D).</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 1,
+    "n": "06",
+    "t": "Acute and Chronic Complications of Diabetes"
+   }
+  ],
+  "noteTerms": [
+   [
+    "anion gap",
+    "endo",
+    "endo-w1-06",
+    1,
+    "Anion gap"
+   ],
+   [
+    "and urine ketones",
+    "endo",
+    "endo-w1-06",
+    1,
+    "and urine ketones"
+   ],
+   [
+    "respiratory alkalosis",
+    "repro",
+    "repro-w5-17",
+    5,
+    "respiratory alkalosis"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "reviews-endo-Q19",
+  "num": "19",
+  "week": 1,
+  "weekLabel": "Week 1 - Diabetes, Insulin & Endocrine Principles",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Acute and Chronic Complications of Diabetes",
+  "lectureMeta": "Source: Schulich Reviews - Endo Review Questions (\"POM 2 - Endocrine Review Introduction\"), slide 4. Keyed on slide 5, which repeats the question with the correct option in bold.",
+  "preamble": null,
+  "stem": "<p>Which of the following is most suggestive of hyperosmolar hyperglycemic syndrome (HHS)?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "An anion-gap metabolic acidosis and Kussmaul breathing"
+   },
+   {
+    "letter": "B",
+    "html": "Reduced mental status and effective serum osmolality over 320 mosm/kg"
+   },
+   {
+    "letter": "C",
+    "html": "A blood glucose level of 38 mmol/L and pH 7.15"
+   },
+   {
+    "letter": "D",
+    "html": "A history of type 2 diabetes and a serum creatinine over 250 umol/L"
+   },
+   {
+    "letter": "E",
+    "html": "Elevated serum beta-OH-butyrate level and low serum sodium level"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> No written rationale in the deck. The presenter's reasoning from the review session comes first; the paragraph after it is ours, checked against Acute and Chronic Complications of Diabetes.</p><p><strong>From the review session.</strong> HHS is severe hyperosmolality with an altered sensorium and little ketosis: glucose usually over 33 mmol/L, effective osmolality over 320 and pH over 7.3. The other options fit DKA better.</p><p>HHS is enough insulin to stop ketogenesis but not hyperglycemia, so the defining features are <strong>very high glucose, serum osmolality &gt; 320 mOsm/kg and depressed consciousness</strong>, with pH &gt; 7.3 and no significant ketones or anion gap. A gap acidosis with Kussmaul breathing (A), a pH of 7.15 (C) and raised beta-hydroxybutyrate (E) all point to DKA. T2DM and renal impairment (D) are common in HHS but do not define it.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 1,
+    "n": "06",
+    "t": "Acute and Chronic Complications of Diabetes"
+   }
+  ],
+  "noteTerms": [
+   [
+    "anion gap",
+    "endo",
+    "endo-w1-06",
+    1,
+    "Anion gap"
+   ],
+   [
+    "Kussmaul breathing",
+    "endo",
+    "endo-w1-02",
+    1,
+    "Kussmaul breathing"
+   ],
+   [
+    "renal impairment",
+    "endo",
+    "endo-w2-02",
+    2,
+    "renal impairment"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "reviews-endo-Q2",
+  "num": "2",
+  "week": 1,
+  "weekLabel": "Week 1 - Diabetes, Insulin & Endocrine Principles",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Type 2 Diabetes Mellitus - Diagnosis & Epidemiology",
+  "lectureMeta": "Source: Schulich Reviews - Endo Review Questions (Rhidita & Hana), slide 6. The lab table is a picture on the slide and is shown as a cropped image. Keyed on slide 7, which repeats the question with the correct option's text changed from white to dark.",
+  "preamble": null,
+  "stem": "<p>A 52-year-old man presents for a routine check-up. He has a BMI of 31 kg/m² and reports increased thirst and urination for the past few months. He has no significant past medical history and is not taking any medications. His blood work shows the following:</p><figure><img loading=\"lazy\" src=\"assets/figures/64b216eee238.jpg\" alt=\"Blood work table: fasting plasma glucose 8.2 mmol/L, HbA1c 7.2%, 2-hour plasma glucose after 75 g OGTT 12.0 mmol/L, blood pressure 138/86 mmHg, lipid panel mildly elevated LDL\"></figure><p>Which of the following is the most appropriate next step in this patient’s management?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Repeat HbA1c in 3 months before making a diagnosis"
+   },
+   {
+    "letter": "B",
+    "html": "Start insulin therapy immediately"
+   },
+   {
+    "letter": "C",
+    "html": "Diagnose type 2 diabetes and initiate lifestyle modifications plus metformin"
+   },
+   {
+    "letter": "D",
+    "html": "Diagnose prediabetes and advise lifestyle changes only"
+   },
+   {
+    "letter": "E",
+    "html": "Begin dual oral therapy with metformin and an SGLT2 inhibitor"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> The deck's following slide gives the T2D criteria (FPG ≥ 7.0, 2-h OGTT ≥ 11.1, A1c ≥ 6.5%, random ≥ 11.1 with symptoms; with symptoms one test is enough, without them repeat on another day). The rest of the reasoning is ours, checked against Type 2 Diabetes Mellitus - Diagnosis &amp; Epidemiology and Prevention of Complications of Diabetes.</p><p>He is symptomatic (thirst, polyuria) and <strong>all three tests are in the diabetic range</strong> (FPG 8.2, A1c 7.2%, 2-h 12.0), so there is nothing to repeat (A) and this is not prediabetes (D). <strong>Metformin is first line for T2DM without many symptoms and no liver or renal concern</strong>; insulin first (B) is for the very symptomatic, and nothing here calls for dual therapy up front (E).</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 1,
+    "n": "05",
+    "t": "Type 2 Diabetes Mellitus - Diagnosis & Epidemiology"
+   },
+   {
+    "w": 1,
+    "n": "07",
+    "t": "Pharmacology of Glucose-Lowering Drugs"
+   }
+  ],
+  "noteTerms": [
+   [
+    "polyuria",
+    "endo",
+    "endo-w1-02",
+    1,
+    "polyuria"
+   ],
+   [
+    "prediabetes",
+    "endo",
+    "endo-w1-01",
+    1,
+    "Prediabetes"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "workbook-endo-Q83",
+  "num": "83",
+  "week": 1,
+  "weekLabel": "Week 1 - Diabetes, Obesity & Endocrine Principles",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-endo",
+  "sourceLabel": "Workbook · Endocrine",
+  "lecture": "Diabetes: pharmacology, pregnancy & complications",
+  "lectureMeta": "Workbook Q63-Q87. Tests [[03 - Pharmacology of Insulin]], [[07 - Pharmacology of Glucose-Lowering Drugs]], [[11 - Pregnancy and Diabetes]], [[10 - Prevention of Complications of Diabetes]].",
+  "preamble": null,
+  "stem": "<p><strong>Which is the BEST marker for long term glucose control in diabetes?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Fasting blood glucose"
+   },
+   {
+    "letter": "B",
+    "html": "2-hour Oral Glucose Tolerance Test (OGTT)"
+   },
+   {
+    "letter": "C",
+    "html": "HbA1C"
+   },
+   {
+    "letter": "D",
+    "html": "Random blood glucose"
+   },
+   {
+    "letter": "E",
+    "html": "Urine glucose"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> <span class=\"wl\">HbA1c</span> reflects glucose control over the <strong>last 3 months</strong>: it measures the percentage of glycosylated hemoglobin, and since hemoglobin turns over every <strong>90-120 days</strong>, its glycosylation state integrates the glucose load over roughly that window.</p>\n<p><strong>A</strong> is an important test but only a <strong>point value</strong>. <strong>B</strong> is a great test of glucose <em>tolerance</em> but also a point value. <strong>D</strong> is a point value additionally distorted by everything eaten in the past few hours. <strong>E</strong> is no longer usually performed - blood glucose is far more accurate, ideally there is <strong>no</strong> glucose in urine at all, and renal glucose clearance is highly sensitive to factors unrelated to diabetes, making it unreliable for monitoring.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 1,
+    "n": "03",
+    "t": "Pharmacology of Insulin"
+   },
+   {
+    "w": 1,
+    "n": "07",
+    "t": "Pharmacology of Glucose-Lowering Drugs"
+   },
+   {
+    "w": 1,
+    "n": "11",
+    "t": "Pregnancy and Diabetes"
+   },
+   {
+    "w": 1,
+    "n": "10",
+    "t": "Prevention of Complications of Diabetes"
+   }
+  ],
+  "noteTerms": [
+   [
+    "HbA1c",
+    "endo",
+    "endo-w1-10",
+    1,
+    "HbA1c"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "reviews-endo-Q25",
+  "num": "25",
+  "week": 2,
+  "weekLabel": "Week 2 - Thyroid, Parathyroid, Bone & Reproductive Physiology",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Clinical Presentation and Evaluation of Hypothyroidism and Thyrotoxicosis",
+  "lectureMeta": "Source: Schulich Reviews - Endo Review Questions (\"POM 2 - Endocrine Review Introduction\"), slide 15. Keyed on slide 16, which repeats the question with the correct option in bold.",
+  "preamble": null,
+  "stem": "<p>A 49-year-old woman has had increasing cold intolerance, weight gain of 4 kg, and sluggishness over the past two years. Physical examination reveals dry, coarse skin and alopecia of the scalp. Her thyroid gland is not palpably enlarged. Her serum TSH is 11.7 mU/L with a free T4 of 9.2 pM (normal 11.0 – 22.0 pM). A year ago, anti-thyroglobulin and anti-microsomal antibodies were detected at high titer.</p><p>Which of the following thyroid diseases is she most likely to have?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "DeQuervain’s disease"
+   },
+   {
+    "letter": "B",
+    "html": "Papillary thyroid carcinoma"
+   },
+   {
+    "letter": "C",
+    "html": "Hashimoto’s thyroiditis"
+   },
+   {
+    "letter": "D",
+    "html": "Multinodular goiter"
+   },
+   {
+    "letter": "E",
+    "html": "Graves’ disease"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> No written rationale in the deck. The presenter's reasoning from the review session comes first; the paragraph after it is ours, checked against Clinical Presentation and Evaluation of Hypothyroidism and Thyrotoxicosis.</p><p><strong>From the review session.</strong> Primary hypothyroidism (high TSH, low FT4) with high-titre antibodies is Hashimoto's. Of the two antibodies, <strong>anti-microsomal (anti-TPO)</strong> is the one to look for; anti-thyroglobulin matters less.</p><p><strong>High TSH with low FT4 is primary hypothyroidism</strong>, and anti-thyroglobulin and anti-microsomal (anti-TPO) antibodies are the autoimmune markers of <strong>Hashimoto's thyroiditis</strong>, the commonest cause. The gland can be small once it becomes fibrotic, so an impalpable thyroid fits. De Quervain's is painful and thyrotoxic first (A); Graves is thyrotoxic (E).</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 2,
+    "n": "03",
+    "t": "Clinical Presentation and Evaluation of Hypothyroidism and Thyrotoxicosis"
+   },
+   {
+    "w": 2,
+    "n": "05",
+    "t": "Pathology of Thyroid Masses"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Primary hypothyroidism",
+    "endo",
+    "endo-w2-03",
+    2,
+    "Primary hypothyroidism"
+   ],
+   [
+    "Hashimoto's thyroiditis",
+    "endo",
+    "endo-w2-03",
+    2,
+    "Hashimoto's thyroiditis"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "hippo-endo-Q41",
+  "num": "41",
+  "week": 2,
+  "weekLabel": "Week 2 - Thyroid, Parathyroid, Bone & Reproductive Physiology",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Approach to the Menstrual Cycle",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>What induces the mid-cycle LH-FSH surge</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "When estrogen reaches and maintains a high enough level"
+   },
+   {
+    "letter": "B",
+    "html": "When estrogen levels drop and no longer exerts negative feedback on the HPO axis"
+   },
+   {
+    "letter": "C",
+    "html": "When GnRH pulses are the strongest"
+   },
+   {
+    "letter": "D",
+    "html": "When the corpus luteum begins to produce progesterone."
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong> </p><p><em>From 10 - Approach to the Menstrual Cycle.</em> <em>Estradiol</em> is the one hormone that <strong>reverses the sign of its own feedback</strong>. Below threshold it suppresses FSH. <strong>Held above 300-500 pg/mL for about 48 hours</strong>, at the end of the follicular phase, it switches the GnRH response to feed-forward and triggers the mid-cycle LH and FSH surge. The surge needs both the <em>level</em> and the <em>duration</em>, which is exactly what \"reaches <strong>and maintains</strong>\" in A captures.</p><ul><li><strong>B</strong> inverts the mechanism: the surge follows a sustained <em>rise</em> in estrogen, not a fall that removes negative feedback.</li><li><strong>C</strong> treats GnRH pulse strength as the cause, when it is only the consequence of estradiol's switch.</li><li><strong>D</strong> gets the timing wrong: the corpus luteum forms <em>after</em> ovulation, so its progesterone comes after the surge.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week’s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>the week's material</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 2,
+    "n": "10",
+    "t": "Approach to the Menstrual Cycle"
+   }
+  ],
+  "refiled": {
+   "from": {
+    "block": "endo",
+    "week": 2,
+    "lecture": "Thyroid, Parathyroid, Bone & Reproductive Physiology"
+   },
+   "on": "2026-10-06"
+  },
+  "noteTerms": [
+   [
+    "follicular phase",
+    "endo",
+    "endo-w2-10",
+    2,
+    "Follicular phase"
+   ]
+  ]
+ },
+ {
+  "qid": "hippo-endo-Q43",
+  "num": "43",
+  "week": 2,
+  "weekLabel": "Week 2 - Thyroid, Parathyroid, Bone & Reproductive Physiology",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Approach to the Menstrual Cycle",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>What are the hormones which granulosa cells and theca cells respond to, respectively?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Granulosa cells response to estrogen and theca cells respond to progesterone"
+   },
+   {
+    "letter": "B",
+    "html": "Granulosa cells respond to FSH and theca cells respond to LH"
+   },
+   {
+    "letter": "C",
+    "html": "Both granulosa cells and theca cells respond to GnRH"
+   },
+   {
+    "letter": "D",
+    "html": "Granulosa cells respond to progesterone and theca cells respond to estrogen"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> </p><p><em>From 10 - Approach to the Menstrual Cycle and 09 - Hypothalamic-Pituitary-Gonadal Axis.</em> This is the <strong>two-cell mechanism</strong>:</p><ul><li><strong><em>LH</em> acts on theca cells</strong>, which convert cholesterol to androgen.</li><li><strong><em>FSH</em> acts on granulosa cells</strong>, which carry the aromatase that turns that androgen into estradiol.</li></ul><p>Neither cell can make estradiol alone. The male mirror is LH on Leydig cells and FSH on Sertoli cells.</p><ul><li><strong>A, D</strong> name steroid products as the stimulating hormones. Estrogen and progesterone are what these cells <em>make</em>, not the hormones that drive them.</li><li><strong>C</strong> fails because GnRH acts on anterior-pituitary gonadotropes. It never reaches the gonad.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week’s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>the week's material</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 2,
+    "n": "10",
+    "t": "Approach to the Menstrual Cycle"
+   }
+  ],
+  "refiled": {
+   "from": {
+    "block": "endo",
+    "week": 2,
+    "lecture": "Thyroid, Parathyroid, Bone & Reproductive Physiology"
+   },
+   "on": "2026-10-06"
+  },
+  "noteTerms": [
+   [
+    "theca cells",
+    "endo",
+    "endo-w2-10",
+    2,
+    "theca cell"
+   ],
+   [
+    "convert cholesterol to androgen",
+    "endo",
+    "endo-w2-11",
+    2,
+    "converts cholesterol to androgens"
+   ],
+   [
+    "aromatase",
+    "endo",
+    "endo-w2-11",
+    2,
+    "aromatase"
+   ],
+   [
+    "Leydig cells",
+    "endo",
+    "endo-w2-11",
+    2,
+    "Leydig cell"
+   ],
+   [
+    "Estrogen and progesterone",
+    "repro",
+    "repro-w5-17",
+    5,
+    "Estrogens and progesterone"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "new-endo-Q81",
+  "num": "81",
+  "week": 2,
+  "weekLabel": "Week 2 - Thyroid, Parathyroid, Bone & Reproductive Physiology",
+  "retired": false,
+  "family": "extracases",
+  "source": "dssg",
+  "sourceLabel": "DSSG case",
+  "lecture": "Thyroid & Parathyroid Cases (Case 3: Post-partum Thyroiditis)",
+  "lectureMeta": "Q80-85, Case #3. Stems verbatim. Reasoned from [[03 - Clinical Presentation and Evaluation of Hypothyroidism and Thyrotoxicosis]].",
+  "preamble": {
+   "type": "info",
+   "title": "The case",
+   "html": "<p><strong>The case.</strong> A <strong>26-year-old female delivered a healthy baby 10 weeks ago</strong> and now presents complaining of <strong>palpitations that started 3 weeks ago</strong>, worse at night. She says the palpitations are <strong>getting better</strong>, but at first \"my heart was going to jump out of my chest\". She has had <strong>no chest pain, dyspnea, or lightheadedness</strong>. She has also been <strong>feeling warm</strong> and is <strong>tired</strong>, though she is <strong>up most nights at least once to breast feed</strong>. She is on <strong>no medications other than an iron supplement</strong>. On exam: <strong>BP 136/78</strong>, <strong>pulse 80 and regular</strong>, <strong>tremor in her hands</strong>. Her thyroid is <strong>immediately felt on palpation</strong> and might be <strong>a bit enlarged</strong>, but it is <strong>not tender</strong> and she has <strong>no nodules</strong>. <strong>TSH &lt; 0.05 mU/L</strong> (0.3-4.5), <strong>free T4 21.2 pmol/L</strong> (9-22), <strong>free T3 5.0 pmol/L</strong> (3.1-6.8).</p>"
+  },
+  "stem": "<p><strong>What is the most likely cause of her thyroid problem?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Graves disease"
+   },
+   {
+    "letter": "B",
+    "html": "Post-partum thyroiditis"
+   },
+   {
+    "letter": "C",
+    "html": "Toxic adenoma"
+   },
+   {
+    "letter": "D",
+    "html": "Factitious thyrotoxicosis"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": false,
+  "answerTitle": "Reasoned answer",
+  "answer": "<p><strong>B.</strong> She is <strong>10 weeks post-partum</strong>, and ⭐ <strong>post-partum is a listed thyroiditis trigger</strong>.</p><ul><li>Goiter in thyroiditis may be ⭐ <strong>asymmetric, symmetric or absent</strong> - hers is barely enlarged</li><li>⚠ <strong>Not tender</strong>: ⭐ <strong>pain belongs to the subacute, post-viral form</strong></li><li>⭐ <strong>Already improving</strong>, which is what burning out looks like</li></ul><p><strong>A</strong> - <span class=\"wl\">Graves disease</span> is the main differential but expects a <strong>symmetric goiter</strong>, often <strong>eye signs</strong>, and ⭐ <strong>does not spontaneously improve at 3 weeks</strong>. <strong>C</strong> needs a <strong>nodule</strong>; she has none. <strong>D</strong> - iron is not thyroid hormone, though ⚠ it <strong>blocks levothyroxine absorption</strong> if she later needs replacement.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 2,
+    "n": "03",
+    "t": "Clinical Presentation and Evaluation of Hypothyroidism and Thyrotoxicosis"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Graves disease",
+    "endo",
+    "endo-w2-03",
+    2,
+    "Graves disease"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "new-endo-Q85",
+  "num": "85",
+  "week": 2,
+  "weekLabel": "Week 2 - Thyroid, Parathyroid, Bone & Reproductive Physiology",
+  "retired": false,
+  "family": "extracases",
+  "source": "dssg",
+  "sourceLabel": "DSSG case",
+  "lecture": "Thyroid & Parathyroid Cases (Case 3: Post-partum Thyroiditis)",
+  "lectureMeta": "Q80-85, Case #3. Stems verbatim. Reasoned from [[03 - Clinical Presentation and Evaluation of Hypothyroidism and Thyrotoxicosis]].",
+  "preamble": {
+   "type": "info",
+   "title": "The case",
+   "html": "<p><strong>The case.</strong> A <strong>26-year-old female delivered a healthy baby 10 weeks ago</strong> and now presents complaining of <strong>palpitations that started 3 weeks ago</strong>, worse at night. She says the palpitations are <strong>getting better</strong>, but at first \"my heart was going to jump out of my chest\". She has had <strong>no chest pain, dyspnea, or lightheadedness</strong>. She has also been <strong>feeling warm</strong> and is <strong>tired</strong>, though she is <strong>up most nights at least once to breast feed</strong>. She is on <strong>no medications other than an iron supplement</strong>. On exam: <strong>BP 136/78</strong>, <strong>pulse 80 and regular</strong>, <strong>tremor in her hands</strong>. Her thyroid is <strong>immediately felt on palpation</strong> and might be <strong>a bit enlarged</strong>, but it is <strong>not tender</strong> and she has <strong>no nodules</strong>. <strong>TSH &lt; 0.05 mU/L</strong> (0.3-4.5), <strong>free T4 21.2 pmol/L</strong> (9-22), <strong>free T3 5.0 pmol/L</strong> (3.1-6.8).</p>"
+  },
+  "stem": "<p><strong>Does she need to be treated?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Yes - methimazole, to bring the free T4 down"
+   },
+   {
+    "letter": "B",
+    "html": "Supportive care only, with a beta-blocker if needed"
+   },
+   {
+    "letter": "C",
+    "html": "Yes - levothyroxine, to pre-empt the hypothyroid phase"
+   },
+   {
+    "letter": "D",
+    "html": "Yes - radioactive iodine ablation of the gland"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": false,
+  "answerTitle": "Reasoned answer",
+  "answer": "<p><strong>B.</strong> ⭐ <strong>You cannot block a gland that is not synthesising</strong> - her hormone is <strong>leaked and preformed</strong>, so a thionamide has nothing to act on.</p><p>Supportive means <strong><span class=\"wl\">beta-blockers</span></strong> for <strong>palpitations, tachycardia and tremor</strong>. Hers are <strong>mild and improving</strong> with a pulse of 80, so this is a judgement call rather than an obligation.</p><p>⚠ <strong><span class=\"wl\">NSAIDs</span> then <span class=\"wl\">steroids</span> are for the PAIN of subacute thyroiditis</strong> - her gland is not tender.</p><p><strong>A</strong> would do nothing for the leak and ⚠ <strong>deepen the hypothyroid phase</strong>. <strong>C</strong> treats a phase she is not in - she is currently thyrotoxic. <strong>D</strong> ablates a gland that is already burning out.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 2,
+    "n": "03",
+    "t": "Clinical Presentation and Evaluation of Hypothyroidism and Thyrotoxicosis"
+   }
+  ],
+  "noteTerms": [
+   [
+    "beta-blockers",
+    "endo",
+    "endo-w2-03",
+    2,
+    "beta-blockers"
+   ],
+   [
+    "steroids",
+    "endo",
+    "endo-w2-03",
+    2,
+    "steroids"
+   ],
+   [
+    "PAIN of subacute thyroiditis",
+    "endo",
+    "endo-w2-03",
+    2,
+    "pain of subacute thyroiditis"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "workbook-endo-Q21",
+  "num": "21",
+  "week": 2,
+  "weekLabel": "Week 2 - Thyroid, Parathyroid, Bone & Ovarian Function",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-endo",
+  "sourceLabel": "Workbook · Endocrine",
+  "lecture": "Clinical Presentation and Evaluation of Hypothyroidism and Thyrotoxicosis",
+  "lectureMeta": "Workbook Q15-Q29. Tests [[01 - Thyroid and Parathyroid Gland Physiology]], [[03 - Clinical Presentation and Evaluation of Hypothyroidism and Thyrotoxicosis]], [[04 - Clinical Presentation and Evaluation of Hyperparathyroidism and Hypoparathyroidism]], [[02 - Drugs Affecting Calcium Homeostasis]].",
+  "preamble": null,
+  "stem": "<p><strong>You have recently diagnosed a 52-year-old patient with hypothyroidism. She comes to see you to discuss treatment and next steps. Select 3 of the following to discuss with this patient regarding the management of her hypothyroidism:</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "You advise her to stop taking lithium because it is exacerbating or causing her hypothyroidism"
+   },
+   {
+    "letter": "B",
+    "html": "You recommend that she take levothyroxine to supplement her T4"
+   },
+   {
+    "letter": "C",
+    "html": "You warn her about the signs of excessive thyroid hormone supplementation, including sweating, fast heartbeat, tremor, anxiety, and diarrhea"
+   },
+   {
+    "letter": "D",
+    "html": "You impress upon her the importance of taking hormone supplementation to reduce the risk of mental retardation"
+   },
+   {
+    "letter": "E",
+    "html": "You tell her to increase the dose of all of her other medications by 1.5x to compensate for an expected increase in BMR"
+   },
+   {
+    "letter": "F",
+    "html": "You tell her that she will have to repeat blood work so that you can be sure supplementation is adequate"
+   }
+  ],
+  "correct": [
+   "B",
+   "C",
+   "F"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answers are B, C, F.</strong> Management involves <strong>replacing thyroid hormone</strong> with <span class=\"wl\">levothyroxine</span> or liothyronine, or \"natural supplement\" desiccated thyroid <strong>(B)</strong>. The goal is to <strong>titrate to a normal TSH</strong>, which requires <strong>follow-up blood work (F)</strong>. Side effects of supplementation are extension effects of the hormone, and patients should be alert to the sympathetic and cardiovascular risks of excess <strong>(C)</strong>.</p>\n<p><strong>A</strong> is wrong: you should not tell her to stop lithium solely because she has hypothyroidism. <strong>E</strong> is wrong: do not adjust other drug doses until you know the supplementation is working, at which point it may become necessary. <strong>D</strong> is wrong: hypothyroidism <strong>in adults</strong> does not cause mental retardation (that is congenital hypothyroidism), although it may cause decreased mentation and concentration.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 2,
+    "n": "03",
+    "t": "Clinical Presentation and Evaluation of Hypothyroidism and Thyrotoxicosis"
+   }
+  ],
+  "refiled": {
+   "from": {
+    "block": "endo",
+    "week": 2,
+    "lecture": "Thyroid & parathyroid"
+   },
+   "on": "2026-10-06"
+  },
+  "noteTerms": [
+   [
+    "cardiovascular risks",
+    "msk",
+    "msk-w11-06",
+    11,
+    "cardiovascular risk"
+   ]
+  ]
+ },
+ {
+  "qid": "workbook-endo-Q40",
+  "num": "40",
+  "week": 3,
+  "weekLabel": "Week 3 - Adrenal, Pituitary, Puberty & Growth",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-endo",
+  "sourceLabel": "Workbook · Endocrine",
+  "lecture": "Disorders of Sexual Differentiation",
+  "lectureMeta": "Workbook Q30-Q45. Tests [[01 - Clinical Presentation and Evaluation of Adrenal Gland Disease]].",
+  "preamble": null,
+  "stem": "<p><strong>Mutations in which of the following genes is responsible for most (90%) of cases of Congenital Adrenal Hyperplasia?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "11-beta-HSD"
+   },
+   {
+    "letter": "B",
+    "html": "17-alpha-hydroxylase"
+   },
+   {
+    "letter": "C",
+    "html": "21-hydroxylase"
+   },
+   {
+    "letter": "D",
+    "html": "5-alpha reductase"
+   },
+   {
+    "letter": "E",
+    "html": "aromatase"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> <span class=\"wl\">CAH</span> is a disorder of defective adrenal steroid biosynthesis; all genetic causes are <strong>autosomal recessive</strong>. <strong>21-hydroxylase deficiency accounts for more than 90%</strong> of cases - which is why <strong>17-hydroxyprogesterone</strong> (the substrate for the 21-hydroxylase reaction) is elevated, and why serum 17-OHP is the standard investigation.</p>\n<p><strong>A</strong> catalyzes cortisol ↔ cortisone interconversion; does not cause CAH. <strong>B</strong> <em>can</em> cause CAH but is <strong>very rare</strong> (and produces an unusual subtype with <strong>low</strong> androgens and <strong>high</strong> aldosterone). <strong>D</strong> converts testosterone → DHT; mutation causes 5-alpha-reductase deficiency, not CAH. <strong>E</strong> converts testosterone/androstenedione → estrogens; not CAH.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 3,
+    "n": "09",
+    "t": "Disorders of Sexual Differentiation"
+   }
+  ],
+  "refiled": {
+   "from": {
+    "block": "endo",
+    "week": 3,
+    "lecture": "Adrenal, cortisol & catecholamines"
+   },
+   "on": "2026-10-06"
+  },
+  "noteTerms": [
+   [
+    "21-hydroxylase deficiency",
+    "endo",
+    "endo-w1-04",
+    1,
+    "21-hydroxylase deficiency"
+   ],
+   [
+    "5-alpha-reductase deficiency",
+    "endo",
+    "endo-w3-09",
+    3,
+    "5-alpha-reductase deficiency"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "workbook-endo-Q12",
+  "num": "12",
+  "week": 3,
+  "weekLabel": "Week 3 - Adrenal, Pituitary, Puberty & Growth",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-endo",
+  "sourceLabel": "Workbook · Endocrine",
+  "lecture": "Puberty & disorders of puberty",
+  "lectureMeta": "Workbook Q8-Q12. Tests [[03 - Physiologic Changes that Lead to Puberty]], [[04 - Disorders of Puberty]].",
+  "preamble": null,
+  "stem": "<p><strong>An 8-year-old boy is brought in. He recently developed strong body odour, grew pubic hair and rapid growth in height and weight in the last 6 months. On physical examination his height and weight are at &gt;95% percentiles, bilaterally enlarged testes. Pubic hair T3, penis T5. Which of the following would NOT be consistent or appropriate with this presentation?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Serum testosterone levels elevated"
+   },
+   {
+    "letter": "B",
+    "html": "LH, FSH below normal"
+   },
+   {
+    "letter": "C",
+    "html": "Give depot LHRH analog"
+   },
+   {
+    "letter": "D",
+    "html": "Bone age elevated"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> First determine whether this is a <strong>central (gonadotropin-dependent)</strong> or <strong>peripheral</strong> cause of <span class=\"wl\">precocious puberty</span>. Because the patient has <strong>bilateral testicular enlargement</strong>, it is unlikely that the testes are an autonomous source of testosterone - bilateral enlargement means they are being <strong>driven by gonadotropins</strong>. This is therefore gonadotropin-dependent precocious puberty, so <strong>serum LH/FSH would be elevated</strong>, not below normal. Treatment is a <strong>continuous</strong> LHRH analogue, which suppresses pubertal development.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 3,
+    "n": "03",
+    "t": "Physiologic Changes that Lead to Puberty"
+   },
+   {
+    "w": 3,
+    "n": "04",
+    "t": "Disorders of Puberty"
+   }
+  ],
+  "noteTerms": [
+   [
+    "LHRH analogue",
+    "endo",
+    "endo-w3-04",
+    3,
+    "LHRH analogue"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "hippo-endo-Q53",
+  "num": "53",
+  "week": 3,
+  "weekLabel": "Week 3 - Adrenal, Pituitary, Puberty & Growth",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Disorders of Growth",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Anh is a 13 year old Vietnamese male who presents to your clinic with concerns of short stature. His mother’s height is 155cm and his father’s height is 171cm. What is his genetic height potential?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "168cm"
+   },
+   {
+    "letter": "B",
+    "html": "169.5cm"
+   },
+   {
+    "letter": "C",
+    "html": "170cm"
+   },
+   {
+    "letter": "D",
+    "html": "171cm"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> The equation for the genetic potential of males is (height of mother + height of father + 13)/2, so (155 + 171 + 13)/2 = 339/2 = <strong>169.5 cm</strong>.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Option B corrected to the formula",
+    "html": "<p>The source printed option B as 169 cm. The mid-parental height formula in Disorders of Growth gives 169.5 cm, so B now reads 169.5 cm. A reader reported this.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 3,
+    "n": "05",
+    "t": "Disorders of Growth"
+   }
+  ],
+  "refiled": {
+   "from": {
+    "block": "endo",
+    "week": 3,
+    "lecture": "Adrenal, Pituitary, Puberty & Growth"
+   },
+   "on": "2026-10-06"
+  }
+ },
+ {
+  "qid": "new-repro-Q137",
+  "num": "137",
+  "week": 3,
+  "weekLabel": "Week 3 - Adrenal, Pituitary, Puberty & Growth",
+  "retired": false,
+  "family": "extracases",
+  "source": "dssg",
+  "sourceLabel": "DSSG case",
+  "lecture": "Disorders of Growth",
+  "lectureMeta": "Q111-Q139, stems verbatim from `gyne_dssg_2025_student.docx`, read, added 2026-09-28. The handout carries no key, so every answer is reasoned from the block's notes: [[05 - Disorders of Growth]] [[In-Class - Amenorrhea]].",
+  "preamble": {
+   "type": "info",
+   "title": "The case",
+   "html": "<p>Darlene is an 18 year old woman who is completing a victory lap at one of the local high schools.  She attends clinic with her mother, who is concerned because she is not menstruating.  With her mother present, it is difficult to get a history from Darlene.</p>"
+  },
+  "stem": "<p><strong>What physical characteristics might you find in someone presenting with a genetic cause of amenorrhea?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Low body weight and a heavy exercise load, as in functional hypothalamic amenorrhea"
+   },
+   {
+    "letter": "B",
+    "html": "Hirsutism, acne and obesity, as in polycystic ovary syndrome"
+   },
+   {
+    "letter": "C",
+    "html": "Short stature, a webbed neck and a shield chest, as in Turner syndrome"
+   },
+   {
+    "letter": "D",
+    "html": "Galactorrhoea and bitemporal field loss, as in a prolactinoma"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": false,
+  "answerTitle": "Reasoned answer",
+  "answer": "<p><strong>C.</strong> <em>Reasoned from <span class=\"wl\">In-Class - Amenorrhea</span> and <span class=\"wl\">05 - Disorders of Growth</span>.</em></p><ul><li>⭐ <strong>Turner syndrome is the commonest primary cause (27%)</strong>, and its clues are <em>\"short stature, webbed neck, shield chest\"</em>. Short stature is <em>\"the commonest feature\"</em> (95-100%), along with <em>\"cubitus valgus, short 4th metacarpals\"</em>.</li><li><strong>The other two genetic causes are told apart by the uterus and the pubic hair.</strong> <em>\"MRKH (46,XX, female range, hair present)\"</em> has complete absence of the uterus and cervix. <em>\"AIS (46,XY, male range, hair absent)\"</em> has breast development but no pubic hair.</li><li><strong>A</strong>, <strong>B</strong> and <strong>D</strong> are all real clues from the same table, but for hypothalamic, PCOS and pituitary causes, none of which is genetic.</li></ul>",
+  "flags": [],
+  "review": [
+   {
+    "w": 3,
+    "n": "05",
+    "t": "Disorders of Growth"
+   }
+  ],
+  "refiled": {
+   "from": {
+    "block": "repro",
+    "week": 5,
+    "lecture": "DSSG - Gynaecology Clinical"
+   },
+   "on": "2026-10-06"
+  },
+  "noteTerms": [
+   [
+    "In-Class - Amenorrhea",
+    "repro",
+    "repro-w6-in-class-amenorrhea",
+    6,
+    ""
+   ],
+   [
+    "05 - Disorders of Growth",
+    "endo",
+    "endo-w3-05",
+    3,
+    ""
+   ],
+   [
+    "and cervix",
+    "repro",
+    "repro-w5-01",
+    5,
+    "and cervix"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "hippo-endo-Q63",
+  "num": "63",
+  "week": 3,
+  "weekLabel": "Week 3 - Adrenal, Pituitary, Puberty & Growth",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Anatomy of the Female Pelvis, Perineum, & Sexual Function",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Match the structures to the lymph nodes that drain them (one answer per choice).</strong></p>",
+  "kind": "pairing",
+  "options": [],
+  "correct": [],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The pairings:</strong></p><table><thead><tr><th>Structure</th><th>Lymph nodes</th></tr></thead><tbody><tr><td>Skin</td><td>Superficial inguinal lymph nodes</td></tr><tr><td>Erectile bodies</td><td>Deep inguinal lymph nodes</td></tr><tr><td>Cervix</td><td>External iliac lymph nodes</td></tr><tr><td>Cavernous bodies</td><td>Internal iliac lymph nodes</td></tr><tr><td>Inferior vagina</td><td>Sacral lymph nodes</td></tr><tr><td>Uterine fundus</td><td>Lumbar lymph nodes</td></tr></tbody></table><p>Note that both the internal and external iliac lymph nodes could drain the cervix.</p>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "The cervix has two acceptable answers",
+    "html": "<p>The source's own note says both the internal and external iliac nodes could drain the cervix, but the key pairs the cervix with the external iliac nodes and the cavernous bodies with the internal iliac nodes. The grid marks only the keyed pairing.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Key restored from a garbled answer line",
+    "html": "<p>The source's key reads \"A. v, B - iii, C - i, D - ii, E - vi, F - iv\": the \"A -\" ran into \"The correct answer is A\". A and v are the only unpaired letter and numeral, so sacral nodes = inferior vagina.</p>"
+   }
+  ],
+  "tags": [
+   "anatomy"
+  ],
+  "review": [
+   {
+    "w": 3,
+    "n": "06",
+    "t": "Anatomy of the Female Pelvis, Perineum, & Sexual Function"
+   }
+  ],
+  "pairs": {
+   "leftLabel": "Structure",
+   "rightLabel": "Lymph nodes",
+   "items": [
+    {
+     "left": "Skin",
+     "right": "Superficial inguinal lymph nodes"
+    },
+    {
+     "left": "Erectile bodies",
+     "right": "Deep inguinal lymph nodes"
+    },
+    {
+     "left": "Cervix",
+     "right": "External iliac lymph nodes"
+    },
+    {
+     "left": "Cavernous bodies",
+     "right": "Internal iliac lymph nodes"
+    },
+    {
+     "left": "Inferior vagina",
+     "right": "Sacral lymph nodes"
+    },
+    {
+     "left": "Uterine fundus",
+     "right": "Lumbar lymph nodes"
+    }
+   ]
+  },
+  "refiled": {
+   "from": {
+    "block": "endo",
+    "week": 3,
+    "lecture": "Adrenal, Pituitary, Puberty & Growth"
+   },
+   "on": "2026-10-06"
+  },
+  "noteTerms": [
+   [
+    "Superficial inguinal",
+    "endo",
+    "endo-w3-06",
+    3,
+    "superficial inguinal"
+   ],
+   [
+    "External iliac",
+    "msk",
+    "msk-w9-04",
+    9,
+    "external iliac"
+   ],
+   [
+    "internal and external iliac",
+    "endo",
+    "endo-w3-06",
+    3,
+    "internal and external iliac"
+   ]
+  ]
+ }
+]

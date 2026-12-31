@@ -1,0 +1,57 @@
+{
+ "style": "tree",
+ "cols": {
+  "ww": {
+   "head": "Not bothersome: just watch",
+   "tx": [
+    "ok",
+    "**Small prostate:** watch",
+    "**Large:** watch, or a 5-ARI"
+   ],
+   "watch": [
+    "w",
+    "**Repeat IPSS** for progression"
+   ]
+  },
+  "ab": {
+   "head": "Alpha blocker: relaxes prostate and neck",
+   "tx": [
+    "ok",
+    "**Tamsulosin, alfuzosin**, silodosin",
+    "**Doxazosin**, terazosin"
+   ],
+   "watch": [
+    "warn",
+    "**Works** within 2 weeks",
+    "**Floppy iris** at cataract surgery",
+    "**Dizziness**, BP drop"
+   ]
+  },
+  "ar": {
+   "head": "Finasteride, dutasteride: shrink the prostate",
+   "tx": [
+    "ok",
+    "**Alpha blocker, 5-ARI**, or both",
+    "**Both** controls symptoms best"
+   ],
+   "watch": [
+    "warn",
+    "**Works** in 3-6 months",
+    "**Halves PSA:** any rise, refer"
+   ]
+  },
+  "tu": {
+   "head": "TURP: gold standard surgery",
+   "tx": [
+    "w",
+    "**Must:** outlet obstruction",
+    "**Or** intractable retention"
+   ],
+   "watch": [
+    "bad",
+    "**Retrograde ejaculation** in most",
+    "**TURP syndrome:** low Na"
+   ]
+  }
+ }
+}

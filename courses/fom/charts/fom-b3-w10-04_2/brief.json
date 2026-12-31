@@ -1,0 +1,73 @@
+{
+ "cols": {
+  "itp": {
+   "head": "Autoimmune low platelets after infection",
+   "pres": [
+    "t",
+    "**Age 2-5**, petechiae, purpura",
+    "**Major bleeds** uncommon"
+   ],
+   "inv": [
+    "w",
+    "**Diagnosis of exclusion**"
+   ],
+   "tx": [
+    "ok",
+    "**No bleeding:** observe",
+    "**Bleeding:** treat"
+   ]
+  },
+  "vwd": {
+   "head": "Low or faulty von Willebrand factor",
+   "pres": [
+    "t",
+    "**Nosebleeds**, bruising, heavy menses",
+    "**Type 3** is severe"
+   ],
+   "inv": [
+    "w",
+    "**Bleeding questionnaire** 2+",
+    "**Then** vWD screen"
+   ],
+   "tx": [
+    "ok",
+    "**Treat by type**"
+   ]
+  },
+  "hem": {
+   "head": "X-linked factor VIII or IX lack, boys",
+   "pres": [
+    "t",
+    "**Joint and muscle** bleeds",
+    "**Shows** once walking"
+   ],
+   "inv": [
+    "w",
+    "**Factor levels**"
+   ],
+   "tx": [
+    "ok",
+    "**No aspirin**, wear protection",
+    "**Prophylactic** factor concentrate",
+    "**Factor First** card"
+   ]
+  },
+  "hdn": {
+   "head": "Vitamin K deficiency bleeding",
+   "pres": [
+    "t",
+    "**Day 1:** maternal antiepileptics",
+    "**Days 2-7:** breastfed",
+    "**1 wk-6 mo:** no vitamin K, malabsorption"
+   ],
+   "inv": [
+    "w",
+    "**Low II, VII, IX, X**"
+   ],
+   "tx": [
+    "ok",
+    "**Prevent:** vitamin K at birth"
+   ]
+  }
+ }
+}

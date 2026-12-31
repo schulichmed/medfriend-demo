@@ -1,0 +1,47 @@
+{
+ "cols": {
+  "sep": {
+   "head": "Joint infection: emergency",
+   "clue": [
+    "t",
+    "**Fever**, can't bear weight",
+    "**Risk:** prosthesis, IV drugs, diabetes",
+    "**Child:** Kocher criteria"
+   ],
+   "tx": [
+    "bad",
+    "**Admit and drain**",
+    "**Cultures, then cefazolin**",
+    "**MRSA:** vancomycin, 4-6 weeks"
+   ]
+  },
+  "gout": {
+   "head": "Urate crystal arthritis",
+   "clue": [
+    "t",
+    "**Peaks in hours**, big toe",
+    "**Men 35-50**, diuretics, alcohol"
+   ],
+   "tx": [
+    "ok",
+    "**Attack:** steroid, NSAID or colchicine",
+    "**Allopurinol:** tophi or recurrent",
+    "**Never start** mid-attack"
+   ]
+  },
+  "cppd": {
+   "head": "Calcium pyrophosphate crystals",
+   "clue": [
+    "t",
+    "**Slower** to peak, lasts days to weeks",
+    "**Older**, knee, often with OA"
+   ],
+   "tx": [
+    "ok",
+    "**Joint steroid**",
+    "**Or** indomethacin, prednisone",
+    "**No allopurinol**"
+   ]
+  }
+ }
+}

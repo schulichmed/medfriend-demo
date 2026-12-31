@@ -1,0 +1,1194 @@
+[
+ {
+  "qid": "b3-w9-meds2024-q6-6",
+  "num": "6",
+  "week": 9,
+  "weekLabel": "Week 9 - Hematopoiesis & the Anemias",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A patient presents with microcytic anemia. A blood film test is performed, and the following result is obtained. The CBC indicates a normal RDW. What is the patient’s likely diagnosis?</p><figure><img loading=\"lazy\" src=\"assets/figures/08cda94d17ff.jpg\" alt=\"Figure from the question bank, page None\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Iron deficiency anemia"
+   },
+   {
+    "letter": "B",
+    "html": "Anemia of chronic inflammation"
+   },
+   {
+    "letter": "C",
+    "html": "Sideroblastic anemia"
+   },
+   {
+    "letter": "D",
+    "html": "Hemolytic anemia"
+   },
+   {
+    "letter": "E",
+    "html": "β-thalassemia"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p><strong></strong> When a patient presents with microcytic anemia and target cells on a blood film, it indicates a form of thalassemia, especially when the RDW is normal (uniform size of RBC). Target cells can be observed with iron deficiency anemia, but with IDA the RDW would be elevated. Target cells are red blood cells with a circular dense central region. (Note - further testing would be required to differentiate between β- and α-thalassemia).</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 9,
+    "n": "03",
+    "t": "Approach to Microcytic Anemia"
+   }
+  ],
+  "noteTerms": [
+   [
+    "iron deficiency anemia",
+    "b3",
+    "b3-w11-06",
+    11,
+    "iron deficiency anemia"
+   ]
+  ]
+ },
+ {
+  "qid": "b3-w10-meds2024-q24-24",
+  "num": "24",
+  "week": 10,
+  "weekLabel": "Week 10 - Hemostasis, Bleeding & Thrombosis",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p><em>For the next five questions, choose ONE of the following options for transfusion. Assume </em></p><p><em>informed consent. Options may be used more than once, or not at all. </em></p>"
+  },
+  "stem": "<p>A patient requires warfarin anticoagulation reversal.</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Packed RBCs"
+   },
+   {
+    "letter": "B",
+    "html": "Platelets"
+   },
+   {
+    "letter": "C",
+    "html": "Plasma"
+   },
+   {
+    "letter": "D",
+    "html": "Fibrinogen concentrates"
+   },
+   {
+    "letter": "E",
+    "html": "Prothrombin complex concentrates"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p><strong></strong>Warfarin anticoagulation reversal requires PCC transfusions. Note that this should also be supplemented with Vitamin K.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 10,
+    "n": "01",
+    "t": "Approach to a Bleeding Patient"
+   }
+  ],
+  "noteTerms": [
+   [
+    "anticoagulation",
+    "b3",
+    "b3-w10-05",
+    10,
+    "Anticoagulation"
+   ]
+  ]
+ },
+ {
+  "qid": "b3-w11-meds2024-q12-12",
+  "num": "12",
+  "week": 11,
+  "weekLabel": "Week 11 - White Cells & Leukemia",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A 70-year-old hospital volunteer requires a blood film examination before starting placement. The following blood film is obtained despite the patient feeling entirely well: it shows many small, mature-looking lymphocytes and smudge cells. Which of the following pathologies is most likely?</p><figure><img loading=\"lazy\" src=\"assets/figures/f58571e9cdfa.jpg\" alt=\"Blood film from the question bank, page 73: small mature lymphocytes and smudge cells\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Acute Lymphoblastic Leukemia"
+   },
+   {
+    "letter": "B",
+    "html": "Acute Myeloid Leukemia"
+   },
+   {
+    "letter": "C",
+    "html": "Chronic Myeloid Leukemia"
+   },
+   {
+    "letter": "D",
+    "html": "Chronic Lymphocytic Leukemia"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p><strong></strong>Most patients with CLL are often asymptomatic in the early stages of the disease. Note: The presence of smudge cells is an artifact in blood films. Often lymphocytes “smudge” easier so conditions such as CLL with lots of lymphocytes will have more “smudge” cells.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key repaired",
+    "html": "<p>The bank embeds this film at 117 by 89 pixels, so no enlargement makes the cells readable. The stem now says what the film shows (small mature lymphocytes and smudge cells), which is what the question turns on. Reader report #158.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 11,
+    "n": "02",
+    "t": "Approach to Leukocytosis"
+   }
+  ],
+  "sourceKey": [
+   "D"
+  ]
+ },
+ {
+  "qid": "b3-w12-meds2024-q27-27",
+  "num": "27",
+  "week": 12,
+  "weekLabel": "Week 12 - Adaptive Immunity & Lymphoma",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following correctly describes a process by which fractionation helps in radiation therapy?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Fractionation allows healthy cells to reoxygenate between radiation doses which will impair DNA repair."
+   },
+   {
+    "letter": "B",
+    "html": "Fractionation leads surrounding cells to exit the cell cycle and stop proliferating, halting tumour growth."
+   },
+   {
+    "letter": "C",
+    "html": "Fractionation allows tumour cells to reoxygenate between radiation doses, which makes the treatment more lethal."
+   },
+   {
+    "letter": "D",
+    "html": "Fractionation allows tumours to repair themselves in an incorrect manner leading to their own death."
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p>08 - Radiation Oncology explains fractionation by the 4 Rs. Repair and repopulation between fractions spare normal tissue. Redistribution and reoxygenation sensitize the tumour: hypoxic tumour cells reoxygenate between doses, and oxygenated cells are more radiosensitive, so the next fraction kills more of them.</p><p>A is wrong because reoxygenation is a tumour effect. Healthy tissue is spared by <em>repairing</em> sublethal damage between fractions, not by having its repair impaired. B is wrong because fractionation moves tumour cells <em>into</em> radiosensitive phases of the cell cycle (redistribution) rather than out of the cycle. D is wrong because the gain comes from normal cells repairing better than cancer cells between fractions. The gap is there for the normal tissue, not to make the tumour misrepair itself.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key repaired",
+    "html": "<p>Key C stands. 08 - Radiation Oncology (Week 12) teaches the 4 Rs: repair and repopulation spare normal tissue, while redistribution and reoxygenation sensitize the tumour, with reoxygenation of hypoxic cells making them more radiosensitive. A puts reoxygenation in healthy cells and has it impair repair, so it is wrong. The explanation now says why each wrong option fails. Reader report #652.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 12,
+    "n": "08",
+    "t": "Radiation Oncology"
+   }
+  ],
+  "noteTerms": [
+   [
+    "fractionation",
+    "b3",
+    "b3-w12-08",
+    12,
+    "Fractionation"
+   ],
+   [
+    "Repair and repopulation",
+    "b3",
+    "b3-w12-08",
+    12,
+    "repair and repopulation"
+   ],
+   [
+    "Redistribution and reoxygenation",
+    "b3",
+    "b3-w12-08",
+    12,
+    "redistribution and reoxygenation"
+   ],
+   [
+    "reoxygenation",
+    "b3",
+    "b3-w12-08",
+    12,
+    "Reoxygenation"
+   ],
+   [
+    "redistribution",
+    "b3",
+    "b3-w12-08",
+    12,
+    "Redistribution"
+   ]
+  ],
+  "sourceKey": [
+   "C"
+  ]
+ },
+ {
+  "qid": "b3-w11-new-q4-4",
+  "num": "4",
+  "week": 11,
+  "weekLabel": "Week 11 - White Cells & Leukemia",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following are considered emergency complications of acute leukemia?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "DIC"
+   },
+   {
+    "letter": "B",
+    "html": "Leukostasis"
+   },
+   {
+    "letter": "C",
+    "html": "Tumor lysis syndrome"
+   },
+   {
+    "letter": "D",
+    "html": "All of the above"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p><em>From 04 - Approach to Leukemia.</em> All three are on the lecture's list of emergencies. The hematologist wants to hear about them the day an acute leukemia is found.</p><ul><li><strong>A</strong> DIC is especially tied to APL, whose promyelocyte granules release procoagulant and fibrinolytic activity. Early APL deaths are mostly from hemorrhage, often intracerebral.</li><li><strong>B</strong> leukostasis: large, sticky blasts lodge in small vessels, causing dyspnea, hypoxia, confusion and visual change. It is managed with fluids, leukapheresis and cytoreduction.</li><li><strong>C</strong> tumour lysis: high K, PO<sub>4</sub> and urate with low Ca, leading to renal failure and arrhythmia. It is managed with hydration, rasburicase or allopurinol, and dialysis.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>04 - Approach to Leukemia</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 11,
+    "n": "04",
+    "t": "Approach to Leukemia"
+   }
+  ],
+  "noteTerms": [
+   [
+    "rasburicase",
+    "b3",
+    "b3-w11-04",
+    11,
+    "rasburicase"
+   ]
+  ]
+ },
+ {
+  "qid": "b3-w11-new-q10-10",
+  "num": "10",
+  "week": 11,
+  "weekLabel": "Week 11 - White Cells & Leukemia",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Place the following actions in order for the management of febrile neutropenia:</p><ol class=\"match-items\"><li>History and physical (head and neck, skin and indwelling catheters, mental status, etc.)</li><li>Order investigations (CBC, blood culture, etc.)</li><li>Stabilize patient</li><li>Administer antibiotics empirically</li></ol>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "i, ii, iii, iv"
+   },
+   {
+    "letter": "B",
+    "html": "iii, i, ii, iv"
+   },
+   {
+    "letter": "C",
+    "html": "iii, ii, i, iv"
+   },
+   {
+    "letter": "D",
+    "html": "iii, iv, ii, i"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C (iii, ii, i, iv).</strong></p><p><em>From 03 - Approach to Leukopenia.</em> The lecture numbers the febrile neutropenia protocol in this order:</p><ul><li><strong>1. iii stabilize</strong> - ABCs, IV fluids, and O<sub>2</sub> for hypoxia.</li><li><strong>2. ii investigate</strong> - CBC and differential, electrolytes, urea, creatinine, transaminases and bilirubin, <strong>blood and urine cultures</strong>, and a CXR.</li><li><strong>3. i focused history and exam</strong> - mouth, pharynx and sinuses, lungs, GI (<strong>no DRE</strong>), GU, skin and catheter sites, and mental status.</li><li><strong>4. iv empiric antibiotics</strong> - IV imipenem or piperacillin-tazobactam, adding vancomycin for a line or skin infection or instability.</li></ul><p>Cultures come before antibiotics so the organism can still be grown, but the antibiotics must not be delayed: this is an oncologic emergency.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>03 - Approach to Leukopenia</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Key corrected",
+    "html": "<p>The source keyed <strong>C, B, A, D</strong>; the bank now scores <strong>C</strong>.</p><p>The bank asks for an order, but the page takes a set of picks, so there was no way to enter one. The four actions are now numbered in the stem and the options are orders to choose from. The sequence is the one the bank gave (stabilize, investigate, history and exam, antibiotics). Reader report #123.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 11,
+    "n": "03",
+    "t": "Approach to Leukopenia"
+   }
+  ],
+  "noteTerms": [
+   [
+    "no DRE",
+    "b3",
+    "b3-w11-03",
+    11,
+    "no DRE"
+   ]
+  ],
+  "sourceKey": [
+   "C",
+   "B",
+   "A",
+   "D"
+  ]
+ },
+ {
+  "qid": "b3-w12-new-q7-7",
+  "num": "7",
+  "week": 12,
+  "weekLabel": "Week 12 - Adaptive Immunity & Lymphoma",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which among the following options would be most concerning for malignancy?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Systemic symptoms (weight loss, night sweats, fever)"
+   },
+   {
+    "letter": "B",
+    "html": "Regional lymphadenopathy"
+   },
+   {
+    "letter": "C",
+    "html": "Fixed nodes"
+   },
+   {
+    "letter": "D",
+    "html": "Tender/Painful nodes"
+   },
+   {
+    "letter": "E",
+    "html": "Palpable Supraclavicular nodes"
+   }
+  ],
+  "correct": [
+   "A",
+   "C",
+   "E"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A, C, E.</strong></p><p><em>From 02 - Approach to Lymphadenopathy.</em> Several features on the lecture's list are concerning for malignancy:</p><ul><li><strong>A</strong> systemic symptoms: fever over a week, night sweats, weight loss over 10%.</li><li><strong>C</strong> fixed, non-tender, matted nodes.</li><li><strong>E</strong> a supraclavicular node, which drains the GI tract, GU tract and lungs, so think abdominal or thoracic malignancy.</li><li><strong>B</strong> is not a red flag. Regional (localized) nodes usually reflect infection in the drainage area. It is <em>generalized</em> lymphadenopathy that is concerning.</li><li><strong>D</strong> is not either. Tenderness suggests an inflammatory or reactive node, and the worrying node is <em>non-tender</em>.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>02 - Approach to Lymphadenopathy</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 12,
+    "n": "02",
+    "t": "Approach to Lymphadenopathy"
+   }
+  ]
+ },
+ {
+  "qid": "b3-w12-new-q19-19",
+  "num": "19",
+  "week": 12,
+  "weekLabel": "Week 12 - Adaptive Immunity & Lymphoma",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>What is true about classic chemotherapy types?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Alkylating agents bind to hydrogen bonds in DNA strands and convert them to covalent bonds, thus preventing them from dividing"
+   },
+   {
+    "letter": "B",
+    "html": "Anti-metabolites block the production of nucleotides like thymine"
+   },
+   {
+    "letter": "C",
+    "html": "Alkylating agents can work by inhibiting the relaxation of DNA supercoils"
+   },
+   {
+    "letter": "D",
+    "html": "Topoisomerase inhibitors work by intercalating between DNA/RNA base pairs and preventing replication"
+   },
+   {
+    "letter": "E",
+    "html": "Anti-microtubule agents can stabilize microtubules in prophase, preventing the cell from dividing."
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><em>From 07 - Pharmacology of Hematological Malignancies.</em> <strong>Antimetabolites</strong> (methotrexate, 5-FU, 6-MP, 6-thioguanine) interfere with nucleic acid metabolism, so the nucleotides needed to build DNA and RNA are not made. 5-FU's block of thymidine synthesis is the classic example.</p><ul><li><strong>A</strong> garbles the mechanism: alkylators <em>cross-link guanine</em> so strands cannot separate. They do not convert hydrogen bonds.</li><li><strong>C</strong> preventing DNA relaxation is topoisomerase inhibition (anthracyclines, etoposide), not alkylation.</li><li><strong>D</strong> intercalation belongs to the antitumour antibiotics. Topoisomerase inhibitors act by blocking topoisomerase.</li><li><strong>E</strong> taxanes stabilize microtubules to cause <em>M-phase/metaphase</em> arrest, not prophase.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>07 - Pharmacology of Hematological Malignancies</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 12,
+    "n": "07",
+    "t": "Pharmacology of Hematological Malignancies"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Antimetabolites",
+    "b3",
+    "b3-w12-07",
+    12,
+    "Antimetabolites"
+   ],
+   [
+    "antitumour antibiotics",
+    "b3",
+    "b3-w12-07",
+    12,
+    "Antitumour antibiotics"
+   ],
+   [
+    "Topoisomerase inhibitors",
+    "b3",
+    "b3-w12-07",
+    12,
+    "Topoisomerase inhibitors"
+   ]
+  ]
+ },
+ {
+  "qid": "b3-wb-heme-q1",
+  "num": "1",
+  "week": 9,
+  "weekLabel": "Week 9 - Hematopoiesis & the Anemias",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Hematology",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Hematology chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following cells contain a nucleus?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Erythrocytes, reticulocytes, erythroblasts, thrombocytes"
+   },
+   {
+    "letter": "B",
+    "html": "Reticulocytes, erythroblasts, thrombocytes"
+   },
+   {
+    "letter": "C",
+    "html": "Erythroblasts"
+   },
+   {
+    "letter": "D",
+    "html": "Reticulocytes, erythroblasts"
+   },
+   {
+    "letter": "E",
+    "html": "Erythroblasts, thrombocytes"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><em>From 01 - Hematopoiesis.</em> Of the four, only <strong>erythroblasts</strong> are nucleated - they are the nucleated RBC precursors in the marrow, and they are absent from normal peripheral blood.</p><ul><li><strong>Reticulocytes</strong> - have extruded the nucleus; they keep only RNA and ribosomes (seen on supravital stain).</li><li><strong>Erythrocytes</strong> - no nucleus, organelles or granules.</li><li><strong>Thrombocytes</strong> - fragments of megakaryocytes; like RBCs they lack a nucleus, though they do have granules.</li></ul><p>Every option that adds reticulocytes, erythrocytes or thrombocytes (A, B, D, E) is therefore wrong.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>01 - Hematopoiesis</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 9,
+    "n": "01",
+    "t": "Hematopoiesis"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Hematopoiesis",
+    "b3",
+    "b3-w9-01",
+    9,
+    "Hematopoiesis"
+   ]
+  ]
+ },
+ {
+  "qid": "b3-wb-heme-q54",
+  "num": "54",
+  "week": 10,
+  "weekLabel": "Week 10 - Hemostasis, Bleeding & Thrombosis",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Hematology",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Hematology chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>In a patient presenting with dyspnea (shortness of breath), which of the following would not increase the pre-test probability of pulmonary embolism:</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Hemoptysis"
+   },
+   {
+    "letter": "B",
+    "html": "HR &gt;100"
+   },
+   {
+    "letter": "C",
+    "html": "Patient undergoing treatment for breast cancer"
+   },
+   {
+    "letter": "D",
+    "html": "Patient has a swollen, painful calf"
+   },
+   {
+    "letter": "E",
+    "html": "Patient has asthma"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p>A. No – recall that hemoptysis can be symptom of pulmonary embolism. Although other lung conditions, such as TB or malignancy, can cause hemoptysis, in the appropriate context it contributes to the suspicion that PE is the correct diagnosis. B. No – Tachycardia is a non-specific sign of PE, but it is one of the detectable signs (in a condition that often presents very nonspecifically), and in the appropriate context certainly contributes to the suspicion that a PE is occurring. C. No – active cancer in which the treatment is ongoing (or within the previous 6 months, or palliative) can contribute to a hypercoagulable state, which increases the risk for DVT and PE. D. No – a painful, swollen calf increases the suspicion that DVT is present, and having an identified thrombus is a potential origin for an embolus to the lungs. E. Yes – asthma would not increase the pre-test probabiliy. It would be an alternate explantion for dyspnea (shortness of breath)</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 10,
+    "n": "06",
+    "t": "Thrombosis"
+   }
+  ],
+  "noteTerms": [
+   [
+    "DVT and PE",
+    "b3",
+    "b3-w10-05",
+    10,
+    "DVT and PE"
+   ]
+  ]
+ },
+ {
+  "qid": "b3-wb-heme-q88",
+  "num": "88",
+  "week": 10,
+  "weekLabel": "Week 10 - Hemostasis, Bleeding & Thrombosis",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Hematology",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Hematology chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following is antidote to heparin?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Hydroxyurea"
+   },
+   {
+    "letter": "B",
+    "html": "K+"
+   },
+   {
+    "letter": "C",
+    "html": "Vitamin K"
+   },
+   {
+    "letter": "D",
+    "html": "Fresh frozen plasma"
+   },
+   {
+    "letter": "E",
+    "html": "IV iron"
+   },
+   {
+    "letter": "F",
+    "html": "Packed RBCs"
+   },
+   {
+    "letter": "G",
+    "html": "Protamine sulphate"
+   },
+   {
+    "letter": "H",
+    "html": "Cryoprecipitate"
+   },
+   {
+    "letter": "I",
+    "html": "PCC/Octaplex"
+   }
+  ],
+  "correct": [
+   "G"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is G.</strong></p><p>Protamine sulphate is the only correct option. Just a note, it reverses mainly the anti-IIa effect of heparin and is therefore only a partial antidote to LMWH, which mainly has an anti-Xa effect.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 10,
+    "n": "01",
+    "t": "Approach to a Bleeding Patient"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Protamine sulphate",
+    "b3",
+    "b3-w10-05",
+    10,
+    "Protamine sulphate"
+   ]
+  ]
+ },
+ {
+  "qid": "b3-wb-heme-q81",
+  "num": "81",
+  "week": 12,
+  "weekLabel": "Week 12 - Adaptive Immunity & Lymphoma",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Hematology",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Hematology chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": {
+   "title": "The case",
+   "html": "<p><strong>The case.</strong> A 20 yo male presents with increasing fatigue over the past few months, and on questioning admits that he has been having to change his sheets frequently because he sweats so much at night. The patient also reports some persistent swollen lymph nodes in the cervical region.</p>"
+  },
+  "stem": "<p>Upon conducting a physical exam of the previous patient (in Q80), he has 3 enlarged lymph nodes in the left cervical region, and one enlarged left infraclavicular node as well. You astutely suspect Hodgkin’s lymphoma. Based on the modified Ann Arbour staging system, what is this patient’s stage:</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "IA"
+   },
+   {
+    "letter": "B",
+    "html": "IIA"
+   },
+   {
+    "letter": "C",
+    "html": "IB"
+   },
+   {
+    "letter": "D",
+    "html": "IIB"
+   },
+   {
+    "letter": "E",
+    "html": "IIIB"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p>Stage I is a single lymph node region involved (or single extralymphatic site, which would require an ‘E’ at the end). Stage II involves two or more lymph node regions on the same side of the diaphragm. Stage III Involves 2+ lymph nodes regions on both sides of the diaphragm, +/- the spleen. Stage IV is diffuse involvement of one or more extralymphatic organs. This patient has involvement of the cervical and infraclavicular regions (note that if the regions involved are not contiguous, we would not be dealing with a Hodgkin’s lymphoma), which makes 2 regions, and both are above the diaphragm, so he has stage II disease. The “A” or “B” suffix indicates the absence (A) or presence (B) of B-symptoms (unexplained recurrent fever, unexplained weight loss &gt;10% body weight in last 6 months, drenching night sweats). This patient’s night sweats sound “drenching”, so we call him a stage IIB.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 12,
+    "n": "05",
+    "t": "Approach to Lymphoma"
+   }
+  ],
+  "noteTerms": [
+   [
+    "infraclavicular",
+    "b3",
+    "b3-w12-02",
+    12,
+    "Infraclavicular"
+   ],
+   [
+    "contiguous",
+    "b3",
+    "b3-w12-05",
+    12,
+    "Contiguous"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-b3-Q1",
+  "num": "1",
+  "week": 11,
+  "weekLabel": "Week 11 - White Cells & Leukemia",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Approach to Erythrocytosis",
+  "lectureMeta": "Source: Schulich Reviews - Hematology Review, Weeks 11-12 (Hannah Skarnikat), slides 178-179 (answer circled on slide 179).",
+  "preamble": null,
+  "stem": "<p>WHAT IS THE BEST MARKER TO DISTINGUISH BETWEEN PRIMARY AND SECONDARY ERYTHROCYTOSIS?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Hemoglobin"
+   },
+   {
+    "letter": "B",
+    "html": "Erythropoietin level"
+   },
+   {
+    "letter": "C",
+    "html": "Mean corpuscular volume"
+   },
+   {
+    "letter": "D",
+    "html": "Hematocrit"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> The deck gives no explanation beyond circling B. Reasoning ours, checked against Approach to Erythrocytosis: the workup splits on <strong>serum EPO</strong> — low EPO points to a primary (autonomous marrow) process such as polycythemia vera, normal/high EPO to a secondary drive (hypoxia, renal hypoxia, EPO-secreting tumour, exogenous EPO/androgens). Hb and hematocrit only confirm that erythrocytosis is present; MCV does not separate the two.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 11,
+    "n": "05",
+    "t": "Approach to Erythrocytosis"
+   }
+  ],
+  "noteTerms": [
+   [
+    "serum EPO",
+    "b3",
+    "b3-w11-05",
+    11,
+    "serum EPO"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-b3-Q17",
+  "num": "17",
+  "week": 9,
+  "weekLabel": "Week 9 - Hematopoiesis & the Anemias",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Approach to Microcytic Anemia",
+  "lectureMeta": "Source: Schulich Reviews - Hematology Review, Week 9: Anemia (Hamzah & Allison, updated 2025), slide 27.",
+  "preamble": null,
+  "stem": "<p>A 58-year-old woman with a flare of rheumatoid arthritis has Hb 105 g/L, MCV 77 fL, ferritin 350 μg/L, low transferrin saturation and a raised CRP. There is no history of bleeding. What is the main mechanism of her anemia?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Occult chronic gastrointestinal blood loss"
+   },
+   {
+    "letter": "B",
+    "html": "Hepcidin-mediated block of ferroportin"
+   },
+   {
+    "letter": "C",
+    "html": "Reduced α-globin chain synthesis"
+   },
+   {
+    "letter": "D",
+    "html": "Mitochondrial iron loading from low vitamin B6"
+   },
+   {
+    "letter": "E",
+    "html": "Antibody-mediated destruction of red cells"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> Mild microcytosis with <strong>normal/high ferritin and low transferrin saturation</strong> in an inflammatory illness is anemia of chronic inflammation: inflammation (IL-6) drives <strong>hepcidin</strong>, which <strong>blocks ferroportin</strong> so stored iron cannot be released — a functional iron deficiency. Blood loss would give low ferritin; the MCV here is typical (rarely below 75 fL). Management is to treat the underlying disease.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on anemia of chronic inflammation; checked against Microcytic Anemia slides.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 9,
+    "n": "03",
+    "t": "Approach to Microcytic Anemia"
+   }
+  ],
+  "noteTerms": [
+   [
+    "functional iron deficiency",
+    "b3",
+    "b3-w9-03",
+    9,
+    "functional iron deficiency"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-b3-Q24",
+  "num": "24",
+  "week": 9,
+  "weekLabel": "Week 9 - Hematopoiesis & the Anemias",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Approach to Macrocytic Anemia",
+  "lectureMeta": "Source: Schulich Reviews - Hematology Review, Week 9: Anemia (Hamzah & Allison, updated 2025), slide 83.",
+  "preamble": null,
+  "stem": "<p>A 45-year-old woman with Crohn's disease had an ileal resection 5 years ago. She has fatigue, numb feet and reduced proprioception. MCV is 112 fL and the film shows oval macrocytes and hypersegmented neutrophils. Which laboratory pattern is expected?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "↑ homocysteine with normal methylmalonic acid"
+   },
+   {
+    "letter": "B",
+    "html": "Low ferritin with a high RDW"
+   },
+   {
+    "letter": "C",
+    "html": "Positive DAT with spherocytes"
+   },
+   {
+    "letter": "D",
+    "html": "↑ methylmalonic acid and ↑ homocysteine"
+   },
+   {
+    "letter": "E",
+    "html": "Round macrocytes with normal neutrophils"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong> B12 is absorbed with intrinsic factor in the <strong>terminal ileum</strong>, so ileal resection and Crohn's cause <strong>B12 deficiency</strong>, which takes years (stores 3-4 years). B12 is a cofactor for both methionine synthase and methylmalonyl-CoA mutase, so <strong>both methylmalonic acid and homocysteine rise</strong>; folate deficiency raises homocysteine only. Only B12 deficiency causes <strong>neuropathy and loss of proprioception</strong>.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on B12 vs folate deficiency; checked against Macrocytic Anemia slides.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 9,
+    "n": "05",
+    "t": "Approach to Macrocytic Anemia"
+   }
+  ],
+  "noteTerms": [
+   [
+    "ileum",
+    "b3",
+    "b3-w9-08",
+    9,
+    "ileum"
+   ],
+   [
+    "ileal resection",
+    "b3",
+    "b3-w9-05",
+    9,
+    "ileal resection"
+   ],
+   [
+    "methionine synthase",
+    "b3",
+    "b3-w9-08",
+    9,
+    "Methionine synthase"
+   ],
+   [
+    "methylmalonyl-CoA mutase",
+    "b3",
+    "b3-w9-08",
+    9,
+    "methylmalonyl-CoA mutase"
+   ],
+   [
+    "homocysteine only",
+    "b3",
+    "b3-w9-05",
+    9,
+    "Homocysteine ONLY"
+   ],
+   [
+    "loss of proprioception",
+    "b3",
+    "b3-w9-05",
+    9,
+    "loss of proprioception"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-b3-Q34",
+  "num": "34",
+  "week": 10,
+  "weekLabel": "Week 10 - Hemostasis, Bleeding & Thrombosis",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Approach to Thrombocytopenia",
+  "lectureMeta": "Source: Schulich Reviews - Hematology Review, Week 10: Hemostasis (Hamzah & Allison), slide 140.",
+  "preamble": null,
+  "stem": "<p>A 68-year-old man is on unfractionated heparin prophylaxis after hip surgery. On day 7 his platelets have fallen from 250 to 95 × 10<sup>9</sup>/L and he develops a left leg DVT. The anti-PF4 ELISA is positive. What is the most appropriate management?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Switch from UFH to LMWH"
+   },
+   {
+    "letter": "B",
+    "html": "Platelet transfusion and continue heparin"
+   },
+   {
+    "letter": "C",
+    "html": "Start warfarin immediately"
+   },
+   {
+    "letter": "D",
+    "html": "Stop all heparin; start argatroban"
+   },
+   {
+    "letter": "E",
+    "html": "Give protamine sulphate to reverse heparin"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong> A platelet fall at <strong>day 5-10</strong> of heparin with <strong>new thrombosis</strong> is HIT: antibodies to heparin-PF4 activate platelets. <strong>Stop all heparin (including LMWH and flushes)</strong> and start a <strong>non-heparin anticoagulant</strong> (fondaparinux, argatroban, danaparoid). Avoid platelet transfusion; start warfarin only after the platelets recover; treat a confirmed thrombosis for at least 3 months.</p>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "The review slide adds protamine",
+    "html": "<p>The review's HIT treatment slide (slide 140) lists \"antidote: protamine sulfate\". Protamine reverses unfractionated heparin; this year's HIT lecture does not list it as HIT treatment.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on heparin-induced thrombocytopenia; checked against Thrombocytopenia slides.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 10,
+    "n": "05",
+    "t": "Approach to Thrombocytopenia"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Avoid platelet transfusion",
+    "b3",
+    "b3-w10-05",
+    10,
+    "avoid platelet transfusion"
+   ]
+  ]
+ }
+]

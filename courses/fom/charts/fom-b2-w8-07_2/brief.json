@@ -1,0 +1,87 @@
+{
+ "cols": {
+  "ch": {
+   "head": "Immature organs: dose by age and weight",
+   "why": [
+    "t",
+    "**Kidney:** adult GFR by 6-12 months",
+    "**Skin:** absorbs more"
+   ],
+   "act": [
+    "bad",
+    "**Aspirin:** Reye",
+    "**Chloramphenicol:** grey baby",
+    "**Sulfa:** kernicterus; **tetracycline:** teeth",
+    "**Valproate under 4:** liver"
+   ]
+  },
+  "old": {
+   "head": "Less clearance, more sensitivity",
+   "why": [
+    "t",
+    "**Benzos, anticholinergics:** falls",
+    "**Alpha-1 blockers:** orthostatic drop"
+   ],
+   "act": [
+    "ok",
+    "**Start lower**, monitor kidneys",
+    "**Review yearly** and at transitions",
+    "**Deprescribe**, watch cascades"
+   ]
+  },
+  "kid": {
+   "head": "Adjust renal drugs to creatinine clearance",
+   "why": [
+    "t",
+    "**Renally cleared** drugs, e.g. penicillin"
+   ],
+   "act": [
+    "warn",
+    "**Over 50 mL/min:** usual dose",
+    "**10-50:** 75%",
+    "**Under 10:** 20-50%"
+   ]
+  },
+  "liv": {
+   "head": "Dosing is imprecise",
+   "why": [
+    "t",
+    "**Less elimination**",
+    "**Low albumin**, ascites store drug"
+   ],
+   "act": [
+    "warn",
+    "**Guide dose** by response"
+   ]
+  },
+  "int": {
+   "head": "Drug and food interactions",
+   "why": [
+    "t",
+    "**Inhibitors** (azoles, macrolides): toxic",
+    "**Inducers** (rifampin, phenytoin): fail",
+    "**Grapefruit + statin:** myopathy"
+   ],
+   "act": [
+    "bad",
+    "**ACE-I + K-sparing:** high K",
+    "**MAOI + cheese:** hypertension",
+    "**Two antithrombotics:** GI bleed",
+    "**Warfarin + greens:** less effect"
+   ]
+  },
+  "gen": {
+   "head": "Genes, race and sex",
+   "why": [
+    "t",
+    "**Warfarin:** VKORC1 + CYP2C9 variants"
+   ],
+   "act": [
+    "w",
+    "**Rosuvastatin:** higher levels in Asians",
+    "**Tacrolimus:** 2× dose, African Americans",
+    "**Zolpidem:** next-day sedation in women"
+   ]
+  }
+ }
+}

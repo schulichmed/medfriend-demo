@@ -1,0 +1,101 @@
+{
+ "cols": {
+  "noc": {
+   "head": "Nociceptive: ongoing tissue damage",
+   "feat": [
+    "t",
+    "**Mild to moderate:** OA, inflammation"
+   ],
+   "tx": [
+    "ok",
+    "**NSAID:** COX-2 has less GI bleeding",
+    "**Or acetaminophen** ± tramadol"
+   ],
+   "watch": [
+    "warn",
+    "**NSAID:** 2-3 week trial",
+    "**Longer:** watch kidneys and BP",
+    "**Acetaminophen:** max 4 g a day"
+   ]
+  },
+  "neu": {
+   "head": "Neuropathic or centralised pain",
+   "feat": [
+    "t",
+    "**Burning, electric**, pins and needles"
+   ],
+   "tx": [
+    "ok",
+    "**Gabapentin or pregabalin**"
+   ],
+   "watch": [
+    "warn",
+    "**Sedation:** start low",
+    "Raise every 4-7 days"
+   ]
+  },
+  "slp": {
+   "head": "Pain with poor sleep",
+   "feat": [
+    "t",
+    "**Poor sleep** with either pain type"
+   ],
+   "tx": [
+    "ok",
+    "**Amitriptyline** (tricyclic)"
+   ],
+   "watch": [
+    "warn",
+    "**Pain:** low dose 10-50 mg",
+    "**Mood** needs 100-150 mg"
+   ]
+  },
+  "mood": {
+   "head": "Pain with depression or anxiety",
+   "feat": [
+    "t",
+    "**Low mood or anxiety** with pain"
+   ],
+   "tx": [
+    "ok",
+    "**Duloxetine or venlafaxine** (SNRI)",
+    "**SSRI:** no effect on pain"
+   ],
+   "watch": [
+    "warn",
+    "**Duloxetine:** 60 mg for pain",
+    "**Mood:** up to 120 mg"
+   ]
+  },
+  "ref": {
+   "head": "Not working: refer to a pain clinic",
+   "feat": [
+    "t",
+    "**Not responding** or function worse",
+    "Leaning on medication"
+   ],
+   "tx": [
+    "bad",
+    "**Opioid only after adjuvants**",
+    "Screen risk, urine drug test",
+    "**Trial:** start low, go slow"
+   ],
+   "watch": [
+    "warn",
+    "**Monitor:** hyperalgesia, aberrant use",
+    "**Addiction history:** advise against",
+    "**Elderly:** lower, slower",
+    "**Misuse or poor effect:** taper"
+   ]
+  }
+ },
+ "style": "tree",
+ "pres": [
+  [
+   "ok",
+   "**Everyone first:** hurt is not harm",
+   "**Supervised exercise**",
+   "Passive modalities: little evidence"
+  ]
+ ]
+}

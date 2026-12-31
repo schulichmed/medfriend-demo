@@ -1,0 +1,112 @@
+{
+ "cols": {
+  "nr": {
+   "head": "Hypernatremia: gut, skin or lung loss",
+   "inv": [
+    "t",
+    "**Urine volume low**"
+   ],
+   "clue": [
+    "w",
+    "**Diarrhea**, skin, lungs"
+   ]
+  },
+  "di": {
+   "head": "Diabetes insipidus: ADH fails",
+   "inv": [
+    "t",
+    "**Lots of dilute urine**, thirst",
+    "**Give desmopressin**, recheck urine Osm"
+   ],
+   "clue": [
+    "w",
+    "**Osm rises:** central (too little ADH)",
+    "**No change:** nephrogenic (ignores ADH)"
+   ]
+  },
+  "sol": {
+   "head": "Kidney loses water with solute",
+   "inv": [
+    "t",
+    "**Check urine Na + K**"
+   ],
+   "clue": [
+    "w",
+    "**Low:** osmotic (glucose, mannitol)",
+    "**High:** diuretics, renal insufficiency"
+   ]
+  },
+  "wx": {
+   "head": "Hyponatremia: too much water in",
+   "inv": [
+    "t",
+    "**Urine Osm** under 100 (ADH off)"
+   ],
+   "clue": [
+    "w",
+    "**Excess drinking** or iatrogenic"
+   ]
+  },
+  "lv": {
+   "head": "Kidney senses low volume: ADH on",
+   "inv": [
+    "t",
+    "**Urine Na** under 20",
+    "**Then:** is ECF low or high?"
+   ],
+   "clue": [
+    "ok",
+    "**ECF low** (gut, third space): give volume",
+    "**ECF high** (heart, liver): treat cause"
+   ]
+  },
+  "en": {
+   "head": "SIADH, endocrine or drugs: ADH on",
+   "inv": [
+    "t",
+    "**Urine Na** over 20, **ECF normal**"
+   ],
+   "clue": [
+    "bad",
+    "**Thyroid, adrenal**, drugs",
+    "**Fix cause:** SIADH gets vaptan or urea",
+    "**Not 0.9% saline:** water gain"
+   ]
+  },
+  "rs": {
+   "head": "Kidney losing salt",
+   "inv": [
+    "t",
+    "**Urine Na** over 20, **ECF low**"
+   ],
+   "clue": [
+    "ok",
+    "**Diuretics**, salt wasting, low aldosterone",
+    "**Stop diuretic**, restore volume"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "warn",
+   "**Slowly:** under 10 per 24 h (brain swells)",
+   "**By mouth**, or IV 5% dextrose"
+  ],
+  [
+   "bad",
+   "**All:** restrict water",
+   "**Symptoms:** 3% saline, max 8-10 a day",
+   "**Too fast:** osmotic demyelination"
+  ]
+ ],
+ "tiers": [
+  [
+   "t",
+   "**ECF low:** urine volume and concentration"
+  ],
+  [
+   "t",
+   "**Low Osm:** urine Osm, urine Na, then ECF"
+  ]
+ ]
+}

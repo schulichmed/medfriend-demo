@@ -1,0 +1,63 @@
+{
+ "cols": {
+  "blood": {
+   "head": "Fever and blood counts",
+   "pts": [
+    "w",
+    "**Fever** 2, **leukopenia** 3",
+    "**Platelets under 100:** 4",
+    "**Autoimmune hemolysis:** 4"
+   ]
+  },
+  "neuro": {
+   "head": "Brain features",
+   "pts": [
+    "w",
+    "**Delirium** 2, **psychosis** 3",
+    "**Seizure** 5"
+   ]
+  },
+  "skin": {
+   "head": "Skin and mouth",
+   "pts": [
+    "w",
+    "**Hair loss** 2, **oral ulcers** 2",
+    "**Subacute or discoid:** 4",
+    "**Acute malar rash:** 6"
+   ]
+  },
+  "sero": {
+   "head": "Serosa and joints",
+   "pts": [
+    "w",
+    "**Effusion** 5, **pericarditis** 6",
+    "**Joints:** 6"
+   ]
+  },
+  "renal": {
+   "head": "Kidney features",
+   "pts": [
+    "w",
+    "**Proteinuria over 0.5 g/day:** 4",
+    "**Class II or V** biopsy: 8",
+    "**Class III or IV:** 10, classifies alone"
+   ]
+  },
+  "apl": {
+   "head": "Antiphospholipid and complement",
+   "pts": [
+    "w",
+    "**Antiphospholipid antibodies:** 2",
+    "**Low C3 or C4:** 3",
+    "**Both low:** 4"
+   ]
+  },
+  "ab": {
+   "head": "Lupus-specific antibodies",
+   "pts": [
+    "t",
+    "**Anti-dsDNA or anti-Smith:** 6"
+   ]
+  }
+ }
+}

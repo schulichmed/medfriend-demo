@@ -1,0 +1,1196 @@
+[
+ {
+  "qid": "workbook-psych-Q54",
+  "num": "54",
+  "week": 17,
+  "weekLabel": "Week 17 - Mood Disorders, Antidepressants, Suicide & the Mental Status Exam",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-psych",
+  "sourceLabel": "Workbook · Psychiatry",
+  "lecture": "Depressive disorders",
+  "lectureMeta": "Workbook Q54-Q55, Q86. Tests [[05 - Depressive Disorders]].",
+  "preamble": null,
+  "stem": "<p><strong>Gina's current complaint is that she has been feeling extremely \"down\" for the past four weeks, and you believe that she is experiencing a major depressive episode. Which of the following would cause you to suspect that her depression is of the \"melancholic\" subtype as opposed to the \"atypical\" subtype?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "She often wakes up at 2 am and cannot get back to sleep."
+   },
+   {
+    "letter": "B",
+    "html": "She feels like her body is \"encased in concrete\" and it is hard for her to move."
+   },
+   {
+    "letter": "C",
+    "html": "She is very sensitive to feelings of rejection."
+   },
+   {
+    "letter": "D",
+    "html": "She has been eating and sleeping much more than normal."
+   },
+   {
+    "letter": "E",
+    "html": "If something good happens, such as having lunch with a friend, her mood briefly improves."
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong> The two subtypes side by side:</p>\n<div class=\"tw\"><table><thead><tr><th><strong>Melancholic</strong></th><th><strong>Atypical</strong></th></tr></thead><tbody><tr><td>distinctly <strong>\"black\" quality</strong> of mood</td><td>—</td></tr><tr><td><strong>worsening in the morning / early morning awakening</strong> ← A</td><td>—</td></tr><tr><td><strong>anorexia</strong></td><td><strong>hyperphagia</strong> ← D</td></tr><tr><td>—</td><td><strong>hypersomnia</strong> ← D</td></tr><tr><td><strong>anhedonia</strong></td><td><strong>reactivity of mood</strong> ← E</td></tr><tr><td><strong>guilt</strong></td><td><strong>rejection sensitivity</strong> ← C</td></tr><tr><td>—</td><td><strong>\"leaden paralysis\"</strong> ← B</td></tr></tbody></table></div>\n<p>Every distractor is an <strong>atypical</strong> feature. See <span class=\"wl\">major depressive disorder</span>.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 17,
+    "n": "05",
+    "t": "Depressive Disorders"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Melancholic",
+    "psych",
+    "psych-w17-05",
+    17,
+    "Melancholic"
+   ],
+   [
+    "leaden paralysis",
+    "psych",
+    "psych-w17-05",
+    17,
+    "leaden paralysis"
+   ],
+   [
+    "major depressive disorder",
+    "psych",
+    "psych-w17-05",
+    17,
+    "Major depressive disorder"
+   ]
+  ]
+ },
+ {
+  "qid": "workbook-psych-Q93",
+  "num": "93",
+  "week": 17,
+  "weekLabel": "Week 17 - Mood Disorders, Antidepressants, Suicide & the Mental Status Exam",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-psych",
+  "sourceLabel": "Workbook · Psychiatry",
+  "lecture": "Pharmacology of antidepressants",
+  "lectureMeta": "Workbook Q1-Q2, Q56-Q57, Q59-Q62, Q93-Q94. Tests [[06 - Pharmacology of Antidepressants]], [[07 - Introduction to Psychopharmacology]].",
+  "preamble": null,
+  "stem": "<p><strong>A 32-year-old male presents to the emergency department with a history of taking two different medications: sertraline for depression and tramadol for chronic pain. The patient reports feeling agitated, confused, and experiencing tremors and muscle stiffness. He also complains of sweating and a rapid heart rate. Which of the following conditions do you suspect?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Serotonin syndrome"
+   },
+   {
+    "letter": "B",
+    "html": "Neuroleptic malignant syndrome"
+   },
+   {
+    "letter": "C",
+    "html": "Anticholinergic syndrome"
+   },
+   {
+    "letter": "D",
+    "html": "Acute dystonia"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong> <strong>The combination of <span class=\"wl\">sertraline</span> — which inhibits serotonin reuptake — and tramadol — a pain medication that also affects serotonin reuptake — can produce an excess of serotonin, causing <span class=\"wl\">serotonin syndrome</span>.</strong> Symptoms include <strong>agitation, confusion, tremors, muscle stiffness, sweating and rapid heart rate.</strong></p>\n<p><strong>Contrast Q24:</strong> the same clinical picture following an <strong>antipsychotic</strong> would be <strong><span class=\"wl\">NMS</span></strong>. The drug history is what separates them.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 17,
+    "n": "06",
+    "t": "Pharmacology of Antidepressants"
+   },
+   {
+    "w": 17,
+    "n": "07",
+    "t": "Introduction to Psychopharmacology"
+   }
+  ],
+  "noteTerms": [
+   [
+    "sertraline",
+    "psych",
+    "psych-w17-06",
+    17,
+    "Sertraline"
+   ],
+   [
+    "serotonin syndrome",
+    "psych",
+    "psych-w17-06",
+    17,
+    "Serotonin syndrome"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "workbook-psych-Q94",
+  "num": "94",
+  "week": 17,
+  "weekLabel": "Week 17 - Mood Disorders, Antidepressants, Suicide & the Mental Status Exam",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-psych",
+  "sourceLabel": "Workbook · Psychiatry",
+  "lecture": "Pharmacology of antidepressants",
+  "lectureMeta": "Workbook Q1-Q2, Q56-Q57, Q59-Q62, Q93-Q94. Tests [[06 - Pharmacology of Antidepressants]], [[07 - Introduction to Psychopharmacology]].",
+  "preamble": {
+   "title": "The case",
+   "html": "<p><strong>The case.</strong> A 32-year-old male presents to the emergency department with a history of taking two different medications: sertraline for depression and tramadol for chronic pain. The patient reports feeling agitated, confused, and experiencing tremors and muscle stiffness. He also complains of sweating and a rapid heart rate.</p>"
+  },
+  "stem": "<p><strong>For the patient in question 93, what is the treatment for his condition?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Benzodiazepines"
+   },
+   {
+    "letter": "B",
+    "html": "Antipsychotics"
+   },
+   {
+    "letter": "C",
+    "html": "Serotonin antagonists"
+   },
+   {
+    "letter": "D",
+    "html": "Discontinuation of the offending agents and supportive care"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong> <strong>The first step is to discontinue the medications causing the serotonin excess — in some cases this alone is enough.</strong> <strong>Supportive care</strong> includes hydration, monitoring vital signs, and medications to control agitation and muscle stiffness.</p>\n<p><strong>C is the near-miss:</strong> in <strong>severe</strong> cases, <strong>serotonin receptor blockers such as <span class=\"wl\">cyproheptadine</span> may be used</strong> — but that is not the first-line answer. <strong><span class=\"wl\">Benzodiazepines</span> and <span class=\"wl\">antipsychotics</span> are not typically used and may worsen the condition</strong> (though benzodiazepines can be used for sedation).</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 17,
+    "n": "06",
+    "t": "Pharmacology of Antidepressants"
+   },
+   {
+    "w": 17,
+    "n": "07",
+    "t": "Introduction to Psychopharmacology"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Benzodiazepines",
+    "psych",
+    "psych-w17-07",
+    17,
+    "benzodiazepines"
+   ]
+  ]
+ },
+ {
+  "qid": "workbook-psych-Q99",
+  "num": "99",
+  "week": 19,
+  "weekLabel": "Week 19 - Disruptive Behaviour, Psychosis, Mental Health Law, Eating, Sleep & Sexual Disorders",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-psych",
+  "sourceLabel": "Workbook · Psychiatry",
+  "lecture": "Eating disorders",
+  "lectureMeta": "Workbook Q38-Q40, Q99-Q100. Tests [[05 - Eating Disorders]].",
+  "preamble": null,
+  "stem": "<p><strong>A 17-year-old female presents to the clinic with a concern for weight loss. She has lost approximately 20 pounds over the past three months, and reports restricting her caloric intake to less than 800 calories per day. She reports feeling guilty or ashamed after eating, and denies any episodes of binge eating or purging. She reports an intense fear of gaining weight, and reports feeling fat despite being underweight. She reports missing her menstrual period for the past three months. She denies any significant medical history. What is the most likely differential diagnosis for this patient?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Anorexia nervosa, restricting type"
+   },
+   {
+    "letter": "B",
+    "html": "Bulimia nervosa"
+   },
+   {
+    "letter": "C",
+    "html": "Binge eating disorder"
+   },
+   {
+    "letter": "D",
+    "html": "Avoidant/restrictive food intake disorder (ARFID)"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong> <strong>Significant weight loss, restriction of caloric intake, intense fear of gaining weight and distorted body image</strong> are consistent with <strong><span class=\"wl\">anorexia nervosa</span>, restricting type.</strong></p>\n<p>The three exclusions, each turning on one absent feature:</p>\n<ul><li><strong><span class=\"wl\">BN</span></strong> requires <strong>recurrent binge eating followed by compensatory behaviours</strong> — she denies both</li><li><strong><span class=\"wl\">BED</span></strong> requires <strong>recurrent binge eating without compensation</strong> — she denies bingeing</li><li><strong>ARFID</strong> is <strong>avoidance or restriction of food intake <em>without</em> the body image distortion</strong> — and she has marked body image distortion</li></ul>",
+  "flags": [],
+  "review": [
+   {
+    "w": 19,
+    "n": "05",
+    "t": "Eating Disorders"
+   }
+  ],
+  "noteTerms": [
+   [
+    "restricting",
+    "psych",
+    "psych-w19-05",
+    19,
+    "Restricting"
+   ]
+  ]
+ },
+ {
+  "qid": "workbook-psych-Q100",
+  "num": "100",
+  "week": 19,
+  "weekLabel": "Week 19 - Disruptive Behaviour, Psychosis, Mental Health Law, Eating, Sleep & Sexual Disorders",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-psych",
+  "sourceLabel": "Workbook · Psychiatry",
+  "lecture": "Eating disorders",
+  "lectureMeta": "Workbook Q38-Q40, Q99-Q100. Tests [[05 - Eating Disorders]].",
+  "preamble": {
+   "title": "The case",
+   "html": "<p><strong>The case.</strong> A 17-year-old female presents to the clinic with a concern for weight loss. She has lost approximately 20 pounds over the past three months, and reports restricting her caloric intake to less than 800 calories per day. She reports feeling guilty or ashamed after eating, and denies any episodes of binge eating or purging. She reports an intense fear of gaining weight, and reports feeling fat despite being underweight. She reports missing her menstrual period for the past three months. She denies any significant medical history.</p>"
+  },
+  "stem": "<p><strong>In the patient from question 99, which of the following is a potential medical complication associated with this condition?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Amenorrhea"
+   },
+   {
+    "letter": "B",
+    "html": "Bradycardia"
+   },
+   {
+    "letter": "C",
+    "html": "Hypertension"
+   },
+   {
+    "letter": "D",
+    "html": "Hyperthyroidism"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The workbook's answer is A — amenorrhea</strong>, a common complication of <strong><span class=\"wl\">anorexia nervosa</span></strong> due to low body weight and caloric restriction. Other complications: <strong>bradycardia, electrolyte imbalances, osteoporosis</strong>.</p>\n<p><strong>C and D are the true exclusions:</strong> <strong>hypertension is not typically associated with anorexia</strong> (it may be seen in some patients with <span class=\"wl\">binge eating disorder</span> or <span class=\"wl\">bulimia nervosa</span>), and <strong>hyperthyroidism is not associated</strong> either.</p>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "Two options are both correct",
+    "html": "<p>The key's own explanation states that <strong>\"bradycardia... may also be present in patients with anorexia nervosa due to the effects of malnutrition on the cardiovascular system\"</strong> — so <strong>B is equally a potential complication</strong>, and the question as written has two right answers. A is presumably intended because the stem already mentions three months of amenorrhea.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 19,
+    "n": "05",
+    "t": "Eating Disorders"
+   }
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "workbook-psych-Q16",
+  "num": "16",
+  "week": 20,
+  "weekLabel": "Week 20 - Delirium, Dementia, Boundaries & Substance Use",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-psych",
+  "sourceLabel": "Workbook · Psychiatry",
+  "lecture": "Delirium",
+  "lectureMeta": "Workbook Q16-Q17, Q75. Tests [[01 - Delirium]].",
+  "preamble": null,
+  "stem": "<p><strong>Mr. Jones is a 74-year-old man who has been in the hospital for two weeks. All of a sudden, he has impaired memory and judgement, clouding of consciousness, and disorientation. He also seems to be hearing things that are not there. He gets better and worse throughout the day and is worse at night. What is Mr. Jones suffering from?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Schizophrenia"
+   },
+   {
+    "letter": "B",
+    "html": "Dementia"
+   },
+   {
+    "letter": "C",
+    "html": "Delusional disorder"
+   },
+   {
+    "letter": "D",
+    "html": "Delirium"
+   },
+   {
+    "letter": "E",
+    "html": "Mood Disorder"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong> <strong>30-40% of hospitalized patients over 65 have at least one episode of <span class=\"wl\">delirium</span></strong> — Mr. Jones is 74 and two weeks into an admission.</p>\n<p><strong>The two features that differentiate it from dementia are the <em>acute onset</em> and the <em>clouding of consciousness</em>.</strong> The impaired memory, disorientation and perceptual disturbances all fit, as does the fluctuating course that is worse at night.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 20,
+    "n": "01",
+    "t": "Delirium"
+   }
+  ],
+  "noteTerms": [
+   [
+    "delirium",
+    "psych",
+    "psych-w20-01",
+    20,
+    ""
+   ],
+   [
+    "impaired memory",
+    "neuro",
+    "neuro-w14-11",
+    14,
+    "impaired memory"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "hippo-psych-Q29",
+  "num": "29",
+  "week": 18,
+  "weekLabel": "Week 18 - Anxiety, OCD, Personality Disorders & Neurodevelopment",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Anxiety, OCD, Personality Disorders & Neurodevelopment",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Which of the following is true about ASD:</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "It is a degenerative disorder"
+   },
+   {
+    "letter": "B",
+    "html": "Anyone with a diagnosis of ASD should have genetic testing with a clinical microarray"
+   },
+   {
+    "letter": "C",
+    "html": "Patients often have a reduced brain size compared to the general population"
+   },
+   {
+    "letter": "D",
+    "html": "75% of those with ASD have Intellectual Disability"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> </p><p><em>From 09 - Autism Spectrum Disorder &amp; Intellectual Disabilities.</em> ASD and intellectual disability share a work-up. The lecture's investigations put <strong>genetic testing with a chromosomal microarray</strong> first (a karyotype is not helpful), plus fragile X testing, since fragile X is the most common genetic cause. ASD is also more common in genetic syndromes such as fragile X and tuberous sclerosis, so a diagnosis of ASD warrants genetic testing.</p><ul><li><strong>A</strong>: ASD is neurodevelopmental and present from the early developmental period. It is not degenerative; regression points to Rett syndrome.</li><li><strong>C</strong>: this is backwards. An <em>increased</em> head circumference (&gt;97th percentile) is the listed risk factor.</li><li><strong>D</strong>: about 33% have intellectual disability, not 75%.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week’s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>09 - Autism Spectrum Disorder & Intellectual Disabilities</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 18,
+    "n": "09",
+    "t": "Autism Spectrum Disorder & Intellectual Disabilities"
+   }
+  ],
+  "noteTerms": [
+   [
+    "chromosomal microarray",
+    "psych",
+    "psych-w18-09",
+    18,
+    "chromosomal microarray"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "hippo-psych-Q38",
+  "num": "38",
+  "week": 18,
+  "weekLabel": "Week 18 - Anxiety, OCD, Personality Disorders & Neurodevelopment",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Anxiety, OCD, Personality Disorders & Neurodevelopment",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Which of the following disorders are dissociation symptoms concomitantly found in? (Can choose more than 1)</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Borderline Personality Disorder"
+   },
+   {
+    "letter": "B",
+    "html": "PTSD"
+   },
+   {
+    "letter": "C",
+    "html": "Panic Disorder"
+   },
+   {
+    "letter": "D",
+    "html": "Narcissistic Personality Disorder"
+   },
+   {
+    "letter": "E",
+    "html": "Autism Spectrum Disorder"
+   }
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A, B, C.</strong> </p><p><em>From 06 - Dissociation and Dissociative Disorders.</em> The lecture names three DSM disorders outside the dissociative disorders that include dissociation as a symptom:</p><ul><li><strong>Borderline personality disorder (A)</strong>: transient, stress-related, severe dissociative symptoms are a criterion.</li><li><strong>PTSD (B)</strong>: the dissociative subtype.</li><li><strong>Panic disorder (C)</strong>: derealization and depersonalization are possible panic attack symptoms.</li></ul><p><strong>Narcissistic personality disorder (D)</strong> has no dissociative criterion. <strong>ASD (E)</strong> is defined by social-communication deficits and restricted, repetitive behaviour. The lecture mentions schizophrenia, eating disorders, mood disorders and OCD only as research associations.</p>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week’s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>06 - Dissociation and Dissociative Disorders</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 18,
+    "n": "06",
+    "t": "Dissociation and Dissociative Disorders"
+   }
+  ],
+  "noteTerms": [
+   [
+    "dissociative subtype",
+    "psych",
+    "psych-w18-06",
+    18,
+    "dissociative subtype"
+   ],
+   [
+    "derealization",
+    "psych",
+    "psych-w18-06",
+    18,
+    "derealization"
+   ],
+   [
+    "depersonalization",
+    "psych",
+    "psych-w18-06",
+    18,
+    "depersonalization"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "hippo-psych-Q45",
+  "num": "45",
+  "week": 18,
+  "weekLabel": "Week 18 - Anxiety, OCD, Personality Disorders & Neurodevelopment",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Anxiety, OCD, Personality Disorders & Neurodevelopment",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Choose a combination of SSRI side effects with its appropriate treatments.</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Sexual side effects: use benzodiazepine"
+   },
+   {
+    "letter": "B",
+    "html": "Restlessness: use bupropion"
+   },
+   {
+    "letter": "C",
+    "html": "Sleep disturbance: use trazodone"
+   },
+   {
+    "letter": "D",
+    "html": "Indigestion: use pepcid"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> </p><p><em>From 03 - Management of Anxiety Disorders and OCD (the &ldquo;SSRIS&rdquo; side-effect list) and In-Class - Mood Disorders.</em> The common SSRI side effects are sexual dysfunction, sleep disturbance, restlessness, indigestion and serotonin syndrome. The in-class session names <strong>trazodone</strong> as the adjunct for insomnia, so C is the pairing the course teaches.</p><ul><li><strong>A:</strong> SSRI sexual dysfunction is serotonergic and affects libido. The fix is switching to <strong>bupropion</strong>, which has no serotonin effect, not adding a benzodiazepine (or sildenafil).</li><li><strong>B:</strong> bupropion is matched to the wrong side effect. It treats sexual dysfunction, not restlessness.</li><li><strong>D:</strong> the lecture gives no treatment for SSRI indigestion, so this is not a pairing it teaches.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week’s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>03 - Management of Anxiety Disorders and OCD</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 18,
+    "n": "03",
+    "t": "Management of Anxiety Disorders and OCD"
+   }
+  ],
+  "noteTerms": [
+   [
+    "serotonin syndrome",
+    "psych",
+    "psych-w17-06",
+    17,
+    "Serotonin syndrome"
+   ],
+   [
+    "no serotonin",
+    "psych",
+    "psych-w17-in-class-mood-disorders",
+    17,
+    "No serotonin"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "hippo-psych-Q61",
+  "num": "61",
+  "week": 19,
+  "weekLabel": "Week 19 - Disruptive Behaviour, Psychosis, Mental Health Law, Eating, Sleep & Sexual Disorders",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Sleep, Boundaries, Delirium & Cognitive Disorders",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Match the term to the correct description.</strong></p>",
+  "kind": "pairing",
+  "options": [],
+  "correct": [],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The pairings:</strong></p><table><thead><tr><th>Description</th><th>Sleep stage</th></tr></thead><tbody><tr><td>Where vivid dreaming occurs and may be important for memory consolidation. EEG shows low-voltage fast waves, muscle atonia and rapid eye movements. Sawtooth wave form, theta activity and slow alpha activity.</td><td>REM Sleep</td></tr><tr><td>Transitional role in sleep-stage cycle. EEG shows transitions from wakefulness (rhythmic alpha waves) to low-voltage, mixed frequency waves.</td><td>N1 Sleep</td></tr><tr><td>Related to memory consolidation. EGG shows low voltage fast activity characterized by the presence of sleep spindles and K-complexes.</td><td>N2 Sleep</td></tr><tr><td>Primary function is daily brain recovery and secretion of growth hormone is greatest during this stage. EEG shows high voltage, slow-wave activity, large delta waves.</td><td>N3 Sleep</td></tr></tbody></table><p><em>From 06 - Sleep Disorders.</em> Match each EEG signature to its stage:</p><ul><li><strong>REM:</strong> low-voltage fast activity with sawtooth waves, plus vivid dreaming, muscle atonia and rapid eye movements. It is thought to help memory consolidation.</li><li><strong>N1:</strong> the transition from wakefulness, as alpha waves give way to low-voltage mixed-frequency (theta) waves. Only 2-5% of sleep, and easily interrupted.</li><li><strong>N2:</strong> <strong>sleep spindles and K-complexes</strong>, linked to memory consolidation. At 45-55% of sleep, it is the largest share.</li><li><strong>N3:</strong> high-voltage slow (delta) waves, daily brain recovery and growth hormone secretion. It is the hardest stage to wake from and is concentrated in the first third of the night.</li></ul><p>Anchor each stage on one unique feature: alpha to theta (N1), spindles (N2), delta (N3), sawtooth (REM).</p>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No key in the HippoNotes QBank",
+    "html": "<p>The bank prints no usable answer for this one, so there is nothing to transcribe and nothing to score against. Work it through against the week’s material.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>06 - Sleep Disorders</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 19,
+    "n": "06",
+    "t": "Sleep Disorders"
+   }
+  ],
+  "pairs": {
+   "leftLabel": "Description",
+   "rightLabel": "Sleep stage",
+   "items": [
+    {
+     "left": "Where vivid dreaming occurs and may be important for memory consolidation. EEG shows low-voltage fast waves, muscle atonia and rapid eye movements. Sawtooth wave form, theta activity and slow alpha activity.",
+     "right": "REM Sleep"
+    },
+    {
+     "left": "Transitional role in sleep-stage cycle. EEG shows transitions from wakefulness (rhythmic alpha waves) to low-voltage, mixed frequency waves.",
+     "right": "N1 Sleep"
+    },
+    {
+     "left": "Related to memory consolidation. EGG shows low voltage fast activity characterized by the presence of sleep spindles and K-complexes.",
+     "right": "N2 Sleep"
+    },
+    {
+     "left": "Primary function is daily brain recovery and secretion of growth hormone is greatest during this stage. EEG shows high voltage, slow-wave activity, large delta waves.",
+     "right": "N3 Sleep"
+    }
+   ]
+  },
+  "noteTerms": [
+   [
+    "muscle atonia",
+    "psych",
+    "psych-w19-06",
+    19,
+    "muscle atonia"
+   ],
+   [
+    "sleep spindles and K-complexes",
+    "psych",
+    "psych-w19-06",
+    19,
+    "sleep spindles and K-complexes"
+   ]
+  ]
+ },
+ {
+  "qid": "hippo-psych-Q86",
+  "num": "86",
+  "week": 20,
+  "weekLabel": "Week 20 - Delirium, Dementia, Boundaries & Substance Use",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Sleep, Boundaries, Delirium & Cognitive Disorders",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Which of the following are considered to be neuropsychiatric symptoms of dementia?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Depression"
+   },
+   {
+    "letter": "B",
+    "html": "Irritability"
+   },
+   {
+    "letter": "C",
+    "html": "Suspiciousness"
+   },
+   {
+    "letter": "D",
+    "html": "Hallucinations"
+   },
+   {
+    "letter": "E",
+    "html": "All of the above"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong> </p><p><em>From 04 - Management of Cognitive Disorders and Dementia.</em> Dementia can produce almost any psychiatric symptom. The lecture groups the behavioural and psychological symptoms of dementia (BPSD) into three types:</p><ul><li><strong>Affective:</strong> <strong>depression</strong>, anxiety, elation or disinhibition, apathy.</li><li><strong>Behavioural:</strong> <strong>irritability</strong>, agitation or aggression, wandering, sleep disturbance, sexual disinhibition, vocalizations.</li><li><strong>Psychotic:</strong> <strong>hallucinations</strong> of any kind, and delusions. Delusions are most often persecutory, which is what <strong>suspiciousness</strong> reflects.</li></ul><p>A to D each fit a category, so the answer is E. The pattern shifts with the type of dementia: behavioural symptoms in frontotemporal, visual hallucinations in Lewy body, depression or apathy in vascular, and persecutory delusions in Alzheimer's.</p>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week’s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>04 - Management of Cognitive Disorders and Dementia</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 20,
+    "n": "04",
+    "t": "Management of Cognitive Disorders and Dementia"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Affective",
+    "psych",
+    "psych-w20-04",
+    20,
+    "affective"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-psych-Q15",
+  "num": "15",
+  "week": 17,
+  "weekLabel": "Week 17 - Mood Disorders, Antidepressants, Suicide & the Mental Status Exam",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Pharmacology of Antidepressants",
+  "lectureMeta": "Source: Schulich Reviews - 2024-2025 P2 Course Psychiatry Review, page 2.",
+  "preamble": null,
+  "stem": "<p>A 40-year-old woman on an SSRI starts a second serotonergic drug. Within 6 hours she is agitated and diaphoretic, with a temperature of 39.5°C, dilated pupils, hyperactive bowel sounds, hyperreflexia and inducible clonus in the legs. Besides stopping both drugs and giving supportive care, which specific medication is used?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Dantrolene sodium"
+   },
+   {
+    "letter": "B",
+    "html": "Cyproheptadine"
+   },
+   {
+    "letter": "C",
+    "html": "Bromocriptine"
+   },
+   {
+    "letter": "D",
+    "html": "Haloperidol"
+   },
+   {
+    "letter": "E",
+    "html": "Physostigmine"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> Rapid onset (under 12 hours) after serotonergic drugs, with hyperreflexia, clonus, mydriasis and hyperactive bowel sounds, is serotonin syndrome. Treat it by stopping the offending drugs, supportive care, benzodiazepines for agitation, and the serotonin antagonist cyproheptadine. Dantrolene and bromocriptine are for neuroleptic malignant syndrome.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on serotonin syndrome; checked against the upper-year note 17-06 Pharmacology of Antidepressants.</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Not yet checked against this year's lectures",
+    "html": "<p>Psychiatry has not been taught yet this year, so this was checked only against the inherited notes.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 17,
+    "n": "06",
+    "t": "Pharmacology of Antidepressants"
+   },
+   {
+    "w": 19,
+    "n": "03",
+    "t": "Treatment of Psychotic Disorders"
+   }
+  ],
+  "noteTerms": [
+   [
+    "serotonin syndrome",
+    "psych",
+    "psych-w17-06",
+    17,
+    "Serotonin syndrome"
+   ],
+   [
+    "neuroleptic malignant syndrome",
+    "psych",
+    "psych-w17-06",
+    17,
+    "neuroleptic malignant syndrome"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "reviews-psych-Q41",
+  "num": "41",
+  "week": 18,
+  "weekLabel": "Week 18 - Anxiety, OCD, Personality Disorders & Neurodevelopment",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Dissociation and Dissociative Disorders",
+  "lectureMeta": "Source: Schulich Reviews - Psych Slides (psych review 2024, 2024), slide 85.",
+  "preamble": null,
+  "stem": "<p>A 21-year-old student has repeated episodes of feeling as if she is watching herself from outside her body and that the world around her looks unreal and dreamlike. She knows the experience is not real. What is the diagnosis?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Dissociative identity disorder"
+   },
+   {
+    "letter": "B",
+    "html": "Depersonalization/derealization disorder"
+   },
+   {
+    "letter": "C",
+    "html": "Dissociative amnesia with dissociative fugue"
+   },
+   {
+    "letter": "D",
+    "html": "Brief psychotic disorder"
+   },
+   {
+    "letter": "E",
+    "html": "Panic disorder with agoraphobia"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> Depersonalization (observing oneself from outside) and derealization (the surroundings feel unreal), with reality testing intact, define depersonalization/derealization disorder. Intact reality testing separates it from psychosis.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on depersonalization/derealization; checked against the upper-year note 18-06 Dissociation and Dissociative Disorders.</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Not yet checked against this year's lectures",
+    "html": "<p>Psychiatry has not been taught yet this year, so this was checked only against the inherited notes.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 18,
+    "n": "06",
+    "t": "Dissociation and Dissociative Disorders"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Depersonalization",
+    "psych",
+    "psych-w18-06",
+    18,
+    "depersonalization"
+   ],
+   [
+    "derealization",
+    "psych",
+    "psych-w18-06",
+    18,
+    "derealization"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "reviews-psych-Q64",
+  "num": "64",
+  "week": 19,
+  "weekLabel": "Week 19 - Disruptive Behaviour, Psychosis, Mental Health Law, Eating, Sleep & Sexual Disorders",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Sleep Disorders",
+  "lectureMeta": "Source: Principle II Psychiatry High-Yield Study Guide for Week 20 (Part I) (2026).",
+  "preamble": null,
+  "stem": "<p>A 67-year-old man's wife reports that he punches and shouts in his sleep in the early morning hours, acting out dreams of being chased. He wakes fully alert and remembers the dream. What does polysomnography typically show?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Arousals from slow-wave sleep"
+   },
+   {
+    "letter": "B",
+    "html": "REM sleep without atonia"
+   },
+   {
+    "letter": "C",
+    "html": "Sleep-onset REM periods"
+   },
+   {
+    "letter": "D",
+    "html": "Repeated oxygen desaturations"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> Dream enactment late in the night, with full alertness on waking, is REM sleep behaviour disorder, and polysomnography shows REM sleep without atonia. NREM parasomnias such as sleepwalking and night terrors arise from slow-wave sleep in the first third of the night.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on REM sleep behaviour disorder; checked against the upper-year note 20-01 Sleep Disorders.</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Not yet checked against this year's lectures",
+    "html": "<p>Psychiatry has not been taught yet this year, so this was checked only against the inherited notes.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 19,
+    "n": "06",
+    "t": "Sleep Disorders"
+   }
+  ],
+  "noteTerms": [
+   [
+    "REM sleep behaviour disorder",
+    "psych",
+    "psych-w19-06",
+    19,
+    "REM sleep behaviour disorder"
+   ],
+   [
+    "NREM parasomnias",
+    "psych",
+    "psych-w19-06",
+    19,
+    "NREM parasomnias"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "reviews-psych-Q65",
+  "num": "65",
+  "week": 20,
+  "weekLabel": "Week 20 - Delirium, Dementia, Boundaries & Substance Use",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Somatic Symptom Disorders",
+  "lectureMeta": "Source: Principle II Psychiatry High-Yield Study Guide for Week 20 (Part I) (2026).",
+  "preamble": null,
+  "stem": "<p>A 32-year-old nurse is admitted repeatedly with hypoglycemia. Her C-peptide is low, and insulin syringes are found in her bag. She has no financial or legal gain from being ill. What is the diagnosis?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Malingering"
+   },
+   {
+    "letter": "B",
+    "html": "Somatic symptom disorder"
+   },
+   {
+    "letter": "C",
+    "html": "Factitious disorder"
+   },
+   {
+    "letter": "D",
+    "html": "Conversion disorder"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> Factitious disorder and malingering both involve intentionally produced symptoms, unlike somatic symptom, illness anxiety and conversion disorders. Factitious disorder has no external reward (the motive is the sick role); malingering involves clear external gain.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on factitious disorder; checked against the upper-year note 20-02 Somatic Symptom Disorders.</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Not yet checked against this year's lectures",
+    "html": "<p>Psychiatry has not been taught yet this year, so this was checked only against the inherited notes.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 20,
+    "n": "08",
+    "t": "Somatic Symptom Disorders"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Factitious disorder and malingering",
+    "psych",
+    "psych-w18-06",
+    18,
+    "factitious disorder and malingering"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "reviews-psych-Q73",
+  "num": "73",
+  "week": 20,
+  "weekLabel": "Week 20 - Delirium, Dementia, Boundaries & Substance Use",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Pharmacotherapy of Cognitive Enhancers",
+  "lectureMeta": "Source: Principle II Psychiatry High-Yield Study Guide for Week 20 (Part II) (2026).",
+  "preamble": null,
+  "stem": "<p>A 81-year-old woman with Alzheimer's disease has progressed to the moderate-severe stage. Which drug class is indicated specifically at this stage?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "An NMDA antagonist"
+   },
+   {
+    "letter": "B",
+    "html": "A cholinesterase inhibitor"
+   },
+   {
+    "letter": "C",
+    "html": "A dopamine agonist"
+   },
+   {
+    "letter": "D",
+    "html": "An SSRI"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong> Memantine, a non-competitive NMDA receptor antagonist, is used in moderate to severe Alzheimer's disease. Donepezil, a cholinesterase inhibitor, is the most commonly prescribed dementia drug overall.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on memantine indication; checked against the upper-year note 20-08 Pharmacotherapy of Cognitive Enhancers.</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Not yet checked against this year's lectures",
+    "html": "<p>Psychiatry has not been taught yet this year, so this was checked only against the inherited notes.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 20,
+    "n": "05",
+    "t": "Pharmacotherapy of Cognitive Enhancers"
+   }
+  ],
+  "noteTerms": [
+   [
+    "non-competitive NMDA receptor antagonist",
+    "psych",
+    "psych-w20-05",
+    20,
+    "Non-competitive NMDA receptor antagonist"
+   ]
+  ],
+  "hy": 1
+ }
+]

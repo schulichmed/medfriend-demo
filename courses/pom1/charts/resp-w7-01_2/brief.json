@@ -1,0 +1,68 @@
+{
+ "cols": {
+  "ca": {
+   "head": "Heart: muscle, valves, coronaries, rhythm",
+   "ac": [
+    "bad",
+    "**Exclude:** MI, tamponade",
+    "**Or:** heart failure"
+   ],
+   "ch": [
+    "t",
+    "**Effusion, constriction**",
+    "**Heart failure**, cardiomyopathy",
+    "**Valves, stable angina, AF**"
+   ]
+  },
+  "aw": {
+   "head": "Airways: stridor or wheeze",
+   "ac": [
+    "bad",
+    "**Stridor:** aspiration, anaphylaxis",
+    "**Wheeze:** asthma, COPD flare",
+    "**Wheeze:** also CHF, ARDS"
+   ],
+   "ch": [
+    "t",
+    "**Asthma, COPD**",
+    "**Bronchiectasis**"
+   ]
+  },
+  "al": {
+   "head": "Alveoli or interstitium, abnormal CXR",
+   "ac": [
+    "t",
+    "**Pus:** pneumonia"
+   ],
+   "ch": [
+    "t",
+    "**Alveoli:** fluid, pus, blood, tumour",
+    "**Interstitium:** fibrosis, sarcoid",
+    "**Interstitium:** pneumonitis, CHF"
+   ]
+  },
+  "vp": {
+   "head": "Vessels, pleura or breathing pump",
+   "ac": [
+    "bad",
+    "**PE**",
+    "**Tension** or simple pneumothorax"
+   ],
+   "ch": [
+    "t",
+    "**Vessels:** PE, pulmonary hypertension",
+    "**Pump:** chest wall, neuromuscular",
+    "**Pleura**"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Stridor:** upper airway",
+   "**Wheeze:** lower airway",
+   "**Abnormal CXR:** parenchyma",
+   "**Neither:** vessels, pleura, pump"
+  ]
+ ]
+}

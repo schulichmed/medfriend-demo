@@ -1,0 +1,89 @@
+{
+ "cols": {
+  "ac": {
+   "head": "Blasts: acute leukemia",
+   "clue": [
+    "t",
+    "**Blasts** in blood, progresses fast",
+    "**Young:** think ALL"
+   ],
+   "inv": [
+    "bad",
+    "**Check** DIC, leukostasis, tumour lysis"
+   ],
+   "tx": [
+    "bad",
+    "**Call hematology today**"
+   ]
+  },
+  "rn": {
+   "head": "Neutrophils reacting to a cause",
+   "clue": [
+    "t",
+    "**Film:** toxic granules, left shift, no blasts",
+    "**Infection**, steroids, smoking, stress"
+   ],
+   "inv": [
+    "w",
+    "**Look** for infection, inflammation, cancer",
+    "**Genetics negative**"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the cause**"
+   ]
+  },
+  "mp": {
+   "head": "Clonal marrow neoplasm (CML, PV)",
+   "clue": [
+    "t",
+    "**WBC > 30**, immature cells",
+    "**High eos/basos**, big spleen"
+   ],
+   "inv": [
+    "w",
+    "**BCR-ABL** (Philadelphia)",
+    "**JAK2**"
+   ],
+   "tx": [
+    "warn",
+    "**Philadelphia +:** CML",
+    "**High Hb:** erythrocytosis workup"
+   ]
+  },
+  "rl": {
+   "head": "Lymphocytes reacting, usually infection",
+   "clue": [
+    "t",
+    "**Flu-like** illness",
+    "**Mono** in the young"
+   ],
+   "inv": [
+    "w",
+    "**Monospot**, infection workup",
+    "**Repeat** in 4-6 weeks"
+   ],
+   "tx": [
+    "ok",
+    "**Most clear** with time"
+   ]
+  },
+  "cl": {
+   "head": "Clonal mature lymphocytes (CLL)",
+   "clue": [
+    "t",
+    "**Older**, persists past 4-6 weeks",
+    "**Nodes**, big spleen"
+   ],
+   "inv": [
+    "w",
+    "**Film:** mature lymphocytes",
+    "**Flow cytometry:** clonal"
+   ],
+   "tx": [
+    "warn",
+    "**Manage as CLL**"
+   ]
+  }
+ }
+}

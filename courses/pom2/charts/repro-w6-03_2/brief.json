@@ -1,0 +1,72 @@
+{
+ "cols": {
+  "tptl": {
+   "head": "Contractions, cervix not changing",
+   "pres": [
+    "t",
+    "**Cervix unchanged**, may settle"
+   ],
+   "inv": [
+    "w",
+    "**Urine:** rule out UTI"
+   ],
+   "tx": [
+    "ok",
+    "**Hydrate**",
+    "**Treat** a UTI",
+    "**No response:** tocolysis"
+   ]
+  },
+  "ptl": {
+   "head": "Contractions dilating cervix before 37 weeks",
+   "pres": [
+    "t",
+    "**Regular** contractions + cervical change"
+   ],
+   "inv": [
+    "w",
+    "**Repeat** cervix exam and fetal heart rate"
+   ],
+   "tx": [
+    "ok",
+    "**Tocolysis:** nifedipine, buys ~48 h",
+    "**Betamethasone** if < 34 weeks",
+    "**Transfer** to tertiary centre"
+   ]
+  },
+  "pprom": {
+   "head": "Waters break before 37 weeks and labour",
+   "pres": [
+    "t",
+    "**Gush** of clear fluid"
+   ],
+   "inv": [
+    "w",
+    "**Speculum:** pooling",
+    "**Nitrazine**, ferning; low fluid on scan"
+   ],
+   "tx": [
+    "ok",
+    "**Antibiotics** prolong pregnancy",
+    "**Steroid** course",
+    "**Watch:** labour, chorioamnionitis"
+   ]
+  },
+  "imm": {
+   "head": "Delivery is coming: protect the baby",
+   "pres": [
+    "t",
+    "**Active labour**, e.g. 6 cm"
+   ],
+   "inv": [
+    "w",
+    "**GBS status:** positive or unknown?"
+   ],
+   "tx": [
+    "ok",
+    "**< 34 weeks:** MgSO4 for fetal brain",
+    "**GBS + or unknown:** IV penicillin"
+   ]
+  }
+ }
+}

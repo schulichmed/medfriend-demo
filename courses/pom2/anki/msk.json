@@ -1,0 +1,190 @@
+{
+ "bytes": 46361422,
+ "cards": 1506,
+ "deck": "PoM2::Block 3",
+ "file": "anki/msk.apkg",
+ "label": "weeks 7-10",
+ "notes": 1237,
+ "weeks": [
+  {
+   "lectures": [
+    {
+     "cards": 80,
+     "name": "01 - Introduction to MSK Anatomy",
+     "notes": 70
+    },
+    {
+     "cards": 100,
+     "name": "02 - Anatomy of the Back & Neck + Mechanical Back & Neck Pain",
+     "notes": 69
+    },
+    {
+     "cards": 64,
+     "name": "03 - Anatomy of the Back & Spinal Cord + Non-Mechanical Back & Neck Pain",
+     "notes": 51
+    },
+    {
+     "cards": 44,
+     "name": "04 - Axial Spine Radiology",
+     "notes": 37
+    },
+    {
+     "cards": 70,
+     "name": "05 - Anatomy, Osteology and Joints of the Proximal Upper Extremity",
+     "notes": 54
+    }
+   ],
+   "week": "Week 7"
+  },
+  {
+   "lectures": [
+    {
+     "cards": 27,
+     "name": "01 - Brachial Plexus",
+     "notes": 25
+    },
+    {
+     "cards": 47,
+     "name": "02 - Muscles of the Shoulder",
+     "notes": 34
+    },
+    {
+     "cards": 30,
+     "name": "03 - Muscles of the Arm",
+     "notes": 22
+    },
+    {
+     "cards": 56,
+     "name": "04 - Neurovascular Supply of the Proximal Upper Extremity",
+     "notes": 53
+    },
+    {
+     "cards": 47,
+     "name": "05 - Distal Upper Extremity Osteology & Elbow",
+     "notes": 39
+    },
+    {
+     "cards": 86,
+     "name": "06 - Muscles of the Distal Upper Extremity",
+     "notes": 63
+    },
+    {
+     "cards": 49,
+     "name": "07 - Neurovascular Supply of the Distal Upper Extremity",
+     "notes": 40
+    },
+    {
+     "cards": 72,
+     "name": "08 - Wrist & Hand (Parts 1 & 2)",
+     "notes": 55
+    }
+   ],
+   "week": "Week 8"
+  },
+  {
+   "lectures": [
+    {
+     "cards": 25,
+     "name": "01 - Wrist & Hand Part 2",
+     "notes": 17
+    },
+    {
+     "cards": 27,
+     "name": "02 - Upper Extremity Radiology",
+     "notes": 25
+    },
+    {
+     "cards": 38,
+     "name": "03 - Hip Joint",
+     "notes": 33
+    },
+    {
+     "cards": 109,
+     "name": "04 - Gluteal Region & Thigh",
+     "notes": 82
+    },
+    {
+     "cards": 28,
+     "name": "05 - Hip Pain",
+     "notes": 25
+    },
+    {
+     "cards": 39,
+     "name": "06 - Knee Part 1",
+     "notes": 35
+    },
+    {
+     "cards": 26,
+     "name": "07 - Knee Part 2",
+     "notes": 20
+    },
+    {
+     "cards": 92,
+     "name": "08 - Leg",
+     "notes": 70
+    }
+   ],
+   "week": "Week 9"
+  },
+  {
+   "lectures": [
+    {
+     "cards": 63,
+     "name": "01 - Clinical Approach to the Foot & Ankle",
+     "notes": 59
+    },
+    {
+     "cards": 20,
+     "name": "02 - Nerve Injury",
+     "notes": 20
+    },
+    {
+     "cards": 16,
+     "name": "03 - Lower Extremity Radiology",
+     "notes": 16
+    },
+    {
+     "cards": 20,
+     "name": "04 - Fracture Radiology",
+     "notes": 20
+    },
+    {
+     "cards": 24,
+     "name": "05 - Fracture Management",
+     "notes": 24
+    },
+    {
+     "cards": 21,
+     "name": "06 - MSK Oncology",
+     "notes": 21
+    },
+    {
+     "cards": 52,
+     "name": "07 - Understanding & Managing Chronic Pain",
+     "notes": 43
+    },
+    {
+     "cards": 31,
+     "name": "08 - Psychological Factors in Chronic Pain",
+     "notes": 24
+    },
+    {
+     "cards": 39,
+     "name": "09 - Pediatric Orthopedics",
+     "notes": 33
+    },
+    {
+     "cards": 18,
+     "name": "10 - Physical Activity Prescription",
+     "notes": 16
+    },
+    {
+     "cards": 46,
+     "name": "11 - DSSG - Soft Tissue Syndromes & Nerve Injuries",
+     "notes": 42
+    }
+   ],
+   "week": "Week 10"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "cols": {
+  "chr": {
+   "head": "High BP before pregnancy or before 20 weeks",
+   "dx": [
+    "t",
+    "**Onset:** before 20 weeks"
+   ],
+   "watch": [
+    "w",
+    "**Diabetes, kidney disease:** more pre-eclampsia"
+   ],
+   "tx": [
+    "ok",
+    "**Labetalol** by mouth",
+    "**Nifedipine XL** or **methyldopa**"
+   ]
+  },
+  "ges": {
+   "head": "New high BP after 20 weeks, nothing else",
+   "dx": [
+    "t",
+    "**Normal BP** up to 20 weeks",
+    "**No** adverse conditions"
+   ],
+   "watch": [
+    "w",
+    "**Co-morbidities:** more pre-eclampsia"
+   ],
+   "tx": [
+    "ok",
+    "**Same oral drugs** as chronic",
+    "**Avoid** ACE inhibitors, ARBs, diuretics"
+   ]
+  },
+  "pe": {
+   "head": "New hypertension with proteinuria",
+   "dx": [
+    "t",
+    "**Headache, vision**, RUQ pain",
+    "**Labs:** low platelets, high liver enzymes",
+    "**Fetus:** growth restriction"
+   ],
+   "watch": [
+    "bad",
+    "**Severe:** stroke, pulmonary edema",
+    "**Kidney injury**, abruption"
+   ],
+   "tx": [
+    "bad",
+    "**Severe BP:** IV labetalol or hydralazine",
+    "**Complications** decide delivery",
+    "**MgSO4** once delivery decided (severe)"
+   ]
+  },
+  "ecl": {
+   "head": "Pre-eclampsia plus seizures",
+   "dx": [
+    "t",
+    "**Warning:** headache, clonus",
+    "**Severe**, uncontrolled BP"
+   ],
+   "watch": [
+    "bad",
+    "**Neuro signs:** rule out intracranial event"
+   ],
+   "tx": [
+    "ok",
+    "**Magnesium sulfate** 4 g IV, then infusion",
+    "**Continue** 12–48 h post-partum"
+   ]
+  },
+  "hel": {
+   "head": "Hemolysis, liver enzymes up, platelets down",
+   "dx": [
+    "bad",
+    "**BP can be normal**"
+   ],
+   "watch": [
+    "bad",
+    "**Platelets < 50** or INR > 2",
+    "**Liver** rupture or hematoma"
+   ],
+   "tx": [
+    "ok",
+    "**As pre-eclampsia:** delivery decision"
+   ]
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "cols": {
+  "col": {
+   "head": "Stone briefly blocks the cystic duct",
+   "pres": [
+    "t",
+    "**Dull RUQ pain** after fatty food",
+    "**Passes** when the stone moves",
+    "**No** jaundice"
+   ],
+   "inv": [
+    "w",
+    "**Labs normal**",
+    "**Ultrasound:** stones"
+   ],
+   "tx": [
+    "ok",
+    "**Cholecystectomy**",
+    "**Meanwhile:** avoid fatty food"
+   ]
+  },
+  "acc": {
+   "head": "Stone stuck: gallbladder inflamed",
+   "pres": [
+    "t",
+    "**Constant RUQ pain** to right scapula",
+    "**Murphy sign**"
+   ],
+   "inv": [
+    "w",
+    "**Ultrasound:** thick wall, stones",
+    "**Gold standard:** HIDA scan"
+   ],
+   "tx": [
+    "bad",
+    "**Antibiotics**",
+    "**Cholecystectomy** once stable",
+    "**Untreated:** gangrene, perforation"
+   ]
+  },
+  "cdl": {
+   "head": "Stone in the common bile duct",
+   "pres": [
+    "t",
+    "**Jaundice**",
+    "**No infection** of the duct"
+   ],
+   "inv": [
+    "w",
+    "**ALP, GGT, direct bilirubin** up",
+    "**Then:** image the duct"
+   ],
+   "tx": [
+    "warn",
+    "**Clear the duct**",
+    "**Over 6 months:** biliary cirrhosis"
+   ]
+  },
+  "cho": {
+   "head": "Blocked duct that is infected",
+   "pres": [
+    "bad",
+    "**Charcot:** jaundice, fever, RUQ pain"
+   ],
+   "inv": [
+    "bad",
+    "**Reynolds:** Charcot + confusion + shock"
+   ],
+   "tx": [
+    "bad",
+    "**Relieve** the obstruction"
+   ]
+  },
+  "aca": {
+   "head": "Inflamed gallbladder without a stone",
+   "pres": [
+    "t",
+    "**After major surgery** or critically ill"
+   ],
+   "inv": [
+    "w",
+    "**Ultrasound:** no stone"
+   ],
+   "tx": [
+    "bad",
+    "**Antibiotics**",
+    "**Cholecystectomy** once stable",
+    "**More** gangrene and perforation"
+   ]
+  },
+  "str": {
+   "head": "IgG4 disease or duct cancer narrows ducts",
+   "pres": [
+    "t",
+    "**Obstruction without a stone**",
+    "**Cancer risk:** PSC, IBD, parasites"
+   ],
+   "inv": [
+    "w",
+    "**Serum IgG4:** mimics gallbladder cancer"
+   ],
+   "tx": [
+    "warn",
+    "**IgG4:** may be removed as if cancer",
+    "**Cancer:** usually unresectable"
+   ]
+  }
+ }
+}

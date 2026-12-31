@@ -1,0 +1,509 @@
+[
+ {
+  "qid": "hippo-t2c-dermim-Q2",
+  "num": "2",
+  "week": 10,
+  "weekLabel": "Weeks 10 & 11 - Dermatology",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Dermatology",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the T2C question bank at the back of the document, filed under the rotation it was written for.",
+  "preamble": null,
+  "stem": "<p><strong>What is true about erythema (redness) in skin of colour?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Always appears as a bright red rash"
+   },
+   {
+    "letter": "B",
+    "html": "Can only be identified by a trained dermatologist"
+   },
+   {
+    "letter": "C",
+    "html": "Can appear darker red, purple, or even black on darker skin"
+   },
+   {
+    "letter": "D",
+    "html": "Is always accompanied by swelling"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> </p><p>Erythema is dilated, blood-filled dermal vessels seen <em>through</em> the epidermis; the more melanin sits on top, the more the red is masked. On darker skin inflammation therefore reads as <strong>deeper red, violaceous/purple, dusky brown or near-black</strong>, and warmth, swelling and texture become more useful than colour.</p><ul><li><strong>A</strong>: \"always bright red\" is the light-skin template - the reason inflammation is under-called in skin of colour.</li><li><strong>B</strong>: any clinician can recognise it once they know what to look for (and palpate for warmth).</li><li><strong>D</strong>: erythema can occur with or without oedema.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Not covered by the notes",
+    "html": "<p>No lecture or reference note describes erythema in skin of colour (only xerosis, melanoma and PIH are covered); the reasoning is from general principles. Verify it before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>the week's material</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": []
+ },
+ {
+  "qid": "hippo-t2c-dermim-Q3",
+  "num": "3",
+  "week": 10,
+  "weekLabel": "Weeks 10 & 11 - Dermatology",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Dermatology",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the T2C question bank at the back of the document, filed under the rotation it was written for.",
+  "preamble": null,
+  "stem": "<p><strong>What is true about melanoma in skin of colour?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Darker skin is completely immune to melanoma"
+   },
+   {
+    "letter": "B",
+    "html": "In people with darker skin, melanoma always originates from existing moles"
+   },
+   {
+    "letter": "C",
+    "html": "Melanoma in darker skin is always less aggressive than in lighter skin"
+   },
+   {
+    "letter": "D",
+    "html": "People with darker skin often get melanoma in non-sun-exposed sites (mouth, soles of feet, nail unit)"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong> </p><p><em>From the melanoma note.</em> In skin of colour melanoma appears in <strong>non-sun-exposed sites</strong> - the mouth, soles of the feet and the nail unit - i.e., <strong>acral lentiginous melanoma</strong>, which is not UV-driven. That is why a pigmented lesion on the sole or a new longitudinal nail band must be examined in every patient.</p><ul><li><strong>A</strong>: melanin lowers UV-driven risk but gives no immunity.</li><li><strong>B</strong>: most melanomas in any skin type arise <em>de novo</em>, not from pre-existing moles.</li><li><strong>C</strong>: the opposite - late recognition at hidden sites means diagnosis is often at a thicker, worse-prognosis stage.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>the week's material</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": []
+ },
+ {
+  "qid": "hippo-t2c-dermim-Q4",
+  "num": "4",
+  "week": 10,
+  "weekLabel": "Weeks 10 & 11 - Dermatology",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Dermatology",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the T2C question bank at the back of the document, filed under the rotation it was written for.",
+  "preamble": null,
+  "stem": "<p><strong>What is true about acne in skin of colour?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Post-inflammatory hyperpigmentation occurs more prominently in darker skin"
+   },
+   {
+    "letter": "B",
+    "html": "Acne doesn't occur in skin of colour"
+   },
+   {
+    "letter": "C",
+    "html": "Acne in skin of colour always results in scarring"
+   },
+   {
+    "letter": "D",
+    "html": "People with darker skin are less prone to acne due to increased melanin production"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong> </p><p><em>From the post-inflammatory hyperpigmentation and nodulocystic acne notes.</em> PIH is <strong>more severe in skin of colour</strong> - lesions are darker and last longer - and PIH (with keloid scarring) is a common complication of inflammatory acne, especially in darker skin. The dark marks often bother patients more than the acne itself.</p><ul><li><strong>B</strong>: acne occurs in every skin type.</li><li><strong>C</strong>: scarring is a risk, not a certainty (\"always\" is wrong).</li><li><strong>D</strong>: melanin does not protect against acne, which is driven by sebum, follicular plugging, <em>C. acnes</em> and inflammation.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>the week's material</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": []
+ },
+ {
+  "qid": "hippo-t2c-dermim-Q5",
+  "num": "5",
+  "week": 10,
+  "weekLabel": "Weeks 10 & 11 - Dermatology",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Dermatology",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the T2C question bank at the back of the document, filed under the rotation it was written for.",
+  "preamble": null,
+  "stem": "<p><strong>A 35-year-old man with a history of epilepsy recently switched to the antiepileptic drug phenytoin. He presents to the emergency room with painful lesions covering her trunk, painful sores in his mouth and lips, a sore throat, fever, and fatigue. The round patches on his trunk are 2-3cm in diameter, covering about 10% of her body. The skin over the lesions sloughs off easily, and there are lesions in his mucous membranes as well. Which of the following is the most likely diagnosis?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Erythroderma"
+   },
+   {
+    "letter": "B",
+    "html": "Morbilliform eruption"
+   },
+   {
+    "letter": "C",
+    "html": "Stevens-Johnson Syndrome (SJS)"
+   },
+   {
+    "letter": "D",
+    "html": "Contact dermatitis"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> </p><p><em>From the Stevens-Johnson syndrome and morbilliform rash notes.</em> A new <strong>antiepileptic (phenytoin)</strong>, fever and malaise, painful lesions with <strong>skin that sloughs</strong>, and <strong>mucosal involvement</strong> (mouth, lips) is a SCAR. The note defines SJS by extent: <strong>&lt;10% BSA</strong> (TEN &gt;30%). Management: stop the drug, burn unit/ICU, supportive care.</p><ul><li><strong>A</strong> Erythroderma: near-total body redness and scale, not 10% with sloughing and mucositis.</li><li><strong>B</strong> Morbilliform eruption: phenytoin can cause it, but it is non-blistering with no mucosal disease.</li><li><strong>D</strong> Contact dermatitis: itchy, confined to the contact site, no mucosa or systemic illness.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Extraction damage",
+    "html": "<p>The stem switches between \"his\" and \"her\" for the same patient, and 10% BSA sits exactly on the SJS/overlap boundary in the notes' definition (&lt;10% SJS, 10-30% overlap). Neither changes the best answer among these options.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>the week's material</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": []
+ },
+ {
+  "qid": "hippo-t2c-dermim-Q6",
+  "num": "6",
+  "week": 10,
+  "weekLabel": "Weeks 10 & 11 - Dermatology",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Dermatology",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the T2C question bank at the back of the document, filed under the rotation it was written for.",
+  "preamble": null,
+  "stem": "<p><strong>A woman returns for a follow-up appointment after being treated for acne vulgaris. While her acne has cleared up, she now presents with dark spots at the previous sites of her acne lesions. This condition is known as post-inflammatory hyperpigmentation (PIH). Which of the following statements about PIH is correct?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "PIH is more common in patients with lighter skin tones."
+   },
+   {
+    "letter": "B",
+    "html": "Sun exposure to inflamed areas is recommended to reduce PIH."
+   },
+   {
+    "letter": "C",
+    "html": "Early and aggressive treatment of acne can help prevent PIH."
+   },
+   {
+    "letter": "D",
+    "html": "Once PIH occurs, it is permanent and cannot fade over time."
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> </p><p><em>From the post-inflammatory hyperpigmentation note.</em> PIH follows inflammation, so the lever is <strong>less inflammation, sooner</strong>: the note says to treat inflammatory acne <strong>more aggressively</strong> (e.g., adapalene, tretinoin) and to insist on sunscreen in patients at higher risk.</p><ul><li><strong>A</strong>: backwards - PIH is more common and more severe in darker skin.</li><li><strong>B</strong>: sun exposure deepens pigmentation; sunscreen is the recommendation.</li><li><strong>D</strong>: without treatment it usually fades over 6-12 months (though not always), and topical retinoids or azelaic acid speed it.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>the week's material</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": []
+ },
+ {
+  "qid": "hippo-t2c-dermim-Q24",
+  "num": "24",
+  "week": 12,
+  "weekLabel": "Weeks 12 & 13 - Internal Medicine",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Internal Medicine",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the T2C question bank at the back of the document, filed under the rotation it was written for.",
+  "preamble": null,
+  "stem": "<p><strong>It is January and a 30-year-old male comes to your office complaining of fatigue, cough, and general malaise. He is otherwise healthy and has no other symptoms. What treatment would you prescribe to him?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "IV vancomycin"
+   },
+   {
+    "letter": "B",
+    "html": "IV ceftriaxone"
+   },
+   {
+    "letter": "C",
+    "html": "Azithromycin"
+   },
+   {
+    "letter": "D",
+    "html": "No antibiotic"
+   },
+   {
+    "letter": "E",
+    "html": "Clindamycin"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong> This would mostly like to be a viral infection such as flu or common cold so no antibiotics are required.</p>",
+  "flags": [],
+  "tags": [],
+  "review": []
+ },
+ {
+  "qid": "hippo-t2c-dermim-Q26",
+  "num": "26",
+  "week": 12,
+  "weekLabel": "Weeks 12 & 13 - Internal Medicine",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Internal Medicine",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the T2C question bank at the back of the document, filed under the rotation it was written for.",
+  "preamble": {
+   "title": "The case",
+   "html": "<p><strong>The case.</strong> You are working at a long-term care facility and find a 69-year-old female patient is feeling unwell and is complaining of hot, red, and swollen legs. You suspect cellulitis so send for a bacterial culture.</p>"
+  },
+  "stem": "<p><strong>The culture you sent came back and suggests Methicillin-resistant Staphylococcus aureus (MRSA). What is the best treatment option for this patient?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "IV ceftriaxone"
+   },
+   {
+    "letter": "B",
+    "html": "Amoxicillin-Clavulanic acid"
+   },
+   {
+    "letter": "C",
+    "html": "Oral vancomycin"
+   },
+   {
+    "letter": "D",
+    "html": "IV Vancomycin"
+   },
+   {
+    "letter": "E",
+    "html": "Oral meropenem"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong> MRSA infections can be treated with IV vancomycin. Note that vancomycin must be given IV as it is not well absorbed orally. Given how unwell this patient is, choosing an IV antibiotic is appropriate. All 3 other antibiotics have MSSA coverage but not MRSA.</p>",
+  "flags": [],
+  "tags": [],
+  "review": []
+ },
+ {
+  "qid": "hippo-t2c-dermim-Q27",
+  "num": "27",
+  "week": 12,
+  "weekLabel": "Weeks 12 & 13 - Internal Medicine",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Internal Medicine",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the T2C question bank at the back of the document, filed under the rotation it was written for.",
+  "preamble": null,
+  "stem": "<p><strong>Alice is a 35-year-old female coming to the ED following an event in which she fell suddenly and lost consciousness. This event was unwitnessed. Alice is unable to recall how long she was unconscious for and cannot recall anything that happened during the event. She describes walking back to her car following a yoga class when she started to feel a bit “off”. Before she knew it, she was waking up on the pavement feeling a bit groggy and disoriented. She has been living with type 1 diabetes since age 11. She takes insulin and her sugars have been well controlled for many years. She does not take any other medications. She has no significant neurological history and has never experienced an event like this before. On the physical exam, she appears pale and fatigued. All vitals are within normal range with no orthostatics changes. Heart and lung sounds are normal. No abnormal findings are noted on the neurological exam. What are your top differential diagnoses at this time? Select up to 3 answers.</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Vasovagal syncope"
+   },
+   {
+    "letter": "B",
+    "html": "Hypoglycemia"
+   },
+   {
+    "letter": "C",
+    "html": "Seizure"
+   },
+   {
+    "letter": "D",
+    "html": "Hyperventilation syndrome"
+   },
+   {
+    "letter": "E",
+    "html": "Transient ischemic attack"
+   },
+   {
+    "letter": "F",
+    "html": "Migraine with aura"
+   },
+   {
+    "letter": "G",
+    "html": "Cardiac syncope"
+   }
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A, B, C.</strong> It’s less likely to be hyperventilation since she didn’t describe feeling anxious or breathing heavily prior; less likely to be a TIA due to the abrupt episode; less likely to be a migraine as she didn’t describe experiencing any headache or visual disturbances; less likely to be a syncope with cardiac causes because she didn’t experience any angina or palpitation prior and there are no significant cardiovascular risk factors.</p>",
+  "flags": [],
+  "tags": [],
+  "review": []
+ },
+ {
+  "qid": "hippo-t2c-dermim-Q29",
+  "num": "29",
+  "week": 12,
+  "weekLabel": "Weeks 12 & 13 - Internal Medicine",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Internal Medicine",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the T2C question bank at the back of the document, filed under the rotation it was written for.",
+  "preamble": {
+   "title": "The case - Mr. Jenning",
+   "html": "<p><strong>The case.</strong> Mr. Jenning is a 78-year-old man who presents to the emergency department after a fall in his retirement home. He has a history of hypertension, vascular dementia, Type 2 diabetes, osteoarthritis, chronic low back pain, atrial fibrillation, benign prostatic hypertrophy, bladder outlet obstruction, and COPD. He also had a transient ischemic attack five years ago. His daughter is present at the bedside and says that on several occasions in the last few days Mr. Jenning “had not been himself”. He had rambling speech, appeared to be confused, and asked her the same questions repeatedly. His daughter also notes that in the last year her father had several episodes of “confusion” involving word-finding difficulty and slurred speech.</p>"
+  },
+  "stem": "<p><strong>During his course in hospital, Mr. Jenning becomes increasingly more confused and agitated. Which of the following additions to his assessment and history would be in keeping with behavioral and psychological symptoms of dementia as opposed to delirium? Select 2 answers.</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Patient is taking temazepam for sleep"
+   },
+   {
+    "letter": "B",
+    "html": "Patient appears sad, tearful, anxious, and irritable"
+   },
+   {
+    "letter": "C",
+    "html": "Collateral history from his daughter suggesting that he has appeared increasingly more withdrawn over the past three months"
+   },
+   {
+    "letter": "D",
+    "html": "Patient appears inattentive, and his responses do not make sense."
+   },
+   {
+    "letter": "E",
+    "html": "Patient has been experiencing visual hallucinations"
+   },
+   {
+    "letter": "F",
+    "html": "Patient has experienced prior episodes of delirium Use this stem for questions 7-10: Mr. Johnson is a 75 year old man who was recently admitted for a COPD exacerbation with underlying pneumonia."
+   }
+  ],
+  "correct": [
+   "B",
+   "C"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B, C.</strong> It’s important to recognize that delirium is a fluctuation in mental status with a sudden onset, while symptoms of dementia or depression are developed slowly over months to years.</p>",
+  "flags": [],
+  "tags": [],
+  "review": []
+ }
+]

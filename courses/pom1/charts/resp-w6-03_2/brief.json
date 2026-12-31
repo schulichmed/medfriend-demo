@@ -1,0 +1,71 @@
+{
+ "cols": {
+  "ob": {
+   "head": "Air trapped: FEV1/FVC under 0.7",
+   "vol": [
+    "t",
+    "**TLC and RV up** (> 120%)",
+    "**Scooped** flow-volume loop"
+   ],
+   "cause": [
+    "w",
+    "**COPD, asthma**",
+    "**Bronchiectasis, CF**",
+    "**Check** bronchodilator reversal"
+   ]
+  },
+  "pa": {
+   "head": "Stiff or damaged lung",
+   "vol": [
+    "t",
+    "**TLC < 80%**",
+    "**DLCO low**"
+   ],
+   "cause": [
+    "w",
+    "**Fibrosis, sarcoidosis**",
+    "**Drug toxicity**, GPA",
+    "**Pneumonia, ARDS**"
+   ]
+  },
+  "ex": {
+   "head": "Lung fine, the bellows fail",
+   "vol": [
+    "t",
+    "**TLC < 80%**",
+    "**DLCO normal**"
+   ],
+   "cause": [
+    "w",
+    "**Nerve, muscle:** MG, GBS, ALS",
+    "**Chest wall:** scoliosis",
+    "**Outside:** obesity, ascites"
+   ]
+  },
+  "dl": {
+   "head": "Only gas transfer is reduced",
+   "vol": [
+    "t",
+    "**Spirometry and volumes normal**",
+    "**DLCO low**"
+   ],
+   "cause": [
+    "w",
+    "**Anemia**",
+    "**PE, pulmonary hypertension**",
+    "**Early ILD**, emphysema"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**TLC < 80%:** restriction",
+   "**Next:** read the DLCO"
+  ],
+  [
+   "t",
+   "**Volumes normal:** read the DLCO"
+  ]
+ ]
+}

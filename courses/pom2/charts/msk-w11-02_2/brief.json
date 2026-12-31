@@ -1,0 +1,163 @@
+{
+ "cols": {
+  "oa": {
+   "head": "Degenerative, not inflammatory",
+   "clue": [
+    "t",
+    "**DIPs, PIPs**, thumb base, knees, hips",
+    "**Heberden's** (DIP), **Bouchard's** (PIP)"
+   ],
+   "conf": [
+    "w",
+    "**X-ray:** osteophytes, sclerosis, cysts",
+    "**Asymmetric** narrowing"
+   ]
+  },
+  "gout": {
+   "head": "Urate crystal arthritis",
+   "clue": [
+    "w",
+    "**Big toe**, peaks in hours"
+   ]
+  },
+  "cppd": {
+   "head": "CPPD crystal arthritis",
+   "clue": [
+    "w",
+    "**Older, knee**"
+   ]
+  },
+  "ra": {
+   "head": "Seropositive symmetric arthritis",
+   "clue": [
+    "t",
+    "**Symmetric MCP, PIP, wrist**",
+    "DIPs spared, stiff over 60 min"
+   ],
+   "conf": [
+    "w",
+    "**X-ray:** periarticular osteopenia",
+    "Erosions; normal early"
+   ],
+   "tx": [
+    "ok",
+    "**Methotrexate** early",
+    "**Bridge** with prednisone"
+   ]
+  },
+  "as": {
+   "head": "Inflammatory spine disease, HLA-B27",
+   "clue": [
+    "t",
+    "**Back pain under 40**",
+    "**Better with activity**, night pain"
+   ],
+   "conf": [
+    "t",
+    "**Sacroiliac X-ray**",
+    "**Normal:** MRI"
+   ],
+   "tx": [
+    "ok",
+    "**Physio and NSAIDs**, then TNF or IL-17",
+    "**DMARDs fail** in the spine",
+    "**Rigid spine** breaks easily"
+   ]
+  },
+  "psa": {
+   "head": "Arthritis with psoriasis",
+   "clue": [
+    "t",
+    "**Asymmetric, DIPs**",
+    "**Dactylitis**, nail pitting"
+   ],
+   "conf": [
+    "w",
+    "**X-ray:** DIP erosions, periostitis"
+   ],
+   "tx": [
+    "ok",
+    "**Methotrexate**, then TNF",
+    "**Avoid** hydroxychloroquine"
+   ]
+  },
+  "rea": {
+   "head": "After a gut or genital infection",
+   "clue": [
+    "t",
+    "**1-3 weeks** after infection",
+    "**Eyes, urethra**, large leg joints"
+   ],
+   "conf": [
+    "w",
+    "**Joint culture sterile**"
+   ],
+   "tx": [
+    "ok",
+    "**Treat symptoms**",
+    "Chronic in 15-30%"
+   ]
+  },
+  "ctd": {
+   "head": "Non-erosive, with organ disease",
+   "clue": [
+    "t",
+    "**ANA first**, only with features",
+    "**Positive:** does not rule it in",
+    "**Negative:** less likely, stop"
+   ],
+   "conf": [
+    "w",
+    "**Anti-dsDNA:** specific for lupus",
+    "**Low C3, C4:** active lupus"
+   ],
+   "tx": [
+    "w",
+    "See Connective tissue disorders"
+   ]
+  },
+  "sep": {
+   "head": "Infected joint",
+   "clue": [
+    "w",
+    "**Fever**, can't bear weight"
+   ]
+  },
+  "ena": {
+   "head": "Which antibody, which disease?",
+   "clue": [
+    "t",
+    "**Sm:** lupus",
+    "**Ro + La:** Sjögren's",
+    "**RNP:** mixed CTD"
+   ],
+   "conf": [
+    "w",
+    "**Scl-70:** scleroderma, lung",
+    "**Jo1:** polymyositis, lung",
+    "**Never** from an antibody alone"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Crystals** on polarised light"
+  ],
+  [
+   "t",
+   "**RF and anti-CCP** positive",
+   "**Anti-CCP** 95% specific"
+  ],
+  [
+   "t",
+   "**HLA-B27** group, seronegative",
+   "Spine, entheses, dactylitis, uveitis"
+  ],
+  [
+   "t",
+   "**ANA** positive",
+   "Order only with CTD features"
+  ]
+ ]
+}

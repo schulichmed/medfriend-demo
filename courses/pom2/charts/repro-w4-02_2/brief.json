@@ -1,0 +1,112 @@
+{
+ "cols": {
+  "ov": {
+   "head": "Is an egg being released?",
+   "inv": [
+    "w",
+    "**Days 2-4:** prolactin and TSH",
+    "**Day 21 progesterone:** high = ovulated"
+   ],
+   "cause": [
+    "t",
+    "**PCOS:** commonest",
+    "**Or:** prolactin, thyroid, hypothalamic"
+   ],
+   "tx": [
+    "ok",
+    "**PCOS:** 5-10% weight loss",
+    "**Induce:** letrozole or clomiphene"
+   ]
+  },
+  "rs": {
+   "head": "How many eggs are left?",
+   "inv": [
+    "w",
+    "**Days 2-4:** FSH, LH, estradiol together",
+    "**AMH any day:** under 15 is diminished"
+   ],
+   "cause": [
+    "t",
+    "**Female age:** the main driver"
+   ],
+   "tx": [
+    "ok",
+    "**IVF:** low AMH needs higher doses",
+    "**Egg age** still limits success"
+   ]
+  },
+  "tc": {
+   "head": "Are tubes open and the cavity normal?",
+   "inv": [
+    "w",
+    "**Days 6-12:** sonohysterogram with foam",
+    "**Inconclusive:** hysterosalpingogram"
+   ],
+   "cause": [
+    "t",
+    "**Cavity:** polyp, fibroid, anomaly",
+    "**Tubes:** past pelvic infection"
+   ],
+   "tx": [
+    "ok",
+    "**Polyp:** surgery"
+   ]
+  },
+  "en": {
+   "head": "Tissue outside the uterus lowers fertility",
+   "inv": [
+    "w",
+    "**Symptoms** and response to suppression",
+    "**Confirm:** laparoscopy and biopsy"
+   ],
+   "cause": [
+    "t",
+    "**Toxic pelvic fluid**, inflamed tubes",
+    "Poorer eggs and implantation"
+   ],
+   "tx": [
+    "ok",
+    "**Stage I-II:** laparoscopic excision",
+    "**Stage III-IV:** IVF",
+    "**No** suppression while trying"
+   ]
+  },
+  "ml": {
+   "head": "Is the sperm the problem?",
+   "inv": [
+    "w",
+    "**Semen analysis** first: count, motility, form",
+    "**Abnormal:** hormones, repeat 4-6 weeks",
+    "**Severe:** karyotype"
+   ],
+   "cause": [
+    "t",
+    "**Idiopathic** most common",
+    "**Then:** varicocele, anabolic steroids"
+   ],
+   "tx": [
+    "warn",
+    "**Counsel:** higher cancer and death risk"
+   ]
+  },
+  "rp": {
+   "head": "Conceives but loses 2 or more",
+   "inv": [
+    "w",
+    "**Bloods:** thyroid, prolactin, diabetes",
+    "**Cavity:** sonohysterogram",
+    "**Karyotype both** partners, biopsy"
+   ],
+   "cause": [
+    "t",
+    "**Half** unexplained",
+    "**Antiphospholipid** syndrome, uterine anomaly"
+   ],
+   "tx": [
+    "ok",
+    "**Antiphospholipid:** heparin plus aspirin",
+    "**Endometritis:** 2 weeks of antibiotics"
+   ]
+  }
+ }
+}

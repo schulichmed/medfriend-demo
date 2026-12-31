@@ -1,0 +1,83 @@
+{
+ "cols": {
+  "f7": {
+   "head": "PT alone long: factor VII",
+   "clue": [
+    "t",
+    "**Early warfarin**",
+    "**Factor VII** deficiency"
+   ],
+   "inv": [
+    "w",
+    "**Factor VII level**"
+   ],
+   "tx": [
+    "ok",
+    "**Warfarin:** follow reversal rules"
+   ]
+  },
+  "def": {
+   "head": "aPTT long, mixing corrects: missing factor",
+   "clue": [
+    "t",
+    "**Hemophilia** A, B or C, vWD",
+    "**Factor XII:** long aPTT, no bleeding"
+   ],
+   "inv": [
+    "w",
+    "**Specific factor levels** ± vWD tests"
+   ],
+   "tx": [
+    "ok",
+    "**No concentrate:** give plasma"
+   ]
+  },
+  "inh": {
+   "head": "aPTT long, does not correct: inhibitor",
+   "clue": [
+    "t",
+    "**Acquired hemophilia A:** anti-VIII"
+   ],
+   "inv": [
+    "w",
+    "**Factor inhibitor** testing"
+   ],
+   "tx": [
+    "ok",
+    "**Hematology** referral"
+   ]
+  },
+  "liv": {
+   "head": "Both long: liver makes too little",
+   "clue": [
+    "t",
+    "**Factor VIII normal or high**",
+    "**May not bleed** more"
+   ],
+   "inv": [
+    "w",
+    "**Liver function** tests"
+   ],
+   "tx": [
+    "ok",
+    "**Bleeding + INR 1.8+:** plasma"
+   ]
+  },
+  "vk": {
+   "head": "Both long: vitamin K lack or drug",
+   "clue": [
+    "t",
+    "**Malabsorption**, long antibiotics",
+    "**Warfarin**, high-dose heparin"
+   ],
+   "inv": [
+    "w",
+    "**Medication history**"
+   ],
+   "tx": [
+    "bad",
+    "**Bleeding:** PCC + IV vitamin K"
+   ]
+  }
+ }
+}

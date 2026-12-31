@@ -1,0 +1,55 @@
+{
+ "cols": {
+  "en": {
+   "head": "Enzymes that break the beta-lactam ring",
+   "how": [
+    "w",
+    "**Beta-lactamases:** mainly Gram-negatives"
+   ],
+   "out": [
+    "bad",
+    "**Penicillinase:** penicillins",
+    "**AmpC:** cephalosporins + inhibitors",
+    "**ESBL:** most beta-lactams, not carbapenems",
+    "**Carbapenemase:** carbapenems too"
+   ]
+  },
+  "tg": {
+   "head": "The drug can no longer bind",
+   "how": [
+    "w",
+    "**Altered PBP** or cell wall"
+   ],
+   "out": [
+    "bad",
+    "**MRSA** (mecA, PBP2a): beta-lactams",
+    "**Pneumococcus** (PBP2x): low affinity",
+    "**VRE** (D-Ala-D-Lac): vancomycin",
+    "**VISA:** thickened wall"
+   ]
+  },
+  "ot": {
+   "head": "Less drug inside the cell",
+   "how": [
+    "w",
+    "**Porin** mutations or **efflux** pumps"
+   ],
+   "out": [
+    "warn",
+    "**Porins:** Klebsiella, Pseudomonas",
+    "**Efflux:** Pseudomonas"
+   ]
+  },
+  "by": {
+   "head": "Goes around the blocked step",
+   "how": [
+    "w",
+    "**Takes up folate** from outside"
+   ],
+   "out": [
+    "warn",
+    "**Sulfonamides**"
+   ]
+  }
+ }
+}

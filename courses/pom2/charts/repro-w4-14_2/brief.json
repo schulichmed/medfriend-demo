@@ -1,0 +1,113 @@
+{
+ "cols": {
+  "lsc": {
+   "head": "Skin thickened by itch and scratching",
+   "pres": [
+    "t",
+    "**Intense itch, no scar**",
+    "**Not** in the vagina"
+   ],
+   "inv": [
+    "w",
+    "**Find the trigger:** swab, patch test",
+    "**Biopsy** if unsure"
+   ],
+   "tx": [
+    "ok",
+    "**Remove** the cause",
+    "**Clobetasol** ointment, night sedation"
+   ]
+  },
+  "ls": {
+   "head": "White scarring skin disease",
+   "pres": [
+    "t",
+    "**Itch**, white cellophane sheen",
+    "**Figure-of-8**, scars, not in vagina"
+   ],
+   "inv": [
+    "w",
+    "**Biopsy** before lifelong treatment"
+   ],
+   "tx": [
+    "ok",
+    "**Ultrapotent steroid**",
+    "**Maintenance forever**, 1-3 times weekly",
+    "**Cancer risk** about 4%: follow up"
+   ]
+  },
+  "lp": {
+   "head": "Autoimmune, mostly erosive",
+   "pres": [
+    "t",
+    "**Pain** more than itch",
+    "**Vagina and mouth** involved",
+    "**Lacy white** edges, red erosions"
+   ],
+   "inv": [
+    "w",
+    "**Examine** vulva, vagina and mouth",
+    "**Biopsy** to confirm"
+   ],
+   "tx": [
+    "ok",
+    "**Ultrapotent steroid**",
+    "**Vaginal:** hydrocortisone, dilators",
+    "**Cancer risk** 2-3%"
+   ]
+  },
+  "ap": {
+   "head": "Ulcer after a viral illness, girls 9-20",
+   "pres": [
+    "t",
+    "**Dark then sore** ulcer, oral ones too"
+   ],
+   "inv": [
+    "w",
+    "**Exclude** herpes and syphilis"
+   ],
+   "tx": [
+    "ok",
+    "**Prednisone** at first sign",
+    "**Frequent:** consider dapsone"
+   ]
+  },
+  "ma": {
+   "head": "Bartholin cyst or abscess, lipoma",
+   "pres": [
+    "t",
+    "**Cyst:** often silent",
+    "**Abscess:** severe pain, cannot sit",
+    "**Lipoma:** soft, painless"
+   ],
+   "inv": [
+    "w",
+    "**Clinical:** location is key"
+   ],
+   "tx": [
+    "ok",
+    "**Abscess:** incise and drain, Word catheter",
+    "**Lipoma:** expectant or excise"
+   ]
+  },
+  "ca": {
+   "head": "Cancer and dark lesions: biopsy",
+   "pres": [
+    "t",
+    "**Firm** lump or ulcer, itch",
+    "**HPV:** younger, many plaques",
+    "**No HPV:** older, single, on LS or LP"
+   ],
+   "inv": [
+    "bad",
+    "**Punch biopsy** 4 mm or more",
+    "**Palpate** inguinal nodes"
+   ],
+   "tx": [
+    "bad",
+    "**Dysplasia or cancer:** excise",
+    "**Melanosis:** observe"
+   ]
+  }
+ }
+}

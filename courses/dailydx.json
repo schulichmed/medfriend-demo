@@ -1,0 +1,1351 @@
+{
+ "puzzles": [
+  {
+   "id": "endo-dka",
+   "block": "endo",
+   "answer": "Diabetic ketoacidosis",
+   "accept": [
+    "dka",
+    "diabetic ketoacidosis",
+    "ketoacidosis",
+    "diabetic keto acidosis"
+   ],
+   "lecture": "endo-w1-06",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 19-year-old woman is brought to the emergency department feeling unwell and drowsy."
+    },
+    {
+     "k": "History",
+     "t": "For three weeks she has been passing large volumes of urine, drinking constantly and losing weight despite a normal appetite."
+    },
+    {
+     "k": "History",
+     "t": "Since this morning she has had nausea, repeated vomiting and diffuse abdominal pain."
+    },
+    {
+     "k": "Exam",
+     "t": "She has dry mucous membranes, a pulse of 124 per minute, BP 92/58 mmHg and a fruity smell on her breath."
+    },
+    {
+     "k": "Investigations",
+     "t": "Random plasma glucose is 28 mmol/L with glucose and ketones on the urine dipstick."
+    },
+    {
+     "k": "Clincher",
+     "t": "Venous pH is 7.08, bicarbonate 8 mmol/L and the anion gap 24, with deep sighing respirations."
+    }
+   ],
+   "why": "Abdominal pain and vomiting evolving over hours, with ketones and an anion gap metabolic acidosis (pH at or below 7.3), mark DKA rather than HHS, which evolves over days without ketones or acidosis.",
+   "next": "ABCs, then normal saline, an intravenous regular insulin infusion with dextrose added once glucose reaches about 12 to 14 mmol/L, and potassium replacement because it falls with treatment.",
+   "lectureName": "Complications of Diabetes",
+   "course": "pom2"
+  },
+  {
+   "id": "repro-ectopic",
+   "block": "repro",
+   "answer": "Ectopic pregnancy",
+   "accept": [
+    "ectopic",
+    "ectopic pregnancy",
+    "tubal pregnancy",
+    "tubal ectopic"
+   ],
+   "lecture": "repro-w4-09",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 29-year-old woman presents to the emergency department with lower abdominal pain."
+    },
+    {
+     "k": "History",
+     "t": "Her last menstrual period was 7 weeks ago and she has had light vaginal spotting for 2 days."
+    },
+    {
+     "k": "History",
+     "t": "She had pelvic inflammatory disease at age 22 and smokes half a pack a day."
+    },
+    {
+     "k": "Exam",
+     "t": "She is tender in the left adnexa with cervical motion tenderness; blood pressure drops when she stands."
+    },
+    {
+     "k": "Investigations",
+     "t": "Serum beta-hCG is 2400 IU/L and transvaginal ultrasound shows an empty uterus."
+    },
+    {
+     "k": "Clincher",
+     "t": "There is a left adnexal sac with a vascular 'ring of fire' and free fluid in the pelvis."
+    }
+   ],
+   "why": "Pain plus bleeding plus a positive beta-hCG is ectopic until proven otherwise; a beta-hCG above the 1500 discriminatory zone with an empty uterus and an adnexal mass settles it.",
+   "next": "With free fluid and orthostatic drop she is unstable, so she needs salpingectomy or salpingostomy, plus Rh immunoglobulin if Rh-negative.",
+   "lectureName": "Early Pregnancy Complications",
+   "course": "pom2"
+  },
+  {
+   "id": "msk-gout",
+   "block": "msk",
+   "answer": "Gout",
+   "accept": [
+    "gout",
+    "gouty arthritis",
+    "acute gout",
+    "podagra",
+    "acute gouty arthritis"
+   ],
+   "lecture": "msk-w11-08",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 48-year-old man with a painful, swollen foot."
+    },
+    {
+     "k": "History",
+     "t": "It came on over a few hours overnight, and now he cannot stand the bedsheet touching it."
+    },
+    {
+     "k": "History",
+     "t": "He takes hydrochlorothiazide for hypertension and drank heavily at a wedding two days ago."
+    },
+    {
+     "k": "Exam",
+     "t": "The first metatarsophalangeal joint is red, hot and exquisitely tender; temperature 37.9 °C."
+    },
+    {
+     "k": "Investigations",
+     "t": "Serum uric acid is normal; aspirated fluid is cloudy with an inflammatory cell count and a negative Gram stain."
+    },
+    {
+     "k": "Clincher",
+     "t": "Polarized microscopy shows needle-shaped, negatively birefringent crystals."
+    }
+   ],
+   "why": "Aspiration and urate crystals are the only proof of gout: needle-shaped, negatively birefringent crystals separate it from pseudogout (rhomboid, positive) and the Gram stain and culture rule out infection. A normal uric acid during an attack does not exclude it.",
+   "next": "Treat the attack with rest, ice and elevation plus an NSAID such as indomethacin, colchicine or a prednisone taper, and never start allopurinol during the attack.",
+   "lectureName": "Acute monoarthritis",
+   "course": "pom2"
+  },
+  {
+   "id": "neuro-ms",
+   "block": "neuro",
+   "answer": "Multiple sclerosis",
+   "accept": [
+    "ms",
+    "multiple sclerosis",
+    "relapsing remitting ms",
+    "relapsing-remitting multiple sclerosis",
+    "rrms"
+   ],
+   "lecture": "neuro-w14-02",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 29-year-old woman presents with blurred vision in her right eye."
+    },
+    {
+     "k": "History",
+     "t": "Over 3 days the vision has dimmed, and the eye aches whenever she moves it."
+    },
+    {
+     "k": "History",
+     "t": "Two years ago she had 4 weeks of numb legs and bladder urgency that settled on their own."
+    },
+    {
+     "k": "Exam",
+     "t": "Right relative afferent pupillary defect; bending her neck sends an electric shock down her spine."
+    },
+    {
+     "k": "Investigations",
+     "t": "MRI shows bright T2/FLAIR lesions beside the lateral ventricles and in the cervical cord."
+    },
+    {
+     "k": "Clincher",
+     "t": "Some lesions enhance with gadolinium while others do not, and the CSF has oligoclonal bands."
+    }
+   ],
+   "why": "Enhancing and non-enhancing lesions in 2 typical regions show dissemination in time and space (2017 McDonald criteria), backed by oligoclonal bands; optic neuritis with pain on eye movement and an earlier myelitis are the typical relapses.",
+   "next": "Rule out a better explanation such as NMO or MOGAD, then start disease-modifying therapy chosen by category (injectable, oral or infusion), since early treatment improves long-term outcomes.",
+   "lectureName": "Multiple sclerosis",
+   "course": "pom2"
+  },
+  {
+   "id": "psych-mdd",
+   "block": "psych",
+   "answer": "Major depressive disorder",
+   "accept": [
+    "mdd",
+    "major depressive disorder",
+    "major depression",
+    "depression",
+    "unipolar depression",
+    "major depressive episode"
+   ],
+   "lecture": "psych-w17-05",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 34-year-old woman sees her family doctor for tiredness and poor sleep."
+    },
+    {
+     "k": "History",
+     "t": "For the past 3 weeks she wakes at 4 a.m. and has lost 4 kg without trying."
+    },
+    {
+     "k": "History",
+     "t": "She no longer enjoys running or seeing friends, and feels guilty and worthless most of the day."
+    },
+    {
+     "k": "Mental status",
+     "t": "Slowed speech, tearful, constricted affect; she has passive thoughts of death but no plan."
+    },
+    {
+     "k": "Investigations",
+     "t": "Blood count, liver tests and creatinine are normal; no alcohol or medication explains the change."
+    },
+    {
+     "k": "Clincher",
+     "t": "She has never had a period of elevated mood, less need for sleep or increased energy."
+    }
+   ],
+   "why": "Five of nine symptoms for at least 2 weeks, including anhedonia, with no medical or substance cause; the clincher is criterion E, never a manic or hypomanic episode, which rules out bipolar disorder.",
+   "next": "Start an SSRI (expect response in 4 to 6 weeks) with CBT or interpersonal therapy, and reassess suicide risk early, since energy can return before mood.",
+   "lectureName": "Depressive disorders",
+   "course": "pom2"
+  },
+  {
+   "id": "b3-iron-deficiency",
+   "block": "b3",
+   "course": "fom",
+   "answer": "Iron deficiency anemia",
+   "accept": [
+    "iron deficiency anemia",
+    "iron deficiency anaemia",
+    "iron deficiency",
+    "ida",
+    "iron-deficiency anemia"
+   ],
+   "lecture": "b3-w9-03",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 38-year-old woman reports months of fatigue and breathlessness climbing stairs."
+    },
+    {
+     "k": "History",
+     "t": "Her periods have become very heavy since an ultrasound showed uterine fibroids."
+    },
+    {
+     "k": "History",
+     "t": "She has been chewing ice constantly and her legs feel restless at night."
+    },
+    {
+     "k": "Exam",
+     "t": "Pale conjunctivae and palms, with thin, spoon-shaped fingernails."
+    },
+    {
+     "k": "Investigations",
+     "t": "Hb 92 g/L, MCV 71 fL, high RDW, platelets 470 × 10^9/L, hypochromic film."
+    },
+    {
+     "k": "Clincher",
+     "t": "Serum ferritin is very low and transferrin is raised."
+    }
+   ],
+   "why": "Low ferritin with a high RDW and reactive thrombocytosis marks depleted iron stores; chronic inflammation keeps ferritin normal or high, and thalassemia has a normal RDW and ferritin.",
+   "next": "Replace iron (oral first, IV if absorption is inadequate) and find the source of loss.",
+   "lectureName": "Microcytic Anemia (MCV < 80 fL)"
+  },
+  {
+   "id": "b4-mono",
+   "block": "b4",
+   "course": "fom",
+   "answer": "Infectious mononucleosis",
+   "accept": [
+    "mono",
+    "mononucleosis",
+    "infectious mono",
+    "ebv",
+    "ebv infection",
+    "epstein-barr virus",
+    "epstein barr virus",
+    "glandular fever",
+    "ebv mononucleosis"
+   ],
+   "lecture": "b4-w15-08",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 17-year-old girl presents with a sore throat and fever."
+    },
+    {
+     "k": "History",
+     "t": "She has felt unusually exhausted for nearly two weeks and has been missing school."
+    },
+    {
+     "k": "History",
+     "t": "She started a new relationship about six weeks ago, and her partner was unwell last month."
+    },
+    {
+     "k": "Exam",
+     "t": "Temperature 38.4°C, an inflamed pharynx, enlarged cervical lymph nodes and a palpable spleen tip."
+    },
+    {
+     "k": "Investigations",
+     "t": "A throat swab for group A streptococcus is negative."
+    },
+    {
+     "k": "Clincher",
+     "t": "A monospot test is positive: her heterophile IgM binds a bovine erythrocyte extract."
+    }
+   ],
+   "why": "Fever, pharyngitis, fatigue, lymphadenopathy and splenomegaly at the 15 to 19 year peak, with a positive heterophile (monospot) test, mark primary EBV infection of B cells.",
+   "next": "There is no specific treatment: give supportive care, use steroids for marked swelling, and send EBV serology (VCA, early antigen, EBNA) if the monospot is unclear.",
+   "lectureName": "Chronic Inflammation, Granulomas, Herpesviruses and Fungi"
+  },
+  {
+   "id": "cardio-stemi",
+   "block": "cardio",
+   "course": "pom1",
+   "answer": "ST-elevation myocardial infarction",
+   "accept": [
+    "stemi",
+    "st elevation mi",
+    "st-elevation mi",
+    "st elevation myocardial infarction",
+    "anterior stemi",
+    "anterior mi",
+    "anterior myocardial infarction",
+    "acute mi",
+    "ami",
+    "mi",
+    "myocardial infarction",
+    "heart attack"
+   ],
+   "lecture": "cardio-w3-04",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 58-year-old man comes to the emergency department with chest discomfort."
+    },
+    {
+     "k": "History",
+     "t": "Crushing retrosternal pressure began 40 minutes ago at rest and spreads to his left arm."
+    },
+    {
+     "k": "History",
+     "t": "He is sweaty and nauseated; he smokes and has type 2 diabetes and hypertension."
+    },
+    {
+     "k": "Exam",
+     "t": "BP 146/88 mm Hg in both arms, HR 104, an S4 is heard, and the lungs are clear."
+    },
+    {
+     "k": "Investigations",
+     "t": "The first high-sensitivity troponin, drawn 45 minutes after onset, is not elevated."
+    },
+    {
+     "k": "Clincher",
+     "t": "ECG shows 3 mm ST elevation in V1 to V4 with reciprocal ST depression in the inferior leads."
+    }
+   ],
+   "why": "ST elevation of at least 2 mm in V2 and V3 in contiguous leads with reciprocal depression diagnoses a STEMI from an anterior (LAD) occlusion. Troponin can stay normal for hours, so the lecture warns not to wait for bloodwork.",
+   "next": "Give ASA 162 to 325 mg and arrange primary PCI, the gold standard reperfusion, with fibrinolysis if PCI is unavailable or delayed; benefit is greatest within the first hour.",
+   "lectureName": "Coronary Artery Disease, Myocardial Infarction & Complications of Acute MI"
+  },
+  {
+   "id": "resp-asthma",
+   "block": "resp",
+   "course": "pom1",
+   "answer": "Asthma",
+   "accept": [
+    "asthma",
+    "allergic asthma",
+    "atopic asthma",
+    "bronchial asthma",
+    "exercise-induced asthma",
+    "cough-variant asthma"
+   ],
+   "lecture": "resp-w6-06",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 19-year-old woman sees her family doctor about a cough that keeps coming back."
+    },
+    {
+     "k": "History",
+     "t": "She coughs at night and gets wheezy and tight-chested with cold air, exercise and colds."
+    },
+    {
+     "k": "History",
+     "t": "She had eczema as a child, has seasonal hay fever, and her mother has a puffer."
+    },
+    {
+     "k": "Exam",
+     "t": "Between episodes her exam is normal; today there is a mild end-expiratory wheeze."
+    },
+    {
+     "k": "Investigations",
+     "t": "CXR is normal and SpO2 is 98% on room air."
+    },
+    {
+     "k": "Clincher",
+     "t": "Spirometry shows FEV1/FVC 0.64, and FEV1 rises 18% (350 mL) after salbutamol."
+    }
+   ],
+   "why": "Obstruction that reverses with at least a 12% and 200 mL rise in FEV1 after bronchodilator is the pulmonary function criterion for asthma; COPD does not reverse. Atopy and a family history are the listed risk factors.",
+   "next": "Start an inhaled corticosteroid as first-line controller with a reliever (SABA, or as-needed budesonide/formoterol), and never give a LABA without an ICS.",
+   "lectureName": "Obstructive and Restrictive Lung Disease"
+  },
+  {
+   "id": "ent-peritonsillar-abscess",
+   "block": "ent",
+   "course": "pom1",
+   "answer": "Peritonsillar abscess",
+   "accept": [
+    "peritonsillar abscess",
+    "pta",
+    "quinsy",
+    "peri-tonsillar abscess",
+    "tonsillar abscess"
+   ],
+   "lecture": "ent-w9-05",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 22-year-old man presents with a severe sore throat."
+    },
+    {
+     "k": "History",
+     "t": "A walk-in clinic diagnosed tonsillitis three days ago, and his pain has worsened despite oral antibiotics."
+    },
+    {
+     "k": "History",
+     "t": "The pain is now much worse on the left, he lets saliva drool rather than swallow, and his voice sounds muffled."
+    },
+    {
+     "k": "Exam",
+     "t": "He is febrile at 38.6 °C, can open his mouth only two fingerbreadths, and has tender left cervical nodes."
+    },
+    {
+     "k": "Investigations",
+     "t": "White cell count is 17 × 10^9/L with a neutrophilia."
+    },
+    {
+     "k": "Clincher",
+     "t": "The left peritonsillar region bulges forward and the uvula is pushed toward the right."
+    }
+   ],
+   "why": "Peritonsillar swelling with uvula deviation is the lecture's red flag for a peritonsillar abscess; trismus with restricted neck range of motion would instead point to a deep neck space infection.",
+   "next": "Incision and drainage with antibiotics covering oral flora such as amoxicillin-clavulanate, always considering the airway; a peritonsillar abscess is also an indication for tonsillectomy.",
+   "lectureName": "Infections of the Head and Neck"
+  },
+  {
+   "id": "gi-appendicitis",
+   "block": "gi",
+   "course": "pom1",
+   "answer": "Acute appendicitis",
+   "accept": [
+    "acute appendicitis",
+    "appendicitis",
+    "appy",
+    "inflamed appendix"
+   ],
+   "lecture": "gi-w12-04",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 17-year-old boy presents with abdominal pain that started yesterday."
+    },
+    {
+     "k": "History",
+     "t": "The pain began as a vague, dull ache around his umbilicus."
+    },
+    {
+     "k": "History",
+     "t": "He has lost his appetite, vomited twice, and had a cold last week."
+    },
+    {
+     "k": "Exam",
+     "t": "Temperature is 38.0 °C, with guarding and rebound tenderness in the right lower quadrant."
+    },
+    {
+     "k": "Investigations",
+     "t": "White cell count is 14 × 10^9/L, CRP is raised and urinalysis is normal."
+    },
+    {
+     "k": "Clincher",
+     "t": "The pain has moved and is now maximal at McBurney point, a third of the way from the right ASIS to the umbilicus."
+    }
+   ],
+   "why": "Midgut visceral pain is felt at the umbilicus and then localizes to the right lower quadrant once the overlying peritoneum is inflamed; diverticulitis instead migrates from suprapubic to the left lower quadrant and is rare under 35.",
+   "next": "Antibiotics (ceftriaxone plus metronidazole) and appendectomy, with CT or ultrasound if the diagnosis is uncertain.",
+   "lectureName": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology"
+  },
+  {
+   "id": "gu-minimal-change-disease",
+   "block": "gu",
+   "course": "pom1",
+   "answer": "Minimal change disease",
+   "accept": [
+    "minimal change disease",
+    "mcd",
+    "minimal change",
+    "minimal change nephrotic syndrome",
+    "lipoid nephrosis"
+   ],
+   "lecture": "gu-w16-08",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 4-year-old boy is brought in with puffy eyes."
+    },
+    {
+     "k": "History",
+     "t": "A week after a cold, his parents noticed swelling around his eyes on waking that has spread to his legs."
+    },
+    {
+     "k": "History",
+     "t": "He is now passing less urine than usual, and it looks foamy."
+    },
+    {
+     "k": "Exam",
+     "t": "Blood pressure is normal for his age, with periorbital edema, pitting leg edema and scrotal swelling."
+    },
+    {
+     "k": "Investigations",
+     "t": "Serum albumin is 15 g/L, cholesterol is high and creatinine is normal."
+    },
+    {
+     "k": "Clincher",
+     "t": "Urine dipstick shows 4+ protein with no blood."
+    }
+   ],
+   "why": "Massive proteinuria with hypoalbuminemia, edema preceding oliguria, normal creatinine and normal blood pressure, without hematuria, is nephrotic syndrome, which in a young child is minimal change disease until proven otherwise.",
+   "next": "Prednisone 60 mg/m² per day for 6 weeks without a biopsy, which is reserved for steroid resistance.",
+   "lectureName": "Special Issues in Pediatric Nephrology"
+  },
+  {
+   "id": "endo-graves",
+   "block": "endo",
+   "answer": "Graves disease",
+   "accept": [
+    "graves",
+    "graves disease",
+    "graves' disease",
+    "graves's disease",
+    "graves hyperthyroidism"
+   ],
+   "lecture": "endo-w2-03",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 34-year-old woman presents with palpitations and feeling anxious for the past two months."
+    },
+    {
+     "k": "History",
+     "t": "She has lost 6 kg despite eating more, sweats easily and cannot tolerate warm rooms."
+    },
+    {
+     "k": "History",
+     "t": "She smokes, and her mother takes thyroid medication; she has also noticed a fullness in the front of her neck."
+    },
+    {
+     "k": "Exam",
+     "t": "Pulse 110 per minute with a wide pulse pressure, a fine tremor and a smooth, symmetric, non-tender goiter."
+    },
+    {
+     "k": "Investigations",
+     "t": "TSH is suppressed with raised free T4 and free T3."
+    },
+    {
+     "k": "Clincher",
+     "t": "Both eyes protrude with periorbital swelling and she reports double vision; radioactive iodine uptake is diffusely high."
+    }
+   ],
+   "why": "Lid lag and stare happen in any thyrotoxicosis, but proptosis, periorbital edema and diplopia are Graves orbitopathy specifically, and a symmetric goiter with diffuse high uptake confirms the gland is making the hormone.",
+   "next": "Beta-blocker for symptoms and methimazole first line, because Graves is the one cause that can remit.",
+   "lectureName": "Approach to Hypothyroidism and Thyrotoxicosis",
+   "course": "pom2"
+  },
+  {
+   "id": "repro-endometriosis",
+   "block": "repro",
+   "answer": "Endometriosis",
+   "accept": [
+    "endometriosis",
+    "endo",
+    "endometrioma"
+   ],
+   "lecture": "repro-w4-10",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 27-year-old woman presents with pelvic pain."
+    },
+    {
+     "k": "History",
+     "t": "The pain has been cyclic for years and she was told painful periods were normal as a teenager."
+    },
+    {
+     "k": "History",
+     "t": "Her pain starts about 2 days before her period begins, and she has deep pain with intercourse."
+    },
+    {
+     "k": "Exam",
+     "t": "Pelvic exam finds a fixed, retroverted uterus with tender nodularity along the uterosacral ligaments."
+    },
+    {
+     "k": "Investigations",
+     "t": "Beta-hCG is negative and transvaginal ultrasound shows a 4 cm cyst with homogeneous low-level echoes on the left ovary."
+    },
+    {
+     "k": "Clincher",
+     "t": "Laparoscopy shows 'powder burn' lesions; biopsy has endometrial glands, stroma and hemosiderin."
+    }
+   ],
+   "why": "Pain starting before menses (not with the bleeding, as in primary dysmenorrhea) plus uterosacral nodularity, the most specific exam finding, point here; laparoscopy with biopsy is the gold standard.",
+   "next": "If she is not trying to conceive, suppress ovulation with a combined oral contraceptive or progestin plus an NSAID for pain.",
+   "lectureName": "Endometriosis",
+   "course": "pom2"
+  },
+  {
+   "id": "msk-septic-arthritis",
+   "block": "msk",
+   "answer": "Septic arthritis",
+   "accept": [
+    "septic arthritis",
+    "infectious arthritis",
+    "bacterial arthritis",
+    "septic joint",
+    "infected joint",
+    "pyogenic arthritis",
+    "septic knee"
+   ],
+   "lecture": "msk-w11-08",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 64-year-old man with a painful, swollen knee."
+    },
+    {
+     "k": "History",
+     "t": "He has rheumatoid arthritis treated with methotrexate and prednisone."
+    },
+    {
+     "k": "History",
+     "t": "Over two days he has had fevers, chills and a scraped, infected shin on the same leg."
+    },
+    {
+     "k": "Exam",
+     "t": "Temperature 38.9 °C; the knee is hot, red and tense with an effusion, and any movement is very painful."
+    },
+    {
+     "k": "Investigations",
+     "t": "The aspirate is opaque and purulent with 59 × 10⁹ cells/L, and no crystals are seen."
+    },
+    {
+     "k": "Clincher",
+     "t": "Gram stain of the joint fluid shows gram-positive cocci in clusters."
+    }
+   ],
+   "why": "Cell counts are inflammatory in septic arthritis, gout and pseudogout alike, so the Gram stain and culture decide: gram-positive cocci in clusters point to Staphylococcus, the commonest organism. Immunosuppression and a skin infection are listed risk factors.",
+   "next": "Admit for urgent incision and drainage and start empiric IV cefazolin (or vancomycin plus ceftriaxone with MRSA risk) for 4 to 6 weeks.",
+   "lectureName": "Acute monoarthritis",
+   "course": "pom2"
+  },
+  {
+   "id": "neuro-sah",
+   "block": "neuro",
+   "answer": "Subarachnoid hemorrhage",
+   "accept": [
+    "sah",
+    "subarachnoid hemorrhage",
+    "subarachnoid haemorrhage",
+    "aneurysmal subarachnoid hemorrhage",
+    "ruptured aneurysm",
+    "ruptured berry aneurysm"
+   ],
+   "lecture": "neuro-w14-06",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 52-year-old woman comes to the emergency department with a severe headache."
+    },
+    {
+     "k": "History",
+     "t": "It began while she was lifting groceries and peaked within seconds: the worst headache of her life."
+    },
+    {
+     "k": "History",
+     "t": "She has vomited twice, and light hurts her eyes."
+    },
+    {
+     "k": "Exam",
+     "t": "GCS 15 with no focal deficit and no fever; her neck is stiff and fundoscopy shows a retinal hemorrhage."
+    },
+    {
+     "k": "Investigations",
+     "t": "A non-contrast CT head done 30 hours after onset is read as normal."
+    },
+    {
+     "k": "Clincher",
+     "t": "Lumbar puncture shows xanthochromia in the cerebrospinal fluid."
+    }
+   ],
+   "why": "A thunderclap headache is a bleed until proven otherwise; CT sensitivity falls with each day after onset, so a negative CT needs a lumbar puncture, and xanthochromia confirms subarachnoid blood.",
+   "next": "Admit to neurosurgery, find the aneurysm with urgent CT angiography and secure it early by coiling or clipping, because an unsecured aneurysm re-bleeds.",
+   "lectureName": "Approach to headache",
+   "course": "pom2"
+  },
+  {
+   "id": "psych-bipolar-i",
+   "block": "psych",
+   "answer": "Bipolar I disorder",
+   "accept": [
+    "bipolar i disorder",
+    "bipolar 1 disorder",
+    "bipolar i",
+    "bipolar 1",
+    "bipolar disorder",
+    "bipolar",
+    "mania",
+    "manic episode",
+    "bipolar mania"
+   ],
+   "lecture": "psych-w17-09",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 24-year-old man is brought to the emergency department by his roommate for strange behaviour."
+    },
+    {
+     "k": "History",
+     "t": "For 10 days he has slept about 3 hours a night and says he feels completely rested."
+    },
+    {
+     "k": "History",
+     "t": "He spent $8,000 of his savings on a start-up idea and has been calling friends at all hours."
+    },
+    {
+     "k": "Mental status",
+     "t": "Pressured speech, flight of ideas, distractible; he believes he was chosen to fix the economy."
+    },
+    {
+     "k": "Collateral",
+     "t": "His roommate reports a 2-month depressive spell last year, treated by a walk-in clinic with sertraline."
+    },
+    {
+     "k": "Clincher",
+     "t": "Urine drug screen is negative and symptoms have lasted over 1 week with marked impairment and a grandiose delusion."
+    }
+   ],
+   "why": "Elevated mood with DIGFAST symptoms lasting at least 1 week, with marked impairment and psychotic features, is a manic episode, and one manic episode is enough for bipolar I; psychosis alone makes it mania rather than hypomania.",
+   "next": "Stop the antidepressant and start a first-line mood stabilizer such as lithium, valproate or an atypical antipsychotic; never treat bipolar I with an antidepressant alone.",
+   "lectureName": "Bipolar disorders",
+   "course": "pom2"
+  },
+  {
+   "id": "b3-pernicious-anemia",
+   "block": "b3",
+   "course": "fom",
+   "answer": "Vitamin B12 deficiency (pernicious anemia)",
+   "accept": [
+    "vitamin b12 deficiency",
+    "b12 deficiency",
+    "pernicious anemia",
+    "pernicious anaemia",
+    "cobalamin deficiency",
+    "b12 deficiency anemia"
+   ],
+   "lecture": "b3-w9-05",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 63-year-old woman reports increasing tiredness over the past year."
+    },
+    {
+     "k": "History",
+     "t": "Her feet tingle and she feels unsteady walking in the dark."
+    },
+    {
+     "k": "History",
+     "t": "She has a sore tongue, loose stools and her family says she is more irritable."
+    },
+    {
+     "k": "Exam",
+     "t": "Smooth red tongue, faint jaundice, and absent position sense in both great toes."
+    },
+    {
+     "k": "Investigations",
+     "t": "Hb 86 g/L, MCV 114 fL, oval macrocytes, hypersegmented neutrophils, high LDH and indirect bilirubin."
+    },
+    {
+     "k": "Clincher",
+     "t": "Methylmalonic acid and homocysteine are both raised, and the antibody workup is positive."
+    }
+   ],
+   "why": "Raised methylmalonic acid as well as homocysteine points to B12 rather than folate, and only B12 deficiency causes loss of proprioception and neuropathy; pernicious anemia is lack of intrinsic factor.",
+   "next": "Replace B12 (IM cobalamin), and never treat with folic acid alone because the neurologic damage keeps progressing.",
+   "lectureName": "Macrocytic Anemia (MCV > 97 fL)"
+  },
+  {
+   "id": "b4-tb",
+   "block": "b4",
+   "course": "fom",
+   "answer": "Tuberculosis",
+   "accept": [
+    "tb",
+    "pulmonary tuberculosis",
+    "pulmonary tb",
+    "active tb",
+    "active tuberculosis",
+    "mycobacterium tuberculosis",
+    "m. tuberculosis",
+    "m tuberculosis"
+   ],
+   "lecture": "b4-w15-02",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 52-year-old man presents with a cough."
+    },
+    {
+     "k": "History",
+     "t": "The cough has lasted five weeks, and lately his sputum has been streaked with blood."
+    },
+    {
+     "k": "History",
+     "t": "He reports night sweats and a 6 kg weight loss, and was released from a correctional facility two months ago."
+    },
+    {
+     "k": "Exam",
+     "t": "He is thin, with a temperature of 37.9°C and crackles over the right upper chest."
+    },
+    {
+     "k": "Investigations",
+     "t": "Chest X-ray shows a cavity in the right upper lobe."
+    },
+    {
+     "k": "Clincher",
+     "t": "An early-morning sputum sample shows acid-fast bacilli that acid-alcohol could not decolourise."
+    }
+   ],
+   "why": "Cough over three weeks with hemoptysis, constitutional symptoms and a risk factor (incarceration), plus acid-fast bacilli on sputum, point to M. tuberculosis; its mycolic-acid wall is what makes it acid-fast.",
+   "next": "Airborne precautions (fit-tested N95, negative-pressure room), three sputa for stain, culture, susceptibility and PCR, then RIPE: rifampin, isoniazid, pyrazinamide and ethambutol.",
+   "lectureName": "Opportunistic Infections"
+  },
+  {
+   "id": "cardio-aortic-dissection",
+   "block": "cardio",
+   "course": "pom1",
+   "answer": "Aortic dissection",
+   "accept": [
+    "dissection",
+    "type a aortic dissection",
+    "type a dissection",
+    "aortic dissection type a",
+    "ascending aortic dissection",
+    "dissecting aorta",
+    "thoracic aortic dissection"
+   ],
+   "lecture": "cardio-w3-04",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 61-year-old man arrives by ambulance with severe chest pain."
+    },
+    {
+     "k": "History",
+     "t": "The pain was sudden, sharp and tearing, and it was at its worst the moment it began."
+    },
+    {
+     "k": "History",
+     "t": "It radiates straight through to his back between the shoulder blades."
+    },
+    {
+     "k": "Exam",
+     "t": "BP is 176/94 mm Hg in the right arm and 140/80 mm Hg in the left; a soft early diastolic murmur is heard."
+    },
+    {
+     "k": "Investigations",
+     "t": "ECG shows left ventricular hypertrophy but no ST elevation, and troponin is normal."
+    },
+    {
+     "k": "Clincher",
+     "t": "CT angiogram shows an intimal flap with a true and a false lumen in the ascending aorta."
+    }
+   ],
+   "why": "Tearing pain to the back with a systolic BP difference over 20 mm Hg between arms is the lecture's prompt to think aortic dissection, and a new aortic regurgitation murmur supports proximal involvement. Two lumens on CT angiogram confirm it.",
+   "next": "Hold ASA and thrombolysis; a type A (ascending) dissection goes for surgical graft repair, while type B is managed medically with BP and HR control.",
+   "lectureName": "Coronary Artery Disease, Myocardial Infarction & Complications of Acute MI"
+  },
+  {
+   "id": "resp-aecopd",
+   "block": "resp",
+   "course": "pom1",
+   "answer": "Acute exacerbation of COPD",
+   "accept": [
+    "aecopd",
+    "copd exacerbation",
+    "copd",
+    "acute exacerbation of copd",
+    "exacerbation of copd",
+    "infective exacerbation of copd",
+    "chronic obstructive pulmonary disease"
+   ],
+   "lecture": "resp-w6-06",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 68-year-old man is brought in with worsening breathlessness."
+    },
+    {
+     "k": "History",
+     "t": "Over 3 days he has become much more breathless, coughing up more sputum that has turned green."
+    },
+    {
+     "k": "History",
+     "t": "He has smoked 50 pack-years and uses a tiotropium inhaler daily."
+    },
+    {
+     "k": "Exam",
+     "t": "He is tripoding with pursed-lip breathing, a barrel chest, prolonged expiration and diffuse wheeze."
+    },
+    {
+     "k": "Investigations",
+     "t": "ABG shows pH 7.33 and PaCO2 56 mm Hg; CXR shows hyperinflation, flat diaphragms and no consolidation."
+    },
+    {
+     "k": "Clincher",
+     "t": "Spirometry last year showed FEV1/FVC 0.52 with no meaningful change after bronchodilator."
+    }
+   ],
+   "why": "Fixed, non-reversible obstruction in a heavy smoker defines COPD, and more dyspnea, more sputum and purulent sputum are all three Anthonisen (Winnipeg) criteria for an exacerbation likely to be bacterial.",
+   "next": "Give SABA plus SAMA bronchodilators, oral prednisone and antibiotics (ceftriaxone plus azithromycin), with oxygen titrated to 88 to 92% and BiPAP if needed.",
+   "lectureName": "Obstructive and Restrictive Lung Disease"
+  },
+  {
+   "id": "ent-thyroglossal-duct-cyst",
+   "block": "ent",
+   "course": "pom1",
+   "answer": "Thyroglossal duct cyst",
+   "accept": [
+    "thyroglossal duct cyst",
+    "thyroglossal cyst",
+    "tgdc",
+    "thyroglossal duct remnant"
+   ],
+   "lecture": "ent-w9-06",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 4-year-old girl is brought in for a lump in her neck."
+    },
+    {
+     "k": "History",
+     "t": "Her parents first noticed it a year ago, and it is usually painless."
+    },
+    {
+     "k": "History",
+     "t": "Last month it swelled and became tender after a cold, then settled again."
+    },
+    {
+     "k": "Exam",
+     "t": "A smooth, round 1.5 cm mass sits in the midline just below the hyoid bone."
+    },
+    {
+     "k": "Investigations",
+     "t": "Ultrasound shows a thin-walled cystic lesion and a normal thyroid gland in its usual position."
+    },
+    {
+     "k": "Clincher",
+     "t": "The mass moves upward when she sticks out her tongue."
+    }
+   ],
+   "why": "A midline cyst that rises on tongue protrusion and enlarges after an upper respiratory infection is a thyroglossal duct cyst, the most common congenital neck mass; a second branchial cleft cyst sits laterally along the sternocleidomastoid.",
+   "next": "Sistrunk procedure (cyst, tract and middle of the hyoid up to the foramen cecum) once any acute infection has settled, which cuts recurrence from 20% to under 5%.",
+   "lectureName": "Pediatric Neck Masses"
+  },
+  {
+   "id": "gi-acute-cholecystitis",
+   "block": "gi",
+   "course": "pom1",
+   "answer": "Acute cholecystitis",
+   "accept": [
+    "acute cholecystitis",
+    "cholecystitis",
+    "calculous cholecystitis",
+    "acute calculous cholecystitis"
+   ],
+   "lecture": "gi-w12-04",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "A 44-year-old woman presents with upper abdominal pain."
+    },
+    {
+     "k": "History",
+     "t": "Over the past year she has had brief bouts of pain after fatty meals that settled within a few hours."
+    },
+    {
+     "k": "History",
+     "t": "This episode began after dinner 18 hours ago, radiates to her right shoulder blade and has not eased."
+    },
+    {
+     "k": "Exam",
+     "t": "Temperature is 38.4 °C, the right upper quadrant is tender, and she is not jaundiced."
+    },
+    {
+     "k": "Investigations",
+     "t": "White cell count is 15 × 10^9/L; bilirubin, ALP and lipase are normal."
+    },
+    {
+     "k": "Clincher",
+     "t": "She stops breathing in when the right upper quadrant is pressed, and ultrasound shows gallstones with a thickened gallbladder wall."
+    }
+   ],
+   "why": "Prolonged right upper quadrant pain with fever, leukocytosis and a positive Murphy sign marks an inflamed, obstructed gallbladder, whereas biliary colic settles with normal labs; a normal bilirubin and ALP argue against choledocholithiasis or cholangitis.",
+   "next": "Antibiotics, then cholecystectomy once she is stable.",
+   "lectureName": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology"
+  },
+  {
+   "id": "gu-post-streptococcal-gn",
+   "block": "gu",
+   "course": "pom1",
+   "answer": "Post-streptococcal glomerulonephritis",
+   "accept": [
+    "post-streptococcal glomerulonephritis",
+    "post streptococcal glomerulonephritis",
+    "poststreptococcal glomerulonephritis",
+    "psgn",
+    "post-strep gn",
+    "post strep gn",
+    "post-strep glomerulonephritis",
+    "post-infectious glomerulonephritis",
+    "post infectious glomerulonephritis",
+    "post-infectious gn"
+   ],
+   "lecture": "gu-w16-08",
+   "clues": [
+    {
+     "k": "Presentation",
+     "t": "An 8-year-old girl presents with dark urine."
+    },
+    {
+     "k": "History",
+     "t": "For two days her urine has looked like cola, and she is passing less of it."
+    },
+    {
+     "k": "History",
+     "t": "She had a sore throat that cleared up about two weeks ago."
+    },
+    {
+     "k": "Exam",
+     "t": "Blood pressure is 128/84 mmHg, above the 95th percentile for her, with mild facial and ankle edema."
+    },
+    {
+     "k": "Investigations",
+     "t": "Urinalysis shows dysmorphic red cells, red cell casts and 1+ protein; creatinine is mildly raised."
+    },
+    {
+     "k": "Clincher",
+     "t": "Serum C3 is low and ASOT is raised."
+    }
+   ],
+   "why": "Nephritic syndrome about two weeks after a strep sore throat, with a low C3 and positive ASOT, is post-streptococcal GN; IgA nephropathy follows infection within days and has a normal C3.",
+   "next": "Supportive care with salt restriction, diuretics and antihypertensives; recheck C3 at 6 weeks and biopsy only if it is still low.",
+   "lectureName": "Special Issues in Pediatric Nephrology"
+  }
+ ],
+ "decoys": [
+  "Abdominal aortic aneurysm",
+  "Acromegaly",
+  "Acute bacterial prostatitis",
+  "Acute bacterial rhinosinusitis",
+  "Acute cholangitis",
+  "Acute interstitial nephritis",
+  "Acute lymphoblastic leukemia",
+  "Acute myeloid leukemia",
+  "Acute promyelocytic leukemia",
+  "Acute respiratory distress syndrome",
+  "Acute rheumatic fever",
+  "Acute sialadenitis",
+  "Acute stress disorder",
+  "Acute subdural hematoma",
+  "Acute tubular necrosis",
+  "Adenomyosis",
+  "Adjustment disorder",
+  "Agoraphobia",
+  "Alcoholic hepatitis",
+  "Allergic rhinitis",
+  "Alpha thalassemia",
+  "Alzheimer disease",
+  "Anaplastic thyroid carcinoma",
+  "Androgen-secreting tumour",
+  "Anemia of chronic inflammation",
+  "Angiomyolipoma",
+  "Anterior cruciate ligament tear",
+  "Anterior uveitis",
+  "Antiphospholipid syndrome",
+  "Aortic regurgitation",
+  "Aplastic anemia",
+  "Atelectasis",
+  "Atheroembolic renal disease",
+  "Atrial flutter",
+  "Atrophic vaginitis",
+  "Attention-deficit hyperactivity disorder",
+  "Avoidant-restrictive food intake disorder",
+  "Bacterial pharyngitis",
+  "Barrett esophagus",
+  "Beta thalassemia",
+  "Biliary colic",
+  "Binge-eating disorder",
+  "Bipolar II disorder",
+  "Blastomycosis",
+  "Borderline personality disorder",
+  "Botulism",
+  "Brief psychotic disorder",
+  "Bronchiectasis",
+  "Bulimia nervosa",
+  "C. difficile colitis",
+  "C3 glomerulopathy",
+  "C6 radiculopathy",
+  "COVID-19",
+  "Candidiasis",
+  "Cellulitis",
+  "Central diabetes insipidus",
+  "Central hypothyroidism",
+  "Cervical myelopathy",
+  "Chickenpox",
+  "Childhood absence epilepsy",
+  "Chlamydia",
+  "Choledocholithiasis",
+  "Choriocarcinoma",
+  "Chronic hypertension in pregnancy",
+  "Chronic lymphocytic leukemia",
+  "Chronic pancreatitis",
+  "Chronic pelvic pain syndrome",
+  "Cluster headache",
+  "Coarctation of the aorta",
+  "Cold autoimmune hemolytic anemia",
+  "Colorectal cancer",
+  "Common variable immunodeficiency",
+  "Constrictive pericarditis",
+  "Conversion disorder",
+  "Crohn disease",
+  "Cryptococcal meningitis",
+  "Cushing disease",
+  "Cyclothymic disorder",
+  "Cystic fibrosis",
+  "Cytomegalovirus infection",
+  "Deep neck space infection",
+  "Deep vein thrombosis",
+  "Delusional disorder",
+  "Dermatomyositis",
+  "Dermoid cyst",
+  "Developmental dysplasia of the hip",
+  "Diabetic nephropathy",
+  "Diabetic peripheral neuropathy",
+  "Diffuse large B-cell lymphoma",
+  "Diphtheria",
+  "Disruptive mood dysregulation disorder",
+  "Disseminated intravascular coagulation",
+  "Distal radius fracture",
+  "Diverticulitis",
+  "Dressler syndrome",
+  "Eclampsia",
+  "Empyema",
+  "Endometrial hyperplasia",
+  "Endometrial polyp",
+  "Eosinophilic esophagitis",
+  "Epididymo-orchitis",
+  "Epiglottitis",
+  "Epistaxis",
+  "Essential thrombocythemia",
+  "Essential tremor",
+  "Familial hypocalciuric hypercalcaemia",
+  "Fibromyalgia",
+  "Fitz-Hugh-Curtis syndrome",
+  "Focal segmental glomerulosclerosis",
+  "Folate deficiency",
+  "Follicular adenoma",
+  "Follicular lymphoma",
+  "Follicular thyroid carcinoma",
+  "Foreign body aspiration",
+  "Frontotemporal dementia",
+  "Frozen shoulder",
+  "G6PD deficiency",
+  "GERD",
+  "Gas gangrene",
+  "Gastric adenocarcinoma",
+  "Gastric ulcer",
+  "Generalized anxiety disorder",
+  "Gestational hypertension",
+  "Gitelman syndrome",
+  "Gonorrhea",
+  "Goodpasture disease",
+  "Granulomatosis with polyangiitis",
+  "Group A streptococcal pharyngitis",
+  "Guyon's canal syndrome",
+  "HELLP syndrome",
+  "Hashimoto thyroiditis",
+  "Heart failure with preserved ejection fraction",
+  "Hemochromatosis",
+  "Hemolytic uremic syndrome",
+  "Hemophilia B",
+  "Henoch-Schönlein purpura",
+  "Herpes simplex encephalitis",
+  "Hirschsprung disease",
+  "Histoplasmosis",
+  "Hydrocele",
+  "Hyperosmolar hyperglycemic state",
+  "Hypersensitivity pneumonitis",
+  "Hypertrophic cardiomyopathy",
+  "Hypoparathyroidism",
+  "Hypopituitarism",
+  "Idiopathic intracranial hypertension",
+  "Idiopathic pulmonary fibrosis",
+  "Illness anxiety disorder",
+  "Immune thrombocytopenia",
+  "Incomplete abortion",
+  "Influenza",
+  "Intracerebral hemorrhage",
+  "Intussusception",
+  "Invasive aspergillosis",
+  "Irritable bowel syndrome",
+  "Kawasaki disease",
+  "Labyrinthitis",
+  "Lambert-Eaton syndrome",
+  "Legg-Calvé-Perthes disease",
+  "Leiomyoma",
+  "Lemierre syndrome",
+  "Long QT syndrome",
+  "Lumbar spinal stenosis",
+  "Lung abscess",
+  "Lung cancer",
+  "Lymphatic malformation",
+  "Malaria",
+  "Mallory-Weiss syndrome",
+  "Meckel diverticulum",
+  "Medullary thyroid carcinoma",
+  "Membranous nephropathy",
+  "Meniscal tear",
+  "Mesothelioma",
+  "Migraine",
+  "Missed abortion",
+  "Mitral regurgitation",
+  "Multiple system atrophy",
+  "Myasthenia gravis",
+  "Mycobacterium avium complex infection",
+  "Myelodysplastic syndrome",
+  "Myocarditis",
+  "Myxedema coma",
+  "Ménière's disease",
+  "Necrotizing fasciitis",
+  "Neuromyelitis optica spectrum disorder",
+  "Non-ST-elevation myocardial infarction",
+  "Non-classic congenital adrenal hyperplasia",
+  "Non-functioning pituitary macroadenoma",
+  "Obesity hypoventilation syndrome",
+  "Obsessive-compulsive personality disorder",
+  "Optic neuritis",
+  "Osteoarthritis",
+  "Osteogenesis imperfecta",
+  "Osteomalacia",
+  "Osteoporosis",
+  "Osteoporotic compression fracture",
+  "Pancoast tumour",
+  "Pancreatic adenocarcinoma",
+  "Paroxysmal nocturnal hemoglobinuria",
+  "Partial hydatidiform mole",
+  "Pericardial effusion",
+  "Persistent depressive disorder",
+  "Placenta accreta",
+  "Pleomorphic adenoma",
+  "Pleural effusion",
+  "Postpartum thyroiditis",
+  "Primary biliary cholangitis",
+  "Primary dysmenorrhea",
+  "Primary hyperaldosteronism (Conn syndrome)",
+  "Primary myelofibrosis",
+  "Primary sclerosing cholangitis",
+  "Progressive supranuclear palsy",
+  "Pronator syndrome",
+  "Prostate cancer",
+  "Pseudogout",
+  "Pseudohypoparathyroidism",
+  "Psoriatic arthritis",
+  "Pulmonary hypertension",
+  "Pyelonephritis",
+  "Rapidly progressive glomerulonephritis",
+  "Reactive arthritis",
+  "Reinke edema",
+  "Renal cell carcinoma",
+  "Restrictive cardiomyopathy",
+  "Retinal detachment",
+  "Rhinocerebral mucormycosis",
+  "Right ventricular infarction",
+  "Roseola infantum",
+  "Rotator cuff tear",
+  "Ruptured ovarian cyst",
+  "Schizoaffective disorder",
+  "Schizophreniform disorder",
+  "Second branchial cleft cyst",
+  "Secondary adrenal insufficiency",
+  "Secondary hyperparathyroidism",
+  "Selective IgA deficiency",
+  "Septic abortion",
+  "Serum sickness",
+  "Shingles",
+  "Sialolithiasis",
+  "Sick sinus syndrome",
+  "Sickle cell disease",
+  "Sideroblastic anemia",
+  "Sjögren's syndrome",
+  "Social anxiety disorder",
+  "Somatic symptom disorder",
+  "Spermatocele",
+  "Stable angina",
+  "Subglottic stenosis",
+  "Superior canal dehiscence",
+  "Suppurative lymphadenitis",
+  "Supraventricular tachycardia",
+  "Syphilis",
+  "Systemic sclerosis",
+  "Tension-type headache",
+  "Terminal complement deficiency",
+  "Tertiary hyperparathyroidism",
+  "Testicular cancer",
+  "Third-degree AV block",
+  "Threatened abortion",
+  "Thyroid lymphoma",
+  "Thyroid storm",
+  "Toxic adenoma",
+  "Toxic multinodular goiter",
+  "Toxic multinodular goitre",
+  "Transient synovitis",
+  "Type 2 diabetes mellitus",
+  "Ulnar neuropathy at the elbow",
+  "Unstable angina",
+  "Urothelial carcinoma",
+  "Uterine rupture",
+  "Varicocele",
+  "Vasa previa",
+  "Vascular dementia",
+  "Vasovagal syncope",
+  "Ventricular septal rupture",
+  "Ventricular tachycardia",
+  "Vestibular neuronitis",
+  "Viral meningitis",
+  "Vocal cord paralysis",
+  "Von Willebrand disease",
+  "Vulvovaginal candidiasis",
+  "Warm autoimmune hemolytic anemia",
+  "Warthin tumour",
+  "Wilson disease",
+  "Wolff-Parkinson-White syndrome",
+  "Zollinger-Ellison syndrome"
+ ]
+}

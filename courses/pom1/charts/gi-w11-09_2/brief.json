@@ -1,0 +1,86 @@
+{
+ "style": "tree",
+ "cols": {
+  "d2": {
+   "head": "Prokinetic: metoclopramide, domperidone",
+   "use": [
+    "ok",
+    "**Metoclopramide:** stronger, enters brain",
+    "**Domperidone:** stays out of brain"
+   ],
+   "avoid": [
+    "bad",
+    "**Metoclopramide:** tardive dyskinesia",
+    "**Domperidone:** QT prolongation",
+    "**Never:** GI bleed, obstruction"
+   ]
+  },
+  "ht4": {
+   "head": "Gut-specific 5-HT4 agonist",
+   "use": [
+    "ok",
+    "**Constipation**"
+   ],
+   "avoid": [
+    "warn",
+    "**Diarrhea**",
+    "**Never:** GI bleed, obstruction"
+   ]
+  },
+  "ery": {
+   "head": "Macrolide that acts as motilin agonist",
+   "use": [
+    "ok",
+    "**Revs** the migrating motor complex"
+   ],
+   "avoid": [
+    "bad",
+    "**CYP inhibitor:** many interactions",
+    "**QT prolongation**",
+    "**Antibiotic resistance**"
+   ]
+  },
+  "op": {
+   "head": "Opioids: slow motility and secretion",
+   "use": [
+    "ok",
+    "**Acute or IBS diarrhea**",
+    "**Loperamide:** low abuse risk, OTC"
+   ],
+   "avoid": [
+    "bad",
+    "**Diphenoxylate:** not if past addiction",
+    "**Eluxadoline:** not if past pancreatitis",
+    "**Eluxadoline:** not without gallbladder",
+    "**Watch:** toxic megacolon"
+   ]
+  },
+  "bis": {
+   "head": "Bismuth: binds toxin, absorbs fluid",
+   "use": [
+    "ok",
+    "**Travellers' diarrhea**",
+    "**H. pylori** quadruple therapy",
+    "**Heartburn**, nausea"
+   ],
+   "avoid": [
+    "warn",
+    "**Black stool and tongue:** harmless",
+    "**Rare:** neurotoxicity"
+   ]
+  },
+  "res": {
+   "head": "Resins: cholestyramine, colesevelam",
+   "use": [
+    "ok",
+    "**Bile acid diarrhea**",
+    "**Biliary itch**, dyslipidemia"
+   ],
+   "avoid": [
+    "bad",
+    "**Binds drugs:** 1 h before or 4 h after",
+    "**Low** fat-soluble vitamins"
+   ]
+  }
+ }
+}

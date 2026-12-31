@@ -1,0 +1,4796 @@
+{
+ "lectures": {
+  "gi-w10-06": [
+   {
+    "page": "pelvic-blood.html",
+    "id": "pelvicblood",
+    "title": "Pelvis and perineum: spaces, spread, vessels and nerves",
+    "aim": "where blood, urine and pus spread in the peritoneal cavity, pelvic cavity, perineal pouches and ischioanal fossae, the anal canal above and below the pectinate line, hemorrhoids, the pelvic pain line, lymphatic drainage, and where culdocentesis and childbirth anesthesia needles go",
+    "at": "Peritoneal folds (anterior abdominal wall)",
+    "src": "../pom2/guides/own/pelvic-blood.html?start=liv",
+    "anim": 1
+   }
+  ],
+  "gu-w15-01": [
+   {
+    "page": "pelvic-blood.html",
+    "id": "pelvicblood",
+    "title": "Pelvis and perineum: spaces, spread, vessels and nerves",
+    "aim": "where blood, urine and pus spread in the peritoneal cavity, pelvic cavity, perineal pouches and ischioanal fossae, the anal canal above and below the pectinate line, hemorrhoids, the pelvic pain line, lymphatic drainage, and where culdocentesis and childbirth anesthesia needles go",
+    "at": "Perineal body and fascia",
+    "src": "../pom2/guides/own/pelvic-blood.html?start=dee",
+    "anim": 1
+   }
+  ]
+ },
+ "objectives": {
+  "Lcardio-w1-01.1": {
+   "code": "1",
+   "short": "Action potential",
+   "text": "Describe an action potential and define its components.",
+   "unit": "Circulation, the Cardiac Cycle & Cardiac Electrical Physiology",
+   "parts": []
+  },
+  "Lcardio-w1-01.2": {
+   "code": "2",
+   "short": "Cardiac vs skeletal AP",
+   "text": "Compare and contrast a cardiac action potential with that of skeletal muscle cells.",
+   "unit": "Circulation, the Cardiac Cycle & Cardiac Electrical Physiology",
+   "parts": []
+  },
+  "Lcardio-w1-01.3": {
+   "code": "3",
+   "short": "Ion channels by phase",
+   "text": "List the ion channels involved in each phase of the cardiac action potential.",
+   "unit": "Circulation, the Cardiac Cycle & Cardiac Electrical Physiology",
+   "parts": []
+  },
+  "Lcardio-w1-01.4": {
+   "code": "4",
+   "short": "Rhythmicity",
+   "text": "Describe the concept of rhythmicity.",
+   "unit": "Circulation, the Cardiac Cycle & Cardiac Electrical Physiology",
+   "parts": []
+  },
+  "Lcardio-w1-01.5": {
+   "code": "5",
+   "short": "Conduction system",
+   "text": "Outline the normal cardiac conduction system and describe the usual sequence of electrical transmission.",
+   "unit": "Circulation, the Cardiac Cycle & Cardiac Electrical Physiology",
+   "parts": []
+  },
+  "Lcardio-w1-01.6": {
+   "code": "6",
+   "short": "Anatomy & blood flow",
+   "text": "Overview of anatomy and blood flow",
+   "unit": "Circulation, the Cardiac Cycle & Cardiac Electrical Physiology",
+   "parts": []
+  },
+  "Lcardio-w1-01.7": {
+   "code": "7",
+   "short": "Vessel types",
+   "text": "Types and arrangement of blood vessels",
+   "unit": "Circulation, the Cardiac Cycle & Cardiac Electrical Physiology",
+   "parts": []
+  },
+  "Lcardio-w1-01.8": {
+   "code": "8",
+   "short": "Cardiac cycle phases",
+   "text": "Phases of the cardiac cycle: ventricular pressure, ventricular volume, atrial pressure and volume",
+   "unit": "Circulation, the Cardiac Cycle & Cardiac Electrical Physiology",
+   "parts": []
+  },
+  "Lcardio-w1-04.1": {
+   "code": "1",
+   "short": "S1 and S2",
+   "text": "Describe and understand the physiological basis of the normal heart sounds (S1 and S2)",
+   "unit": "Normal Heart Sounds and Classifying Cardiac Murmurs",
+   "parts": []
+  },
+  "Lcardio-w1-04.2": {
+   "code": "2",
+   "short": "S3 and S4",
+   "text": "Describe and understand the physiological basis of the additional heart sounds (S3 and S4)",
+   "unit": "Normal Heart Sounds and Classifying Cardiac Murmurs",
+   "parts": []
+  },
+  "Lcardio-w1-04.3": {
+   "code": "3",
+   "short": "Why murmurs happen",
+   "text": "Describe and understand the physiological basis for cardiac murmurs",
+   "unit": "Normal Heart Sounds and Classifying Cardiac Murmurs",
+   "parts": []
+  },
+  "Lcardio-w1-04.4": {
+   "code": "4",
+   "short": "Classifying murmurs",
+   "text": "Classify murmurs",
+   "unit": "Normal Heart Sounds and Classifying Cardiac Murmurs",
+   "parts": []
+  },
+  "Lcardio-w1-05.1": {
+   "code": "1",
+   "short": "Cardiac output",
+   "text": "Determinants of cardiac output: heart rate, preload, afterload, contractility",
+   "unit": "Determinants of Cardiac Output: The Heart as a Pump",
+   "parts": []
+  },
+  "Lcardio-w1-05.2": {
+   "code": "2",
+   "short": "Frank-Starling",
+   "text": "Frank-Starling mechanism",
+   "unit": "Determinants of Cardiac Output: The Heart as a Pump",
+   "parts": []
+  },
+  "Lcardio-w1-05.3": {
+   "code": "3",
+   "short": "Ventricular hypertrophy",
+   "text": "Ventricular hypertrophy",
+   "unit": "Determinants of Cardiac Output: The Heart as a Pump",
+   "parts": []
+  },
+  "Lcardio-w1-05.4": {
+   "code": "4",
+   "short": "Compliance",
+   "text": "Compliance",
+   "unit": "Determinants of Cardiac Output: The Heart as a Pump",
+   "parts": []
+  },
+  "Lcardio-w1-07.1": {
+   "code": "1",
+   "short": "Macro vs microcirculation",
+   "text": "Distinguish between the roles of the macrocirculation and the microcirculation",
+   "unit": "Microcirculation, Vascular Flow and BP Regulation",
+   "parts": []
+  },
+  "Lcardio-w1-07.2": {
+   "code": "2",
+   "short": "Bulk flow vs diffusion",
+   "text": "Distinguish between the movement of material by bulk flow vs. diffusion",
+   "unit": "Microcirculation, Vascular Flow and BP Regulation",
+   "parts": []
+  },
+  "Lcardio-w1-07.3": {
+   "code": "3",
+   "short": "Oxygen delivery",
+   "text": "Describe how oxygen delivery to tissues is affected by blood hematocrit, blood viscosity, red blood cell deformability, flow properties of blood in small vessels, and heterogeneity of flow in microvascular beds",
+   "unit": "Microcirculation, Vascular Flow and BP Regulation",
+   "parts": []
+  },
+  "Lcardio-w1-07.4": {
+   "code": "4",
+   "short": "Circulatory system",
+   "text": "Introduction to the circulatory system",
+   "unit": "Vascular Flow and BP Regulation",
+   "parts": []
+  },
+  "Lcardio-w1-07.5": {
+   "code": "5",
+   "short": "Regulating circulation",
+   "text": "Regulation of the circulatory system",
+   "unit": "Vascular Flow and BP Regulation",
+   "parts": []
+  },
+  "Lcardio-w1-07.6": {
+   "code": "6",
+   "short": "Flow, resistance, pressure",
+   "text": "Factors affecting blood flow, vessel resistance and pressure",
+   "unit": "Vascular Flow and BP Regulation",
+   "parts": []
+  },
+  "Lcardio-w1-07.7": {
+   "code": "7",
+   "short": "BP regulation",
+   "text": "Regulation of blood pressure",
+   "unit": "Vascular Flow and BP Regulation",
+   "parts": []
+  },
+  "Lcardio-w1-07.8": {
+   "code": "8",
+   "short": "Vascular resistance",
+   "text": "Control of vascular resistance and blood flow",
+   "unit": "Vascular Flow and BP Regulation",
+   "parts": []
+  },
+  "Lcardio-w1-08.1": {
+   "code": "1",
+   "short": "RAA pathway drugs",
+   "text": "Renin-angiotensin-aldosterone pathway (RAA): angiotensin converting enzyme inhibitors (ACEi), angiotensin receptor blockers (ARB), mineralocorticoid antagonists (MRA)",
+   "unit": "Cardiovascular Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w1-08.2": {
+   "code": "2",
+   "short": "Digoxin & nitrates",
+   "text": "Digoxin and nitrates",
+   "unit": "Cardiovascular Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w1-08.3": {
+   "code": "3",
+   "short": "Calcium channel blockers",
+   "text": "Calcium channel blockers: dihydropyridine and non-dihydropyridine (verapamil, diltiazem)",
+   "unit": "Cardiovascular Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w1-08.4": {
+   "code": "4",
+   "short": "Beta blockers",
+   "text": "Adrenergic receptors and beta blockers",
+   "unit": "Cardiovascular Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w1-08.5": {
+   "code": "5",
+   "short": "SNS vs PSNS",
+   "text": "Compare and contrast SNS and PSNS",
+   "unit": "Cholinergic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w1-08.6": {
+   "code": "6",
+   "short": "PSNS effects",
+   "text": "Clinical effects of activation of PSNS",
+   "unit": "Cholinergic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w1-08.7": {
+   "code": "7",
+   "short": "Cholinergic neurons",
+   "text": "Cholinergic neurons",
+   "unit": "Cholinergic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w1-08.8": {
+   "code": "8",
+   "short": "Muscarinic & nicotinic",
+   "text": "Cholinergic receptors: muscarinic and nicotinic",
+   "unit": "Cholinergic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w1-08.9": {
+   "code": "9",
+   "short": "Cholinomimetic drugs",
+   "text": "Mechanism and action of cholinomimetic drugs: direct acting (bind to ACh receptors, muscarinic or nicotinic) and indirect acting (acetylcholinesterase inhibitors)",
+   "unit": "Cholinergic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w1-08.10": {
+   "code": "10",
+   "short": "Cholinoceptor blockers",
+   "text": "Mechanism and action of cholinoceptor blocking drugs: muscarinic receptor blockers and nicotinic receptor blockers (NMJ)",
+   "unit": "Cholinergic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w2-01.1": {
+   "code": "1",
+   "short": "S1 and S2",
+   "text": "Describe and understand the physiological basis of the normal heart sounds (S1 and S2)",
+   "unit": "Intro to Valvular Disease, Heart Sounds, and Clinical Assessment",
+   "parts": []
+  },
+  "Lcardio-w2-01.2": {
+   "code": "2",
+   "short": "S3 and S4",
+   "text": "Describe and understand the physiological basis of the additional heart sounds (S3 and S4)",
+   "unit": "Intro to Valvular Disease, Heart Sounds, and Clinical Assessment",
+   "parts": []
+  },
+  "Lcardio-w2-01.3": {
+   "code": "3",
+   "short": "Why murmurs happen",
+   "text": "Describe and understand the physiological basis for cardiac murmurs",
+   "unit": "Intro to Valvular Disease, Heart Sounds, and Clinical Assessment",
+   "parts": []
+  },
+  "Lcardio-w2-01.4": {
+   "code": "4",
+   "short": "Classifying murmurs",
+   "text": "Classify murmurs",
+   "unit": "Intro to Valvular Disease, Heart Sounds, and Clinical Assessment",
+   "parts": []
+  },
+  "Lcardio-w2-02.1": {
+   "code": "1",
+   "short": "Imaging modalities",
+   "text": "List and describe the commonly used imaging modalities to image the heart.",
+   "unit": "Investigations in Cardiovascular Disease",
+   "parts": []
+  },
+  "Lcardio-w2-02.2": {
+   "code": "2",
+   "short": "Choosing a test",
+   "text": "Determine which imaging test will be most helpful to answer a specific clinical question.",
+   "unit": "Investigations in Cardiovascular Disease",
+   "parts": []
+  },
+  "Lcardio-w2-02.3": {
+   "code": "3",
+   "short": "Initial tests",
+   "text": "Describe the commonly utilized initial cardiac imaging tests",
+   "unit": "Investigations in Cardiovascular Disease",
+   "parts": []
+  },
+  "Lcardio-w2-02.4": {
+   "code": "4",
+   "short": "Chest radiography",
+   "text": "Describe the relative advantages and disadvantages of chest radiography",
+   "unit": "Investigations in Cardiovascular Disease",
+   "parts": []
+  },
+  "Lcardio-w2-02.5": {
+   "code": "5",
+   "short": "Echocardiography",
+   "text": "Describe the relative advantages and disadvantages of cardiac ultrasound / echocardiography",
+   "unit": "Investigations in Cardiovascular Disease",
+   "parts": []
+  },
+  "Lcardio-w2-02.6": {
+   "code": "6",
+   "short": "Advanced imaging",
+   "text": "List the advanced cardiac imaging options",
+   "unit": "Investigations in Cardiovascular Disease",
+   "parts": []
+  },
+  "Lcardio-w2-02.7": {
+   "code": "7",
+   "short": "Cardiac CT",
+   "text": "Describe relative advantages and disadvantages of cardiac CT",
+   "unit": "Investigations in Cardiovascular Disease",
+   "parts": []
+  },
+  "Lcardio-w2-02.8": {
+   "code": "8",
+   "short": "Cardiac MRI",
+   "text": "Describe relative advantages and disadvantages of cardiac MRI",
+   "unit": "Investigations in Cardiovascular Disease",
+   "parts": []
+  },
+  "Lcardio-w2-02.9": {
+   "code": "9",
+   "short": "Non-invasive coronary tests",
+   "text": "Describe the options for non-invasive assessment of coronary disease",
+   "unit": "Investigations in Cardiovascular Disease",
+   "parts": []
+  },
+  "Lcardio-w2-02.10": {
+   "code": "10",
+   "short": "Invasive tests",
+   "text": "List the key invasive cardiac tests.",
+   "unit": "Investigations in Cardiovascular Disease",
+   "parts": []
+  },
+  "Lcardio-w2-02.11": {
+   "code": "11",
+   "short": "TEE",
+   "text": "Identify the key advantages and disadvantages of transesophageal echocardiography",
+   "unit": "Investigations in Cardiovascular Disease",
+   "parts": []
+  },
+  "Lcardio-w2-02.12": {
+   "code": "12",
+   "short": "Cardiac catheterization",
+   "text": "Identify the key advantages and disadvantages of cardiac catheterization",
+   "unit": "Investigations in Cardiovascular Disease",
+   "parts": []
+  },
+  "Lcardio-w2-03.1": {
+   "code": "1",
+   "short": "Pericarditis presentation",
+   "text": "Describe the typical presentation of acute pericarditis",
+   "unit": "Pericardial Disease",
+   "parts": []
+  },
+  "Lcardio-w2-03.2": {
+   "code": "2",
+   "short": "Pericarditis causes",
+   "text": "List the common causes of acute pericarditis",
+   "unit": "Pericardial Disease",
+   "parts": []
+  },
+  "Lcardio-w2-03.3": {
+   "code": "3",
+   "short": "Pericarditis criteria",
+   "text": "Summarise the diagnostic criteria for acute pericarditis",
+   "unit": "Pericardial Disease",
+   "parts": []
+  },
+  "Lcardio-w2-03.4": {
+   "code": "4",
+   "short": "Effusion causes",
+   "text": "Describe the common causes of pericardial effusion",
+   "unit": "Pericardial Disease",
+   "parts": []
+  },
+  "Lcardio-w2-03.5": {
+   "code": "5",
+   "short": "Effusion presentation",
+   "text": "Describe the common presentations of patients with pericardial effusion",
+   "unit": "Pericardial Disease",
+   "parts": []
+  },
+  "Lcardio-w2-03.6": {
+   "code": "6",
+   "short": "Effusion management",
+   "text": "Describe the management of patients with pericardial effusion",
+   "unit": "Pericardial Disease",
+   "parts": []
+  },
+  "Lcardio-w2-03.7": {
+   "code": "7",
+   "short": "Constriction causes",
+   "text": "Describe the common causes of pericardial constriction",
+   "unit": "Pericardial Disease",
+   "parts": []
+  },
+  "Lcardio-w2-03.8": {
+   "code": "8",
+   "short": "Constriction workup",
+   "text": "Describe the investigations in patients with pericardial constriction",
+   "unit": "Pericardial Disease",
+   "parts": []
+  },
+  "Lcardio-w2-04.1": {
+   "code": "1",
+   "short": "AS presentation",
+   "text": "Understand the clinical presentation of aortic stenosis (AS)",
+   "unit": "Aortic Stenosis",
+   "parts": []
+  },
+  "Lcardio-w2-04.2": {
+   "code": "2",
+   "short": "Diagnosing AS",
+   "text": "Examine how to diagnose AS",
+   "unit": "Aortic Stenosis",
+   "parts": []
+  },
+  "Lcardio-w2-04.3": {
+   "code": "3",
+   "short": "AS: when to operate",
+   "text": "Explore the symptoms of AS with understanding of when patients need surgery",
+   "unit": "Aortic Stenosis",
+   "parts": []
+  },
+  "Lcardio-w2-05.1": {
+   "code": "1",
+   "short": "AR causes",
+   "text": "Understand different causes of aortic regurgitation (AR)",
+   "unit": "Aortic Regurgitation",
+   "parts": []
+  },
+  "Lcardio-w2-05.2": {
+   "code": "2",
+   "short": "Diagnosing AR",
+   "text": "Examine how to diagnose AR using diagnostic test and physical examination",
+   "unit": "Aortic Regurgitation",
+   "parts": []
+  },
+  "Lcardio-w2-05.3": {
+   "code": "3",
+   "short": "AR: when to operate",
+   "text": "Explore the symptoms of AR with understanding of when patients need surgery",
+   "unit": "Aortic Regurgitation",
+   "parts": []
+  },
+  "Lcardio-w2-07.1": {
+   "code": "1",
+   "short": "Mitral valve anatomy",
+   "text": "Identify the normal anatomy of the mitral valve",
+   "unit": "Mitral Regurgitation",
+   "parts": []
+  },
+  "Lcardio-w2-07.2": {
+   "code": "2",
+   "short": "How MR develops",
+   "text": "Explain how changes to the mitral valve and surrounding structures can lead to mitral regurgitation",
+   "unit": "Mitral Regurgitation",
+   "parts": []
+  },
+  "Lcardio-w2-07.3": {
+   "code": "3",
+   "short": "MR signs & symptoms",
+   "text": "Identify the presenting clinical signs and symptoms of a patient with mitral regurgitation",
+   "unit": "Mitral Regurgitation",
+   "parts": []
+  },
+  "Lcardio-w2-07.4": {
+   "code": "4",
+   "short": "Acute vs chronic MR exam",
+   "text": "Understand physical exam findings in patients with acute and chronic mitral regurgitation",
+   "unit": "Mitral Regurgitation",
+   "parts": []
+  },
+  "Lcardio-w2-07.5": {
+   "code": "5",
+   "short": "MR investigations",
+   "text": "Order appropriate investigations for a patient with suspected mitral regurgitation",
+   "unit": "Mitral Regurgitation",
+   "parts": []
+  },
+  "Lcardio-w2-07.6": {
+   "code": "6",
+   "short": "MR medical therapy",
+   "text": "Identify appropriate medical therapy for a patient with mitral regurgitation",
+   "unit": "Mitral Regurgitation",
+   "parts": []
+  },
+  "Lcardio-w2-07.7": {
+   "code": "7",
+   "short": "MR intervention",
+   "text": "Understand the indications for mitral valve intervention, and refer patients appropriately",
+   "unit": "Mitral Regurgitation",
+   "parts": []
+  },
+  "Lcardio-w2-09.1": {
+   "code": "1",
+   "short": "Epidemiology",
+   "text": "Infective endocarditis: epidemiology",
+   "unit": "Infective Endocarditis (and Atherosclerosis)",
+   "parts": []
+  },
+  "Lcardio-w2-09.2": {
+   "code": "2",
+   "short": "Risk factors",
+   "text": "Infective endocarditis: risk factors",
+   "unit": "Infective Endocarditis (and Atherosclerosis)",
+   "parts": []
+  },
+  "Lcardio-w2-09.3": {
+   "code": "3",
+   "short": "Pathophysiology",
+   "text": "Infective endocarditis: pathophysiology",
+   "unit": "Infective Endocarditis (and Atherosclerosis)",
+   "parts": []
+  },
+  "Lcardio-w2-09.4": {
+   "code": "4",
+   "short": "Differential diagnosis",
+   "text": "Infective endocarditis: differential diagnosis",
+   "unit": "Infective Endocarditis (and Atherosclerosis)",
+   "parts": []
+  },
+  "Lcardio-w2-09.5": {
+   "code": "5",
+   "short": "Diagnosis",
+   "text": "Infective endocarditis: diagnosis",
+   "unit": "Infective Endocarditis (and Atherosclerosis)",
+   "parts": []
+  },
+  "Lcardio-w2-09.6": {
+   "code": "6",
+   "short": "Clinical manifestation",
+   "text": "Infective endocarditis: clinical manifestation",
+   "unit": "Infective Endocarditis (and Atherosclerosis)",
+   "parts": []
+  },
+  "Lcardio-w2-09.7": {
+   "code": "7",
+   "short": "Treatment",
+   "text": "Infective endocarditis: treatment",
+   "unit": "Infective Endocarditis (and Atherosclerosis)",
+   "parts": []
+  },
+  "Lcardio-w3-03.1": {
+   "code": "1",
+   "short": "Indications for testing",
+   "text": "Indications for testing for ischemic heart disease",
+   "unit": "Tests for the Heart",
+   "parts": []
+  },
+  "Lcardio-w3-03.2": {
+   "code": "2",
+   "short": "Tests available",
+   "text": "Tests available for ischemic heart disease",
+   "unit": "Tests for the Heart",
+   "parts": []
+  },
+  "Lcardio-w3-03.3": {
+   "code": "3",
+   "short": "Pros and cons",
+   "text": "Advantages and disadvantages of these tests",
+   "unit": "Tests for the Heart",
+   "parts": []
+  },
+  "Lcardio-w3-03.4": {
+   "code": "4",
+   "short": "Contraindications & risks",
+   "text": "Contraindications and risks to each type of test",
+   "unit": "Tests for the Heart",
+   "parts": []
+  },
+  "Lcardio-w3-04.1": {
+   "code": "1",
+   "short": "Atherosclerosis morphology",
+   "text": "Atherosclerosis: morphology",
+   "unit": "Pathology of Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.2": {
+   "code": "2",
+   "short": "Atherosclerosis pathogenesis",
+   "text": "Atherosclerosis: pathogenesis",
+   "unit": "Pathology of Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.3": {
+   "code": "3",
+   "short": "Atherosclerosis risks",
+   "text": "Atherosclerosis: risk factors",
+   "unit": "Pathology of Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.4": {
+   "code": "4",
+   "short": "Atherosclerosis: clinical",
+   "text": "Atherosclerosis: clinical manifestations (focus on organs other than the heart)",
+   "unit": "Pathology of Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.5": {
+   "code": "5",
+   "short": "Classifying aneurysms",
+   "text": "Classify aneurysms",
+   "unit": "Pathology of Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.6": {
+   "code": "6",
+   "short": "Aneurysm pathogenesis",
+   "text": "Describe the pathogenesis of aneurysms",
+   "unit": "Pathology of Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.7": {
+   "code": "7",
+   "short": "Aneurysm complications",
+   "text": "Describe the complications of aneurysms",
+   "unit": "Pathology of Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.8": {
+   "code": "8",
+   "short": "Arterial dissection",
+   "text": "Describe the process of arterial dissection",
+   "unit": "Pathology of Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.9": {
+   "code": "9",
+   "short": "Dissection complications",
+   "text": "List complications of aortic dissection",
+   "unit": "Pathology of Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.10": {
+   "code": "10",
+   "short": "Defining IHD",
+   "text": "Define ischemic heart disease (IHD)",
+   "unit": "Pathology of Ischemic Heart Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.11": {
+   "code": "11",
+   "short": "Coronary anatomy",
+   "text": "Correlate features of coronary artery anatomy relevant to IHD",
+   "unit": "Pathology of Ischemic Heart Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.12": {
+   "code": "12",
+   "short": "Four faces of IHD",
+   "text": "Explain the underlying pathological similarity between the four manifestations of IHD: angina, myocardial infarction, chronic ischemic heart disease, and sudden cardiac death",
+   "unit": "Pathology of Ischemic Heart Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.13": {
+   "code": "13",
+   "short": "Coronary thrombosis",
+   "text": "Describe the critical role coronary thrombosis plays in the pathogenesis of myocardial infarction",
+   "unit": "Pathology of Ischemic Heart Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.14": {
+   "code": "14",
+   "short": "Subendocardial vs transmural",
+   "text": "Explain the pathological differences between subendocardial and transmural myocardial infarcts.",
+   "unit": "Pathology of Ischemic Heart Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.15": {
+   "code": "15",
+   "short": "Infarct healing",
+   "text": "Describe the pathological process of myocardial infarct healing",
+   "unit": "Pathology of Ischemic Heart Disease",
+   "parts": []
+  },
+  "Lcardio-w3-04.16": {
+   "code": "16",
+   "short": "Sudden cardiac death",
+   "text": "Explain the cause and mechanism of death in most cases of sudden cardiac death",
+   "unit": "Pathology of Ischemic Heart Disease",
+   "parts": []
+  },
+  "Lcardio-w3-06.1": {
+   "code": "1",
+   "short": "Acute vs chronic ischemia",
+   "text": "Describe and classify acute and chronic lower extremity ischemia",
+   "unit": "Peripheral Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-06.2": {
+   "code": "2",
+   "short": "PAD risk factors",
+   "text": "List risk factors for the development of peripheral arterial disease",
+   "unit": "Peripheral Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-06.3": {
+   "code": "3",
+   "short": "The 6 P's",
+   "text": "Recognize signs and symptoms associated with limb ischemia (6 P's)",
+   "unit": "Peripheral Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-06.4": {
+   "code": "4",
+   "short": "PAD investigations",
+   "text": "List investigations used to evaluate these patients",
+   "unit": "Peripheral Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-06.5": {
+   "code": "5",
+   "short": "When to intervene",
+   "text": "Describe indications for intervention",
+   "unit": "Peripheral Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-06.6": {
+   "code": "6",
+   "short": "Open vs endovascular",
+   "text": "Describe the relative advantages and disadvantages of open surgical and endovascular treatment of symptomatic peripheral arterial disease",
+   "unit": "Peripheral Vascular Disease",
+   "parts": []
+  },
+  "Lcardio-w3-07.1": {
+   "code": "1",
+   "short": "AS pathophysiology",
+   "text": "Review epidemiology and pathophysiology of AS",
+   "unit": "Valvular Heart Disease and Surgical Management",
+   "parts": []
+  },
+  "Lcardio-w3-07.2": {
+   "code": "2",
+   "short": "Severe AS management",
+   "text": "Demonstrate an understanding of management of severe AS and discuss treatment options",
+   "unit": "Valvular Heart Disease and Surgical Management",
+   "parts": []
+  },
+  "Lcardio-w3-07.3": {
+   "code": "3",
+   "short": "MR pathophysiology",
+   "text": "Review epidemiology and pathophysiology of MR",
+   "unit": "Valvular Heart Disease and Surgical Management",
+   "parts": []
+  },
+  "Lcardio-w3-07.4": {
+   "code": "4",
+   "short": "Severe MR management",
+   "text": "Demonstrate an understanding of management of severe MR and discuss treatment options",
+   "unit": "Valvular Heart Disease and Surgical Management",
+   "parts": []
+  },
+  "Lcardio-w3-07.5": {
+   "code": "5",
+   "short": "Valve repair",
+   "text": "Understand indications and advantages of valve repair",
+   "unit": "Valvular Heart Disease and Surgical Management",
+   "parts": []
+  },
+  "Lcardio-w3-07.6": {
+   "code": "6",
+   "short": "Prosthetic valves",
+   "text": "Review prosthetic options for valve replacement",
+   "unit": "Valvular Heart Disease and Surgical Management",
+   "parts": []
+  },
+  "Lcardio-w3-07.7": {
+   "code": "7",
+   "short": "CABG indications",
+   "text": "Understand the indications for operation (CABG) and review the surgical techniques",
+   "unit": "Valvular Heart Disease and Surgical Management",
+   "parts": []
+  },
+  "Lcardio-w3-07.8": {
+   "code": "8",
+   "short": "Postoperative care",
+   "text": "Discuss postoperative medical management",
+   "unit": "Valvular Heart Disease and Surgical Management",
+   "parts": []
+  },
+  "Lcardio-w4-01.1": {
+   "code": "1",
+   "short": "What is heart failure",
+   "text": "What is heart failure?",
+   "unit": "Heart Failure: Physiology, Classification and Management",
+   "parts": []
+  },
+  "Lcardio-w4-01.2": {
+   "code": "2",
+   "short": "Types of heart failure",
+   "text": "Types of heart failure",
+   "unit": "Heart Failure: Physiology, Classification and Management",
+   "parts": []
+  },
+  "Lcardio-w4-01.3": {
+   "code": "3",
+   "short": "Response to low output",
+   "text": "Responses to decreased cardiac output in HFrEF",
+   "unit": "Heart Failure: Physiology, Classification and Management",
+   "parts": []
+  },
+  "Lcardio-w4-01.4": {
+   "code": "4",
+   "short": "Treatment",
+   "text": "Treatment of heart failure",
+   "unit": "Heart Failure: Physiology, Classification and Management",
+   "parts": []
+  },
+  "Lcardio-w4-01.5": {
+   "code": "5",
+   "short": "HF epidemiology",
+   "text": "Have an overview understanding of the epidemiology of heart failure and its implications for patients",
+   "unit": "Heart Failure Causes and Classification",
+   "parts": []
+  },
+  "Lcardio-w4-01.6": {
+   "code": "6",
+   "short": "Natural history",
+   "text": "Be introduced to the \"natural history\" of the development of heart failure",
+   "unit": "Heart Failure Causes and Classification",
+   "parts": []
+  },
+  "Lcardio-w4-01.7": {
+   "code": "7",
+   "short": "HF is a syndrome",
+   "text": "Understand that \"heart failure\" is a \"syndrome\" as opposed to a disease.",
+   "unit": "Heart Failure Causes and Classification",
+   "parts": []
+  },
+  "Lcardio-w4-01.8": {
+   "code": "8",
+   "short": "Defining HF",
+   "text": "Be able to define \"heart failure\" for the purposes of clinical care.",
+   "unit": "Heart Failure Causes and Classification",
+   "parts": []
+  },
+  "Lcardio-w4-01.9": {
+   "code": "9",
+   "short": "Causes of HF",
+   "text": "Be introduced to a wide array of potential causes of heart failure with emphasis on the most common broad categories based on prevalence",
+   "unit": "Heart Failure Causes and Classification",
+   "parts": []
+  },
+  "Lcardio-w4-01.10": {
+   "code": "10",
+   "short": "Cardiomyopathy",
+   "text": "Understand the definition of a \"cardiomyopathy\" and be made aware of the three major categories of cardiomyopathy",
+   "unit": "Heart Failure Causes and Classification",
+   "parts": []
+  },
+  "Lcardio-w4-01.11": {
+   "code": "11",
+   "short": "Describing HF",
+   "text": "Be made aware of various terms they can use to describe a heart failure patient when they present",
+   "unit": "Heart Failure Causes and Classification",
+   "parts": []
+  },
+  "Lcardio-w4-01.12": {
+   "code": "12",
+   "short": "HF by heart function",
+   "text": "Understand how to classify patients with heart failure based on heart function.",
+   "unit": "Heart Failure Causes and Classification",
+   "parts": []
+  },
+  "Lcardio-w4-01.13": {
+   "code": "13",
+   "short": "Class vs stage",
+   "text": "Understand the differences between \"functional classification\" and \"stages of HF\".",
+   "unit": "Heart Failure Causes and Classification",
+   "parts": []
+  },
+  "Lcardio-w4-01.14": {
+   "code": "14",
+   "short": "Stages guide treatment",
+   "text": "Understand how \"stages of HF\" are linked to evidence based patient management",
+   "unit": "Heart Failure Causes and Classification",
+   "parts": []
+  },
+  "Lcardio-w4-05.1": {
+   "code": "1",
+   "short": "Why hypertension matters",
+   "text": "Describe the importance of hypertension as a reversible cause of cardiovascular disease",
+   "unit": "Hypertension: Diagnosis, Causes and Risk",
+   "parts": []
+  },
+  "Lcardio-w4-05.2": {
+   "code": "2",
+   "short": "What raises BP",
+   "text": "Describe physiological factors that contribute to elevated blood pressure",
+   "unit": "Hypertension: Diagnosis, Causes and Risk",
+   "parts": []
+  },
+  "Lcardio-w4-05.3": {
+   "code": "3",
+   "short": "Primary vs secondary",
+   "text": "Distinguish between \"Primary\" and \"Secondary\" hypertension",
+   "unit": "Hypertension: Diagnosis, Causes and Risk",
+   "parts": []
+  },
+  "Lcardio-w4-05.4": {
+   "code": "4",
+   "short": "Finding the cause",
+   "text": "Understand the role of history, physical examination, and laboratory investigations in defining the etiology of hypertension",
+   "unit": "Hypertension: Diagnosis, Causes and Risk",
+   "parts": []
+  },
+  "Lcardio-w4-09.1": {
+   "code": "1",
+   "short": "Defining advanced HF",
+   "text": "Review definitions of advanced heart failure.",
+   "unit": "Advanced Heart Failure",
+   "parts": []
+  },
+  "Lcardio-w4-09.2": {
+   "code": "2",
+   "short": "Spotting end-stage HF",
+   "text": "Identify when a patient is approaching \"end-stage\" heart failure.",
+   "unit": "Advanced Heart Failure",
+   "parts": []
+  },
+  "Lcardio-w4-09.3": {
+   "code": "3",
+   "short": "MCS & transplant",
+   "text": "Discuss therapies for advanced heart failure including mechanical circulatory support and transplant.",
+   "unit": "Advanced Heart Failure",
+   "parts": []
+  },
+  "Lcardio-w4-09.4": {
+   "code": "4",
+   "short": "Palliative care",
+   "text": "Outline the importance of palliative care in end-stage heart failure.",
+   "unit": "Advanced Heart Failure",
+   "parts": []
+  },
+  "Lcardio-w5-01.1": {
+   "code": "1",
+   "short": "Normal automaticity",
+   "text": "Normal automaticity",
+   "unit": "Mechanisms of Arrhythmia",
+   "parts": []
+  },
+  "Lcardio-w5-01.2": {
+   "code": "2",
+   "short": "Abnormal automaticity",
+   "text": "Abnormal automaticity",
+   "unit": "Mechanisms of Arrhythmia",
+   "parts": []
+  },
+  "Lcardio-w5-01.3": {
+   "code": "3",
+   "short": "Reentry",
+   "text": "Reentry as mechanism of tachycardia",
+   "unit": "Mechanisms of Arrhythmia",
+   "parts": []
+  },
+  "Lcardio-w5-01.4": {
+   "code": "4",
+   "short": "Triggered activity",
+   "text": "Triggered activity as a mechanism of tachycardia",
+   "unit": "Mechanisms of Arrhythmia",
+   "parts": []
+  },
+  "Lcardio-w5-02.1": {
+   "code": "1",
+   "short": "Mechanisms",
+   "text": "Understand the mechanisms of bradyarrhythmias",
+   "unit": "Bradycardia",
+   "parts": []
+  },
+  "Lcardio-w5-02.2": {
+   "code": "2",
+   "short": "Escape rhythms",
+   "text": "Understand concepts of automaticity and escape rhythms",
+   "unit": "Bradycardia",
+   "parts": []
+  },
+  "Lcardio-w5-02.3": {
+   "code": "3",
+   "short": "ECG of bradycardia",
+   "text": "Recognize the ECG manifestations of bradyarrhythmias",
+   "unit": "Bradycardia",
+   "parts": []
+  },
+  "Lcardio-w5-02.4": {
+   "code": "4",
+   "short": "Sinus node dysfunction",
+   "text": "Recognize sinus node dysfunction",
+   "unit": "Bradycardia",
+   "parts": []
+  },
+  "Lcardio-w5-02.5": {
+   "code": "5",
+   "short": "AV block",
+   "text": "Recognize different types or degrees of AV block",
+   "unit": "Bradycardia",
+   "parts": []
+  },
+  "Lcardio-w5-02.6": {
+   "code": "6",
+   "short": "Bundle branch block",
+   "text": "Recognize bundle branch block",
+   "unit": "Bradycardia",
+   "parts": []
+  },
+  "Lcardio-w5-02.7": {
+   "code": "7",
+   "short": "Bradycardia management",
+   "text": "Know the basic principles of bradycardia management",
+   "unit": "Bradycardia",
+   "parts": []
+  },
+  "Lcardio-w5-03.1": {
+   "code": "1",
+   "short": "Defining syncope",
+   "text": "Understand the definition of syncope and related presentations",
+   "unit": "Syncope",
+   "parts": []
+  },
+  "Lcardio-w5-03.2": {
+   "code": "2",
+   "short": "Causes & differential",
+   "text": "Understand the causes and differential diagnosis of syncope",
+   "unit": "Syncope",
+   "parts": []
+  },
+  "Lcardio-w5-03.3": {
+   "code": "3",
+   "short": "Presentation & management",
+   "text": "Be familiar with the clinical presentation and management of syncope",
+   "unit": "Syncope",
+   "parts": []
+  },
+  "Lcardio-w5-03.4": {
+   "code": "4",
+   "short": "Investigating syncope",
+   "text": "Develop an approach to investigation of syncope",
+   "unit": "Syncope",
+   "parts": []
+  },
+  "Lcardio-w5-04.1": {
+   "code": "1",
+   "short": "SVT vs VT on ECG",
+   "text": "Recognize ECG of SVT (narrow QRS tachycardia) and VT (wide QRS tachycardia)",
+   "unit": "Tachycardia: SVT and VT",
+   "parts": []
+  },
+  "Lcardio-w5-04.2": {
+   "code": "2",
+   "short": "Mechanisms",
+   "text": "Understand broadly different underlying mechanisms",
+   "unit": "Tachycardia: SVT and VT",
+   "parts": []
+  },
+  "Lcardio-w5-04.3": {
+   "code": "3",
+   "short": "Heart disease & arrest risk",
+   "text": "Appreciate the relationship of the arrhythmia (SVT/VT) to underlying heart disease and risk of cardiac arrest",
+   "unit": "Tachycardia: SVT and VT",
+   "parts": []
+  },
+  "Lcardio-w5-04.4": {
+   "code": "4",
+   "short": "Treatment by mechanism",
+   "text": "Recognize that the treatment depends on mechanism and risk",
+   "unit": "Tachycardia: SVT and VT",
+   "parts": []
+  },
+  "Lcardio-w5-05.1": {
+   "code": "1",
+   "short": "AF on ECG",
+   "text": "Recognize the ECG manifestations of atrial fibrillation",
+   "unit": "Atrial Fibrillation",
+   "parts": []
+  },
+  "Lcardio-w5-05.2": {
+   "code": "2",
+   "short": "AF consequences",
+   "text": "Understand the pathophysiologic sequelae",
+   "unit": "Atrial Fibrillation",
+   "parts": []
+  },
+  "Lcardio-w5-05.3": {
+   "code": "3",
+   "short": "AF causes",
+   "text": "Have an approach to the etiology",
+   "unit": "Atrial Fibrillation",
+   "parts": []
+  },
+  "Lcardio-w5-05.4": {
+   "code": "4",
+   "short": "AF therapy",
+   "text": "Understand the approach to therapy: stroke prophylaxis, rate control, rhythm control",
+   "unit": "Atrial Fibrillation",
+   "parts": []
+  },
+  "Lcardio-w5-06.1": {
+   "code": "1",
+   "short": "Arrhythmia mechanisms",
+   "text": "Review mechanisms of arrhythmias",
+   "unit": "Antiarrhythmic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w5-06.2": {
+   "code": "2",
+   "short": "Principles of therapy",
+   "text": "Describe principles of therapy in the clinical use of antiarrhythmic drugs",
+   "unit": "Antiarrhythmic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w5-06.3": {
+   "code": "3",
+   "short": "Drug classes",
+   "text": "Classify antiarrhythmic drugs via mechanism of action",
+   "unit": "Antiarrhythmic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w5-06.4": {
+   "code": "4",
+   "short": "Lidocaine & procainamide",
+   "text": "Describe the mechanism of action, indications for use as an antiarrhythmic, and potential adverse effects of lidocaine and procainamide",
+   "unit": "Antiarrhythmic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w5-06.5": {
+   "code": "5",
+   "short": "Beta blockers",
+   "text": "Describe the mechanism of action, indications for use as an antiarrhythmic, and potential adverse effects of beta blockers",
+   "unit": "Antiarrhythmic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w5-06.6": {
+   "code": "6",
+   "short": "Amiodarone & sotalol",
+   "text": "Describe the mechanism of action, indications for use as an antiarrhythmic, and potential adverse effects of amiodarone and sotalol",
+   "unit": "Antiarrhythmic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w5-06.7": {
+   "code": "7",
+   "short": "Verapamil & diltiazem",
+   "text": "Describe the mechanism of action, indications for use as an antiarrhythmic, and potential adverse effects of calcium channel blockers (verapamil/diltiazem, non-dihydropyridine)",
+   "unit": "Antiarrhythmic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w5-06.8": {
+   "code": "8",
+   "short": "Adenosine",
+   "text": "Describe the mechanism of action, indications for use as an antiarrhythmic, and potential adverse effects of adenosine",
+   "unit": "Antiarrhythmic Pharmacology",
+   "parts": []
+  },
+  "Lcardio-w5-06.9": {
+   "code": "9",
+   "short": "Digoxin",
+   "text": "Describe the mechanism of action, indications for use as an antiarrhythmic, and potential adverse effects of digoxin",
+   "unit": "Antiarrhythmic Pharmacology",
+   "parts": []
+  },
+  "Lent-w9-03.1": {
+   "code": "1",
+   "short": "Diagnostic pathway",
+   "text": "For a patient presenting with a thyroid nodule: build a diagnostic pathway",
+   "unit": "Thyroid Masses",
+   "parts": []
+  },
+  "Lent-w9-03.2": {
+   "code": "2",
+   "short": "History & exam",
+   "text": "For a patient presenting with a thyroid nodule: outline key components of history and physical exam",
+   "unit": "Thyroid Masses",
+   "parts": []
+  },
+  "Lent-w9-03.3": {
+   "code": "3",
+   "short": "Problem list to DDx",
+   "text": "For a patient presenting with a thyroid nodule: develop a list of problems that can lead to a differential diagnosis",
+   "unit": "Thyroid Masses",
+   "parts": []
+  },
+  "Lent-w9-03.4": {
+   "code": "4",
+   "short": "Choosing investigations",
+   "text": "For a patient presenting with a thyroid nodule: select appropriate investigations (biochemistry, diagnostic imaging, nodule sampling) from a diagnostic toolkit using a Choosing Wisely approach",
+   "unit": "Thyroid Masses",
+   "parts": []
+  },
+  "Lent-w9-03.5": {
+   "code": "5",
+   "short": "Ultrasound & cytology",
+   "text": "For a patient presenting with a thyroid nodule: explain how ultrasound stratification systems and cytopathology results guide management",
+   "unit": "Thyroid Masses",
+   "parts": []
+  },
+  "Lent-w9-03.6": {
+   "code": "6",
+   "short": "Urgent thyroid cancer",
+   "text": "List common urgent presentations of thyroid cancer",
+   "unit": "Thyroid Masses",
+   "parts": []
+  },
+  "Lent-w9-04.1": {
+   "code": "1",
+   "short": "Neck mass DDx & plan",
+   "text": "Determine a differential diagnosis for a neck mass and elaborate on the treatment plan for each",
+   "unit": "Adult Head & Neck Masses",
+   "parts": []
+  },
+  "Lent-w9-04.2": {
+   "code": "2",
+   "short": "Neck mass history & exam",
+   "text": "List and interpret clinical signs and symptoms including a history (focusing on risk factors for malignancies, time course, presence of \"red flags\") and a physical exam",
+   "unit": "Adult Head & Neck Masses",
+   "parts": []
+  },
+  "Lent-w9-04.3": {
+   "code": "3",
+   "short": "Neck mass investigations",
+   "text": "Identify investigations used in the diagnosis of a neck mass",
+   "unit": "Adult Head & Neck Masses",
+   "parts": []
+  },
+  "Lent-w9-04.4": {
+   "code": "4",
+   "short": "Salivary gland masses",
+   "text": "Determine a differential diagnosis for a neck mass and elaborate on the treatment plan, with a focus on salivary glands",
+   "unit": "Adult Head & Neck Masses",
+   "parts": []
+  },
+  "Lent-w9-04.5": {
+   "code": "5",
+   "short": "Mouth lesion assessment",
+   "text": "Describe your history and physical exam for a patient presenting with a mouth lesion",
+   "unit": "Adult Head & Neck Masses",
+   "parts": []
+  },
+  "Lent-w9-04.6": {
+   "code": "6",
+   "short": "Mouth lesion workup",
+   "text": "Describe your approach to further investigating an oral lesion",
+   "unit": "Adult Head & Neck Masses",
+   "parts": []
+  },
+  "Lent-w9-04.7": {
+   "code": "7",
+   "short": "Leukoplakia",
+   "text": "Describe the management plan for leukoplakia",
+   "unit": "Adult Head & Neck Masses",
+   "parts": []
+  },
+  "Lent-w9-04.8": {
+   "code": "8",
+   "short": "Oropharyngeal dysphagia",
+   "text": "Discuss oropharyngeal causes of dysphagia",
+   "unit": "Adult Head & Neck Masses",
+   "parts": []
+  },
+  "Lent-w9-05.1": {
+   "code": "1",
+   "short": "Normal flora",
+   "text": "Recall the normal flora of the skin and oropharynx",
+   "unit": "Infections of the Head and Neck",
+   "parts": []
+  },
+  "Lent-w9-05.2": {
+   "code": "2",
+   "short": "Sinusitis & otitis bacteria",
+   "text": "Familiarize self with bacteria which can cause sinusitis/otitis media",
+   "unit": "Infections of the Head and Neck",
+   "parts": []
+  },
+  "Lent-w9-05.3": {
+   "code": "3",
+   "short": "Neck space infections",
+   "text": "Understand mechanism of development of neck space infections",
+   "unit": "Infections of the Head and Neck",
+   "parts": []
+  },
+  "Lent-w9-05.4": {
+   "code": "4",
+   "short": "Empiric therapy",
+   "text": "Choose empiric therapy for a patient with neck space infection",
+   "unit": "Infections of the Head and Neck",
+   "parts": []
+  },
+  "Lent-w9-05.5": {
+   "code": "5",
+   "short": "Lemierre's syndrome",
+   "text": "Familiarize self with Lemierre's syndrome",
+   "unit": "Infections of the Head and Neck",
+   "parts": []
+  },
+  "Lent-w9-05.6": {
+   "code": "6",
+   "short": "Mucormycosis",
+   "text": "Familiarize self with mucormycosis",
+   "unit": "Infections of the Head and Neck",
+   "parts": []
+  },
+  "Lent-w9-06.1": {
+   "code": "1",
+   "short": "Adult vs pediatric mass",
+   "text": "Compare and contrast the presentation, investigation, differential diagnosis and treatment plan for a neck mass in an adult versus pediatric patient.",
+   "unit": "Pediatric Neck Masses",
+   "parts": []
+  },
+  "Lent-w9-07.1": {
+   "code": "1",
+   "short": "Adult vs pediatric airway",
+   "text": "Compare and contrast the adult and pediatric airway in terms of anatomy.",
+   "unit": "Pediatric Airway Pathology",
+   "parts": []
+  },
+  "Lent-w9-07.2": {
+   "code": "2",
+   "short": "Upper airway distress",
+   "text": "List upper airway causes of pediatric respiratory distress, their presentations, investigations and management.",
+   "unit": "Pediatric Airway Pathology",
+   "parts": []
+  },
+  "Lgi-w10-04.1": {
+   "code": "1",
+   "short": "Types of dysphagia",
+   "text": "To be familiar with the different types of dysphagia (oropharyngeal vs esophageal)",
+   "unit": "Esophageal Dysphagia",
+   "parts": []
+  },
+  "Lgi-w10-04.2": {
+   "code": "2",
+   "short": "Esophageal DDx",
+   "text": "Develop a differential diagnosis for esophageal dysphagia",
+   "unit": "Esophageal Dysphagia",
+   "parts": []
+  },
+  "Lgi-w10-04.3": {
+   "code": "3",
+   "short": "Mechanical vs motility",
+   "text": "Differentiate mechanical versus motility related causes of dysphagia",
+   "unit": "Esophageal Dysphagia",
+   "parts": []
+  },
+  "Lgi-w10-04.4": {
+   "code": "4",
+   "short": "Dysphagia treatment",
+   "text": "Be familiar with treatment options for different causes of dysphagia",
+   "unit": "Esophageal Dysphagia",
+   "parts": []
+  },
+  "Lgi-w10-08.1": {
+   "code": "1",
+   "short": "Acid-lowering drugs",
+   "text": "List the commonly used medications to reduce gastric acid secretion",
+   "unit": "Acid-Lowering, Antiemetic & Prokinetic Drugs",
+   "parts": []
+  },
+  "Lgi-w10-08.2": {
+   "code": "2",
+   "short": "Acid drugs: pharmacology",
+   "text": "Describe the key pharmacological properties of the acid-lowering drugs, including their mechanism of action, most frequent adverse drug reactions (ADRs) and clinically relevant drug-drug interactions (DDIs) associated with the use of these medications",
+   "unit": "Acid-Lowering, Antiemetic & Prokinetic Drugs",
+   "parts": []
+  },
+  "Lgi-w10-08.3": {
+   "code": "3",
+   "short": "Comparing acid drugs",
+   "text": "Compare and contrast the advantages and disadvantages associated with the use of these acid-lowering medications",
+   "unit": "Acid-Lowering, Antiemetic & Prokinetic Drugs",
+   "parts": []
+  },
+  "Lgi-w10-08.4": {
+   "code": "4",
+   "short": "Choosing an acid drug",
+   "text": "Given a clinical scenario, justify the choice of a drug class or agent based on your pharmacological knowledge of these medications",
+   "unit": "Acid-Lowering, Antiemetic & Prokinetic Drugs",
+   "parts": []
+  },
+  "Lgi-w10-08.5": {
+   "code": "5",
+   "short": "Antiemetic drugs",
+   "text": "List the commonly used antiemetic medications",
+   "unit": "Acid-Lowering, Antiemetic & Prokinetic Drugs",
+   "parts": []
+  },
+  "Lgi-w10-08.6": {
+   "code": "6",
+   "short": "Antiemetic mechanisms",
+   "text": "Describe the mechanism of action of the commonly used antiemetic medications relating it with the physiological pathways involved in the pathogenesis of nausea and vomiting",
+   "unit": "Acid-Lowering, Antiemetic & Prokinetic Drugs",
+   "parts": []
+  },
+  "Lgi-w10-08.7": {
+   "code": "7",
+   "short": "Antiemetic side effects",
+   "text": "Explain the physiological/pharmacological basis of the most frequent adverse drug reactions (ADRs) associated with the use of antiemetics",
+   "unit": "Acid-Lowering, Antiemetic & Prokinetic Drugs",
+   "parts": []
+  },
+  "Lgi-w10-08.8": {
+   "code": "8",
+   "short": "Comparing antiemetics",
+   "text": "Compare and contrast the advantages and disadvantages associated with the use of these antiemetic medications",
+   "unit": "Acid-Lowering, Antiemetic & Prokinetic Drugs",
+   "parts": []
+  },
+  "Lgi-w10-08.9": {
+   "code": "9",
+   "short": "Choosing an antiemetic",
+   "text": "Given a clinical scenario, justify the choice of a drug class or agent based on the pathways/receptors involved in the N/V and the pharmacological properties of these medications",
+   "unit": "Acid-Lowering, Antiemetic & Prokinetic Drugs",
+   "parts": []
+  },
+  "Lgi-w10-08.10": {
+   "code": "10",
+   "short": "PUD risk factors",
+   "text": "To be familiar with risk factors for peptic ulcer disease",
+   "unit": "Acid-Lowering, Antiemetic & Prokinetic Drugs",
+   "parts": []
+  },
+  "Lgi-w10-08.11": {
+   "code": "11",
+   "short": "PUD presentation",
+   "text": "To know the typical presentation of peptic ulcer disease",
+   "unit": "Acid-Lowering, Antiemetic & Prokinetic Drugs",
+   "parts": []
+  },
+  "Lgi-w10-08.12": {
+   "code": "12",
+   "short": "PUD treatment algorithm",
+   "text": "Develop a treatment algorithm for peptic ulcer disease",
+   "unit": "Acid-Lowering, Antiemetic & Prokinetic Drugs",
+   "parts": []
+  },
+  "Lgi-w10-08.13": {
+   "code": "13",
+   "short": "Causes of N/V",
+   "text": "Describe common causes of nausea and vomiting",
+   "unit": "Nausea, Vomiting, and Gastroparesis",
+   "parts": []
+  },
+  "Lgi-w10-08.14": {
+   "code": "14",
+   "short": "N/V workup",
+   "text": "Develop an approach to the workup for nausea and vomiting",
+   "unit": "Nausea, Vomiting, and Gastroparesis",
+   "parts": []
+  },
+  "Lgi-w10-08.15": {
+   "code": "15",
+   "short": "Gastroparesis & CVS",
+   "text": "Be familiar with common causes of nausea and vomiting such as gastroparesis and cyclic vomiting syndrome",
+   "unit": "Nausea, Vomiting, and Gastroparesis",
+   "parts": []
+  },
+  "Lgi-w10-09.1": {
+   "code": "1",
+   "short": "Diagnosing GERD",
+   "text": "Learn how to diagnose GERD",
+   "unit": "GERD",
+   "parts": []
+  },
+  "Lgi-w10-09.2": {
+   "code": "2",
+   "short": "Role of endoscopy",
+   "text": "Understand the role of endoscopy in GERD",
+   "unit": "GERD",
+   "parts": []
+  },
+  "Lgi-w10-09.3": {
+   "code": "3",
+   "short": "Alarm symptoms & Barrett's",
+   "text": "Be familiar with alarm symptoms to look for and risk factors for Barrett's",
+   "unit": "GERD",
+   "parts": []
+  },
+  "Lgi-w10-09.4": {
+   "code": "4",
+   "short": "GERD management",
+   "text": "Understand the different management options for GERD",
+   "unit": "GERD",
+   "parts": []
+  },
+  "Lgi-w11-03.1": {
+   "code": "1",
+   "short": "Defining diarrhea",
+   "text": "Define diarrhea and list the causes and classification",
+   "unit": "Diarrhea & Malabsorption",
+   "parts": []
+  },
+  "Lgi-w11-03.2": {
+   "code": "2",
+   "short": "Diarrhea history",
+   "text": "Identify key questions to ask when taking the history of a patient with diarrhea",
+   "unit": "Diarrhea & Malabsorption",
+   "parts": []
+  },
+  "Lgi-w11-03.3": {
+   "code": "3",
+   "short": "Defining malabsorption",
+   "text": "Define malabsorption",
+   "unit": "Diarrhea & Malabsorption",
+   "parts": []
+  },
+  "Lgi-w11-03.4": {
+   "code": "4",
+   "short": "Malabsorption causes",
+   "text": "Know the causes of malabsorption",
+   "unit": "Diarrhea & Malabsorption",
+   "parts": []
+  },
+  "Lgi-w11-03.5": {
+   "code": "5",
+   "short": "Malabsorption presentation",
+   "text": "Know how the various causes of malabsorption will present",
+   "unit": "Diarrhea & Malabsorption",
+   "parts": []
+  },
+  "Lgi-w11-03.6": {
+   "code": "6",
+   "short": "Celiac disease",
+   "text": "Understand the pathogenesis, diagnosis, management and complications of celiac disease",
+   "unit": "Diarrhea & Malabsorption",
+   "parts": []
+  },
+  "Lgi-w11-03.7": {
+   "code": "7",
+   "short": "Digestion vs absorption",
+   "text": "Define digestion and absorption",
+   "unit": "Digestion and Absorption",
+   "parts": []
+  },
+  "Lgi-w11-03.8": {
+   "code": "8",
+   "short": "Carbs, proteins, lipids",
+   "text": "Describe the sites of and processes involved in the digestion and absorption of carbohydrates, proteins and lipids",
+   "unit": "Digestion and Absorption",
+   "parts": []
+  },
+  "Lgi-w11-03.9": {
+   "code": "9",
+   "short": "Vitamins, water, minerals",
+   "text": "Describe the sites of and processes involved in the absorption of vitamins, water, electrolytes and minerals",
+   "unit": "Digestion and Absorption",
+   "parts": []
+  },
+  "Lgi-w11-03.10": {
+   "code": "10",
+   "short": "Physiology to clinic",
+   "text": "Correlate your knowledge of gastrointestinal physiology with clinical conditions",
+   "unit": "Digestion and Absorption",
+   "parts": []
+  },
+  "Lgi-w11-03.11": {
+   "code": "11",
+   "short": "Paediatric diarrhea DDx",
+   "text": "List an appropriate differential diagnosis for a paediatric patient with diarrhea",
+   "unit": "Pediatric Diarrhea",
+   "parts": []
+  },
+  "Lgi-w11-03.12": {
+   "code": "12",
+   "short": "Organic vs functional",
+   "text": "List symptoms or findings that might differentiate an organic versus a functional cause of the diarrhea",
+   "unit": "Pediatric Diarrhea",
+   "parts": []
+  },
+  "Lgi-w11-03.13": {
+   "code": "13",
+   "short": "When to scope or refer",
+   "text": "Describe appropriate investigations to perform and when colonoscopy or GI referral is indicated",
+   "unit": "Pediatric Diarrhea",
+   "parts": []
+  },
+  "Lgi-w11-03.14": {
+   "code": "14",
+   "short": "Managing functional pain",
+   "text": "Describe management strategies for patients presenting with functional symptoms such as IBS",
+   "unit": "Pediatric Diarrhea",
+   "parts": []
+  },
+  "Lgi-w11-04.1": {
+   "code": "1",
+   "short": "Dysphagia workup",
+   "text": "Evaluate a patient presenting with dysphagia: describe appropriate investigations to perform for a patient presenting with dysphagia",
+   "unit": "Luminal GI Malignancies",
+   "parts": []
+  },
+  "Lgi-w11-04.2": {
+   "code": "2",
+   "short": "Esophageal cancer types",
+   "text": "Be aware of the 2 main pathological types of esophageal cancer and how these differ in terms of epidemiology",
+   "unit": "Luminal GI Malignancies",
+   "parts": []
+  },
+  "Lgi-w11-04.3": {
+   "code": "3",
+   "short": "Esophageal cancer signs",
+   "text": "Describe how patients with esophageal cancer present clinically",
+   "unit": "Luminal GI Malignancies",
+   "parts": []
+  },
+  "Lgi-w11-04.4": {
+   "code": "4",
+   "short": "Esophageal prevention",
+   "text": "Be aware of potential ways in which esophageal cancer can be prevented",
+   "unit": "Luminal GI Malignancies",
+   "parts": []
+  },
+  "Lgi-w11-04.5": {
+   "code": "5",
+   "short": "Dyspepsia alarm symptoms",
+   "text": "Evaluate a patient presenting with dyspepsia: recognize alarm symptoms for someone with dyspepsia that require further investigation",
+   "unit": "Luminal GI Malignancies",
+   "parts": []
+  },
+  "Lgi-w11-04.6": {
+   "code": "6",
+   "short": "Gastric cancer types",
+   "text": "Be aware of the main types of gastric cancer",
+   "unit": "Luminal GI Malignancies",
+   "parts": []
+  },
+  "Lgi-w11-04.7": {
+   "code": "7",
+   "short": "Gastric pathogenesis",
+   "text": "Understand the pathogenesis of gastric cancer",
+   "unit": "Luminal GI Malignancies",
+   "parts": []
+  },
+  "Lgi-w11-04.8": {
+   "code": "8",
+   "short": "Gastric prevention",
+   "text": "Be aware of how gastric cancer might be prevented",
+   "unit": "Luminal GI Malignancies",
+   "parts": []
+  },
+  "Lgi-w11-04.9": {
+   "code": "9",
+   "short": "Constipation alarm signs",
+   "text": "Evaluate an adult patient with constipation: list alarm features that warrant further investigation.",
+   "unit": "Luminal GI Malignancies",
+   "parts": []
+  },
+  "Lgi-w11-04.10": {
+   "code": "10",
+   "short": "Abdominal mass workup",
+   "text": "Abdominal mass: order appropriate investigations and imaging tests to further workup the mass.",
+   "unit": "Luminal GI Malignancies",
+   "parts": []
+  },
+  "Lgi-w11-04.11": {
+   "code": "11",
+   "short": "CRC precursors",
+   "text": "Be aware of precursor lesions for CRC and why these are important",
+   "unit": "Luminal GI Malignancies",
+   "parts": []
+  },
+  "Lgi-w11-04.12": {
+   "code": "12",
+   "short": "CRC presentation",
+   "text": "Understand the spectrum of presentation of CRC",
+   "unit": "Luminal GI Malignancies",
+   "parts": []
+  },
+  "Lgi-w11-06.1": {
+   "code": "1",
+   "short": "Constipation epidemiology",
+   "text": "Epidemiology of constipation",
+   "unit": "Constipation & GI Bleeding",
+   "parts": []
+  },
+  "Lgi-w11-06.2": {
+   "code": "2",
+   "short": "Constipation etiologies",
+   "text": "Etiologies of constipation",
+   "unit": "Constipation & GI Bleeding",
+   "parts": []
+  },
+  "Lgi-w11-06.3": {
+   "code": "3",
+   "short": "Organic vs functional",
+   "text": "Use history and physical exam to determine features that help distinguish organic from functional causes of constipation",
+   "unit": "Pediatric Constipation",
+   "parts": []
+  },
+  "Lgi-w11-06.4": {
+   "code": "4",
+   "short": "Pediatric constipation DDx",
+   "text": "Give a differential diagnosis for a pediatric patient with constipation",
+   "unit": "Pediatric Constipation",
+   "parts": []
+  },
+  "Lgi-w11-06.5": {
+   "code": "5",
+   "short": "When to investigate",
+   "text": "Determine when additional investigation is necessary and times where no investigation may be appropriate",
+   "unit": "Pediatric Constipation",
+   "parts": []
+  },
+  "Lgi-w11-06.6": {
+   "code": "6",
+   "short": "Constipation management",
+   "text": "Describe an appropriate management strategy for a patient with constipation",
+   "unit": "Pediatric Constipation",
+   "parts": []
+  },
+  "Lgi-w11-08.1": {
+   "code": "1",
+   "short": "IBD presentations",
+   "text": "Evaluate a patient with diarrhea, abdominal pain, lower GI bleeding, or weight loss",
+   "unit": "IBD, Colorectal Cancer & Liver Disease",
+   "parts": []
+  },
+  "Lgi-w11-08.2": {
+   "code": "2",
+   "short": "Crohn's disease",
+   "text": "Identify common clinical presentations, complications and management options in patients with Crohn's disease",
+   "unit": "IBD, Colorectal Cancer & Liver Disease",
+   "parts": []
+  },
+  "Lgi-w11-08.3": {
+   "code": "3",
+   "short": "Suspected UC",
+   "text": "Identify patients with suspected UC and know when to refer for a scope",
+   "unit": "IBD, Colorectal Cancer & Liver Disease",
+   "parts": []
+  },
+  "Lgi-w11-08.4": {
+   "code": "4",
+   "short": "5-ASA for a UC flare",
+   "text": "Be familiar with starting mesalamine (5-ASA) treatment for a flare",
+   "unit": "IBD, Colorectal Cancer & Liver Disease",
+   "parts": []
+  },
+  "Lgi-w11-08.5": {
+   "code": "5",
+   "short": "Functional GI disorders",
+   "text": "Introduction to functional GI disorders",
+   "unit": "Functional Gut Disorders",
+   "parts": []
+  },
+  "Lgi-w11-08.6": {
+   "code": "6",
+   "short": "IBS pathophysiology",
+   "text": "IBS: approach to pathophysiology",
+   "unit": "Functional Gut Disorders",
+   "parts": []
+  },
+  "Lgi-w11-08.7": {
+   "code": "7",
+   "short": "IBS diagnosis & management",
+   "text": "Approach to diagnosis and management of IBS",
+   "unit": "Functional Gut Disorders",
+   "parts": []
+  },
+  "Lgi-w11-08.8": {
+   "code": "8",
+   "short": "Dyspepsia",
+   "text": "Approach to dyspepsia",
+   "unit": "Functional Gut Disorders",
+   "parts": []
+  },
+  "Lgi-w11-08.9": {
+   "code": "9",
+   "short": "Liver mass framework",
+   "text": "Use a framework to develop a differential diagnosis for a mass lesion in the liver",
+   "unit": "Approach to Liver Masses",
+   "parts": []
+  },
+  "Lgi-w11-08.10": {
+   "code": "10",
+   "short": "Refining the DDx",
+   "text": "Use clinical features and knowledge of pathologic processes to refine the differential diagnosis",
+   "unit": "Approach to Liver Masses",
+   "parts": []
+  },
+  "Lgi-w11-08.11": {
+   "code": "11",
+   "short": "HCC risk factors",
+   "text": "Explain the major risk factors for hepatocellular carcinoma (HCC) and other common liver masses",
+   "unit": "Approach to Liver Masses",
+   "parts": []
+  },
+  "Lgi-w11-08.12": {
+   "code": "12",
+   "short": "HCC spread",
+   "text": "Explain the intra and extrahepatic routes of spread for HCC",
+   "unit": "Approach to Liver Masses",
+   "parts": []
+  },
+  "Lgi-w11-08.13": {
+   "code": "13",
+   "short": "Acute vs chronic hepatitis",
+   "text": "Explain how to differentiate acute from chronic hepatitis",
+   "unit": "Acute Hepatitis",
+   "parts": []
+  },
+  "Lgi-w11-08.14": {
+   "code": "14",
+   "short": "Acute hepatitis DDx",
+   "text": "List a differential diagnosis for acute hepatitis",
+   "unit": "Acute Hepatitis",
+   "parts": []
+  },
+  "Lgi-w11-08.15": {
+   "code": "15",
+   "short": "Acute liver labs",
+   "text": "List and interpret appropriate laboratory tests for specific acute liver diseases",
+   "unit": "Acute Hepatitis",
+   "parts": []
+  },
+  "Lgi-w11-08.16": {
+   "code": "16",
+   "short": "Viral hepatitis",
+   "text": "Evaluate a patient with viral hepatitis",
+   "unit": "Acute Hepatitis",
+   "parts": []
+  },
+  "Lgi-w11-08.17": {
+   "code": "17",
+   "short": "Other acute hepatitis",
+   "text": "Evaluate other causes of acute hepatitis",
+   "unit": "Acute Hepatitis",
+   "parts": []
+  },
+  "Lgi-w11-08.18": {
+   "code": "18",
+   "short": "Fulminant hepatitis",
+   "text": "Outline a management plan for a patient with fulminant hepatitis",
+   "unit": "Acute Hepatitis",
+   "parts": []
+  },
+  "Lgi-w11-09.1": {
+   "code": "1",
+   "short": "Prokinetic mechanisms",
+   "text": "Describe the mechanism of action of the three main classes of prokinetic drugs",
+   "unit": "Antidiarrheal Drugs & GI Pearls",
+   "parts": []
+  },
+  "Lgi-w11-09.2": {
+   "code": "2",
+   "short": "Prokinetic side effects",
+   "text": "Describe the common and serious adverse effects associated with the use of prokinetic drugs",
+   "unit": "Antidiarrheal Drugs & GI Pearls",
+   "parts": []
+  },
+  "Lgi-w11-09.3": {
+   "code": "3",
+   "short": "Prokinetic uses",
+   "text": "List some of the therapeutic uses of the prokinetic drugs",
+   "unit": "Antidiarrheal Drugs & GI Pearls",
+   "parts": []
+  },
+  "Lgi-w11-09.4": {
+   "code": "4",
+   "short": "Antidiarrheal mechanisms",
+   "text": "Describe the mechanisms by which specific and non-specific antidiarrheal drugs improve diarrhea",
+   "unit": "Antidiarrheal Drugs & GI Pearls",
+   "parts": []
+  },
+  "Lgi-w11-09.5": {
+   "code": "5",
+   "short": "Comparing opioid agonists",
+   "text": "Compare the three opioid agonist agents (loperamide, diphenoxylate, eluxadoline) in terms of CNS distribution and adverse effects",
+   "unit": "Antidiarrheal Drugs & GI Pearls",
+   "parts": []
+  },
+  "Lgi-w11-09.6": {
+   "code": "6",
+   "short": "Antidiarrheal cautions",
+   "text": "Describe the overall adverse effects associated with the use of antidiarrheal drugs and their contraindications",
+   "unit": "Antidiarrheal Drugs & GI Pearls",
+   "parts": []
+  },
+  "Lgi-w11-10.1": {
+   "code": "1",
+   "short": "GI bleed presentations",
+   "text": "Describe common clinical presentations of patients with GI bleeding",
+   "unit": "Upper and Lower GI Bleeding",
+   "parts": []
+  },
+  "Lgi-w11-10.2": {
+   "code": "2",
+   "short": "Upper vs lower DDx",
+   "text": "List the differential diagnosis for both upper and lower GI bleeding",
+   "unit": "Upper and Lower GI Bleeding",
+   "parts": []
+  },
+  "Lgi-w11-10.3": {
+   "code": "3",
+   "short": "GI bleed investigation",
+   "text": "Describe the investigation of acute and chronic GI blood loss",
+   "unit": "Upper and Lower GI Bleeding",
+   "parts": []
+  },
+  "Lgi-w11-10.4": {
+   "code": "4",
+   "short": "Acute bleed management",
+   "text": "Outline the initial management of a patient with acute GI bleeding",
+   "unit": "Upper and Lower GI Bleeding",
+   "parts": []
+  },
+  "Lgi-w12-02.1": {
+   "code": "1",
+   "short": "Elevated liver enzymes",
+   "text": "Evaluate a patient with elevated liver enzymes",
+   "unit": "GI Histology & Physiology",
+   "parts": []
+  },
+  "Lgi-w12-02.2": {
+   "code": "2",
+   "short": "Jaundice",
+   "text": "Evaluate a patient presenting with jaundice",
+   "unit": "GI Histology & Physiology",
+   "parts": []
+  },
+  "Lgi-w12-02.3": {
+   "code": "3",
+   "short": "Acute abdominal pain",
+   "text": "Evaluate a patient with acute abdominal pain",
+   "unit": "GI Histology & Physiology",
+   "parts": []
+  },
+  "Lgi-w12-02.4": {
+   "code": "4",
+   "short": "Types of secretions",
+   "text": "Describe the composition and functions of the different types of intestinal secretions (salivary, gastric, pancreatic and biliary)",
+   "unit": "GI Secretion",
+   "parts": []
+  },
+  "Lgi-w12-02.5": {
+   "code": "5",
+   "short": "Secretion stimulants",
+   "text": "Give examples of stimulants of the different types of intestinal secretion",
+   "unit": "GI Secretion",
+   "parts": []
+  },
+  "Lgi-w12-02.6": {
+   "code": "6",
+   "short": "Regulating secretions",
+   "text": "Summarize the key events of the regulation of salivary, pancreatic and biliary secretions",
+   "unit": "GI Secretion",
+   "parts": []
+  },
+  "Lgi-w12-02.7": {
+   "code": "7",
+   "short": "Gastric acid stimulants",
+   "text": "List the major stimulants and mediators of gastric acid secretion",
+   "unit": "GI Secretion",
+   "parts": []
+  },
+  "Lgi-w12-02.8": {
+   "code": "8",
+   "short": "Gastric acid pathways",
+   "text": "Explain the neural, hormonal and paracrine pathways that stimulate and inhibit gastric acid secretion",
+   "unit": "GI Secretion",
+   "parts": []
+  },
+  "Lgi-w12-02.9": {
+   "code": "9",
+   "short": "Phases of acid secretion",
+   "text": "Describe the phases of gastric acid secretion",
+   "unit": "GI Secretion",
+   "parts": []
+  },
+  "Lgi-w12-03.1": {
+   "code": "1",
+   "short": "Function tests vs enzymes",
+   "text": "Differentiate liver function tests from liver enzymes",
+   "unit": "Approach to Abnormal Liver Enzymes",
+   "parts": []
+  },
+  "Lgi-w12-03.2": {
+   "code": "2",
+   "short": "Hepatocellular vs cholestatic",
+   "text": "Differentiate hepatocellular from cholestatic liver enzyme elevation",
+   "unit": "Approach to Abnormal Liver Enzymes",
+   "parts": []
+  },
+  "Lgi-w12-03.3": {
+   "code": "3",
+   "short": "Enzyme elevation DDx",
+   "text": "Develop an appropriate differential diagnosis for hepatocellular and cholestatic enzyme elevation",
+   "unit": "Approach to Abnormal Liver Enzymes",
+   "parts": []
+  },
+  "Lgi-w12-03.4": {
+   "code": "4",
+   "short": "Hepatic vs systemic",
+   "text": "Differentiate primary hepatic from systemic disease",
+   "unit": "Approach to Abnormal Liver Enzymes",
+   "parts": []
+  },
+  "Lgi-w12-03.5": {
+   "code": "5",
+   "short": "Liver imaging",
+   "text": "Identify when imaging of the liver is required and appropriate imaging modality",
+   "unit": "Approach to Abnormal Liver Enzymes",
+   "parts": []
+  },
+  "Lgi-w12-03.6": {
+   "code": "6",
+   "short": "When to refer",
+   "text": "Determine when a referral to a specialist or hospitalization is required, and its urgency, for a patient with elevated enzymes",
+   "unit": "Approach to Abnormal Liver Enzymes",
+   "parts": []
+  },
+  "Lgi-w12-04.1": {
+   "code": "1",
+   "short": "H. pylori",
+   "text": "Describe ways to diagnose H. pylori infection and describe treatment options for it",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.2": {
+   "code": "2",
+   "short": "PUD pathophysiology",
+   "text": "Describe the pathophysiology that may contribute to peptic ulcer disease",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.3": {
+   "code": "3",
+   "short": "Inflamed stomach DDx",
+   "text": "Create a differential diagnosis for an inflamed stomach when presented with a histopathological descriptive diagnosis",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.4": {
+   "code": "4",
+   "short": "Causes of gastritis",
+   "text": "Recognise the common causes of gastritis",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.5": {
+   "code": "5",
+   "short": "Chronic gastritis sequelae",
+   "text": "List potential adverse sequelae of chronic gastritis",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.6": {
+   "code": "6",
+   "short": "Defining peptic ulcer",
+   "text": "Define \"peptic\" ulcer",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.7": {
+   "code": "7",
+   "short": "Benign vs malignant ulcer",
+   "text": "Differentiate benign from malignant ulcers",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.8": {
+   "code": "8",
+   "short": "Ulcer consequences",
+   "text": "Describe potential consequences of peptic ulcers",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.9": {
+   "code": "9",
+   "short": "Cholecystitis",
+   "text": "Describe the pathology of calculous and acalculous cholecystitis",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.10": {
+   "code": "10",
+   "short": "Gallstone complications",
+   "text": "Explain the complications of gallstones, depending on where they are located",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.11": {
+   "code": "11",
+   "short": "Biliary obstruction",
+   "text": "List the major causes of extrahepatic biliary obstruction and state the hepatic consequence if untreated",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.12": {
+   "code": "12",
+   "short": "Biliary atresia",
+   "text": "Describe biliary atresia and explain the need for urgent diagnosis and treatment",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.13": {
+   "code": "13",
+   "short": "IgG4 biliary disease",
+   "text": "Describe IgG4 related biliary disease",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.14": {
+   "code": "14",
+   "short": "Biliary carcinoma",
+   "text": "Describe clinical and histologic features of biliary carcinoma",
+   "unit": "Gastric, Intestinal, Biliary, Pancreatic & Anorectal Pathology",
+   "parts": []
+  },
+  "Lgi-w12-04.15": {
+   "code": "15",
+   "short": "Anal canal anatomy",
+   "text": "Understand the applied anatomy and embryology of the anal canal",
+   "unit": "Anorectal Disease",
+   "parts": []
+  },
+  "Lgi-w12-04.16": {
+   "code": "16",
+   "short": "Anorectal pathologies",
+   "text": "Learn the common pathologies affecting the anorectum including hemorrhoids, fissures, abscesses, fistulas, pruritis ani, anal neoplasms and the treatment of these conditions",
+   "unit": "Anorectal Disease",
+   "parts": []
+  },
+  "Lgi-w12-06.1": {
+   "code": "1",
+   "short": "Cirrhosis pathogenesis",
+   "text": "Describe the pathogenesis of cirrhosis",
+   "unit": "Chronic Liver Failure",
+   "parts": []
+  },
+  "Lgi-w12-06.2": {
+   "code": "2",
+   "short": "Chronic liver DDx",
+   "text": "List the differential diagnosis for chronic liver disease",
+   "unit": "Chronic Liver Failure",
+   "parts": []
+  },
+  "Lgi-w12-06.3": {
+   "code": "3",
+   "short": "Chronic liver labs",
+   "text": "List and interpret appropriate laboratory tests for specific chronic liver diseases",
+   "unit": "Chronic Liver Failure",
+   "parts": []
+  },
+  "Lgi-w12-06.4": {
+   "code": "4",
+   "short": "Variceal bleeding",
+   "text": "Evaluate a patient presenting with variceal bleeding",
+   "unit": "Chronic Liver Failure",
+   "parts": []
+  },
+  "Lgi-w12-06.5": {
+   "code": "5",
+   "short": "Ascites",
+   "text": "Evaluate a patient presenting with ascites",
+   "unit": "Chronic Liver Failure",
+   "parts": []
+  },
+  "Lgi-w12-06.6": {
+   "code": "6",
+   "short": "Hepatic encephalopathy",
+   "text": "Evaluate a patient presenting with hepatic encephalopathy",
+   "unit": "Chronic Liver Failure",
+   "parts": []
+  },
+  "Lgi-w12-07.1": {
+   "code": "1",
+   "short": "Nutritional assessment",
+   "text": "Describe a basic nutritional assessment",
+   "unit": "Clinical Nutrition, GI Hormones & Investigations",
+   "parts": []
+  },
+  "Lgi-w12-07.2": {
+   "code": "2",
+   "short": "GI tract & nutrition",
+   "text": "Review the role that each part of the GI tract has in nutrition",
+   "unit": "Clinical Nutrition, GI Hormones & Investigations",
+   "parts": []
+  },
+  "Lgi-w12-07.3": {
+   "code": "3",
+   "short": "Enteral & parenteral",
+   "text": "Describe the indications and techniques for enteral and parenteral nutrition",
+   "unit": "Clinical Nutrition, GI Hormones & Investigations",
+   "parts": []
+  },
+  "Lgi-w12-07.4": {
+   "code": "4",
+   "short": "Nutritional formulae",
+   "text": "Describe the nutritional formulae one has to augment nutrition in patients with diseases",
+   "unit": "Clinical Nutrition, GI Hormones & Investigations",
+   "parts": []
+  },
+  "Lgi-w12-07.5": {
+   "code": "5",
+   "short": "GI functions",
+   "text": "Describe the primary functions of the gastrointestinal tract",
+   "unit": "Overview of the GI Tract",
+   "parts": []
+  },
+  "Lgi-w12-07.6": {
+   "code": "6",
+   "short": "GI organs",
+   "text": "List the GI tract organs and describe their main functions",
+   "unit": "Overview of the GI Tract",
+   "parts": []
+  },
+  "Lgi-w12-07.7": {
+   "code": "7",
+   "short": "GI wall layers",
+   "text": "Describe the organization of the GI tract and the key components found in each of the functional layers",
+   "unit": "Overview of the GI Tract",
+   "parts": []
+  },
+  "Lgi-w12-07.8": {
+   "code": "8",
+   "short": "GI cell types",
+   "text": "List the main gastrointestinal cell types, the key substances they produce and their functions",
+   "unit": "Overview of the GI Tract",
+   "parts": []
+  },
+  "Lgi-w12-07.9": {
+   "code": "9",
+   "short": "Control of GI function",
+   "text": "Provide one example of endocrine, neural and paracrine control of GI function",
+   "unit": "Overview of the GI Tract",
+   "parts": []
+  },
+  "Lgi-w12-07.10": {
+   "code": "10",
+   "short": "Enteric nervous system",
+   "text": "Describe the overall organization of the enteric nervous system and its functions",
+   "unit": "Overview of the GI Tract",
+   "parts": []
+  },
+  "Lgi-w12-07.11": {
+   "code": "11",
+   "short": "Autonomic effects",
+   "text": "Explain how the sympathetic and parasympathetic nervous system affect GI functions",
+   "unit": "Overview of the GI Tract",
+   "parts": []
+  },
+  "Lgi-w12-07.12": {
+   "code": "12",
+   "short": "GI neurotransmitters",
+   "text": "Summarize the actions of key neurotransmitters in the GI tract",
+   "unit": "Overview of the GI Tract",
+   "parts": []
+  },
+  "Lgi-w12-07.13": {
+   "code": "13",
+   "short": "GI hormones",
+   "text": "List key hormones that mediate GI functions",
+   "unit": "Overview of the GI Tract",
+   "parts": []
+  },
+  "Lgi-w12-07.14": {
+   "code": "14",
+   "short": "GI imaging modalities",
+   "text": "Understand the different imaging modalities used in GI imaging",
+   "unit": "GI Imaging",
+   "parts": []
+  },
+  "Lgi-w12-07.15": {
+   "code": "15",
+   "short": "Modality differences",
+   "text": "Understand the differences between each imaging modality",
+   "unit": "GI Imaging",
+   "parts": []
+  },
+  "Lgi-w12-07.16": {
+   "code": "16",
+   "short": "Imaging indications",
+   "text": "Understand the indications for each imaging modality",
+   "unit": "GI Imaging",
+   "parts": []
+  },
+  "Lgi-w12-07.17": {
+   "code": "17",
+   "short": "Reading an abdominal film",
+   "text": "Obtain a basic approach to abdominal x-rays",
+   "unit": "GI Imaging",
+   "parts": []
+  },
+  "Lgi-w12-07.18": {
+   "code": "18",
+   "short": "Free air",
+   "text": "Learn how to diagnose free air on an abdominal x-ray",
+   "unit": "GI Imaging",
+   "parts": []
+  },
+  "Lgi-w12-07.19": {
+   "code": "19",
+   "short": "SBO on X-ray",
+   "text": "Learn the key features to diagnose a small bowel obstruction on abdominal x-ray",
+   "unit": "GI Imaging",
+   "parts": []
+  },
+  "Lgi-w12-09.1": {
+   "code": "1",
+   "short": "Acute pain DDx",
+   "text": "List a differential diagnosis for a patient presenting with acute abdominal pain",
+   "unit": "Pancreatic Diseases & Malignancies",
+   "parts": []
+  },
+  "Lgi-w12-09.2": {
+   "code": "2",
+   "short": "Acute pancreatitis causes",
+   "text": "List potential causes of acute pancreatitis",
+   "unit": "Pancreatic Diseases & Malignancies",
+   "parts": []
+  },
+  "Lgi-w12-09.3": {
+   "code": "3",
+   "short": "Acute pancreatitis care",
+   "text": "Evaluate and manage a patient with acute pancreatitis",
+   "unit": "Pancreatic Diseases & Malignancies",
+   "parts": []
+  },
+  "Lgi-w12-09.4": {
+   "code": "4",
+   "short": "Chronic abdominal pain",
+   "text": "Evaluate a patient with chronic abdominal pain",
+   "unit": "Pancreatic Diseases & Malignancies",
+   "parts": []
+  },
+  "Lgi-w12-09.5": {
+   "code": "5",
+   "short": "Chronic pancreatitis",
+   "text": "Outline the pathophysiology of chronic pancreatitis and diagnostic pitfalls (malignancy, AIP)",
+   "unit": "Pancreatic Diseases & Malignancies",
+   "parts": []
+  },
+  "Lgi-w12-09.6": {
+   "code": "6",
+   "short": "Acute vs chronic",
+   "text": "Outline differences in the diagnosis and management of acute and chronic pancreatitis",
+   "unit": "Pancreatic Diseases & Malignancies",
+   "parts": []
+  },
+  "Lgi-w12-09.7": {
+   "code": "7",
+   "short": "Pancreatic mass DDx",
+   "text": "Create a differential diagnosis for a pancreatic mass using clinical clues",
+   "unit": "Pancreatic Diseases & Malignancies",
+   "parts": []
+  },
+  "Lgi-w12-09.8": {
+   "code": "8",
+   "short": "Painless jaundice",
+   "text": "Evaluate a patient with painless jaundice and weight loss",
+   "unit": "Pancreatic Diseases & Malignancies",
+   "parts": []
+  },
+  "Lgi-w12-09.9": {
+   "code": "9",
+   "short": "Pancreatic cancer",
+   "text": "Be able to initiate imaging test(s) to diagnose pancreatic cancer and basic options for management",
+   "unit": "Pancreatic Diseases & Malignancies",
+   "parts": []
+  },
+  "Lgi-w12-10.1": {
+   "code": "1",
+   "short": "Direct vs indirect",
+   "text": "Describe the difference between direct and indirect bilirubin",
+   "unit": "Approach to Jaundice",
+   "parts": []
+  },
+  "Lgi-w12-10.2": {
+   "code": "2",
+   "short": "Jaundice DDx",
+   "text": "List a differential diagnosis for a patient presenting with jaundice",
+   "unit": "Approach to Jaundice",
+   "parts": []
+  },
+  "Lgi-w12-10.3": {
+   "code": "3",
+   "short": "Drugs causing jaundice",
+   "text": "Describe medications which may cause jaundice",
+   "unit": "Approach to Jaundice",
+   "parts": []
+  },
+  "Lgi-w12-10.4": {
+   "code": "4",
+   "short": "Imaging obstruction",
+   "text": "Describe imaging modalities to investigate patients with obstructive jaundice",
+   "unit": "Approach to Jaundice",
+   "parts": []
+  },
+  "Lgi-w12-10.5": {
+   "code": "5",
+   "short": "Relieving obstruction",
+   "text": "Describe management options to relieve obstructive jaundice",
+   "unit": "Approach to Jaundice",
+   "parts": []
+  },
+  "Lgi-w13-01.1": {
+   "code": "1",
+   "short": "Common & deadly causes",
+   "text": "Identify common causes of abdominal pain and life threatening causes of abdominal pain",
+   "unit": "Acute Abdomen, Obstruction & Esophageal Disease",
+   "parts": []
+  },
+  "Lgi-w13-01.2": {
+   "code": "2",
+   "short": "Systems causing pain",
+   "text": "Review of systems causing abdominal pain",
+   "unit": "Acute Abdomen, Obstruction & Esophageal Disease",
+   "parts": []
+  },
+  "Lgi-w13-01.3": {
+   "code": "3",
+   "short": "Staying organized",
+   "text": "Develop common approaches to stay organized",
+   "unit": "Acute Abdomen, Obstruction & Esophageal Disease",
+   "parts": []
+  },
+  "Lgi-w13-01.4": {
+   "code": "4",
+   "short": "History & exam",
+   "text": "Review history and physical examination",
+   "unit": "Acute Abdomen, Obstruction & Esophageal Disease",
+   "parts": []
+  },
+  "Lgi-w13-01.5": {
+   "code": "5",
+   "short": "Tests for the cause",
+   "text": "Learn common tests to help identify cause of abdominal pain",
+   "unit": "Acute Abdomen, Obstruction & Esophageal Disease",
+   "parts": []
+  },
+  "Lgi-w13-07.1": {
+   "code": "1",
+   "short": "Definitions & anatomy",
+   "text": "Appendicitis vs diverticulitis: definitions and anatomy",
+   "unit": "Appendicitis and Diverticular Disease",
+   "parts": []
+  },
+  "Lgi-w13-07.2": {
+   "code": "2",
+   "short": "Presentation",
+   "text": "Appendicitis vs diverticulitis: presentation",
+   "unit": "Appendicitis and Diverticular Disease",
+   "parts": []
+  },
+  "Lgi-w13-07.3": {
+   "code": "3",
+   "short": "Investigations",
+   "text": "Appendicitis vs diverticulitis: investigations",
+   "unit": "Appendicitis and Diverticular Disease",
+   "parts": []
+  },
+  "Lgi-w13-07.4": {
+   "code": "4",
+   "short": "Treatment",
+   "text": "Appendicitis vs diverticulitis: treatment",
+   "unit": "Appendicitis and Diverticular Disease",
+   "parts": []
+  },
+  "Lgi-w13-07.5": {
+   "code": "5",
+   "short": "Diverticular stricture",
+   "text": "Diverticular stricture",
+   "unit": "Appendicitis and Diverticular Disease",
+   "parts": []
+  },
+  "Lgi-w13-07.6": {
+   "code": "6",
+   "short": "Diverticular bleeding",
+   "text": "Diverticular bleeding",
+   "unit": "Appendicitis and Diverticular Disease",
+   "parts": []
+  },
+  "Lgi-w13-07.7": {
+   "code": "7",
+   "short": "Appendiceal neoplasm",
+   "text": "Appendiceal neoplasm",
+   "unit": "Appendicitis and Diverticular Disease",
+   "parts": []
+  },
+  "Lgu-w14-03.1": {
+   "code": "1",
+   "short": "Kidney functions",
+   "text": "List 4 basic functions of the kidney",
+   "unit": "Functional Anatomy of the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-03.2": {
+   "code": "2",
+   "short": "Kidney anatomy",
+   "text": "Identify the basic anatomical features of the kidney",
+   "unit": "Functional Anatomy of the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-03.3": {
+   "code": "3",
+   "short": "Glomerulus & nephron",
+   "text": "Describe the different parts of the glomerulus and nephron segments in their proper order",
+   "unit": "Functional Anatomy of the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-03.4": {
+   "code": "4",
+   "short": "Filtration barrier",
+   "text": "List the components of the urinary filtration barrier",
+   "unit": "Functional Anatomy of the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-03.5": {
+   "code": "5",
+   "short": "Juxtaglomerular apparatus",
+   "text": "Summarize how the juxtaglomerular apparatus works to modify the glomerular filtration rate",
+   "unit": "Functional Anatomy of the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-03.6": {
+   "code": "6",
+   "short": "RAAS & sodium",
+   "text": "Describe how the renin-angiotensin-aldosterone system helps regulate sodium handling by the kidney",
+   "unit": "Functional Anatomy of the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-04.1": {
+   "code": "1",
+   "short": "Filtration & GFR",
+   "text": "Describe glomerular filtration and the glomerular filtration rate.",
+   "unit": "GFR Physiology",
+   "parts": []
+  },
+  "Lgu-w14-04.2": {
+   "code": "2",
+   "short": "Starling forces",
+   "text": "Describe how Starling forces influence fluid movement a) between capillaries and interstitial fluid and b) between capillaries and Bowman's capsule",
+   "unit": "GFR Physiology",
+   "parts": []
+  },
+  "Lgu-w14-04.3": {
+   "code": "3",
+   "short": "Autoregulation",
+   "text": "Understand how the body can regulate its own GFR under various conditions",
+   "unit": "GFR Physiology",
+   "parts": []
+  },
+  "Lgu-w14-04.4": {
+   "code": "4",
+   "short": "Afferent & efferent tone",
+   "text": "Understand how constriction and dilation of the afferent and efferent arterioles influence the glomerular filtration rate",
+   "unit": "GFR Physiology",
+   "parts": []
+  },
+  "Lgu-w14-04.5": {
+   "code": "5",
+   "short": "RAAS defends GFR",
+   "text": "Understand how the body can activate renin-angiotensin-aldosterone axis to help defend GFR",
+   "unit": "GFR Physiology",
+   "parts": []
+  },
+  "Lgu-w14-04.6": {
+   "code": "6",
+   "short": "Juxtaglomerular apparatus",
+   "text": "Summarize how the juxtaglomerular apparatus works to modify the GFR",
+   "unit": "GFR Physiology",
+   "parts": []
+  },
+  "Lgu-w14-06.1": {
+   "code": "1",
+   "short": "Reabsorption & secretion",
+   "text": "Describe how reabsorption of solute and water from the tubule into the bloodstream, and secretion of solutes from the bloodstream into the tubule, are key aspects of nephron function",
+   "unit": "Reabsorption and Secretion: A Trip Down the Tubule",
+   "parts": []
+  },
+  "Lgu-w14-06.2": {
+   "code": "2",
+   "short": "Na/K ATPase",
+   "text": "Understand the pivotal role of Na/K ATPase in establishing and maintaining gradients for these processes",
+   "unit": "Reabsorption and Secretion: A Trip Down the Tubule",
+   "parts": []
+  },
+  "Lgu-w14-06.3": {
+   "code": "3",
+   "short": "Tubule components",
+   "text": "List the various components of the renal tubule and how they function to help generate urine",
+   "unit": "Reabsorption and Secretion: A Trip Down the Tubule",
+   "parts": []
+  },
+  "Lgu-w14-06.4": {
+   "code": "4",
+   "short": "Role of each segment",
+   "text": "See how each part of the tubule plays a different role in reabsorption and secretion of solutes and fluid",
+   "unit": "Reabsorption and Secretion: A Trip Down the Tubule",
+   "parts": []
+  },
+  "Lgu-w14-06.5": {
+   "code": "5",
+   "short": "Diuretics & disease",
+   "text": "Understand how these roles are important in health and disease, and how diuretics and other medications influence them",
+   "unit": "Reabsorption and Secretion: A Trip Down the Tubule",
+   "parts": []
+  },
+  "Lgu-w14-06.6": {
+   "code": "6",
+   "short": "Medullary gradient",
+   "text": "Understand the importance of each part of the tubule in establishing and maintaining solute gradients between cortex and medulla",
+   "unit": "Reabsorption and Secretion: A Trip Down the Tubule",
+   "parts": []
+  },
+  "Lgu-w14-06.7": {
+   "code": "7",
+   "short": "Countercurrent",
+   "text": "Be able to describe countercurrent multiplication and its importance in both diluting and concentrating the urine",
+   "unit": "Reabsorption and Secretion: A Trip Down the Tubule",
+   "parts": []
+  },
+  "Lgu-w14-07.1": {
+   "code": "1",
+   "short": "Sodium sets ECF volume",
+   "text": "Understand the pivotal importance of total body sodium as the determinant of ECF volume",
+   "unit": "Sodium Handling by the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-07.2": {
+   "code": "2",
+   "short": "Volume sensors & RAAS",
+   "text": "Review some of the body's sensors of ECF volume and how they activate the renin-angiotensin-aldosterone system (RAAS)",
+   "unit": "Sodium Handling by the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-07.3": {
+   "code": "3",
+   "short": "RAAS & sodium",
+   "text": "Describe how the RAAS helps regulate sodium handling by the kidney",
+   "unit": "Sodium Handling by the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-07.4": {
+   "code": "4",
+   "short": "Tubular sodium transport",
+   "text": "Describe mechanisms of tubular transport of sodium in the kidney",
+   "unit": "Sodium Handling by the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-07.5": {
+   "code": "5",
+   "short": "Effective volume signals",
+   "text": "Have a limited understanding of the signals and effector mechanisms that regulate total body sodium in response to changes in effective circulating ECF volume",
+   "unit": "Sodium Handling by the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-08.1": {
+   "code": "1",
+   "short": "Sodium & volume status",
+   "text": "Describe the concept of total body sodium as it relates to ECF volume status",
+   "unit": "Edema and Volume Status",
+   "parts": []
+  },
+  "Lgu-w14-08.2": {
+   "code": "2",
+   "short": "Edema mechanisms",
+   "text": "Understand the mechanisms of edema formation, recalling Starling forces",
+   "unit": "Edema and Volume Status",
+   "parts": []
+  },
+  "Lgu-w14-08.3": {
+   "code": "3",
+   "short": "House's Law",
+   "text": "Learn and recall House's Law",
+   "unit": "Edema and Volume Status",
+   "parts": []
+  },
+  "Lgu-w14-08.4": {
+   "code": "4",
+   "short": "Volume exam findings",
+   "text": "List physical exam findings of ECF volume expansion and ECF volume contraction",
+   "unit": "Edema and Volume Status",
+   "parts": []
+  },
+  "Lgu-w14-08.5": {
+   "code": "5",
+   "short": "Fluid shifts",
+   "text": "Understand how fluid shifts between the intracellular and extracellular compartments, and between the interstitial and intravascular spaces",
+   "unit": "Edema and Volume Status",
+   "parts": []
+  },
+  "Lgu-w14-09.1": {
+   "code": "1",
+   "short": "Collecting tubule & ADH",
+   "text": "Describe how the collecting tubule, in the presence or absence of antidiuretic hormone, plays a key role in handling of free water",
+   "unit": "Water Handling by the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-09.2": {
+   "code": "2",
+   "short": "ADH action & release",
+   "text": "Describe the mechanism of action of ADH and list factors that promote or inhibit its release",
+   "unit": "Water Handling by the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-09.3": {
+   "code": "3",
+   "short": "Extremes of urine",
+   "text": "Understand what is required to make the most concentrated and the most dilute urine possible",
+   "unit": "Water Handling by the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-09.4": {
+   "code": "4",
+   "short": "Path of ultrafiltrate",
+   "text": "Follow the path of ultrafiltrate passing through the tubule, and see the effects of countercurrent multiplication and ADH on the ultimate urine osmolality",
+   "unit": "Water Handling by the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-09.5": {
+   "code": "5",
+   "short": "Hyper- & hyponatremia",
+   "text": "Understand the terms hypernatremia and hyponatremia",
+   "unit": "Water Handling by the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-09.6": {
+   "code": "6",
+   "short": "Water, not sodium",
+   "text": "Recognize that, despite having high or low serum sodium concentration, and \"natrium\" in their names, these are actually problems of too little or too much water respectively",
+   "unit": "Water Handling by the Kidney",
+   "parts": []
+  },
+  "Lgu-w14-10.1": {
+   "code": "1",
+   "short": "Hypernatremia causes",
+   "text": "Describe the pathophysiology of hypernatremia, and list the main causes and differential diagnoses",
+   "unit": "Hyponatremia and Hypernatremia",
+   "parts": []
+  },
+  "Lgu-w14-10.2": {
+   "code": "2",
+   "short": "Hypernatremia labs",
+   "text": "Interpret the plasma osmolality, urine electrolytes and urine osmolality in patients suffering from hypernatremia",
+   "unit": "Hyponatremia and Hypernatremia",
+   "parts": []
+  },
+  "Lgu-w14-10.3": {
+   "code": "3",
+   "short": "Water deficit",
+   "text": "Calculate the water deficit in patients suffering from hypernatremia",
+   "unit": "Hyponatremia and Hypernatremia",
+   "parts": []
+  },
+  "Lgu-w14-10.4": {
+   "code": "4",
+   "short": "Hyponatremia causes",
+   "text": "Describe the pathophysiology of hyponatremia, and list the main causes and differential diagnoses",
+   "unit": "Hyponatremia and Hypernatremia",
+   "parts": []
+  },
+  "Lgu-w14-10.5": {
+   "code": "5",
+   "short": "Hyponatremia labs",
+   "text": "Interpret the plasma osmolality, urine electrolytes and urine osmolality in patients suffering from hyponatremia",
+   "unit": "Hyponatremia and Hypernatremia",
+   "parts": []
+  },
+  "Lgu-w14-11.1": {
+   "code": "1",
+   "short": "Terms & anion gap",
+   "text": "Review some of the terminology around acid-base disorders, including discussion of the anion gap (AG)",
+   "unit": "Acid Base Disturbances",
+   "parts": []
+  },
+  "Lgu-w14-11.2": {
+   "code": "2",
+   "short": "Renal mechanisms & RTA",
+   "text": "Understand and review the renal mechanisms of maintenance of acid-base homeostasis, including renal tubular acidosis (RTA)",
+   "unit": "Acid Base Disturbances",
+   "parts": []
+  },
+  "Lgu-w14-11.3": {
+   "code": "3",
+   "short": "Expected compensation",
+   "text": "Look at the arterial blood gas (ABG) to see the expected response of the kidneys to a primary lung problem, and vice versa",
+   "unit": "Acid Base Disturbances",
+   "parts": []
+  },
+  "Lgu-w14-11.4": {
+   "code": "4",
+   "short": "Finding the disorder",
+   "text": "Choose laboratory investigations for acidemia and alkalemia that will identify the primary disorder",
+   "unit": "Acid Base Disturbances",
+   "parts": []
+  },
+  "Lgu-w14-11.5": {
+   "code": "5",
+   "short": "Mixed disorders",
+   "text": "Recognize that sometimes more than one abnormality may be at work",
+   "unit": "Acid Base Disturbances",
+   "parts": []
+  },
+  "Lgu-w14-11.6": {
+   "code": "6",
+   "short": "AGMA vs NAGMA",
+   "text": "Understand diagnosis and treatment of anion gap and non-anion gap metabolic acidosis (AGMA and NAGMA)",
+   "unit": "Acid Base Disturbances",
+   "parts": []
+  },
+  "Lgu-w14-11.7": {
+   "code": "7",
+   "short": "Osmolal gap",
+   "text": "Learn importance of osmolal gap in cases of possible poisoning with toxic alcohols",
+   "unit": "Acid Base Disturbances",
+   "parts": []
+  },
+  "Lgu-w14-11.8": {
+   "code": "8",
+   "short": "Managing acidemia",
+   "text": "Construct an effective management plan for patients suffering from acidemia",
+   "unit": "Acid Base Disturbances",
+   "parts": []
+  },
+  "Lgu-w14-11.9": {
+   "code": "9",
+   "short": "Metabolic alkalosis",
+   "text": "Understand diagnosis of metabolic alkalosis, and the role of aldosterone (or things that mimic its effects)",
+   "unit": "Acid Base Disturbances",
+   "parts": []
+  },
+  "Lgu-w14-11.10": {
+   "code": "10",
+   "short": "Managing alkalemia",
+   "text": "Construct an effective management plan for patients suffering from alkalemia",
+   "unit": "Acid Base Disturbances",
+   "parts": []
+  },
+  "Lgu-w14-11.11": {
+   "code": "11",
+   "short": "Aldosterone & the CCD",
+   "text": "Review the effect of aldosterone on the kidney, particularly the CCD",
+   "unit": "Acid Base Disturbances",
+   "parts": []
+  },
+  "Lgu-w14-11.12": {
+   "code": "12",
+   "short": "Reading an ABG",
+   "text": "Examine an arterial blood gas and electrolyte panel and recognize the presence of the acid-base disorder and describe pathophysiology",
+   "unit": "Acid Base Disturbances",
+   "parts": []
+  },
+  "Lgu-w14-12.1": {
+   "code": "1",
+   "short": "Why K+ is regulated",
+   "text": "Understand the importance of tightly regulating K+ in the ECF",
+   "unit": "Potassium Handling by the Kidney: Hypokalemia and Hyperkalemia",
+   "parts": []
+  },
+  "Lgu-w14-12.2": {
+   "code": "2",
+   "short": "Spotting a K+ disorder",
+   "text": "Recognize the presence of a K+ disorder and describe the pathophysiology",
+   "unit": "Potassium Handling by the Kidney: Hypokalemia and Hyperkalemia",
+   "parts": []
+  },
+  "Lgu-w14-12.3": {
+   "code": "3",
+   "short": "K+ differential",
+   "text": "Interpret the history and clinical exam to develop a differential diagnosis for hypokalemia and hyperkalemia",
+   "unit": "Potassium Handling by the Kidney: Hypokalemia and Hyperkalemia",
+   "parts": []
+  },
+  "Lgu-w14-12.4": {
+   "code": "4",
+   "short": "Tests for the cause",
+   "text": "Choose additional tests that can help distinguish between the causes of hypokalemia and hyperkalemia",
+   "unit": "Potassium Handling by the Kidney: Hypokalemia and Hyperkalemia",
+   "parts": []
+  },
+  "Lgu-w14-12.5": {
+   "code": "5",
+   "short": "Hypokalemia approach",
+   "text": "Recognize hypokalemia, generate a differential diagnosis and an approach to treatment",
+   "unit": "Potassium Handling by the Kidney: Hypokalemia and Hyperkalemia",
+   "parts": []
+  },
+  "Lgu-w14-12.6": {
+   "code": "6",
+   "short": "Hypokalemia emergency",
+   "text": "Prioritize emergency measures in patients with life threatening hypokalemia",
+   "unit": "Potassium Handling by the Kidney: Hypokalemia and Hyperkalemia",
+   "parts": []
+  },
+  "Lgu-w14-12.7": {
+   "code": "7",
+   "short": "Hyperkalemia approach",
+   "text": "Recognize hyperkalemia, generate a differential diagnosis and an approach to treatment",
+   "unit": "Potassium Handling by the Kidney: Hypokalemia and Hyperkalemia",
+   "parts": []
+  },
+  "Lgu-w14-12.8": {
+   "code": "8",
+   "short": "Pseudohyperkalemia",
+   "text": "Appreciate laboratory errors causing 'pseudohyperkalemia'",
+   "unit": "Potassium Handling by the Kidney: Hypokalemia and Hyperkalemia",
+   "parts": []
+  },
+  "Lgu-w14-12.9": {
+   "code": "9",
+   "short": "Hyperkalemia emergency",
+   "text": "Prioritize emergency measures in patients with life threatening hyperkalemia",
+   "unit": "Potassium Handling by the Kidney: Hypokalemia and Hyperkalemia",
+   "parts": []
+  },
+  "Lgu-w14-13.1": {
+   "code": "1",
+   "short": "Colloids vs crystalloids",
+   "text": "List the differences between colloids and crystalloids",
+   "unit": "IV Fluids",
+   "parts": []
+  },
+  "Lgu-w14-13.2": {
+   "code": "2",
+   "short": "Where fluids go",
+   "text": "Describe how various intravenous solutions distribute themselves throughout the extracellular and intracellular compartments of the body",
+   "unit": "IV Fluids",
+   "parts": []
+  },
+  "Lgu-w14-13.3": {
+   "code": "3",
+   "short": "Choosing a fluid",
+   "text": "Understand how and why to use different intravenous fluids to achieve clinical objectives",
+   "unit": "IV Fluids",
+   "parts": []
+  },
+  "Lgu-w14-13.4": {
+   "code": "4",
+   "short": "How much fluid",
+   "text": "Learn some practical tips on how much fluid to use in different situations",
+   "unit": "IV Fluids",
+   "parts": []
+  },
+  "Lgu-w15-02.1": {
+   "code": "1",
+   "short": "Estimating GFR",
+   "text": "List the various ways glomerular filtration rate can be estimated and the advantages and disadvantages of each test",
+   "unit": "Measurement of Renal Function",
+   "parts": []
+  },
+  "Lgu-w15-02.2": {
+   "code": "2",
+   "short": "Urinalysis",
+   "text": "Understand how the urinalysis is a very useful tool to evaluate renal pathology",
+   "unit": "Measurement of Renal Function",
+   "parts": []
+  },
+  "Lgu-w15-02.3": {
+   "code": "3",
+   "short": "Renal imaging",
+   "text": "Understand the utility of various imaging techniques: ultrasound, CT, MRI, nuclear medicine scans",
+   "unit": "Measurement of Renal Function",
+   "parts": []
+  },
+  "Lgu-w15-02.4": {
+   "code": "4",
+   "short": "Renal biopsy",
+   "text": "List the indications and contraindications to performing a renal biopsy",
+   "unit": "Measurement of Renal Function",
+   "parts": []
+  },
+  "Lgu-w15-03.1": {
+   "code": "1",
+   "short": "Proteinuria cause",
+   "text": "Interpret clinical findings to determine cause of proteinuria",
+   "unit": "Hematuria and Proteinuria",
+   "parts": []
+  },
+  "Lgu-w15-03.2": {
+   "code": "2",
+   "short": "Proteinuria tests",
+   "text": "Determine further laboratory and imaging tests that may be necessary to evaluate proteinuria",
+   "unit": "Hematuria and Proteinuria",
+   "parts": []
+  },
+  "Lgu-w15-03.3": {
+   "code": "3",
+   "short": "Proteinuria management",
+   "text": "Construct a management plan for patients with proteinuria, including when to refer for consultation",
+   "unit": "Hematuria and Proteinuria",
+   "parts": []
+  },
+  "Lgu-w15-03.4": {
+   "code": "4",
+   "short": "Hematuria cause",
+   "text": "Interpret clinical findings to determine cause of hematuria",
+   "unit": "Hematuria and Proteinuria",
+   "parts": []
+  },
+  "Lgu-w15-03.5": {
+   "code": "5",
+   "short": "Hematuria tests",
+   "text": "Determine further laboratory and imaging tests that may be necessary to evaluate hematuria",
+   "unit": "Hematuria and Proteinuria",
+   "parts": []
+  },
+  "Lgu-w15-03.6": {
+   "code": "6",
+   "short": "Emergent causes, RPGN",
+   "text": "Prioritize patients who have emergent causes of hematuria and proteinuria, for example patients with rapidly progressive glomerulonephritis",
+   "unit": "Hematuria and Proteinuria",
+   "parts": []
+  },
+  "Lgu-w15-03.7": {
+   "code": "7",
+   "short": "Hematuria management",
+   "text": "Construct a management plan for patients with hematuria including when to refer for consultation",
+   "unit": "Hematuria and Proteinuria",
+   "parts": []
+  },
+  "Lgu-w15-04.1": {
+   "code": "1",
+   "short": "AKI: history & exam",
+   "text": "Interpret the history and physical exam of a patient to determine the cause of acute kidney disease in your patient",
+   "unit": "Acute Kidney Injury",
+   "parts": []
+  },
+  "Lgu-w15-04.2": {
+   "code": "2",
+   "short": "Renal causes of AKI",
+   "text": "Interpret the history and physical exam of a patient to determine the cause of acute kidney disease in your patient focusing on \"Renal Causes\"",
+   "unit": "Acute Kidney Injury",
+   "parts": []
+  },
+  "Lgu-w15-04.3": {
+   "code": "3",
+   "short": "AKI tests",
+   "text": "Recommend further imaging tests and lab tests that will help determine both the cause and underlying complications associated with acute kidney disease",
+   "unit": "Acute Kidney Injury",
+   "parts": []
+  },
+  "Lgu-w15-04.4": {
+   "code": "4",
+   "short": "AKI management",
+   "text": "Construct an effective initial management plan",
+   "unit": "Acute Kidney Injury",
+   "parts": []
+  },
+  "Lgu-w15-04.5": {
+   "code": "5",
+   "short": "Urgent dialysis",
+   "text": "Identify the reasons for initiating urgent dialysis in patients with acute kidney injury",
+   "unit": "Acute Kidney Injury",
+   "parts": []
+  },
+  "Lgu-w15-05.1": {
+   "code": "1",
+   "short": "CKD: history & exam",
+   "text": "Interpret the history and physical exam of a patient to determine the cause of chronic kidney disease in your patient",
+   "unit": "Chronic Kidney Disease",
+   "parts": []
+  },
+  "Lgu-w15-05.2": {
+   "code": "2",
+   "short": "CKD tests",
+   "text": "Recommend further imaging tests and lab tests that will help determine both the cause and underlying complications associated with chronic kidney disease",
+   "unit": "Chronic Kidney Disease",
+   "parts": []
+  },
+  "Lgu-w15-05.3": {
+   "code": "3",
+   "short": "CKD management",
+   "text": "Construct a management plan that both manages the metabolic complications of chronic kidney disease but also slows the progression of chronic kidney disease",
+   "unit": "Chronic Kidney Disease",
+   "parts": []
+  },
+  "Lgu-w15-05.4": {
+   "code": "4",
+   "short": "CKD referral",
+   "text": "Determine if the patient with chronic kidney disease needs to be referred for consultation",
+   "unit": "Chronic Kidney Disease",
+   "parts": []
+  },
+  "Lgu-w15-06.1": {
+   "code": "1",
+   "short": "Defining nephropathy",
+   "text": "Define diabetic nephropathy",
+   "unit": "Diabetic Nephropathy",
+   "parts": []
+  },
+  "Lgu-w15-06.2": {
+   "code": "2",
+   "short": "Proteinuria & eGFR risk",
+   "text": "Recognize the importance of both proteinuria and eGFR when determining risk of end stage renal disease",
+   "unit": "Diabetic Nephropathy",
+   "parts": []
+  },
+  "Lgu-w15-06.3": {
+   "code": "3",
+   "short": "Medication pillars",
+   "text": "List the medication pillars that one must consider when treating diabetic nephropathy",
+   "unit": "Diabetic Nephropathy",
+   "parts": []
+  },
+  "Lgu-w15-07.1": {
+   "code": "1",
+   "short": "Why transplant",
+   "text": "Describe the reasons kidney transplantation should be considered the preferred choice of renal replacement therapy in the absence of contraindications",
+   "unit": "Kidney Transplantation",
+   "parts": []
+  },
+  "Lgu-w15-07.2": {
+   "code": "2",
+   "short": "AKI after transplant",
+   "text": "Evaluate patients with kidney transplantation who present with acute kidney injury with clinical examination and appropriate laboratory and imaging tests",
+   "unit": "Kidney Transplantation",
+   "parts": []
+  },
+  "Lgu-w15-07.3": {
+   "code": "3",
+   "short": "Immunosuppression risks",
+   "text": "Recognize the common complications of immunosuppression",
+   "unit": "Kidney Transplantation",
+   "parts": []
+  },
+  "Lgu-w16-01.1": {
+   "code": "1",
+   "short": "Causes of dysuria",
+   "text": "Distinguish between infectious and non-infectious causes of dysuria in your patient",
+   "unit": "Urinary Tract Infections",
+   "parts": []
+  },
+  "Lgu-w16-01.2": {
+   "code": "2",
+   "short": "Tests for dysuria",
+   "text": "Determine further tests as necessary to make the diagnosis in a patient suffering with dysuria and urinary frequency",
+   "unit": "Urinary Tract Infections",
+   "parts": []
+  },
+  "Lgu-w16-01.3": {
+   "code": "3",
+   "short": "Dysuria differential",
+   "text": "Use your clinical examination and appropriate investigations to determine the differential diagnosis of dysuria in your patient",
+   "unit": "Urinary Tract Infections",
+   "parts": []
+  },
+  "Lgu-w16-01.4": {
+   "code": "4",
+   "short": "Dysuria management",
+   "text": "Determine the management plan for your patient suffering with dysuria, urgency and urinary frequency",
+   "unit": "Urinary Tract Infections",
+   "parts": []
+  },
+  "Lgu-w16-03.1": {
+   "code": "1",
+   "short": "Outlet obstruction & BPH",
+   "text": "Define bladder outlet obstruction and its relationship to BPH and discuss its prevalence in the aging male",
+   "unit": "Benign Prostate Disorders: Prostatitis and BPH",
+   "parts": []
+  },
+  "Lgu-w16-03.2": {
+   "code": "2",
+   "short": "Assessing LUTS",
+   "text": "Review the clinical diagnosis and differential diagnosis of bladder outlet obstruction and the assessment of men presenting with lower urinary tract symptoms (LUTS)",
+   "unit": "Benign Prostate Disorders: Prostatitis and BPH",
+   "parts": []
+  },
+  "Lgu-w16-03.3": {
+   "code": "3",
+   "short": "BPH in primary care",
+   "text": "Describe a practical approach to the management of BPH in primary care and indications for urological referral",
+   "unit": "Benign Prostate Disorders: Prostatitis and BPH",
+   "parts": []
+  },
+  "Lgu-w16-04.1": {
+   "code": "1",
+   "short": "Early detection",
+   "text": "Discuss the pros/cons of early detection of prostate cancer",
+   "unit": "Prostate Cancer",
+   "parts": []
+  },
+  "Lgu-w16-04.2": {
+   "code": "2",
+   "short": "Steps of diagnosis",
+   "text": "Outline the steps of prostate cancer diagnosis",
+   "unit": "Prostate Cancer",
+   "parts": []
+  },
+  "Lgu-w16-04.3": {
+   "code": "3",
+   "short": "PSA",
+   "text": "Define PSA and discuss the different reasons for a PSA to be elevated",
+   "unit": "Prostate Cancer",
+   "parts": []
+  },
+  "Lgu-w16-04.4": {
+   "code": "4",
+   "short": "Treatment options",
+   "text": "Describe basic treatment options for prostate cancer, both early and advanced",
+   "unit": "Prostate Cancer",
+   "parts": []
+  },
+  "Lgu-w16-04.5": {
+   "code": "5",
+   "short": "Advanced sequelae",
+   "text": "Discuss the sequelae of advanced prostate cancer, including spinal cord compression",
+   "unit": "Prostate Cancer",
+   "parts": []
+  },
+  "Lgu-w16-05.1": {
+   "code": "1",
+   "short": "Acute scrotal pain",
+   "text": "To conduct appropriate history for acute scrotal/testicular pain with possible mass and to formulate a differential diagnosis and management plan",
+   "unit": "Approach to Scrotal Pain and Masses",
+   "parts": []
+  },
+  "Lgu-w16-05.2": {
+   "code": "2",
+   "short": "Sub-acute scrotal pain",
+   "text": "To conduct appropriate history for sub-acute or less acute scrotal/testicular pain with possible mass and to formulate a differential diagnosis and management plan",
+   "unit": "Approach to Scrotal Pain and Masses",
+   "parts": []
+  },
+  "Lgu-w16-05.3": {
+   "code": "3",
+   "short": "Malignant vs benign",
+   "text": "To become familiarized with clinical features suggestive of a testicular malignancy versus a benign lesion",
+   "unit": "Approach to Scrotal Pain and Masses",
+   "parts": []
+  },
+  "Lgu-w16-05.4": {
+   "code": "4",
+   "short": "Testicular cancer workup",
+   "text": "To initiate investigations for a suspected testicular malignancy",
+   "unit": "Approach to Scrotal Pain and Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.1": {
+   "code": "1",
+   "short": "Renal mass history & exam",
+   "text": "Describe the relevant history and physical exam of a patient with a renal mass",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.2": {
+   "code": "2",
+   "short": "Initial investigations",
+   "text": "Describe the initial investigations for a renal mass",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.3": {
+   "code": "3",
+   "short": "Referral to urology",
+   "text": "Indications for referral of a patient with a renal mass to a urologist",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.4": {
+   "code": "4",
+   "short": "Renal mass imaging",
+   "text": "Review the different imaging modalities during the work up of a renal mass",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.5": {
+   "code": "5",
+   "short": "Small renal mass",
+   "text": "Define a small renal mass.",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.6": {
+   "code": "6",
+   "short": "Kidney cancer staging",
+   "text": "Understand the staging system for kidney cancers.",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.7": {
+   "code": "7",
+   "short": "Renal mass biopsy",
+   "text": "Understand the indications for a renal mass biopsy.",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.8": {
+   "code": "8",
+   "short": "Small mass management",
+   "text": "Understand the management options for a small renal mass.",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.9": {
+   "code": "9",
+   "short": "Benign renal tumours",
+   "text": "Describe the types of benign renal tumours",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.10": {
+   "code": "10",
+   "short": "RCC subtypes",
+   "text": "Describe the different subtypes of renal cell carcinoma",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.11": {
+   "code": "11",
+   "short": "Hereditary syndromes",
+   "text": "Describe the molecular basis of hereditary kidney cancer syndromes",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.12": {
+   "code": "12",
+   "short": "Genetic evaluation",
+   "text": "Discuss indications for genetic evaluation of kidney cancer patients",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.13": {
+   "code": "13",
+   "short": "Advanced presentation",
+   "text": "Recognize the presentation of advanced kidney cancer",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-06.14": {
+   "code": "14",
+   "short": "Advanced treatment",
+   "text": "Discuss the treatment options for advanced kidney cancer",
+   "unit": "Approach to Renal Masses",
+   "parts": []
+  },
+  "Lgu-w16-07.1": {
+   "code": "1",
+   "short": "Urothelial history",
+   "text": "To take a relevant history for possible urothelial cancer of the urinary tract",
+   "unit": "Urothelial Cancer",
+   "parts": []
+  },
+  "Lgu-w16-07.2": {
+   "code": "2",
+   "short": "Presentation & risks",
+   "text": "Recognize presentation and risk factors for urothelial cancer",
+   "unit": "Urothelial Cancer",
+   "parts": []
+  },
+  "Lgu-w16-07.3": {
+   "code": "3",
+   "short": "Urothelial workup",
+   "text": "Order appropriate investigations in the diagnosis for urothelial cancer",
+   "unit": "Urothelial Cancer",
+   "parts": []
+  },
+  "Lgu-w16-07.4": {
+   "code": "4",
+   "short": "Urothelial treatment",
+   "text": "Understand the treatment options for urothelial carcinoma: bladder cancer, non-muscle invasive (NMIBC) and muscle-invasive (MIBC), and upper tract urothelial carcinoma",
+   "unit": "Urothelial Cancer",
+   "parts": []
+  },
+  "Lgu-w16-08.1": {
+   "code": "1",
+   "short": "Childhood hypertension",
+   "text": "Prevalence of hypertension in children",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.2": {
+   "code": "2",
+   "short": "Diagnostic challenges",
+   "text": "Challenges in diagnosing hypertension in children",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.3": {
+   "code": "3",
+   "short": "Child vs adult thresholds",
+   "text": "Difference in thresholds for diagnosing hypertension in children vs. in adults",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.4": {
+   "code": "4",
+   "short": "Diagnosing child HTN",
+   "text": "Nuances and process of diagnosing hypertension in children",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.5": {
+   "code": "5",
+   "short": "Hypertension stages",
+   "text": "Diagnosing hypertension stages after making a diagnosis of hypertension",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.6": {
+   "code": "6",
+   "short": "Plan by stage",
+   "text": "Planning investigations and treatment according to the hypertension stages",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.7": {
+   "code": "7",
+   "short": "Swelling DDx",
+   "text": "Understanding the differential diagnosis of renal swelling of short duration",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.8": {
+   "code": "8",
+   "short": "Swelling diagnosis",
+   "text": "Approach to the diagnosis of renal swelling of short duration",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.9": {
+   "code": "9",
+   "short": "Swelling physiology",
+   "text": "Understanding the underlying physiological principles",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.10": {
+   "code": "10",
+   "short": "AKI causes in children",
+   "text": "Identifying common etiologies of acute kidney injury (AKI)",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.11": {
+   "code": "11",
+   "short": "AKI management",
+   "text": "Principles to manage AKI",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.12": {
+   "code": "12",
+   "short": "Nephrotic causes",
+   "text": "Understanding common etiologies of nephrotic syndrome in children",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.13": {
+   "code": "13",
+   "short": "Nephrotic treatment",
+   "text": "Investigating and treating a child with nephrotic syndrome",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.14": {
+   "code": "14",
+   "short": "Nephritic causes",
+   "text": "To understand common etiologies of nephritic syndrome",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-08.15": {
+   "code": "15",
+   "short": "Nephritic treatment",
+   "text": "Treatment principles for managing nephritic syndrome",
+   "unit": "Special Issues in Pediatric Nephrology",
+   "parts": []
+  },
+  "Lgu-w16-09.1": {
+   "code": "1",
+   "short": "Undescended testis",
+   "text": "Describe the diagnosis and management of undescended testis",
+   "unit": "Special Issues in Pediatric Urology",
+   "parts": []
+  },
+  "Lgu-w16-09.2": {
+   "code": "2",
+   "short": "Acute scrotum in children",
+   "text": "Describe an approach to acute scrotal pain in children",
+   "unit": "Special Issues in Pediatric Urology",
+   "parts": []
+  },
+  "Lgu-w16-09.3": {
+   "code": "3",
+   "short": "Phimosis",
+   "text": "Describe the diagnosis and management of phimosis",
+   "unit": "Special Issues in Pediatric Urology",
+   "parts": []
+  },
+  "Lgu-w16-09.4": {
+   "code": "4",
+   "short": "Enuresis",
+   "text": "Describe the management of enuresis",
+   "unit": "Special Issues in Pediatric Urology",
+   "parts": []
+  },
+  "Lgu-w16-09.5": {
+   "code": "5",
+   "short": "Vesicoureteral reflux",
+   "text": "Describe the pathophysiology, diagnosis and management of vesicoureteral reflux",
+   "unit": "Special Issues in Pediatric Urology",
+   "parts": []
+  },
+  "Lgu-w17-01.1": {
+   "code": "1",
+   "short": "Incontinence DDx",
+   "text": "Interpret the history and physical exam of a patient that would help you develop a differential diagnosis for urinary incontinence",
+   "unit": "Incontinence and Voiding Dysfunction",
+   "parts": []
+  },
+  "Lgu-w17-01.2": {
+   "code": "2",
+   "short": "Incontinence tests",
+   "text": "Determine appropriate laboratory and radiological investigations for a patient with urinary incontinence",
+   "unit": "Incontinence and Voiding Dysfunction",
+   "parts": []
+  },
+  "Lgu-w17-01.3": {
+   "code": "3",
+   "short": "Incontinence management",
+   "text": "Construct an appropriate management plan for a patient with urinary incontinence/voiding dysfunction",
+   "unit": "Incontinence and Voiding Dysfunction",
+   "parts": []
+  },
+  "Lgu-w17-01.4": {
+   "code": "4",
+   "short": "When to refer",
+   "text": "Determine when a patient with urinary incontinence/voiding dysfunction should be referred for consultation",
+   "unit": "Incontinence and Voiding Dysfunction",
+   "parts": []
+  },
+  "Lgu-w17-02.1": {
+   "code": "1",
+   "short": "Stone presentation",
+   "text": "The clinical presentation of a patient with a renal/ureteral calculus",
+   "unit": "Nephrolithiasis",
+   "parts": []
+  },
+  "Lgu-w17-02.2": {
+   "code": "2",
+   "short": "Acute colic in the ER",
+   "text": "The ER management of the patient with acute colic",
+   "unit": "Nephrolithiasis",
+   "parts": []
+  },
+  "Lgu-w17-02.3": {
+   "code": "3",
+   "short": "Stone epidemiology",
+   "text": "The epidemiology of urinary stone disease",
+   "unit": "Nephrolithiasis",
+   "parts": []
+  },
+  "Lgu-w17-02.4": {
+   "code": "4",
+   "short": "Why the stone formed",
+   "text": "The investigations employed to determine the cause(s) of stone formation",
+   "unit": "Nephrolithiasis",
+   "parts": []
+  },
+  "Lgu-w17-02.5": {
+   "code": "5",
+   "short": "Stone prevention",
+   "text": "Dietary and medical strategies for stone prevention",
+   "unit": "Nephrolithiasis",
+   "parts": []
+  },
+  "Lgu-w17-02.6": {
+   "code": "6",
+   "short": "Surgical options",
+   "text": "Surgical treatment options for urinary stones: percutaneous nephrolithotomy (PCNL), shock wave lithotripsy (SWL), ureteroscopy",
+   "unit": "Nephrolithiasis",
+   "parts": []
+  },
+  "Lgu-w17-03.1": {
+   "code": "1",
+   "short": "Replacement therapies",
+   "text": "Identify treatment options for patients with end stage renal disease and recognize the advantages and disadvantages of different forms of renal replacement therapies",
+   "unit": "Renal Replacement Therapies",
+   "parts": []
+  },
+  "Lresp-w6-03.1": {
+   "code": "1",
+   "short": "Weibel airway model",
+   "text": "Weibel model of airways",
+   "unit": "Ventilation, Lung Mechanics, Gas Transport and ABGs",
+   "parts": []
+  },
+  "Lresp-w6-03.2": {
+   "code": "2",
+   "short": "Lung volumes & ventilation",
+   "text": "Measuring lung volumes and alveolar ventilation",
+   "unit": "Ventilation, Lung Mechanics, Gas Transport and ABGs",
+   "parts": []
+  },
+  "Lresp-w6-03.3": {
+   "code": "3",
+   "short": "Lung mechanics & airflow",
+   "text": "Lung mechanics, airflow, airway resistance",
+   "unit": "Ventilation, Lung Mechanics, Gas Transport and ABGs",
+   "parts": []
+  },
+  "Lresp-w6-03.4": {
+   "code": "4",
+   "short": "Respiratory control",
+   "text": "Respiratory control and chemoreceptors",
+   "unit": "Ventilation, Lung Mechanics, Gas Transport and ABGs",
+   "parts": []
+  },
+  "Lresp-w6-03.5": {
+   "code": "5",
+   "short": "Spirometry",
+   "text": "Review the basic performance of spirometry",
+   "unit": "Pulmonary Function Testing",
+   "parts": []
+  },
+  "Lresp-w6-03.6": {
+   "code": "6",
+   "short": "Static lung volumes",
+   "text": "Review the basic performance of static lung volume measurement",
+   "unit": "Pulmonary Function Testing",
+   "parts": []
+  },
+  "Lresp-w6-03.7": {
+   "code": "7",
+   "short": "Diffusion capacity",
+   "text": "Review the basic performance of diffusion capacity",
+   "unit": "Pulmonary Function Testing",
+   "parts": []
+  },
+  "Lresp-w6-03.8": {
+   "code": "8",
+   "short": "Obstructive pattern",
+   "text": "Identify common lung disease patterns: obstructive",
+   "unit": "Pulmonary Function Testing",
+   "parts": []
+  },
+  "Lresp-w6-03.9": {
+   "code": "9",
+   "short": "Restrictive pattern",
+   "text": "Identify common lung disease patterns: restrictive (both intra- and extra-parenchymal)",
+   "unit": "Pulmonary Function Testing",
+   "parts": []
+  },
+  "Lresp-w6-03.10": {
+   "code": "10",
+   "short": "Vascular pattern",
+   "text": "Identify common lung disease patterns: that of the pulmonary vasculature",
+   "unit": "Pulmonary Function Testing",
+   "parts": []
+  },
+  "Lresp-w6-06.1": {
+   "code": "1",
+   "short": "Definitions & impact",
+   "text": "Understand the definitions, epidemiology and societal impact of obstructive lung diseases",
+   "unit": "Obstructive and Restrictive Lung Disease",
+   "parts": []
+  },
+  "Lresp-w6-06.2": {
+   "code": "2",
+   "short": "Spirometry of obstruction",
+   "text": "Identify spirometric patterns in obstructive airway disease",
+   "unit": "Obstructive and Restrictive Lung Disease",
+   "parts": []
+  },
+  "Lresp-w6-06.3": {
+   "code": "3",
+   "short": "Dynamic hyperinflation",
+   "text": "Define the basic physiology and pathophysiology of obstructive airway diseases and understand the concept of dynamic hyperinflation",
+   "unit": "Obstructive and Restrictive Lung Disease",
+   "parts": []
+  },
+  "Lresp-w6-06.4": {
+   "code": "4",
+   "short": "Treatment strategies",
+   "text": "Define treatment strategies for obstructive lung diseases based on underlying pathophysiology",
+   "unit": "Obstructive and Restrictive Lung Disease",
+   "parts": []
+  },
+  "Lresp-w6-07.1": {
+   "code": "1",
+   "short": "Pleura anatomy & histology",
+   "text": "Describe the basic anatomy and histology of the pleura",
+   "unit": "Pleura and Mediastinum Pathology",
+   "parts": []
+  },
+  "Lresp-w6-07.2": {
+   "code": "2",
+   "short": "Mediastinum anatomy",
+   "text": "Describe the basic anatomy and histology of the mediastinum",
+   "unit": "Pleura and Mediastinum Pathology",
+   "parts": []
+  },
+  "Lresp-w6-07.3": {
+   "code": "3",
+   "short": "Pleura & mediastinum DDx",
+   "text": "Develop a differential for pathologic processes in the pleura and mediastinum",
+   "unit": "Pleura and Mediastinum Pathology",
+   "parts": []
+  },
+  "Lresp-w7-02.1": {
+   "code": "1",
+   "short": "Oxygen transport",
+   "text": "Review some of the fundamentals of gas transport with a focus on oxygen transportation.",
+   "unit": "Structure and Function of the Lung — Gas Exchange",
+   "parts": []
+  },
+  "Lresp-w7-02.2": {
+   "code": "2",
+   "short": "Hypoxia vs hypoxemia",
+   "text": "Define terms relevant to hypoxia and hypoxemia.",
+   "unit": "Structure and Function of the Lung — Gas Exchange",
+   "parts": []
+  },
+  "Lresp-w7-02.3": {
+   "code": "3",
+   "short": "Causes of hypoxia",
+   "text": "Describe the major categories of the causes of hypoxia as well as provide examples of pathologies for each.",
+   "unit": "Structure and Function of the Lung — Gas Exchange",
+   "parts": []
+  },
+  "Lresp-w7-02.4": {
+   "code": "4",
+   "short": "Normal lung histology",
+   "text": "Provide you a basic understanding of the normal histology of the lung and airway.",
+   "unit": "Histology of the Lungs and Airway",
+   "parts": []
+  },
+  "Lresp-w7-02.5": {
+   "code": "5",
+   "short": "Histology & lung disease",
+   "text": "Show you how an understanding of basic histology relates to diseases of the lung.",
+   "unit": "Histology of the Lungs and Airway",
+   "parts": []
+  },
+  "Lresp-w7-02.6": {
+   "code": "6",
+   "short": "Team approach to PH",
+   "text": "Recognize the unique multi-disciplinary collaborative approach to a rare disease",
+   "unit": "Pulmonary Hypertension",
+   "parts": []
+  },
+  "Lresp-w7-02.7": {
+   "code": "7",
+   "short": "PH manifestations",
+   "text": "Understand the clinical manifestations and impact of PH",
+   "unit": "Pulmonary Hypertension",
+   "parts": []
+  },
+  "Lresp-w7-02.8": {
+   "code": "8",
+   "short": "Diagnosing PH causes",
+   "text": "Be able to diagnose specific causes of PH",
+   "unit": "Pulmonary Hypertension",
+   "parts": []
+  },
+  "Lresp-w7-02.9": {
+   "code": "9",
+   "short": "Managing PH",
+   "text": "Be able to contribute to the management of patients with PH",
+   "unit": "Pulmonary Hypertension",
+   "parts": []
+  },
+  "Lresp-w7-07.1": {
+   "code": "1",
+   "short": "Imaging modalities",
+   "text": "Highlight different modalities of thoracic imaging",
+   "unit": "Chest Radiology and Rhinology",
+   "parts": []
+  },
+  "Lresp-w7-07.2": {
+   "code": "2",
+   "short": "Chest X-ray",
+   "text": "Discuss chest x-ray",
+   "unit": "Chest Radiology and Rhinology",
+   "parts": []
+  },
+  "Lresp-w7-07.3": {
+   "code": "3",
+   "short": "Thoracic anatomy",
+   "text": "Review thoracic anatomy",
+   "unit": "Chest Radiology and Rhinology",
+   "parts": []
+  },
+  "Lresp-w7-07.4": {
+   "code": "4",
+   "short": "Reading a chest X-ray",
+   "text": "Develop an approach to chest x-ray interpretation",
+   "unit": "Chest Radiology and Rhinology",
+   "parts": []
+  },
+  "Lresp-w8-02.1": {
+   "code": "1",
+   "short": "Host defenses",
+   "text": "List host defenses that protect from developing pneumonia",
+   "unit": "Pneumonia, Tuberculosis and Upper Respiratory Infections",
+   "parts": []
+  },
+  "Lresp-w8-02.2": {
+   "code": "2",
+   "short": "Signs & symptoms",
+   "text": "Identify signs and symptoms of pneumonia",
+   "unit": "Pneumonia, Tuberculosis and Upper Respiratory Infections",
+   "parts": []
+  },
+  "Lresp-w8-02.3": {
+   "code": "3",
+   "short": "Risks & comorbidities",
+   "text": "Understand risk factors and relevant comorbidities",
+   "unit": "Pneumonia, Tuberculosis and Upper Respiratory Infections",
+   "parts": []
+  },
+  "Lresp-w8-02.4": {
+   "code": "4",
+   "short": "Diagnosis & radiology",
+   "text": "Describe diagnostic and radiologic features of pneumonias",
+   "unit": "Pneumonia, Tuberculosis and Upper Respiratory Infections",
+   "parts": []
+  },
+  "Lresp-w8-02.5": {
+   "code": "5",
+   "short": "Organisms by setting",
+   "text": "Compare common organisms for typical, atypical, community-acquired, and nosocomial pneumonia",
+   "unit": "Pneumonia, Tuberculosis and Upper Respiratory Infections",
+   "parts": []
+  },
+  "Lresp-w8-02.6": {
+   "code": "6",
+   "short": "Pneumonia management",
+   "text": "Understand the management of pneumonia, including main classes of antibiotics used for treatment",
+   "unit": "Pneumonia, Tuberculosis and Upper Respiratory Infections",
+   "parts": []
+  },
+  "Lresp-w8-02.7": {
+   "code": "7",
+   "short": "Pneumonia complications",
+   "text": "List pneumonia complications",
+   "unit": "Pneumonia, Tuberculosis and Upper Respiratory Infections",
+   "parts": []
+  },
+  "Lresp-w8-02.8": {
+   "code": "8",
+   "short": "TB organism",
+   "text": "Tuberculosis: Mycobacterium tuberculosis",
+   "unit": "Tuberculosis and NTM",
+   "parts": []
+  },
+  "Lresp-w8-02.9": {
+   "code": "9",
+   "short": "TB epidemiology",
+   "text": "Tuberculosis: epidemiology",
+   "unit": "Tuberculosis and NTM",
+   "parts": []
+  },
+  "Lresp-w8-02.10": {
+   "code": "10",
+   "short": "TB natural history",
+   "text": "Tuberculosis: natural history",
+   "unit": "Tuberculosis and NTM",
+   "parts": []
+  },
+  "Lresp-w8-02.11": {
+   "code": "11",
+   "short": "TB diagnosis",
+   "text": "Tuberculosis: diagnosis",
+   "unit": "Tuberculosis and NTM",
+   "parts": []
+  },
+  "Lresp-w8-02.12": {
+   "code": "12",
+   "short": "TB treatment",
+   "text": "Tuberculosis: treatment",
+   "unit": "Tuberculosis and NTM",
+   "parts": []
+  },
+  "Lresp-w8-02.13": {
+   "code": "13",
+   "short": "MTB vs NTM",
+   "text": "Tuberculosis: MTB vs NTM",
+   "unit": "Tuberculosis and NTM",
+   "parts": []
+  },
+  "Lresp-w8-04.1": {
+   "code": "1",
+   "short": "Nodule differential",
+   "text": "Identify a differential diagnosis for pulmonary nodule(s)",
+   "unit": "Lung Nodules and Masses",
+   "parts": []
+  },
+  "Lresp-w8-04.2": {
+   "code": "2",
+   "short": "Solitary nodule risk",
+   "text": "Outline the risk assessment for a patient with a solitary pulmonary nodule",
+   "unit": "Lung Nodules and Masses",
+   "parts": []
+  },
+  "Lresp-w8-04.3": {
+   "code": "3",
+   "short": "High-risk nodule",
+   "text": "Outline the diagnostic/management approach for a high-risk nodule",
+   "unit": "Lung Nodules and Masses",
+   "parts": []
+  },
+  "Lresp-w8-04.4": {
+   "code": "4",
+   "short": "Staging a lung mass",
+   "text": "Outline the basic approach to staging and diagnosis of a lung mass",
+   "unit": "Lung Nodules and Masses",
+   "parts": []
+  },
+  "Lresp-w8-04.5": {
+   "code": "5",
+   "short": "Treating NSCLC",
+   "text": "Outline the basic approach to treatment of non-small cell cancers",
+   "unit": "Lung Nodules and Masses",
+   "parts": []
+  },
+  "Lresp-w8-04.6": {
+   "code": "6",
+   "short": "Airway causes",
+   "text": "Identify airway and structural causes of hemoptysis: bronchitis/bronchiectasis",
+   "unit": "Hemoptysis",
+   "parts": []
+  },
+  "Lresp-w8-04.7": {
+   "code": "7",
+   "short": "Infectious causes",
+   "text": "Recognize common infectious causes of hemoptysis",
+   "unit": "Hemoptysis",
+   "parts": []
+  },
+  "Lresp-w8-04.8": {
+   "code": "8",
+   "short": "Alveolar causes",
+   "text": "Identify alveolar causes of hemoptysis",
+   "unit": "Hemoptysis",
+   "parts": []
+  },
+  "Lresp-w8-04.9": {
+   "code": "9",
+   "short": "Vascular causes",
+   "text": "Identify vascular causes of hemoptysis",
+   "unit": "Hemoptysis",
+   "parts": []
+  },
+  "Lresp-w8-04.10": {
+   "code": "10",
+   "short": "Hemoptysis workup",
+   "text": "Select diagnostic and therapeutic investigations required in a patient with hemoptysis",
+   "unit": "Hemoptysis",
+   "parts": []
+  },
+  "Lresp-w8-04.11": {
+   "code": "11",
+   "short": "Role of CT",
+   "text": "Outline the role of CT scans for the management of hemoptysis",
+   "unit": "Hemoptysis",
+   "parts": []
+  },
+  "Lresp-w8-04.12": {
+   "code": "12",
+   "short": "Role of bronchoscopy",
+   "text": "Outline the role of bronchoscopy for the management of hemoptysis",
+   "unit": "Hemoptysis",
+   "parts": []
+  },
+  "Lresp-w8-04.13": {
+   "code": "13",
+   "short": "Treatment by cause",
+   "text": "Briefly review therapeutic options for different etiologies",
+   "unit": "Hemoptysis",
+   "parts": []
+  },
+  "Lresp-w8-06.1": {
+   "code": "1",
+   "short": "Airway drug classes",
+   "text": "Review the classes and mechanisms of action of drugs used for airway diseases: bronchodilators, anti-inflammatory drugs, monoclonal antibodies",
+   "unit": "Asthma Drugs, Pediatric Asthma and Treatment Review",
+   "parts": []
+  },
+  "Lresp-w8-06.2": {
+   "code": "2",
+   "short": "Adverse effects",
+   "text": "Understand the potential adverse effects of these drugs",
+   "unit": "Asthma Drugs, Pediatric Asthma and Treatment Review",
+   "parts": []
+  },
+  "Lresp-w8-06.3": {
+   "code": "3",
+   "short": "Drug interactions",
+   "text": "Identify the potential for drug-drug interactions",
+   "unit": "Asthma Drugs, Pediatric Asthma and Treatment Review",
+   "parts": []
+  },
+  "Lresp-w8-06.4": {
+   "code": "4",
+   "short": "Paediatric asthma",
+   "text": "Describe the pathophysiology, diagnosis and management of paediatric asthma",
+   "unit": "Asthma Drugs, Pediatric Asthma and Treatment Review",
+   "parts": []
+  },
+  "Lresp-w8-06.5": {
+   "code": "5",
+   "short": "Preschool asthma",
+   "text": "Differentiate a history suggestive of, describe the clinical diagnosis and management of preschool asthma",
+   "unit": "Asthma Drugs, Pediatric Asthma and Treatment Review",
+   "parts": []
+  },
+  "Lresp-w8-06.6": {
+   "code": "6",
+   "short": "CF cases",
+   "text": "Tackle some case presentations: discuss real-life CF cases",
+   "unit": "Cystic Fibrosis",
+   "parts": []
+  },
+  "Lresp-w8-06.7": {
+   "code": "7",
+   "short": "Early diagnosis",
+   "text": "Timing is (almost) everything: emphasize importance of timely diagnosis and intervention",
+   "unit": "Cystic Fibrosis",
+   "parts": []
+  },
+  "Lresp-w8-06.8": {
+   "code": "8",
+   "short": "CF essentials",
+   "text": "Review 'the usual' CF stats: epidemiology, pathophysiology, diagnosis, management",
+   "unit": "Cystic Fibrosis",
+   "parts": []
+  },
+  "Lresp-w8-06.9": {
+   "code": "9",
+   "short": "CF practical pearls",
+   "text": "Examine practical pearls for CF in 2026: focus on newborn screening, new therapies, prognosis",
+   "unit": "Cystic Fibrosis",
+   "parts": []
+  }
+ },
+ "lecture_objectives": {
+  "cardio-w1-01": [
+   "Lcardio-w1-01.1",
+   "Lcardio-w1-01.2",
+   "Lcardio-w1-01.3",
+   "Lcardio-w1-01.4",
+   "Lcardio-w1-01.5",
+   "Lcardio-w1-01.6",
+   "Lcardio-w1-01.7",
+   "Lcardio-w1-01.8"
+  ],
+  "cardio-w1-04": [
+   "Lcardio-w1-04.1",
+   "Lcardio-w1-04.2",
+   "Lcardio-w1-04.3",
+   "Lcardio-w1-04.4"
+  ],
+  "cardio-w1-05": [
+   "Lcardio-w1-05.1",
+   "Lcardio-w1-05.2",
+   "Lcardio-w1-05.3",
+   "Lcardio-w1-05.4"
+  ],
+  "cardio-w1-07": [
+   "Lcardio-w1-07.1",
+   "Lcardio-w1-07.2",
+   "Lcardio-w1-07.3",
+   "Lcardio-w1-07.4",
+   "Lcardio-w1-07.5",
+   "Lcardio-w1-07.6",
+   "Lcardio-w1-07.7",
+   "Lcardio-w1-07.8"
+  ],
+  "cardio-w1-08": [
+   "Lcardio-w1-08.1",
+   "Lcardio-w1-08.2",
+   "Lcardio-w1-08.3",
+   "Lcardio-w1-08.4",
+   "Lcardio-w1-08.5",
+   "Lcardio-w1-08.6",
+   "Lcardio-w1-08.7",
+   "Lcardio-w1-08.8",
+   "Lcardio-w1-08.9",
+   "Lcardio-w1-08.10"
+  ],
+  "cardio-w2-01": [
+   "Lcardio-w2-01.1",
+   "Lcardio-w2-01.2",
+   "Lcardio-w2-01.3",
+   "Lcardio-w2-01.4"
+  ],
+  "cardio-w2-02": [
+   "Lcardio-w2-02.1",
+   "Lcardio-w2-02.2",
+   "Lcardio-w2-02.3",
+   "Lcardio-w2-02.4",
+   "Lcardio-w2-02.5",
+   "Lcardio-w2-02.6",
+   "Lcardio-w2-02.7",
+   "Lcardio-w2-02.8",
+   "Lcardio-w2-02.9",
+   "Lcardio-w2-02.10",
+   "Lcardio-w2-02.11",
+   "Lcardio-w2-02.12"
+  ],
+  "cardio-w2-03": [
+   "Lcardio-w2-03.1",
+   "Lcardio-w2-03.2",
+   "Lcardio-w2-03.3",
+   "Lcardio-w2-03.4",
+   "Lcardio-w2-03.5",
+   "Lcardio-w2-03.6",
+   "Lcardio-w2-03.7",
+   "Lcardio-w2-03.8"
+  ],
+  "cardio-w2-04": [
+   "Lcardio-w2-04.1",
+   "Lcardio-w2-04.2",
+   "Lcardio-w2-04.3"
+  ],
+  "cardio-w2-05": [
+   "Lcardio-w2-05.1",
+   "Lcardio-w2-05.2",
+   "Lcardio-w2-05.3"
+  ],
+  "cardio-w2-07": [
+   "Lcardio-w2-07.1",
+   "Lcardio-w2-07.2",
+   "Lcardio-w2-07.3",
+   "Lcardio-w2-07.4",
+   "Lcardio-w2-07.5",
+   "Lcardio-w2-07.6",
+   "Lcardio-w2-07.7"
+  ],
+  "cardio-w2-09": [
+   "Lcardio-w2-09.1",
+   "Lcardio-w2-09.2",
+   "Lcardio-w2-09.3",
+   "Lcardio-w2-09.4",
+   "Lcardio-w2-09.5",
+   "Lcardio-w2-09.6",
+   "Lcardio-w2-09.7"
+  ],
+  "cardio-w3-03": [
+   "Lcardio-w3-03.1",
+   "Lcardio-w3-03.2",
+   "Lcardio-w3-03.3",
+   "Lcardio-w3-03.4"
+  ],
+  "cardio-w3-04": [
+   "Lcardio-w3-04.1",
+   "Lcardio-w3-04.2",
+   "Lcardio-w3-04.3",
+   "Lcardio-w3-04.4",
+   "Lcardio-w3-04.5",
+   "Lcardio-w3-04.6",
+   "Lcardio-w3-04.7",
+   "Lcardio-w3-04.8",
+   "Lcardio-w3-04.9",
+   "Lcardio-w3-04.10",
+   "Lcardio-w3-04.11",
+   "Lcardio-w3-04.12",
+   "Lcardio-w3-04.13",
+   "Lcardio-w3-04.14",
+   "Lcardio-w3-04.15",
+   "Lcardio-w3-04.16"
+  ],
+  "cardio-w3-06": [
+   "Lcardio-w3-06.1",
+   "Lcardio-w3-06.2",
+   "Lcardio-w3-06.3",
+   "Lcardio-w3-06.4",
+   "Lcardio-w3-06.5",
+   "Lcardio-w3-06.6"
+  ],
+  "cardio-w3-07": [
+   "Lcardio-w3-07.1",
+   "Lcardio-w3-07.2",
+   "Lcardio-w3-07.3",
+   "Lcardio-w3-07.4",
+   "Lcardio-w3-07.5",
+   "Lcardio-w3-07.6",
+   "Lcardio-w3-07.7",
+   "Lcardio-w3-07.8"
+  ],
+  "cardio-w4-01": [
+   "Lcardio-w4-01.1",
+   "Lcardio-w4-01.2",
+   "Lcardio-w4-01.3",
+   "Lcardio-w4-01.4",
+   "Lcardio-w4-01.5",
+   "Lcardio-w4-01.6",
+   "Lcardio-w4-01.7",
+   "Lcardio-w4-01.8",
+   "Lcardio-w4-01.9",
+   "Lcardio-w4-01.10",
+   "Lcardio-w4-01.11",
+   "Lcardio-w4-01.12",
+   "Lcardio-w4-01.13",
+   "Lcardio-w4-01.14"
+  ],
+  "cardio-w4-05": [
+   "Lcardio-w4-05.1",
+   "Lcardio-w4-05.2",
+   "Lcardio-w4-05.3",
+   "Lcardio-w4-05.4"
+  ],
+  "cardio-w4-09": [
+   "Lcardio-w4-09.1",
+   "Lcardio-w4-09.2",
+   "Lcardio-w4-09.3",
+   "Lcardio-w4-09.4"
+  ],
+  "cardio-w5-01": [
+   "Lcardio-w5-01.1",
+   "Lcardio-w5-01.2",
+   "Lcardio-w5-01.3",
+   "Lcardio-w5-01.4"
+  ],
+  "cardio-w5-02": [
+   "Lcardio-w5-02.1",
+   "Lcardio-w5-02.2",
+   "Lcardio-w5-02.3",
+   "Lcardio-w5-02.4",
+   "Lcardio-w5-02.5",
+   "Lcardio-w5-02.6",
+   "Lcardio-w5-02.7"
+  ],
+  "cardio-w5-03": [
+   "Lcardio-w5-03.1",
+   "Lcardio-w5-03.2",
+   "Lcardio-w5-03.3",
+   "Lcardio-w5-03.4"
+  ],
+  "cardio-w5-04": [
+   "Lcardio-w5-04.1",
+   "Lcardio-w5-04.2",
+   "Lcardio-w5-04.3",
+   "Lcardio-w5-04.4"
+  ],
+  "cardio-w5-05": [
+   "Lcardio-w5-05.1",
+   "Lcardio-w5-05.2",
+   "Lcardio-w5-05.3",
+   "Lcardio-w5-05.4"
+  ],
+  "cardio-w5-06": [
+   "Lcardio-w5-06.1",
+   "Lcardio-w5-06.2",
+   "Lcardio-w5-06.3",
+   "Lcardio-w5-06.4",
+   "Lcardio-w5-06.5",
+   "Lcardio-w5-06.6",
+   "Lcardio-w5-06.7",
+   "Lcardio-w5-06.8",
+   "Lcardio-w5-06.9"
+  ],
+  "ent-w9-03": [
+   "Lent-w9-03.1",
+   "Lent-w9-03.2",
+   "Lent-w9-03.3",
+   "Lent-w9-03.4",
+   "Lent-w9-03.5",
+   "Lent-w9-03.6"
+  ],
+  "ent-w9-04": [
+   "Lent-w9-04.1",
+   "Lent-w9-04.2",
+   "Lent-w9-04.3",
+   "Lent-w9-04.4",
+   "Lent-w9-04.5",
+   "Lent-w9-04.6",
+   "Lent-w9-04.7",
+   "Lent-w9-04.8"
+  ],
+  "ent-w9-05": [
+   "Lent-w9-05.1",
+   "Lent-w9-05.2",
+   "Lent-w9-05.3",
+   "Lent-w9-05.4",
+   "Lent-w9-05.5",
+   "Lent-w9-05.6"
+  ],
+  "ent-w9-06": [
+   "Lent-w9-06.1"
+  ],
+  "ent-w9-07": [
+   "Lent-w9-07.1",
+   "Lent-w9-07.2"
+  ],
+  "gi-w10-04": [
+   "Lgi-w10-04.1",
+   "Lgi-w10-04.2",
+   "Lgi-w10-04.3",
+   "Lgi-w10-04.4"
+  ],
+  "gi-w10-08": [
+   "Lgi-w10-08.1",
+   "Lgi-w10-08.2",
+   "Lgi-w10-08.3",
+   "Lgi-w10-08.4",
+   "Lgi-w10-08.5",
+   "Lgi-w10-08.6",
+   "Lgi-w10-08.7",
+   "Lgi-w10-08.8",
+   "Lgi-w10-08.9",
+   "Lgi-w10-08.10",
+   "Lgi-w10-08.11",
+   "Lgi-w10-08.12",
+   "Lgi-w10-08.13",
+   "Lgi-w10-08.14",
+   "Lgi-w10-08.15"
+  ],
+  "gi-w10-09": [
+   "Lgi-w10-09.1",
+   "Lgi-w10-09.2",
+   "Lgi-w10-09.3",
+   "Lgi-w10-09.4"
+  ],
+  "gi-w11-03": [
+   "Lgi-w11-03.1",
+   "Lgi-w11-03.2",
+   "Lgi-w11-03.3",
+   "Lgi-w11-03.4",
+   "Lgi-w11-03.5",
+   "Lgi-w11-03.6",
+   "Lgi-w11-03.7",
+   "Lgi-w11-03.8",
+   "Lgi-w11-03.9",
+   "Lgi-w11-03.10",
+   "Lgi-w11-03.11",
+   "Lgi-w11-03.12",
+   "Lgi-w11-03.13",
+   "Lgi-w11-03.14"
+  ],
+  "gi-w11-04": [
+   "Lgi-w11-04.1",
+   "Lgi-w11-04.2",
+   "Lgi-w11-04.3",
+   "Lgi-w11-04.4",
+   "Lgi-w11-04.5",
+   "Lgi-w11-04.6",
+   "Lgi-w11-04.7",
+   "Lgi-w11-04.8",
+   "Lgi-w11-04.9",
+   "Lgi-w11-04.10",
+   "Lgi-w11-04.11",
+   "Lgi-w11-04.12"
+  ],
+  "gi-w11-06": [
+   "Lgi-w11-06.1",
+   "Lgi-w11-06.2",
+   "Lgi-w11-06.3",
+   "Lgi-w11-06.4",
+   "Lgi-w11-06.5",
+   "Lgi-w11-06.6"
+  ],
+  "gi-w11-08": [
+   "Lgi-w11-08.1",
+   "Lgi-w11-08.2",
+   "Lgi-w11-08.3",
+   "Lgi-w11-08.4",
+   "Lgi-w11-08.5",
+   "Lgi-w11-08.6",
+   "Lgi-w11-08.7",
+   "Lgi-w11-08.8",
+   "Lgi-w11-08.9",
+   "Lgi-w11-08.10",
+   "Lgi-w11-08.11",
+   "Lgi-w11-08.12",
+   "Lgi-w11-08.13",
+   "Lgi-w11-08.14",
+   "Lgi-w11-08.15",
+   "Lgi-w11-08.16",
+   "Lgi-w11-08.17",
+   "Lgi-w11-08.18"
+  ],
+  "gi-w11-09": [
+   "Lgi-w11-09.1",
+   "Lgi-w11-09.2",
+   "Lgi-w11-09.3",
+   "Lgi-w11-09.4",
+   "Lgi-w11-09.5",
+   "Lgi-w11-09.6"
+  ],
+  "gi-w11-10": [
+   "Lgi-w11-10.1",
+   "Lgi-w11-10.2",
+   "Lgi-w11-10.3",
+   "Lgi-w11-10.4"
+  ],
+  "gi-w12-02": [
+   "Lgi-w12-02.1",
+   "Lgi-w12-02.2",
+   "Lgi-w12-02.3",
+   "Lgi-w12-02.4",
+   "Lgi-w12-02.5",
+   "Lgi-w12-02.6",
+   "Lgi-w12-02.7",
+   "Lgi-w12-02.8",
+   "Lgi-w12-02.9"
+  ],
+  "gi-w12-03": [
+   "Lgi-w12-03.1",
+   "Lgi-w12-03.2",
+   "Lgi-w12-03.3",
+   "Lgi-w12-03.4",
+   "Lgi-w12-03.5",
+   "Lgi-w12-03.6"
+  ],
+  "gi-w12-04": [
+   "Lgi-w12-04.1",
+   "Lgi-w12-04.2",
+   "Lgi-w12-04.3",
+   "Lgi-w12-04.4",
+   "Lgi-w12-04.5",
+   "Lgi-w12-04.6",
+   "Lgi-w12-04.7",
+   "Lgi-w12-04.8",
+   "Lgi-w12-04.9",
+   "Lgi-w12-04.10",
+   "Lgi-w12-04.11",
+   "Lgi-w12-04.12",
+   "Lgi-w12-04.13",
+   "Lgi-w12-04.14",
+   "Lgi-w12-04.15",
+   "Lgi-w12-04.16"
+  ],
+  "gi-w12-06": [
+   "Lgi-w12-06.1",
+   "Lgi-w12-06.2",
+   "Lgi-w12-06.3",
+   "Lgi-w12-06.4",
+   "Lgi-w12-06.5",
+   "Lgi-w12-06.6"
+  ],
+  "gi-w12-07": [
+   "Lgi-w12-07.1",
+   "Lgi-w12-07.2",
+   "Lgi-w12-07.3",
+   "Lgi-w12-07.4",
+   "Lgi-w12-07.5",
+   "Lgi-w12-07.6",
+   "Lgi-w12-07.7",
+   "Lgi-w12-07.8",
+   "Lgi-w12-07.9",
+   "Lgi-w12-07.10",
+   "Lgi-w12-07.11",
+   "Lgi-w12-07.12",
+   "Lgi-w12-07.13",
+   "Lgi-w12-07.14",
+   "Lgi-w12-07.15",
+   "Lgi-w12-07.16",
+   "Lgi-w12-07.17",
+   "Lgi-w12-07.18",
+   "Lgi-w12-07.19"
+  ],
+  "gi-w12-09": [
+   "Lgi-w12-09.1",
+   "Lgi-w12-09.2",
+   "Lgi-w12-09.3",
+   "Lgi-w12-09.4",
+   "Lgi-w12-09.5",
+   "Lgi-w12-09.6",
+   "Lgi-w12-09.7",
+   "Lgi-w12-09.8",
+   "Lgi-w12-09.9"
+  ],
+  "gi-w12-10": [
+   "Lgi-w12-10.1",
+   "Lgi-w12-10.2",
+   "Lgi-w12-10.3",
+   "Lgi-w12-10.4",
+   "Lgi-w12-10.5"
+  ],
+  "gi-w13-01": [
+   "Lgi-w13-01.1",
+   "Lgi-w13-01.2",
+   "Lgi-w13-01.3",
+   "Lgi-w13-01.4",
+   "Lgi-w13-01.5"
+  ],
+  "gi-w13-07": [
+   "Lgi-w13-07.1",
+   "Lgi-w13-07.2",
+   "Lgi-w13-07.3",
+   "Lgi-w13-07.4",
+   "Lgi-w13-07.5",
+   "Lgi-w13-07.6",
+   "Lgi-w13-07.7"
+  ],
+  "gu-w14-03": [
+   "Lgu-w14-03.1",
+   "Lgu-w14-03.2",
+   "Lgu-w14-03.3",
+   "Lgu-w14-03.4",
+   "Lgu-w14-03.5",
+   "Lgu-w14-03.6"
+  ],
+  "gu-w14-04": [
+   "Lgu-w14-04.1",
+   "Lgu-w14-04.2",
+   "Lgu-w14-04.3",
+   "Lgu-w14-04.4",
+   "Lgu-w14-04.5",
+   "Lgu-w14-04.6"
+  ],
+  "gu-w14-06": [
+   "Lgu-w14-06.1",
+   "Lgu-w14-06.2",
+   "Lgu-w14-06.3",
+   "Lgu-w14-06.4",
+   "Lgu-w14-06.5",
+   "Lgu-w14-06.6",
+   "Lgu-w14-06.7"
+  ],
+  "gu-w14-07": [
+   "Lgu-w14-07.1",
+   "Lgu-w14-07.2",
+   "Lgu-w14-07.3",
+   "Lgu-w14-07.4",
+   "Lgu-w14-07.5"
+  ],
+  "gu-w14-08": [
+   "Lgu-w14-08.1",
+   "Lgu-w14-08.2",
+   "Lgu-w14-08.3",
+   "Lgu-w14-08.4",
+   "Lgu-w14-08.5"
+  ],
+  "gu-w14-09": [
+   "Lgu-w14-09.1",
+   "Lgu-w14-09.2",
+   "Lgu-w14-09.3",
+   "Lgu-w14-09.4",
+   "Lgu-w14-09.5",
+   "Lgu-w14-09.6"
+  ],
+  "gu-w14-10": [
+   "Lgu-w14-10.1",
+   "Lgu-w14-10.2",
+   "Lgu-w14-10.3",
+   "Lgu-w14-10.4",
+   "Lgu-w14-10.5"
+  ],
+  "gu-w14-11": [
+   "Lgu-w14-11.1",
+   "Lgu-w14-11.2",
+   "Lgu-w14-11.3",
+   "Lgu-w14-11.4",
+   "Lgu-w14-11.5",
+   "Lgu-w14-11.6",
+   "Lgu-w14-11.7",
+   "Lgu-w14-11.8",
+   "Lgu-w14-11.9",
+   "Lgu-w14-11.10",
+   "Lgu-w14-11.11",
+   "Lgu-w14-11.12"
+  ],
+  "gu-w14-12": [
+   "Lgu-w14-12.1",
+   "Lgu-w14-12.2",
+   "Lgu-w14-12.3",
+   "Lgu-w14-12.4",
+   "Lgu-w14-12.5",
+   "Lgu-w14-12.6",
+   "Lgu-w14-12.7",
+   "Lgu-w14-12.8",
+   "Lgu-w14-12.9"
+  ],
+  "gu-w14-13": [
+   "Lgu-w14-13.1",
+   "Lgu-w14-13.2",
+   "Lgu-w14-13.3",
+   "Lgu-w14-13.4"
+  ],
+  "gu-w15-02": [
+   "Lgu-w15-02.1",
+   "Lgu-w15-02.2",
+   "Lgu-w15-02.3",
+   "Lgu-w15-02.4"
+  ],
+  "gu-w15-03": [
+   "Lgu-w15-03.1",
+   "Lgu-w15-03.2",
+   "Lgu-w15-03.3",
+   "Lgu-w15-03.4",
+   "Lgu-w15-03.5",
+   "Lgu-w15-03.6",
+   "Lgu-w15-03.7"
+  ],
+  "gu-w15-04": [
+   "Lgu-w15-04.1",
+   "Lgu-w15-04.2",
+   "Lgu-w15-04.3",
+   "Lgu-w15-04.4",
+   "Lgu-w15-04.5"
+  ],
+  "gu-w15-05": [
+   "Lgu-w15-05.1",
+   "Lgu-w15-05.2",
+   "Lgu-w15-05.3",
+   "Lgu-w15-05.4"
+  ],
+  "gu-w15-06": [
+   "Lgu-w15-06.1",
+   "Lgu-w15-06.2",
+   "Lgu-w15-06.3"
+  ],
+  "gu-w15-07": [
+   "Lgu-w15-07.1",
+   "Lgu-w15-07.2",
+   "Lgu-w15-07.3"
+  ],
+  "gu-w16-01": [
+   "Lgu-w16-01.1",
+   "Lgu-w16-01.2",
+   "Lgu-w16-01.3",
+   "Lgu-w16-01.4"
+  ],
+  "gu-w16-03": [
+   "Lgu-w16-03.1",
+   "Lgu-w16-03.2",
+   "Lgu-w16-03.3"
+  ],
+  "gu-w16-04": [
+   "Lgu-w16-04.1",
+   "Lgu-w16-04.2",
+   "Lgu-w16-04.3",
+   "Lgu-w16-04.4",
+   "Lgu-w16-04.5"
+  ],
+  "gu-w16-05": [
+   "Lgu-w16-05.1",
+   "Lgu-w16-05.2",
+   "Lgu-w16-05.3",
+   "Lgu-w16-05.4"
+  ],
+  "gu-w16-06": [
+   "Lgu-w16-06.1",
+   "Lgu-w16-06.2",
+   "Lgu-w16-06.3",
+   "Lgu-w16-06.4",
+   "Lgu-w16-06.5",
+   "Lgu-w16-06.6",
+   "Lgu-w16-06.7",
+   "Lgu-w16-06.8",
+   "Lgu-w16-06.9",
+   "Lgu-w16-06.10",
+   "Lgu-w16-06.11",
+   "Lgu-w16-06.12",
+   "Lgu-w16-06.13",
+   "Lgu-w16-06.14"
+  ],
+  "gu-w16-07": [
+   "Lgu-w16-07.1",
+   "Lgu-w16-07.2",
+   "Lgu-w16-07.3",
+   "Lgu-w16-07.4"
+  ],
+  "gu-w16-08": [
+   "Lgu-w16-08.1",
+   "Lgu-w16-08.2",
+   "Lgu-w16-08.3",
+   "Lgu-w16-08.4",
+   "Lgu-w16-08.5",
+   "Lgu-w16-08.6",
+   "Lgu-w16-08.7",
+   "Lgu-w16-08.8",
+   "Lgu-w16-08.9",
+   "Lgu-w16-08.10",
+   "Lgu-w16-08.11",
+   "Lgu-w16-08.12",
+   "Lgu-w16-08.13",
+   "Lgu-w16-08.14",
+   "Lgu-w16-08.15"
+  ],
+  "gu-w16-09": [
+   "Lgu-w16-09.1",
+   "Lgu-w16-09.2",
+   "Lgu-w16-09.3",
+   "Lgu-w16-09.4",
+   "Lgu-w16-09.5"
+  ],
+  "gu-w17-01": [
+   "Lgu-w17-01.1",
+   "Lgu-w17-01.2",
+   "Lgu-w17-01.3",
+   "Lgu-w17-01.4"
+  ],
+  "gu-w17-02": [
+   "Lgu-w17-02.1",
+   "Lgu-w17-02.2",
+   "Lgu-w17-02.3",
+   "Lgu-w17-02.4",
+   "Lgu-w17-02.5",
+   "Lgu-w17-02.6"
+  ],
+  "gu-w17-03": [
+   "Lgu-w17-03.1"
+  ],
+  "resp-w6-03": [
+   "Lresp-w6-03.1",
+   "Lresp-w6-03.2",
+   "Lresp-w6-03.3",
+   "Lresp-w6-03.4",
+   "Lresp-w6-03.5",
+   "Lresp-w6-03.6",
+   "Lresp-w6-03.7",
+   "Lresp-w6-03.8",
+   "Lresp-w6-03.9",
+   "Lresp-w6-03.10"
+  ],
+  "resp-w6-06": [
+   "Lresp-w6-06.1",
+   "Lresp-w6-06.2",
+   "Lresp-w6-06.3",
+   "Lresp-w6-06.4"
+  ],
+  "resp-w6-07": [
+   "Lresp-w6-07.1",
+   "Lresp-w6-07.2",
+   "Lresp-w6-07.3"
+  ],
+  "resp-w7-02": [
+   "Lresp-w7-02.1",
+   "Lresp-w7-02.2",
+   "Lresp-w7-02.3",
+   "Lresp-w7-02.4",
+   "Lresp-w7-02.5",
+   "Lresp-w7-02.6",
+   "Lresp-w7-02.7",
+   "Lresp-w7-02.8",
+   "Lresp-w7-02.9"
+  ],
+  "resp-w7-07": [
+   "Lresp-w7-07.1",
+   "Lresp-w7-07.2",
+   "Lresp-w7-07.3",
+   "Lresp-w7-07.4"
+  ],
+  "resp-w8-02": [
+   "Lresp-w8-02.1",
+   "Lresp-w8-02.2",
+   "Lresp-w8-02.3",
+   "Lresp-w8-02.4",
+   "Lresp-w8-02.5",
+   "Lresp-w8-02.6",
+   "Lresp-w8-02.7",
+   "Lresp-w8-02.8",
+   "Lresp-w8-02.9",
+   "Lresp-w8-02.10",
+   "Lresp-w8-02.11",
+   "Lresp-w8-02.12",
+   "Lresp-w8-02.13"
+  ],
+  "resp-w8-04": [
+   "Lresp-w8-04.1",
+   "Lresp-w8-04.2",
+   "Lresp-w8-04.3",
+   "Lresp-w8-04.4",
+   "Lresp-w8-04.5",
+   "Lresp-w8-04.6",
+   "Lresp-w8-04.7",
+   "Lresp-w8-04.8",
+   "Lresp-w8-04.9",
+   "Lresp-w8-04.10",
+   "Lresp-w8-04.11",
+   "Lresp-w8-04.12",
+   "Lresp-w8-04.13"
+  ],
+  "resp-w8-06": [
+   "Lresp-w8-06.1",
+   "Lresp-w8-06.2",
+   "Lresp-w8-06.3",
+   "Lresp-w8-06.4",
+   "Lresp-w8-06.5",
+   "Lresp-w8-06.6",
+   "Lresp-w8-06.7",
+   "Lresp-w8-06.8",
+   "Lresp-w8-06.9"
+  ]
+ }
+}

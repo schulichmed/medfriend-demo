@@ -1,0 +1,78 @@
+{
+ "style": "tree",
+ "cols": {
+  "prep": {
+   "head": "Step 1: soften the cervix",
+   "risk": [
+    "warn",
+    "**Infection**"
+   ],
+   "do": [
+    "ok",
+    "**Abortion:** antibiotic prophylaxis",
+    "**Missed or lost pregnancy:** none"
+   ]
+  },
+  "block": {
+   "head": "Step 2: exam, then paracervical block",
+   "risk": [
+    "warn",
+    "**Cervical shock:** vasovagal"
+   ],
+   "do": [
+    "ok",
+    "**Self-limited:** few minutes"
+   ]
+  },
+  "dil": {
+   "head": "Step 3: Hegar dilators",
+   "risk": [
+    "warn",
+    "**Cervical trauma:** lacerations"
+   ],
+   "do": [
+    "ok",
+    "**Skip** if preparation was adequate"
+   ]
+  },
+  "cur": {
+   "head": "Step 4: suction curettage",
+   "risk": [
+    "bad",
+    "**Perforation**",
+    "**Hemorrhage:** atony, larger gestation"
+   ],
+   "do": [
+    "ok",
+    "**Finish** under ultrasound or laparoscopy",
+    "**Repeat** curettage may be needed"
+   ]
+  },
+  "aft": {
+   "head": "Step 5: blood or tissue left behind",
+   "risk": [
+    "warn",
+    "**Hematometra:** cavity fills with blood",
+    "**Retained products**"
+   ],
+   "do": [
+    "ok",
+    "**Hematometra:** re-evacuate at once",
+    "**Products:** repeat D&C or misoprostol"
+   ]
+  },
+  "ash": {
+   "head": "Repeated curettage",
+   "risk": [
+    "bad",
+    "**Asherman:** adhesions, amenorrhea",
+    "**8%** after one, up to 30% by third"
+   ],
+   "do": [
+    "ok",
+    "**Avoid** sharp curettage",
+    "**Suction** is usually enough"
+   ]
+  }
+ }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Dx &middot; {site}</title>
+<meta name="description" content="Name the diagnosis from as few clues as you can.">
+<meta name="robots" content="noindex, nofollow">
+{favicon}
+
+{nocache}
+{theme}
+{fonts}
+<link rel="stylesheet" href="{base_css}">
+<link rel="stylesheet" href="{portal_css}">
+<link rel="stylesheet" href="{dx_css}">
+<style>
+:root{{{accent}}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<div class="hub-page">
+
+<nav class="blocknav" aria-label="Site">
+<a class="home" href="../index.html">All courses</a>
+<a class="here" href="./">Daily Dx</a>
+{toggle}
+</nav>
+
+<header class="q-masthead" id="content" tabindex="-1">
+<div>
+<p class="eyebrow">{site} · Pattern Recognition</p>
+<h1>Daily Dx</h1>
+<p class="lead">Name the diagnosis from as few clues as you can. One a day, the same for everyone, each with a lecture note to read after.</p>
+</div>
+<div class="scoreboard">
+<div class="score"><b>{n}</b><span>Diagnoses</span></div>
+<div class="score"><b id="dx-won">0</b><span>Solved</span></div>
+<div class="score"><b id="dx-streak">0</b><span>Day streak</span></div>
+</div>
+</header>
+
+<main class="wrap">
+<div class="dx">
+<div id="dx-app"><noscript><p>Daily Dx needs JavaScript.</p></noscript></div>
+<p><span hidden>Played <b id="dx-played">0</b>.</span><button type="button" class="reset" id="dx-reset">Reset my Daily Dx record</button></p>
+</div>
+<script src="cases.js?v={cases_v}"></script>
+<script src="{dx_js}"></script>
+</main>
+
+{footer}
+
+</div>
+
+</body>
+</html>

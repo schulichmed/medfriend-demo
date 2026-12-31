@@ -1,0 +1,120 @@
+{
+ "cols": {
+  "ind": {
+   "head": "Start labour that has not begun",
+   "when": [
+    "t",
+    "**Post dates**, pre-eclampsia, diabetes",
+    "**Ruptured** membranes, growth restriction"
+   ],
+   "check": [
+    "w",
+    "**No** contraindication to labour",
+    "**Bishop < 6:** ripen first"
+   ],
+   "do": [
+    "ok",
+    "**Ripen:** prostaglandin or Foley balloon",
+    "**Then** rupture membranes",
+    "**Then** IV oxytocin"
+   ]
+  },
+  "dys": {
+   "head": "Abnormally slow labour",
+   "when": [
+    "t",
+    "**Failure** to dilate or descend"
+   ],
+   "check": [
+    "w",
+    "**4 Ps:** power, passage, passenger, psyche",
+    "**Passage** cannot be fixed"
+   ],
+   "do": [
+    "ok",
+    "**Power:** ARM, then oxytocin",
+    "**Passenger:** rotate; **Psyche:** support",
+    "**Too big to fit:** cesarean"
+   ]
+  },
+  "opv": {
+   "head": "Forceps or vacuum in the 2nd stage",
+   "when": [
+    "t",
+    "**Abnormal FHR** (commonest)",
+    "**Long 2nd stage**, exhaustion, malposition"
+   ],
+   "check": [
+    "bad",
+    "**Never** if head not engaged",
+    "**Never** if not fully dilated",
+    "**Never** if face, brow or too big"
+   ],
+   "do": [
+    "warn",
+    "**Vacuum:** traction; scalp, brain bleeds",
+    "**Forceps:** rotates; more maternal tears",
+    "**Stop** at 20 min or no progress"
+   ]
+  },
+  "cs": {
+   "head": "Surgical birth",
+   "when": [
+    "t",
+    "**Dystocia**, abnormal FHR",
+    "**Prior** cesarean, breech, previa"
+   ],
+   "check": [
+    "w",
+    "**Low transverse:** may labour later",
+    "**Classical or T:** never labour again"
+   ],
+   "do": [
+    "ok",
+    "**Give** antibiotics",
+    "**Risks:** clots, bleeding, bladder injury",
+    "**Later:** previa, accreta"
+   ]
+  },
+  "tol": {
+   "head": "Labour after a previous cesarean",
+   "when": [
+    "ok",
+    "**1–2** low transverse cuts, > 18 months",
+    "**Surgery** possible within 30 min"
+   ],
+   "check": [
+    "bad",
+    "**Repeat cesarean:** classical or T scar",
+    "**Past rupture**, or patient prefers surgery"
+   ],
+   "do": [
+    "bad",
+    "**Watch for rupture**",
+    "**Abnormal FHR** is the first sign",
+    "**Success** (VBAC): 60–80%"
+   ]
+  },
+  "pph": {
+   "head": "Blood loss > 500 mL vaginal, > 1000 mL C/S",
+   "when": [
+    "t",
+    "**Tone** (atony): #1 cause",
+    "**Tissue**, **trauma**, **thrombin**"
+   ],
+   "check": [
+    "w",
+    "**ABCs**, help, massage, empty bladder",
+    "**Firm uterus:** look for tears",
+    "**Soft:** uterotonics"
+   ],
+   "do": [
+    "bad",
+    "**1:** oxytocin",
+    "**2:** ergonovine or carboprost + TXA",
+    "**3:** balloon, sutures, hysterectomy",
+    "**Avoid:** ergot in HTN, carboprost in asthma"
+   ]
+  }
+ }
+}

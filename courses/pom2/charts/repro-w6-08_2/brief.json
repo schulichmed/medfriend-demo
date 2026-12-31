@@ -1,0 +1,90 @@
+{
+ "cols": {
+  "blues": {
+   "head": "Mild, short-lived low mood",
+   "clue": [
+    "t",
+    "**Starts day 3–10**",
+    "**Weepy**, labile, anxious"
+   ],
+   "inv": [
+    "w",
+    "**Past 2 weeks:** it is depression"
+   ],
+   "tx": [
+    "ok",
+    "**Support** only: resolves by ~2 weeks"
+   ]
+  },
+  "ppd": {
+   "head": "Major depression after birth",
+   "clue": [
+    "t",
+    "**> 2 weeks**, or severe earlier",
+    "**Guilt**, anhedonia, poor bonding",
+    "**Risk:** previous depression"
+   ],
+   "inv": [
+    "bad",
+    "**PHQ-2 ≥ 3:** then Edinburgh scale",
+    "**Self-harm item** positive: assess now"
+   ],
+   "tx": [
+    "ok",
+    "**Antidepressants**",
+    "**Psychiatry**, support groups"
+   ]
+  },
+  "psy": {
+   "head": "Loss of touch with reality",
+   "clue": [
+    "t",
+    "**Cannot tell** real from unreal"
+   ],
+   "inv": [
+    "w",
+    "**Highest risk:** bipolar, schizoaffective"
+   ],
+   "tx": [
+    "bad",
+    "**Risk** of harm to the baby"
+   ]
+  },
+  "dpph": {
+   "head": "Bleeding more than 24 h after birth",
+   "clue": [
+    "t",
+    "**Bright red bleeding** returns",
+    "**± fever**, tender uterus"
+   ],
+   "inv": [
+    "t",
+    "**Ultrasound:** retained tissue?",
+    "**Otherwise:** endometritis, infected tear"
+   ],
+   "tx": [
+    "ok",
+    "**Antibiotics**",
+    "**Tissue:** uterotonic or D&C"
+   ]
+  },
+  "inf": {
+   "head": "Fever > 38 °C on 2 of first 10 days",
+   "clue": [
+    "t",
+    "**Uterus**, urine, wound, breast, lungs",
+    "**Day 3–5:** necrotizing fasciitis"
+   ],
+   "inv": [
+    "w",
+    "**Endometritis:** mostly after cesarean",
+    "**Deadly:** clostridia, toxic shock"
+   ],
+   "tx": [
+    "bad",
+    "**Septic:** IV clindamycin + gentamicin",
+    "**Endometritis:** oral amoxicillin-clavulanate"
+   ]
+  }
+ }
+}

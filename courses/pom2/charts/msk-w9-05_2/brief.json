@@ -1,0 +1,98 @@
+{
+ "cols": {
+  "oa": {
+   "head": "Wear of the hip joint",
+   "clue": [
+    "t",
+    "**Groin** pain, **C sign**",
+    "Trouble putting on **socks**",
+    "Morning stiffness under 30 min"
+   ],
+   "exam": [
+    "w",
+    "**Internal rotation** lost first",
+    "FABER, FADIR, antalgic gait"
+   ],
+   "inv": [
+    "t",
+    "**Clinical** diagnosis",
+    "**X-ray** confirms, MRI not needed"
+   ],
+   "tx": [
+    "ok",
+    "**First:** exercise, weight, cane",
+    "**Next:** NSAIDs, injection",
+    "**Then:** hip replacement"
+   ]
+  },
+  "lab": {
+   "head": "Torn labrum, often active females",
+   "clue": [
+    "t",
+    "Vague groin pain",
+    "**Clicking**, catching, locking"
+   ],
+   "exam": [
+    "w",
+    "**FABER, FADIR** positive"
+   ],
+   "inv": [
+    "t",
+    "**MR arthrogram**",
+    "**X-ray** only to exclude others"
+   ],
+   "tx": [
+    "ok",
+    "**First:** general hip pain care",
+    "**Then:** arthroscopic repair"
+   ]
+  },
+  "gt": {
+   "head": "Gluteal tendinopathy, ±bursitis",
+   "clue": [
+    "t",
+    "**Lateral:** can't lie on that side",
+    "Worse weight bearing, no swelling"
+   ],
+   "exam": [
+    "w",
+    "**Point tender** over trochanter",
+    "**Ober**, single-leg stance within 30 s"
+   ],
+   "inv": [
+    "t",
+    "**Clinical** diagnosis",
+    "Ask about a recent rise in activity"
+   ],
+   "tx": [
+    "ok",
+    "**First:** load management, abductors",
+    "**Next:** NSAIDs, steroid injection",
+    "**Weak evidence:** shock wave, surgery"
+   ]
+  },
+  "pir": {
+   "head": "Piriformis strain, may pinch the sciatic",
+   "clue": [
+    "t",
+    "**Buttock** pain, worse long sitting",
+    "**Radicular** if nerve caught"
+   ],
+   "exam": [
+    "w",
+    "Tender over piriformis",
+    "**FAIR, Freiberg**, Pace, Beatty"
+   ],
+   "inv": [
+    "t",
+    "**EMG** only if nerve involved"
+   ],
+   "tx": [
+    "ok",
+    "**First:** stretch, deep massage",
+    "**Next:** NSAIDs, guided injection",
+    "**?Surgery**"
+   ]
+  }
+ }
+}

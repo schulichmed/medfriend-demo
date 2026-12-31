@@ -1,0 +1,82 @@
+{
+ "cols": {
+  "pre": {
+   "head": "High glucose, below the diabetes cut-off",
+   "pres": [
+    "t",
+    "**No symptoms**, can last years"
+   ],
+   "inv": [
+    "w",
+    "**Fasting:** 6.1-6.9",
+    "**2-h:** 7.8-11.0, **A1c:** 6.0-6.4%"
+   ],
+   "tx": [
+    "ok",
+    "**Prevent** progression to type 2"
+   ]
+  },
+  "t1e": {
+   "head": "Beta-cell autoantibodies, no symptoms yet",
+   "pres": [
+    "t",
+    "**No symptoms**",
+    "Often a **relative with type 1**"
+   ],
+   "inv": [
+    "w",
+    "**2 or more autoantibodies:** high risk",
+    "**Stage 1:** glucose normal",
+    "**Stage 2:** glucose in grey zone"
+   ],
+   "tx": [
+    "warn",
+    "**Symptoms (stage 3):** treat as new type 1"
+   ]
+  },
+  "t1": {
+   "head": "Autoimmune: almost no insulin",
+   "pres": [
+    "t",
+    "**Fast:** thirst, polyuria, weight loss",
+    "**Vomiting, drowsy:** think DKA"
+   ],
+   "inv": [
+    "w",
+    "**Random glucose:** 11.1 or more",
+    "**Urine:** glucose and ketones",
+    "**A1c** is not used"
+   ],
+   "tx": [
+    "ok",
+    "**Insulin:** basal + bolus",
+    "**Teach:** monitoring, carb counting",
+    "**Intensive:** fewer complications, more lows"
+   ]
+  },
+  "t2": {
+   "head": "Insulin resistance, relative deficiency",
+   "pres": [
+    "t",
+    "**Slow:** few or no symptoms",
+    "**Weight gain**, inactivity, family history"
+   ],
+   "inv": [
+    "w",
+    "**Few symptoms:** repeat the test",
+    "**Check:** lipids, sleep apnea"
+   ],
+   "tx": [
+    "ok",
+    "**First:** weight, activity, diet",
+    "**Still high:** add drugs"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Type unclear:** C-peptide + anti-GAD"
+  ]
+ ]
+}

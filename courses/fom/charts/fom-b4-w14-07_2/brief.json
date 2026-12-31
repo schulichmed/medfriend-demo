@@ -1,0 +1,59 @@
+{
+ "cols": {
+  "alg": {
+   "head": "Allergy to a vaccine ingredient",
+   "pres": [
+    "bad",
+    "**Anaphylaxis**, e.g. to PEG"
+   ],
+   "next": [
+    "bad",
+    "**Never** that vaccine or component"
+   ]
+  },
+  "known": {
+   "head": "Expected reaction of that vaccine",
+   "pres": [
+    "t",
+    "**Rotavirus:** intussusception",
+    "**MMR:** febrile seizures, low platelets",
+    "**mRNA:** myocarditis; **vector:** VITT, GBS"
+   ],
+   "next": [
+    "warn",
+    "**Never:** encephalopathy after pertussis",
+    "**Caution:** big limb swelling, high fever",
+    "**Caution:** GBS within 6 wk of flu shot"
+   ]
+  },
+  "def": {
+   "head": "Vaccine made wrongly",
+   "pres": [
+    "t",
+    "**Paralysis:** live oral polio virus reverts"
+   ]
+  },
+  "proc": {
+   "head": "Error in giving, or anxiety",
+   "pres": [
+    "t",
+    "**Contaminated vial:** abscess",
+    "**Anxiety:** fainting, hyperventilation"
+   ]
+  },
+  "coin": {
+   "head": "After the shot, not caused by it",
+   "pres": [
+    "t",
+    "**E.g. fracture** or UTI",
+    "**Still report** as an AEFI"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "w",
+   "**Public health** advises on the next dose"
+  ]
+ ]
+}

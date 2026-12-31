@@ -1,0 +1,67 @@
+{
+ "cols": {
+  "bn": {
+   "head": "One nodule under 3 cm, likely benign",
+   "pres": [
+    "t",
+    "**Solid, calcified**",
+    "**Hamartoma, granuloma**, infarct"
+   ],
+   "inv": [
+    "w",
+    "**Follow** with CT by size",
+    "**< 1 cm:** hard to biopsy, watch"
+   ],
+   "tx": [
+    "ok",
+    "**Low risk, ≤ 5 mm:** no follow-up"
+   ]
+  },
+  "lc": {
+   "head": "Primary lung cancer",
+   "pres": [
+    "bad",
+    "**Smoker**, spiculated, upper lobe",
+    "**Cough, hemoptysis**, weight loss",
+    "**SVC block, Pancoast**, SIADH, high Ca"
+   ],
+   "inv": [
+    "w",
+    "**PET** + CT or MRI brain",
+    "**Peripheral > 1 cm:** CT-guided needle",
+    "**Central:** bronchoscopy or EBUS"
+   ],
+   "tx": [
+    "warn",
+    "**Stage I-II:** resect (or radiation)",
+    "**Stage III:** chemoradiation",
+    "**Stage IV:** palliative"
+   ]
+  },
+  "mu": {
+   "head": "Many nodules at once",
+   "pres": [
+    "t",
+    "**Infection:** histoplasmosis, TB",
+    "**Inflammatory:** sarcoid, vasculitis",
+    "**Inhaled:** silicosis, asbestosis"
+   ],
+   "inv": [
+    "w",
+    "**Malignant:** metastases, find primary"
+   ],
+   "tx": [
+    "bad",
+    "**Effusion:** stage IV, palliative"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**≤ 5 mm:** none if low risk; 12 mo if high",
+   "**6-8 mm:** CT 6-12, then 18-24 months",
+   "**≥ 8 mm:** CT 3 months, PET or biopsy"
+  ]
+ ]
+}

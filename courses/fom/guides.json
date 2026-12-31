@@ -1,0 +1,4170 @@
+{
+ "lectures": {},
+ "objectives": {
+  "Lb1-w1-01.1": {
+   "code": "1",
+   "short": "Symptom, test or diagnosis",
+   "text": "Classify MCC presentations as symptom/sign, test or diagnosis.",
+   "unit": "Introduction to MCC Clinical Presentations",
+   "parts": []
+  },
+  "Lb1-w1-01.2": {
+   "code": "2",
+   "short": "Life threatening vs chronic",
+   "text": "Contrast definitions of life threatening, acute and chronic clinical presentations.",
+   "unit": "Introduction to MCC Clinical Presentations",
+   "parts": []
+  },
+  "Lb1-w1-01.3": {
+   "code": "3",
+   "short": "5 presentation types",
+   "text": "Categorize clinical presentations into 5 main types in preparation for clinical decision making questions.",
+   "unit": "Introduction to MCC Clinical Presentations",
+   "parts": []
+  },
+  "Lb1-w1-02.1": {
+   "code": "1",
+   "short": "Patient-centred method",
+   "text": "Understand the concepts of the Patient Centered Clinical Method and how they apply to Clinical Reasoning",
+   "unit": "Tasks of a Physician 1 - Patient-Centered Approach",
+   "parts": []
+  },
+  "Lb1-w1-02.2": {
+   "code": "2",
+   "short": "Diagnostic pathway tools",
+   "text": "Develop an understanding of the tools we use in medicine to help navigate the Diagnostic Pathway",
+   "unit": "Tasks of a Physician 1 - Patient-Centered Approach",
+   "parts": []
+  },
+  "Lb1-w1-02.3": {
+   "code": "3",
+   "short": "Differential diagnosis",
+   "text": "Define the term differential diagnosis",
+   "unit": "Tasks of a Physician 2 - Approach to Diagnostics",
+   "parts": []
+  },
+  "Lb1-w1-02.4": {
+   "code": "4",
+   "short": "Building a differential",
+   "text": "Outline the process of creating a differential diagnosis",
+   "unit": "Tasks of a Physician 2 - Approach to Diagnostics",
+   "parts": []
+  },
+  "Lb1-w1-02.5": {
+   "code": "5",
+   "short": "Generic problem list",
+   "text": "Develop a generic list of problems that can lead to a differential diagnosis",
+   "unit": "Tasks of a Physician 2 - Approach to Diagnostics",
+   "parts": []
+  },
+  "Lb1-w1-02.6": {
+   "code": "6",
+   "short": "Ordering investigations",
+   "text": "Build an approach to selecting investigations",
+   "unit": "Tasks of a Physician 2 - Approach to Diagnostics",
+   "parts": []
+  },
+  "Lb1-w1-02.7": {
+   "code": "7",
+   "short": "Choosing Wisely",
+   "text": "Outline the principles of Choosing Wisely",
+   "unit": "Tasks of a Physician 2 - Approach to Diagnostics",
+   "parts": []
+  },
+  "Lb1-w1-02.8": {
+   "code": "8",
+   "short": "Diagnostic toolkit",
+   "text": "Select appropriate investigations from a diagnostic toolkit using a Choosing Wisely approach",
+   "unit": "Tasks of a Physician 2 - Approach to Diagnostics",
+   "parts": []
+  },
+  "Lb1-w1-02.9": {
+   "code": "9",
+   "short": "Unnecessary testing",
+   "text": "Apply Choosing Wisely principles to reduce inappropriate test utilization & unnecessary testing",
+   "unit": "Tasks of a Physician 2 - Approach to Diagnostics",
+   "parts": []
+  },
+  "Lb1-w1-02.10": {
+   "code": "10",
+   "short": "Biopsychosocial factors",
+   "text": "Identify how psychological and social factors along with biological factors can influence the causation, presentation and impact of illness or wellness",
+   "unit": "Tasks of a Physician 3 - Approach to Psychological and Socioeconomic Factors",
+   "parts": []
+  },
+  "Lb1-w1-02.11": {
+   "code": "11",
+   "short": "The Ps of formulation",
+   "text": "Understanding predisposing, precipitating and perpetuating factors in biopsychosocial formulation.",
+   "unit": "Tasks of a Physician 3 - Approach to Psychological and Socioeconomic Factors",
+   "parts": []
+  },
+  "Lb1-w1-02.12": {
+   "code": "12",
+   "short": "Social determinants",
+   "text": "Define the social determinants of health.",
+   "unit": "Tasks of a Physician 3 - Approach to Psychological and Socioeconomic Factors",
+   "parts": []
+  },
+  "Lb1-w1-02.13": {
+   "code": "13",
+   "short": "ADLs and IADLs",
+   "text": "Define the basic activities of daily living (ADL) and instrumental activities of daily living (IADL).",
+   "unit": "Tasks of a Physician 3 - Approach to Psychological and Socioeconomic Factors",
+   "parts": []
+  },
+  "Lb1-w1-02.14": {
+   "code": "14",
+   "short": "Drug & therapeutics terms",
+   "text": "Define drug, pharmacology and therapeutics",
+   "unit": "Tasks of a Physician 4 - Rational, Effective, and Evidence-Based Management Plan",
+   "parts": []
+  },
+  "Lb1-w1-02.15": {
+   "code": "15",
+   "short": "What treatment means",
+   "text": "Describe what is meant by treatment",
+   "unit": "Tasks of a Physician 4 - Rational, Effective, and Evidence-Based Management Plan",
+   "parts": []
+  },
+  "Lb1-w1-02.16": {
+   "code": "16",
+   "short": "Drug vs non-drug",
+   "text": "Provide examples of pharmacological and non-pharmacological approaches to therapeutics",
+   "unit": "Tasks of a Physician 4 - Rational, Effective, and Evidence-Based Management Plan",
+   "parts": []
+  },
+  "Lb1-w1-02.17": {
+   "code": "17",
+   "short": "WHO 6 steps",
+   "text": "Outline the 6-steps of the World Health Organization's framework to rational prescribing",
+   "unit": "Tasks of a Physician 4 - Rational, Effective, and Evidence-Based Management Plan",
+   "parts": []
+  },
+  "Lb1-w1-02.18": {
+   "code": "18",
+   "short": "Management plan",
+   "text": "Outline the process of creating a management plan",
+   "unit": "Tasks of a Physician 4 - Rational, Effective, and Evidence-Based Management Plan",
+   "parts": []
+  },
+  "Lb1-w1-02.19": {
+   "code": "19",
+   "short": "Select & monitor treatment",
+   "text": "Explain the broad principles of how to select and monitor a treatment",
+   "unit": "Tasks of a Physician 4 - Rational, Effective, and Evidence-Based Management Plan",
+   "parts": []
+  },
+  "Lb1-w1-02.20": {
+   "code": "20",
+   "short": "Global health basics",
+   "text": "Examine the basic principles of global health.",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.21": {
+   "code": "21",
+   "short": "Epidemiological transition",
+   "text": "Describe the epidemiological transition in global perspective",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.22": {
+   "code": "22",
+   "short": "National disease burden",
+   "text": "Describe the epidemiology of major diseases nationally",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.23": {
+   "code": "23",
+   "short": "Clinical vs population",
+   "text": "Explain approaches to the prevention and control of diseases with a clinical versus a population approach",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.24": {
+   "code": "24",
+   "short": "Preventive approaches",
+   "text": "Outline the differences between clinical and population preventive approaches",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.25": {
+   "code": "25",
+   "short": "Barriers to healthy habits",
+   "text": "Discuss barriers to healthy behaviours",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.26": {
+   "code": "26",
+   "short": "Promoting healthy habits",
+   "text": "Propose strategies to promote healthy behaviours",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.27": {
+   "code": "27",
+   "short": "Modifiable risk factors",
+   "text": "Identify some of the major modifiable risk factors that influence health, and how their prevalence is changing over time",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.28": {
+   "code": "28",
+   "short": "Chronic disease continuum",
+   "text": "Discuss the chronic disease continuum",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.29": {
+   "code": "29",
+   "short": "Risk factor vs condition",
+   "text": "Outline the differences between risk factors and risk conditions",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.30": {
+   "code": "30",
+   "short": "Impact of determinants",
+   "text": "Analyze the impact of the social determinants of health on individual and public health, disease, and the practice of medicine from an epidemiological perspective.",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.31": {
+   "code": "31",
+   "short": "Epidemiology in care",
+   "text": "Describe Epidemiology in the context of medical care",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.32": {
+   "code": "32",
+   "short": "Global burden of disease",
+   "text": "Explore epidemiological transitions and global burden of disease",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.33": {
+   "code": "33",
+   "short": "Determinants & practice",
+   "text": "Describe the impact of the social determinants of health on health, disease, and the practice of medicine",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.34": {
+   "code": "34",
+   "short": "Health equity",
+   "text": "Analyze the role of social determinants of health in the context of health equity",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-02.35": {
+   "code": "35",
+   "short": "Determinants in cases",
+   "text": "Apply the principles of social determinants of health into case scenarios",
+   "unit": "Introduction to Epidemiology & Population Health",
+   "parts": []
+  },
+  "Lb1-w1-07.1": {
+   "code": "1",
+   "short": "Ethics & decisions",
+   "text": "Describe the relationship between ethics and decision-making in healthcare.",
+   "unit": "Ethics",
+   "parts": []
+  },
+  "Lb1-w1-07.2": {
+   "code": "2",
+   "short": "Ethical decision-making",
+   "text": "Formulate deliberative ethical decision-making in clinical scenarios justified by ethical theory and physician-patient relationships.",
+   "unit": "Ethics",
+   "parts": []
+  },
+  "Lb1-w1-07.3": {
+   "code": "3",
+   "short": "Ethical theories",
+   "text": "Differentiate between ethical theories.",
+   "unit": "Ethics",
+   "parts": []
+  },
+  "Lb1-w1-07.4": {
+   "code": "4",
+   "short": "Limits of ethical theory",
+   "text": "Appreciate the limitations and applications of ethical theory in the reality of medicine.",
+   "unit": "Ethics",
+   "parts": []
+  },
+  "Lb1-w1-09.1": {
+   "code": "1",
+   "short": "Time & place matter",
+   "text": "Identify the historical and cultural contingency of medical practice; specifically, that time and place matter regarding what we think we know and how we practice medicine",
+   "unit": "History of Medicine",
+   "parts": []
+  },
+  "Lb1-w1-09.2": {
+   "code": "2",
+   "short": "History as a discipline",
+   "text": "Infer history as a research discipline and humanities as an enrichment towards an understanding of present-day medicine",
+   "unit": "History of Medicine",
+   "parts": []
+  },
+  "Lb1-w1-09.3": {
+   "code": "3",
+   "short": "Humoral to germ theory",
+   "text": "Describe changing concepts of disease through history, from humoral theory to germ theory and bacteriology",
+   "unit": "History of Medicine",
+   "parts": []
+  },
+  "Lb1-w1-09.4": {
+   "code": "4",
+   "short": "Ideals of a good doctor",
+   "text": "Describe evolving ideals of being a good doctor, as demonstrated through key physicians in history including Hippocrates and William Osler",
+   "unit": "History of Medicine",
+   "parts": []
+  },
+  "Lb1-w1-10.1": {
+   "code": "1",
+   "short": "Culture terms",
+   "text": "To be able to define culture, cultural competence, cultural safety and cultural humility",
+   "unit": "Cultural Competence in Health Care and the Care of Refugees",
+   "parts": []
+  },
+  "Lb1-w1-10.2": {
+   "code": "2",
+   "short": "Implicit bias",
+   "text": "To be able to examine and understand one's own implicit bias",
+   "unit": "Cultural Competence in Health Care and the Care of Refugees",
+   "parts": []
+  },
+  "Lb1-w1-10.3": {
+   "code": "3",
+   "short": "Why cultural competence",
+   "text": "To be able to understand the reasons for incorporating cultural competence in medical practice",
+   "unit": "Cultural Competence in Health Care and the Care of Refugees",
+   "parts": []
+  },
+  "Lb1-w1-10.4": {
+   "code": "4",
+   "short": "Equity & determinants",
+   "text": "To understand these concepts in the context of equity and social determinants of health",
+   "unit": "Cultural Competence in Health Care and the Care of Refugees",
+   "parts": []
+  },
+  "Lb1-w1-10.5": {
+   "code": "5",
+   "short": "Refugee health",
+   "text": "To understand the special needs of refugees and the factors that impact their health care",
+   "unit": "Cultural Competence in Health Care and the Care of Refugees",
+   "parts": []
+  },
+  "Lb1-w2-05.1": {
+   "code": "1",
+   "short": "3 muscle types",
+   "text": "Compare the histological features of the 3 muscle tissue types",
+   "unit": "Muscle Tissue",
+   "parts": []
+  },
+  "Lb1-w2-05.2": {
+   "code": "2",
+   "short": "Conducting system",
+   "text": "Describe the organization of the conducting system used in muscle contraction",
+   "unit": "Muscle Tissue",
+   "parts": []
+  },
+  "Lb1-w2-05.3": {
+   "code": "3",
+   "short": "Cross-striations",
+   "text": "Explain the morphological and molecular basis of the cross-striations seen in skeletal muscle fibers",
+   "unit": "Muscle Tissue",
+   "parts": []
+  },
+  "Lb1-w2-05.4": {
+   "code": "4",
+   "short": "Cardiac intercalated discs",
+   "text": "List the components of an intercalated disc and name their functions",
+   "unit": "Muscle Tissue",
+   "parts": []
+  },
+  "Lb1-w2-05.5": {
+   "code": "5",
+   "short": "Comparing contraction",
+   "text": "Describe the similarities and differences between smooth, cardiac and skeletal muscle contraction",
+   "unit": "Muscle Tissue",
+   "parts": []
+  },
+  "Lb1-w2-05.6": {
+   "code": "6",
+   "short": "Thick & thin filaments",
+   "text": "What describes the structural components of the skeletal muscle fibre (cell), thick myofilament, thin myofilament and its associated proteins?",
+   "unit": "Muscle Tissue",
+   "parts": []
+  },
+  "Lb1-w2-05.7": {
+   "code": "7",
+   "short": "Sliding filament theory",
+   "text": "How does the sliding filament theory of muscle contraction work?",
+   "unit": "Muscle Tissue",
+   "parts": []
+  },
+  "Lb1-w2-05.8": {
+   "code": "8",
+   "short": "Excitation-contraction",
+   "text": "What are the events that occur within the muscle during excitation-contraction coupling?",
+   "unit": "Muscle Tissue",
+   "parts": []
+  },
+  "Lb1-w2-05.9": {
+   "code": "9",
+   "short": "Graded contraction",
+   "text": "How can muscle contractions be graded?",
+   "unit": "Muscle Tissue",
+   "parts": []
+  },
+  "Lb1-w2-05.10": {
+   "code": "10",
+   "short": "DNA vs RNA",
+   "text": "Compare and contrast the structure of DNA and RNA, explaining the difference between the constituent bases, sugars, nucleosides and nucleotides",
+   "unit": "Biochemistry",
+   "parts": []
+  },
+  "Lb1-w2-05.11": {
+   "code": "11",
+   "short": "Micro to macromolecules",
+   "text": "Describe what micromolecules are and how they combine to form macromolecules",
+   "unit": "Biochemistry",
+   "parts": []
+  },
+  "Lb1-w2-05.12": {
+   "code": "12",
+   "short": "Macromolecule classes",
+   "text": "Classify macromolecules (carbohydrates, lipids, proteins, and nucleic acids) and explain their roles with respect to cell structure and function",
+   "unit": "Biochemistry",
+   "parts": []
+  },
+  "Lb1-w2-05.13": {
+   "code": "13",
+   "short": "Enzymes",
+   "text": "Explain the mechanism of enzyme action, enzyme kinetics and enzyme inhibition",
+   "unit": "Biochemistry",
+   "parts": []
+  },
+  "Lb1-w2-05.14": {
+   "code": "14",
+   "short": "Homeostatic control",
+   "text": "Define homeostasis and provide examples",
+   "unit": "Physiology (Homeostasis)",
+   "parts": []
+  },
+  "Lb1-w2-05.15": {
+   "code": "15",
+   "short": "Feedback control",
+   "text": "Identify homeostatic mechanisms and explain how feedback control systems work",
+   "unit": "Physiology (Homeostasis)",
+   "parts": []
+  },
+  "Lb1-w2-05.16": {
+   "code": "16",
+   "short": "Body fluid compartments",
+   "text": "Describe the chemical composition and distribution of the different body fluids",
+   "unit": "Physiology (Homeostasis)",
+   "parts": []
+  },
+  "Lb1-w2-05.17": {
+   "code": "17",
+   "short": "Cell membrane",
+   "text": "Describe the composition and functions of the cell membrane",
+   "unit": "Physiology (Homeostasis)",
+   "parts": []
+  },
+  "Lb1-w2-05.18": {
+   "code": "18",
+   "short": "Membrane transport",
+   "text": "Summarize the main mechanisms by which substances cross the cell membrane",
+   "unit": "Physiology (Homeostasis)",
+   "parts": []
+  },
+  "Lb1-w2-05.19": {
+   "code": "19",
+   "short": "Transport rate",
+   "text": "List factors that affect the rate of transport through the cell membrane, and relate these mechanisms with disease processes",
+   "unit": "Physiology (Homeostasis)",
+   "parts": []
+  },
+  "Lb1-w2-05.20": {
+   "code": "20",
+   "short": "Body fluid changes",
+   "text": "List factors that affect the composition of the body fluid and relate it with diseases processes",
+   "unit": "Physiology (Homeostasis)",
+   "parts": []
+  },
+  "Lb1-w2-05.21": {
+   "code": "21",
+   "short": "Tonicity & cell volume",
+   "text": "Predict the change in volume that will occur when a cell is exposed to a hypotonic, isotonic and hypertonic solution",
+   "unit": "Physiology (Homeostasis)",
+   "parts": []
+  },
+  "Lb1-w2-05.22": {
+   "code": "22",
+   "short": "Fluid shifts",
+   "text": "Predict the movement of fluids across the cell membrane in given scenarios",
+   "unit": "Physiology (Homeostasis)",
+   "parts": []
+  },
+  "Lb1-w2-05.23": {
+   "code": "23",
+   "short": "Neuron organization",
+   "text": "Describe the organization of a neuron",
+   "unit": "Nerves",
+   "parts": []
+  },
+  "Lb1-w2-05.24": {
+   "code": "24",
+   "short": "Schwann & oligodendrocytes",
+   "text": "Describe myelination",
+   "unit": "Nerves",
+   "parts": []
+  },
+  "Lb1-w2-05.25": {
+   "code": "25",
+   "short": "Synapse",
+   "text": "Explain the structure and function of a synapse",
+   "unit": "Nerves",
+   "parts": []
+  },
+  "Lb1-w2-05.26": {
+   "code": "26",
+   "short": "Neuroglia",
+   "text": "Identify neuroglia cells and explain their function",
+   "unit": "Nerves",
+   "parts": []
+  },
+  "Lb1-w2-05.27": {
+   "code": "27",
+   "short": "Nerve repair",
+   "text": "Describe peripheral nerve fiber repair",
+   "unit": "Nerves",
+   "parts": []
+  },
+  "Lb1-w2-06.1": {
+   "code": "1",
+   "short": "CT classification",
+   "text": "Describe the general classification of connective tissue (CT)",
+   "unit": "Types of Connective Tissue",
+   "parts": []
+  },
+  "Lb1-w2-06.2": {
+   "code": "2",
+   "short": "CT cells & matrix",
+   "text": "Name the components and functions of CT in terms of cells and extracellular matrix",
+   "unit": "Types of Connective Tissue",
+   "parts": []
+  },
+  "Lb1-w2-06.3": {
+   "code": "3",
+   "short": "Connective tissue types",
+   "text": "Recognize different types of CT in histological slides and give examples of common locations",
+   "unit": "Types of Connective Tissue",
+   "parts": []
+  },
+  "Lb1-w2-06.4": {
+   "code": "4",
+   "short": "White vs brown fat",
+   "text": "Distinguish the properties/characteristics of white and brown adipose tissue",
+   "unit": "Types of Connective Tissue",
+   "parts": []
+  },
+  "Lb1-w2-06.5": {
+   "code": "5",
+   "short": "CT disorders",
+   "text": "Explain two pathological conditions caused by CT abnormalities",
+   "unit": "Types of Connective Tissue",
+   "parts": []
+  },
+  "Lb1-w2-06.6": {
+   "code": "6",
+   "short": "Hyaline, elastic, fibrous",
+   "text": "List the 3 types of cartilage and describe the distinguishing features",
+   "unit": "Types of Connective Tissue",
+   "parts": []
+  },
+  "Lb1-w2-08.1": {
+   "code": "1",
+   "short": "Cell organization",
+   "text": "Describe the general organization of a cell and how its compartmentalization is related to function.",
+   "unit": "Epithelial Tissue",
+   "parts": []
+  },
+  "Lb1-w2-08.2": {
+   "code": "2",
+   "short": "Cell specialization",
+   "text": "Using examples, explain how cell structure is customized for specific functions in tissues.",
+   "unit": "Epithelial Tissue",
+   "parts": []
+  },
+  "Lb1-w2-08.3": {
+   "code": "3",
+   "short": "Cell junctions",
+   "text": "Describe the four basic types of junctional complexes found between epithelial cells.",
+   "unit": "Epithelial Tissue",
+   "parts": []
+  },
+  "Lb1-w2-08.4": {
+   "code": "4",
+   "short": "Naming by layers & shape",
+   "text": "Explain how epithelia are characterized and named.",
+   "unit": "Epithelial Tissue",
+   "parts": []
+  },
+  "Lb1-w2-08.5": {
+   "code": "5",
+   "short": "Types of epithelia",
+   "text": "List at least four types of epithelia, and name their main functions.",
+   "unit": "Epithelial Tissue",
+   "parts": []
+  },
+  "Lb1-w2-09.1": {
+   "code": "1",
+   "short": "Anatomy in the exam",
+   "text": "Apply concepts of human anatomy and body systems physiology and integrate into an approach to patient examination.",
+   "unit": "Anatomy Terminology",
+   "parts": []
+  },
+  "Lb1-w2-09.2": {
+   "code": "2",
+   "short": "Planes, direction, movement",
+   "text": "Demonstrate the anatomical position, anatomical planes (i.e., median, sagittal, coronal, and transverse), terms of direction, relationship and comparison (e.g., superior, dorm, proximal), terms of laterality (e.g., bilateral, contralateral), and terms of movement (e.g., dorsiflexion, circumduction, pronation) used in anatomical descriptions.",
+   "unit": "Anatomy Terminology",
+   "parts": []
+  },
+  "Lb1-w2-09.3": {
+   "code": "3",
+   "short": "Surface landmarks",
+   "text": "Using proper anatomical terminology demonstrate the location of common anatomical surface landmarks used during physical examination.",
+   "unit": "Anatomy Terminology",
+   "parts": []
+  },
+  "Lb1-w2-10.1": {
+   "code": "1",
+   "short": "Body organization",
+   "text": "Describe the overall regional and systemic organization and compartmentalization of the body.",
+   "unit": "Body System Organization",
+   "parts": []
+  },
+  "Lb1-w2-10.2": {
+   "code": "2",
+   "short": "Systems & their organs",
+   "text": "For each body system, describe the overall function of the system and list the organs and associated structures that function within the system",
+   "unit": "Body System Organization",
+   "parts": []
+  },
+  "Lb1-w2-10.3": {
+   "code": "3",
+   "short": "Bone cells",
+   "text": "Describe the structure and functions of osteoblasts, osteocytes and osteoclasts",
+   "unit": "Body System Organization",
+   "parts": []
+  },
+  "Lb1-w2-10.4": {
+   "code": "4",
+   "short": "Compact vs spongy bone",
+   "text": "Describe the organization of compact and spongy bone",
+   "unit": "Body System Organization",
+   "parts": []
+  },
+  "Lb1-w2-10.5": {
+   "code": "5",
+   "short": "Bone remodeling",
+   "text": "Explain bone remodeling",
+   "unit": "Body System Organization",
+   "parts": []
+  },
+  "Lb1-w3-02.1": {
+   "code": "1",
+   "short": "Genetics terminology",
+   "text": "Introduction to clinical Genetics",
+   "unit": "Genetics",
+   "parts": []
+  },
+  "Lb1-w3-02.2": {
+   "code": "2",
+   "short": "Heterogeneity",
+   "text": "Differentiate between chromosomal and single gene disorders and allelic vs locus heterogeneity",
+   "unit": "Genetics",
+   "parts": []
+  },
+  "Lb1-w3-02.3": {
+   "code": "3",
+   "short": "Penetrance, imprinting",
+   "text": "Define basic genetic principles such as penetrance, imprinting, anticipation and expressivity",
+   "unit": "Genetics",
+   "parts": []
+  },
+  "Lb1-w3-02.4": {
+   "code": "4",
+   "short": "Pedigree components",
+   "text": "Outline the components of a medical pedigree and recognize patterns of inheritance associated with genetic disease",
+   "unit": "Family History and Pedigrees",
+   "parts": []
+  },
+  "Lb1-w3-02.5": {
+   "code": "5",
+   "short": "Pedigree symbols",
+   "text": "Define standard pedigree symbol",
+   "unit": "Family History and Pedigrees",
+   "parts": []
+  },
+  "Lb1-w3-02.6": {
+   "code": "6",
+   "short": "Drawing a pedigree",
+   "text": "Apply standard symbols to draw a 3 generation pedigree",
+   "unit": "Family History and Pedigrees",
+   "parts": []
+  },
+  "Lb1-w3-02.7": {
+   "code": "7",
+   "short": "Modes of inheritance",
+   "text": "Interpret the possible mode(s) of inheritance of a given trait in the family",
+   "unit": "Family History and Pedigrees",
+   "parts": []
+  },
+  "Lb1-w3-05.1": {
+   "code": "1",
+   "short": "Signs of a genetic disorder",
+   "text": "The learner will also be able to list relevant clinical findings associated with genetic diseases",
+   "unit": "Genetic Screening",
+   "parts": []
+  },
+  "Lb1-w3-05.2": {
+   "code": "2",
+   "short": "Ontario newborn screening",
+   "text": "Describe the components of the Ontario Newborn Screening Program",
+   "unit": "Genetic Screening",
+   "parts": []
+  },
+  "Lb1-w3-05.3": {
+   "code": "3",
+   "short": "Population screening",
+   "text": "State the principles of population-based screening programs.",
+   "unit": "Genetic Screening",
+   "parts": []
+  },
+  "Lb1-w3-07.1": {
+   "code": "1",
+   "short": "Cytogenetic tests",
+   "text": "Describe common molecular and cytogenetic diagnostic studies and discuss how they are applied to genetic disorders how to interpret the results.",
+   "unit": "Chromosome Disorder Testing",
+   "parts": []
+  },
+  "Lb1-w3-07.2": {
+   "code": "2",
+   "short": "Karyotype, FISH, microarray",
+   "text": "Distinguish between chromosome karyotype, FISH, and chromosomal microarray, and the uses of each",
+   "unit": "Chromosome Disorder Testing",
+   "parts": []
+  },
+  "Lb1-w3-07.3": {
+   "code": "3",
+   "short": "Molecular studies",
+   "text": "Describe common molecular studies and discuss how they are applied to genetic disorders how to interpret the results.",
+   "unit": "Chromosome Disorder Testing",
+   "parts": []
+  },
+  "Lb1-w3-07.4": {
+   "code": "4",
+   "short": "Numerical vs structural",
+   "text": "Compare and contrast numerical and structural chromosomal anomalies",
+   "unit": "Chromosomal Anomalies",
+   "parts": []
+  },
+  "Lb1-w3-07.5": {
+   "code": "5",
+   "short": "Translocations",
+   "text": "Understand the difference between Robertsonian and reciprocal translocation",
+   "unit": "Chromosomal Anomalies",
+   "parts": []
+  },
+  "Lb1-w3-08.1": {
+   "code": "1",
+   "short": "Milestones for age",
+   "text": "Assess growth and development for age by eliciting and interpreting critical clinical findings related to developmental trajectory including current milestones",
+   "unit": "Developmental Milestones",
+   "parts": []
+  },
+  "Lb1-w3-08.2": {
+   "code": "2",
+   "short": "Surveillance vs screening",
+   "text": "Learn the difference between developmental surveillance, developmental screening, and developmental disorders",
+   "unit": "Developmental Milestones",
+   "parts": []
+  },
+  "Lb1-w3-08.3": {
+   "code": "3",
+   "short": "Screening tools",
+   "text": "Learn how to use standardized tools for developmental surveillance and developmental screening",
+   "unit": "Developmental Milestones",
+   "parts": []
+  },
+  "Lb1-w3-08.4": {
+   "code": "4",
+   "short": "Developmental quotient",
+   "text": "Identify Developmental Age, and calculate the Developmental Quotient",
+   "unit": "Developmental Milestones",
+   "parts": []
+  },
+  "Lb1-w3-08.5": {
+   "code": "5",
+   "short": "Abnormal findings",
+   "text": "Identify abnormal findings, create a problem list, list and interpret investigations, and propose interventions and follow-up",
+   "unit": "Developmental Milestones",
+   "parts": []
+  },
+  "Lb1-w3-09.1": {
+   "code": "1",
+   "short": "Breast milk, iron, vitamin D",
+   "text": "Describe infant feeding recommendations for term and preterm infants for both energy and micronutrients.",
+   "unit": "Nutrition",
+   "parts": []
+  },
+  "Lb1-w3-09.2": {
+   "code": "2",
+   "short": "Solids at 6-24 months",
+   "text": "Explore different feeding practices and their appropriateness",
+   "unit": "Nutrition",
+   "parts": []
+  },
+  "Lb1-w3-09.3": {
+   "code": "3",
+   "short": "Assessing intake",
+   "text": "Assess dietary intake for an infant of a given age and size, determine whether this is adequate for normal growth",
+   "unit": "Nutrition",
+   "parts": []
+  },
+  "Lb1-w3-09.4": {
+   "code": "4",
+   "short": "Growth parameters",
+   "text": "Explain and assess growth parameters and goals for infants",
+   "unit": "Nutrition",
+   "parts": []
+  },
+  "Lb1-w3-09.5": {
+   "code": "5",
+   "short": "High-risk groups",
+   "text": "Recognize infants and practices at nutritional risk",
+   "unit": "Nutrition",
+   "parts": []
+  },
+  "Lb1-w4-01.1": {
+   "code": "1",
+   "short": "Innate vs adaptive",
+   "text": "Describe difference in innate and adaptive immune responses",
+   "unit": "Immune System",
+   "parts": []
+  },
+  "Lb1-w4-01.2": {
+   "code": "2",
+   "short": "T cells",
+   "text": "Describe T cell production and responses",
+   "unit": "Immune System",
+   "parts": []
+  },
+  "Lb1-w4-01.3": {
+   "code": "3",
+   "short": "Antibodies",
+   "text": "Describe antibody production and response",
+   "unit": "Immune System",
+   "parts": []
+  },
+  "Lb1-w4-03.1": {
+   "code": "1",
+   "short": "12 social determinants",
+   "text": "Recognize the twelve social determinants of health (SDH) and explain how the SDH impact populations differently.",
+   "unit": "Social Pediatrics",
+   "parts": []
+  },
+  "Lb1-w4-03.2": {
+   "code": "2",
+   "short": "Models of health",
+   "text": "Apply medical, lifestyle and social determinant models to a clinical case.",
+   "unit": "Social Pediatrics",
+   "parts": []
+  },
+  "Lb1-w4-03.3": {
+   "code": "3",
+   "short": "Effects on child health",
+   "text": "Reflect on how the social determinants affect child health and development in a Canadian context.",
+   "unit": "Social Pediatrics",
+   "parts": []
+  },
+  "Lb1-w4-05.1": {
+   "code": "1",
+   "short": "ADHD diagnosis",
+   "text": "Define ADHD and review how ADHD is diagnosed, with an emphasis on the importance of functional impairment",
+   "unit": "ADHD",
+   "parts": []
+  },
+  "Lb1-w4-05.2": {
+   "code": "2",
+   "short": "ADHD outcomes",
+   "text": "From a neurodevelopmental lens, summarize ADHD outcomes and the importance of diagnosis and treatment",
+   "unit": "ADHD",
+   "parts": []
+  },
+  "Lb1-w4-06.1": {
+   "code": "1",
+   "short": "Defining adolescence",
+   "text": "Define the adolescent stage of development and unique challenges associated with this stage in the current day.",
+   "unit": "Adolescent Development",
+   "parts": []
+  },
+  "Lb1-w4-06.2": {
+   "code": "2",
+   "short": "Physical development",
+   "text": "List the key aspects of adolescent physical development.",
+   "unit": "Adolescent Development",
+   "parts": []
+  },
+  "Lb1-w4-06.3": {
+   "code": "3",
+   "short": "Puberty changes",
+   "text": "State the physical changes which occur during adolescence in males and females.",
+   "unit": "Adolescent Development",
+   "parts": []
+  },
+  "Lb1-w4-06.4": {
+   "code": "4",
+   "short": "Neurodevelopment",
+   "text": "List the key aspects of adolescent neurodevelopment.",
+   "unit": "Adolescent Development",
+   "parts": []
+  },
+  "Lb1-w4-06.5": {
+   "code": "5",
+   "short": "Cognitive development",
+   "text": "List the key aspects of adolescent cognitive and psychological development.",
+   "unit": "Adolescent Development",
+   "parts": []
+  },
+  "Lb1-w4-06.6": {
+   "code": "6",
+   "short": "Mental health risks",
+   "text": "Identify risk factors for developmental delay or mental health problems in adolescents.",
+   "unit": "Adolescent Development",
+   "parts": []
+  },
+  "Lb1-w4-06.7": {
+   "code": "7",
+   "short": "High risk behaviors",
+   "text": "Explain why adolescents are more likely to engage in high risk behaviors.",
+   "unit": "Adolescent Development",
+   "parts": []
+  },
+  "Lb1-w4-06.8": {
+   "code": "8",
+   "short": "Early intervention",
+   "text": "Justify the role of early detection and intervention in emerging mental health disorders in adolescents.",
+   "unit": "Adolescent Development",
+   "parts": []
+  },
+  "Lb1-w4-06.9": {
+   "code": "9",
+   "short": "Peer relationships",
+   "text": "Describe peer relationships in early, middle and late adolescents.",
+   "unit": "Adolescent Development",
+   "parts": []
+  },
+  "Lb1-w4-06.10": {
+   "code": "10",
+   "short": "Culture & identity",
+   "text": "Explain the impact of culture and discrimination on adolescent identity formation and healthcare engagement.",
+   "unit": "Adolescent Development",
+   "parts": []
+  },
+  "Lb1-w4-06.11": {
+   "code": "11",
+   "short": "Assessing an adolescent",
+   "text": "Identify elements and skills to utilize in a developmentally-informed approach to assessment of an adolescent.",
+   "unit": "Adolescent Development",
+   "parts": []
+  },
+  "Lb1-w4-07.1": {
+   "code": "1",
+   "short": "Disability terms",
+   "text": "Review different terms that refer to categories of disabilities",
+   "unit": "The Child with a (Dis)Ability",
+   "parts": []
+  },
+  "Lb1-w4-07.2": {
+   "code": "2",
+   "short": "Milestones & red flags",
+   "text": "Review developmental milestones and red flags",
+   "unit": "The Child with a (Dis)Ability",
+   "parts": []
+  },
+  "Lb1-w4-07.3": {
+   "code": "3",
+   "short": "Spotting a disability",
+   "text": "Follow two simulated patients over time to: Identify when there may be a developmental disability",
+   "unit": "The Child with a (Dis)Ability",
+   "parts": []
+  },
+  "Lb1-w4-07.4": {
+   "code": "4",
+   "short": "Developmental age",
+   "text": "Follow two simulated patients over time to: State the developmental age of the patient",
+   "unit": "The Child with a (Dis)Ability",
+   "parts": []
+  },
+  "Lb1-w4-07.5": {
+   "code": "5",
+   "short": "Investigations",
+   "text": "Follow two simulated patients over time to: Propose investigations",
+   "unit": "The Child with a (Dis)Ability",
+   "parts": []
+  },
+  "Lb1-w4-07.6": {
+   "code": "6",
+   "short": "Local resources",
+   "text": "Follow two simulated patients over time to: Identify local resources for the family",
+   "unit": "The Child with a (Dis)Ability",
+   "parts": []
+  },
+  "Lb1-w4-07.7": {
+   "code": "7",
+   "short": "Changing labels",
+   "text": "See how the diagnostic label can change over time as the child grows older",
+   "unit": "The Child with a (Dis)Ability",
+   "parts": []
+  },
+  "Lb1-w4-07.8": {
+   "code": "8",
+   "short": "Treatment centres",
+   "text": "Review the concept of a Children's Treatment Centre",
+   "unit": "The Child with a (Dis)Ability",
+   "parts": []
+  },
+  "Lb1-w4-07.9": {
+   "code": "9",
+   "short": "Attitudes to disability",
+   "text": "Review attitudes toward disability",
+   "unit": "The Child with a (Dis)Ability",
+   "parts": []
+  },
+  "Lb1-w4-07.10": {
+   "code": "10",
+   "short": "Supporting families",
+   "text": "Review the approach to families and patients with disabilities, and how best to support them",
+   "unit": "The Child with a (Dis)Ability",
+   "parts": []
+  },
+  "Lb1-w4-09.1": {
+   "code": "1",
+   "short": "Fighting pathogens",
+   "text": "Provide basic overview of how the immune system works to fight invading pathogens",
+   "unit": "Introduction to Vaccines",
+   "parts": []
+  },
+  "Lb1-w4-09.2": {
+   "code": "2",
+   "short": "Basis of immunization",
+   "text": "Understand the basics of immune response and therefore basis of immunization",
+   "unit": "Introduction to Vaccines",
+   "parts": []
+  },
+  "Lb1-w4-09.3": {
+   "code": "3",
+   "short": "Immune response",
+   "text": "Be able describe immune response",
+   "unit": "Introduction to Vaccines",
+   "parts": []
+  },
+  "Lb2-w5-02.1": {
+   "code": "1",
+   "short": "Why BP matters",
+   "text": "Why worry about blood pressure?",
+   "unit": "Blood Pressure Regulation, PHE Screening and the Mental Health Screen",
+   "parts": []
+  },
+  "Lb2-w5-02.2": {
+   "code": "2",
+   "short": "What BP is",
+   "text": "What is blood pressure?",
+   "unit": "Blood Pressure Regulation, PHE Screening and the Mental Health Screen",
+   "parts": []
+  },
+  "Lb2-w5-02.3": {
+   "code": "3",
+   "short": "Vessels & blood volume",
+   "text": "What is the general organization of the cardio vasculature and blood volume?",
+   "unit": "Blood Pressure Regulation, PHE Screening and the Mental Health Screen",
+   "parts": []
+  },
+  "Lb2-w5-02.4": {
+   "code": "4",
+   "short": "BP around the circuit",
+   "text": "How does blood pressure change throughout the circulatory system?",
+   "unit": "Blood Pressure Regulation, PHE Screening and the Mental Health Screen",
+   "parts": []
+  },
+  "Lb2-w5-02.5": {
+   "code": "5",
+   "short": "Measuring BP",
+   "text": "How is blood pressure measured in the systemic circulation?",
+   "unit": "Blood Pressure Regulation, PHE Screening and the Mental Health Screen",
+   "parts": []
+  },
+  "Lb2-w5-02.6": {
+   "code": "6",
+   "short": "Mean arterial pressure",
+   "text": "What is mean arterial pressure (MAP) and what is it a measure of?",
+   "unit": "Blood Pressure Regulation, PHE Screening and the Mental Health Screen",
+   "parts": []
+  },
+  "Lb2-w5-02.7": {
+   "code": "7",
+   "short": "BP regulation",
+   "text": "What are the different mechanism that regulate blood pressure in the body? (Baroreceptor reflex, humoral system, ANS)",
+   "unit": "Blood Pressure Regulation, PHE Screening and the Mental Health Screen",
+   "parts": []
+  },
+  "Lb2-w5-02.8": {
+   "code": "8",
+   "short": "Periodic health encounter",
+   "text": "Build an approach and diagnostic pathway for a screening well adult periodic health encounter including a mental health screen",
+   "unit": "Blood Pressure Regulation, PHE Screening and the Mental Health Screen",
+   "parts": []
+  },
+  "Lb2-w5-02.9": {
+   "code": "9",
+   "short": "Screening history & exam",
+   "text": "Describe the key components of a comprehensive well adult screening history, including a mental health screen, and physical examination",
+   "unit": "Blood Pressure Regulation, PHE Screening and the Mental Health Screen",
+   "parts": []
+  },
+  "Lb2-w5-02.10": {
+   "code": "10",
+   "short": "Adjusting for age & risk",
+   "text": "Modify the approach based on age groups (20-55 years), symptoms, past & family history, prior risk factors and common risk factors",
+   "unit": "Blood Pressure Regulation, PHE Screening and the Mental Health Screen",
+   "parts": []
+  },
+  "Lb2-w5-02.11": {
+   "code": "11",
+   "short": "Risk factors by framework",
+   "text": "List risk factors for each of the following: common, life threatening and treatable health conditions using a framework",
+   "unit": "Blood Pressure Regulation, PHE Screening and the Mental Health Screen",
+   "parts": []
+  },
+  "Lb2-w5-02.12": {
+   "code": "12",
+   "short": "Evaluating risk factors",
+   "text": "Build an approach to evaluating patient risk factors for health conditions",
+   "unit": "Blood Pressure Regulation, PHE Screening and the Mental Health Screen",
+   "parts": []
+  },
+  "Lb2-w5-02.13": {
+   "code": "13",
+   "short": "Clues to risk",
+   "text": "Identify clues and findings in a screening well adult history (including mental health) & physical examination to identify risk factors for age and gender-specific conditions",
+   "unit": "Blood Pressure Regulation, PHE Screening and the Mental Health Screen",
+   "parts": []
+  },
+  "Lb2-w5-03.1": {
+   "code": "1",
+   "short": "Vessel wall",
+   "text": "Outline the general composition of vessels",
+   "unit": "Body System Integration",
+   "parts": []
+  },
+  "Lb2-w5-03.2": {
+   "code": "2",
+   "short": "Coronary circulation",
+   "text": "Outline how the heart delivers oxygen to the heart muscle itself",
+   "unit": "Body System Integration",
+   "parts": []
+  },
+  "Lb2-w5-03.3": {
+   "code": "3",
+   "short": "Musculoskeletal",
+   "text": "Describe how the cardiovascular system interacts with the other body systems: the musculoskeletal system",
+   "unit": "Body System Integration",
+   "parts": []
+  },
+  "Lb2-w5-03.4": {
+   "code": "4",
+   "short": "Lymphatic",
+   "text": "Describe how the cardiovascular system interacts with the other body systems: the lymphatic system. Outline how lymph is created and the functions of the lymphatic system",
+   "unit": "Body System Integration",
+   "parts": []
+  },
+  "Lb2-w5-03.5": {
+   "code": "5",
+   "short": "GI & liver",
+   "text": "Describe how the cardiovascular system interacts with the other body systems: the gastrointestinal system. Describe the venous return from the digestive system; generally describe the function of the liver",
+   "unit": "Body System Integration",
+   "parts": []
+  },
+  "Lb2-w5-03.6": {
+   "code": "6",
+   "short": "Making urine",
+   "text": "Describe how the cardiovascular system interacts with the other body systems: the urinary system. Outline the processes involved in the creation of urine",
+   "unit": "Body System Integration",
+   "parts": []
+  },
+  "Lb2-w5-03.7": {
+   "code": "7",
+   "short": "Endocrine",
+   "text": "Describe how the cardiovascular system interacts with the other body systems: the endocrine system",
+   "unit": "Body System Integration",
+   "parts": []
+  },
+  "Lb2-w5-03.8": {
+   "code": "8",
+   "short": "Aged red cells",
+   "text": "Describe what happens to an aged red blood cell",
+   "unit": "Body System Integration",
+   "parts": []
+  },
+  "Lb2-w5-05.1": {
+   "code": "1",
+   "short": "Regeneration vs repair",
+   "text": "Contrast regeneration and repair",
+   "unit": "Cell Regeneration and Repair",
+   "parts": []
+  },
+  "Lb2-w5-06.1": {
+   "code": "1",
+   "short": "Pre-analytical errors",
+   "text": "Explain the proper pre-analytical process to reduce errors",
+   "unit": "Introduction to Laboratory Medicine",
+   "parts": []
+  },
+  "Lb2-w5-06.2": {
+   "code": "2",
+   "short": "Lab test performance",
+   "text": "Define lab test performance issues (e.g. accuracy, precision, predictive value, sensitivity, specificity)",
+   "unit": "Introduction to Laboratory Medicine",
+   "parts": []
+  },
+  "Lb2-w5-08.1": {
+   "code": "1",
+   "short": "Choosing Wisely background",
+   "text": "To understand the background of Choosing Wisely",
+   "unit": "Choosing Wisely",
+   "parts": []
+  },
+  "Lb2-w5-08.2": {
+   "code": "2",
+   "short": "Unnecessary testing",
+   "text": "Review what effects unnecessary testing and treatment may have on patients and health care",
+   "unit": "Choosing Wisely",
+   "parts": []
+  },
+  "Lb2-w5-08.3": {
+   "code": "3",
+   "short": "In your institution",
+   "text": "Discuss how one could approach Choosing Wisely in their institution",
+   "unit": "Choosing Wisely",
+   "parts": []
+  },
+  "Lb2-w5-08.4": {
+   "code": "4",
+   "short": "Self assessment",
+   "text": "Self assessment",
+   "unit": "Choosing Wisely",
+   "parts": []
+  },
+  "Lb2-w5-10.1": {
+   "code": "1",
+   "short": "Consent for a test",
+   "text": "Explain the concepts of informed consent for an investigation using a template",
+   "unit": "Approach to Abnormal Test Results; Dehydration and RAAS",
+   "parts": []
+  },
+  "Lb2-w5-10.2": {
+   "code": "2",
+   "short": "Confidentiality",
+   "text": "Outline the principles of confidentiality including with whom investigation results may be shared",
+   "unit": "Approach to Abnormal Test Results; Dehydration and RAAS",
+   "parts": []
+  },
+  "Lb2-w5-10.3": {
+   "code": "3",
+   "short": "Explaining results",
+   "text": "Facilitate your patient's understanding of investigation results",
+   "unit": "Approach to Abnormal Test Results; Dehydration and RAAS",
+   "parts": []
+  },
+  "Lb2-w5-11.1": {
+   "code": "1",
+   "short": "Inequality vs inequity",
+   "text": "Understand the concepts of inequality and inequity, and the relationship between social determinants and lifetime health experiences",
+   "unit": "Social Determinants of Health, Health Equity and Critical Appraisal",
+   "parts": []
+  },
+  "Lb2-w5-11.2": {
+   "code": "2",
+   "short": "Barriers to health",
+   "text": "Recognize barriers to health behaviours",
+   "unit": "Social Determinants of Health, Health Equity and Critical Appraisal",
+   "parts": []
+  },
+  "Lb2-w5-11.3": {
+   "code": "3",
+   "short": "Role of the health system",
+   "text": "Recognize the role of the health system in exacerbating or mitigating health inequities, and the role of health care policy to address these barriers",
+   "unit": "Social Determinants of Health, Health Equity and Critical Appraisal",
+   "parts": []
+  },
+  "Lb2-w5-11.4": {
+   "code": "4",
+   "short": "Patient perspectives",
+   "text": "Outline different perspectives of patients regarding health promotion, disease prevention and health surveillance",
+   "unit": "Social Determinants of Health, Health Equity and Critical Appraisal",
+   "parts": []
+  },
+  "Lb2-w5-12.1": {
+   "code": "1",
+   "short": "Cell response to injury",
+   "text": "Describe the different mechanisms of cellular responses to injury and potential end-organ effects",
+   "unit": "Adult Screening Tools; Cell Adaptation, Injury and Inflammation",
+   "parts": []
+  },
+  "Lb2-w5-12.2": {
+   "code": "2",
+   "short": "Inflammatory response",
+   "text": "Outline the basic components of the inflammatory response and explain clinical manifestations of localised inflammation",
+   "unit": "Adult Screening Tools; Cell Adaptation, Injury and Inflammation",
+   "parts": []
+  },
+  "Lb2-w6-03.1": {
+   "code": "1",
+   "short": "Genetics of cancer",
+   "text": "Describe genetic and molecular features of cancer",
+   "unit": "Cancer Genetics and Oncology Foundations",
+   "parts": []
+  },
+  "Lb2-w6-03.2": {
+   "code": "2",
+   "short": "Oncogenes & suppressors",
+   "text": "Define oncogene, proto-oncogene and tumour suppressor gene",
+   "unit": "Cancer Genetics and Oncology Foundations",
+   "parts": []
+  },
+  "Lb2-w6-03.3": {
+   "code": "3",
+   "short": "Hereditary red flags",
+   "text": "Recognize red flags in family history suggestive of a hereditary cancer syndrome",
+   "unit": "Cancer Genetics and Oncology Foundations",
+   "parts": []
+  },
+  "Lb2-w6-03.4": {
+   "code": "4",
+   "short": "Genetics report",
+   "text": "Interpret a cancer genetics lab test report",
+   "unit": "Cancer Genetics and Oncology Foundations",
+   "parts": []
+  },
+  "Lb2-w6-03.5": {
+   "code": "5",
+   "short": "Genetic counselling",
+   "text": "Explain benefits of referral for cancer genetic counselling, including risk assessment, informed consent for genetic testing, and screening of additional family members",
+   "unit": "Cancer Genetics and Oncology Foundations",
+   "parts": []
+  },
+  "Lb2-w6-03.6": {
+   "code": "6",
+   "short": "Telling the family",
+   "text": "Explain the ethics concepts regarding disclosure of cancer genetic test results to family members",
+   "unit": "Cancer Genetics and Oncology Foundations",
+   "parts": []
+  },
+  "Lb2-w6-03.7": {
+   "code": "7",
+   "short": "Ethics of screening",
+   "text": "Describe ethics principles related to cancer genetic screening of family members",
+   "unit": "Cancer Genetics and Oncology Foundations",
+   "parts": []
+  },
+  "Lb2-w6-03.8": {
+   "code": "8",
+   "short": "Canadian vs global burden",
+   "text": "Compare & contrast Canadian versus global cancer health burden statistics",
+   "unit": "Cancer From Macro to Molecular",
+   "parts": []
+  },
+  "Lb2-w6-03.9": {
+   "code": "9",
+   "short": "Risk factors & carcinogens",
+   "text": "List several non-modifiable and lifestyle risk factors associated with cancer; list three types of common carcinogens; match important viral/microbial carcinogens with their corresponding cancers",
+   "unit": "Cancer From Macro to Molecular",
+   "parts": []
+  },
+  "Lb2-w6-03.10": {
+   "code": "10",
+   "short": "Precursor lesions",
+   "text": "Describe the importance of recognizing precursor lesions for cancer",
+   "unit": "Cancer From Macro to Molecular",
+   "parts": []
+  },
+  "Lb2-w6-03.11": {
+   "code": "11",
+   "short": "Steps of carcinogenesis",
+   "text": "Describe the basic steps of carcinogenesis from premalignant cell to invasive cancer",
+   "unit": "Cancer From Macro to Molecular",
+   "parts": []
+  },
+  "Lb2-w6-03.12": {
+   "code": "12",
+   "short": "Hallmarks of cancer",
+   "text": "List and discuss the molecular hallmarks of cancer",
+   "unit": "Cancer From Macro to Molecular",
+   "parts": []
+  },
+  "Lb2-w6-03.13": {
+   "code": "13",
+   "short": "Cancer therapy",
+   "text": "Describe the basic categories of cancer therapy.",
+   "unit": "Cancer From Macro to Molecular",
+   "parts": []
+  },
+  "Lb2-w6-04.1": {
+   "code": "1",
+   "short": "Breast mass pathway",
+   "text": "Build an approach & diagnostic pathway for a patient presenting with a breast mass.",
+   "unit": "Diagnostic Pathway: Breast Masses",
+   "parts": []
+  },
+  "Lb2-w6-04.2": {
+   "code": "2",
+   "short": "History & exam",
+   "text": "Outline the key components of the medical history and physical examination for a patient presenting with a breast mass",
+   "unit": "Diagnostic Pathway: Breast Masses",
+   "parts": []
+  },
+  "Lb2-w6-04.3": {
+   "code": "3",
+   "short": "Age & risk factors",
+   "text": "Modify the approach to a breast mass based on age groups (20-55 years), symptoms, past & family history, prior risk factors and what risk factors and diseases are common",
+   "unit": "Diagnostic Pathway: Breast Masses",
+   "parts": []
+  },
+  "Lb2-w6-04.4": {
+   "code": "4",
+   "short": "Approach to a mass",
+   "text": "Develop an approach to a mass in general and a breast mass based on knowledge of anatomy, cell and tissue types, and general pathologic processes",
+   "unit": "Diagnostic Pathway: Breast Masses",
+   "parts": []
+  },
+  "Lb2-w6-04.5": {
+   "code": "5",
+   "short": "Urgent presentations",
+   "text": "List common urgent presentations of cancer",
+   "unit": "Diagnostic Pathway: Breast Masses",
+   "parts": []
+  },
+  "Lb2-w6-04.6": {
+   "code": "6",
+   "short": "Mass differential",
+   "text": "Outline the process of creating a differential diagnosis for a mass in general and a breast mass specifically",
+   "unit": "Diagnostic Pathway: Breast Masses",
+   "parts": []
+  },
+  "Lb2-w6-04.7": {
+   "code": "7",
+   "short": "Problem list for a mass",
+   "text": "Develop a list of problems that can lead to a differential diagnosis of a mass based on knowledge of anatomy, cell and tissue types, and general pathologic processes",
+   "unit": "Diagnostic Pathway: Breast Masses",
+   "parts": []
+  },
+  "Lb2-w6-04.8": {
+   "code": "8",
+   "short": "Building the differential",
+   "text": "Identify relevant information in history & physical examination to build a differential diagnosis of a mass in general and a breast mass specifically",
+   "unit": "Diagnostic Pathway: Breast Masses",
+   "parts": []
+  },
+  "Lb2-w6-04.9": {
+   "code": "9",
+   "short": "Narrowing the differential",
+   "text": "Identify clues in history & physical examination to narrow differential diagnosis of a mass in general and a breast mass specifically",
+   "unit": "Diagnostic Pathway: Breast Masses",
+   "parts": []
+  },
+  "Lb2-w6-04.10": {
+   "code": "10",
+   "short": "Imaging & pathology plan",
+   "text": "Outline Kiaria's Imaging & Pathology investigation plans by selecting appropriate investigations from a diagnostic toolkit using a choosing wisely approach.",
+   "unit": "Diagnostic Pathway: Breast Masses",
+   "parts": []
+  },
+  "Lb2-w6-06.1": {
+   "code": "1",
+   "short": "Pathology requisition",
+   "text": "Demonstrate how to appropriately complete a pathology requisition",
+   "unit": "Physician-Physician Communication of the Pathology Report",
+   "parts": []
+  },
+  "Lb2-w6-06.2": {
+   "code": "2",
+   "short": "Phrases of uncertainty",
+   "text": "Interpret common phrases pathologists use to communicate uncertainty in pathology reports",
+   "unit": "Physician-Physician Communication of the Pathology Report",
+   "parts": []
+  },
+  "Lb2-w6-06.3": {
+   "code": "3",
+   "short": "When to call directly",
+   "text": "List examples of scenarios when clinicians and pathologists should communicate directly with one another (i.e. communication \"above & beyond\" the requisition, pathology report)",
+   "unit": "Physician-Physician Communication of the Pathology Report",
+   "parts": []
+  },
+  "Lb2-w7-01.1": {
+   "code": "1",
+   "short": "Ageism",
+   "text": "Explain the impact of ageism on the care older adults receive",
+   "unit": "Healthy Aging vs. Disease",
+   "parts": []
+  },
+  "Lb2-w7-01.2": {
+   "code": "2",
+   "short": "Healthy aging",
+   "text": "Define healthy aging and the factors and behaviors associated with healthy aging and longevity",
+   "unit": "Healthy Aging vs. Disease",
+   "parts": []
+  },
+  "Lb2-w7-01.3": {
+   "code": "3",
+   "short": "Life-span vs expectancy",
+   "text": "Define life-span and life-expectancy and describe these within the Canadian context",
+   "unit": "Healthy Aging vs. Disease",
+   "parts": []
+  },
+  "Lb2-w7-01.4": {
+   "code": "4",
+   "short": "Aging or disease?",
+   "text": "Apply the 5 criteria required to attribute a biologic impairment to aging in order to discriminate between aging and disease",
+   "unit": "Healthy Aging vs. Disease",
+   "parts": []
+  },
+  "Lb2-w7-01.5": {
+   "code": "5",
+   "short": "Usual aging terms",
+   "text": "Define the terms age related changes, disease related changes and usual aging",
+   "unit": "Healthy Aging vs. Disease",
+   "parts": []
+  },
+  "Lb2-w7-01.6": {
+   "code": "6",
+   "short": "Changes with aging",
+   "text": "Summarize the physiological and anatomical changes that occur in humans due to aging",
+   "unit": "Healthy Aging vs. Disease",
+   "parts": []
+  },
+  "Lb2-w7-01.7": {
+   "code": "7",
+   "short": "Aging & falls",
+   "text": "Explain how age-related changes increase an older adult's risk of falls",
+   "unit": "Healthy Aging vs. Disease",
+   "parts": []
+  },
+  "Lb2-w7-03.1": {
+   "code": "1",
+   "short": "Optimal aging",
+   "text": "Identify features of life long optimal aging within the context of life span",
+   "unit": "Mental Health Through Aging and Depression in Older Adults",
+   "parts": []
+  },
+  "Lb2-w7-03.2": {
+   "code": "2",
+   "short": "Mental wellbeing",
+   "text": "Discuss strategies for the maintenance and improvement of mental wellbeing of older adults",
+   "unit": "Mental Health Through Aging and Depression in Older Adults",
+   "parts": []
+  },
+  "Lb2-w7-03.3": {
+   "code": "3",
+   "short": "Depression risk factors",
+   "text": "Become familiar with the major risk factors for late-life depression",
+   "unit": "Mental Health Through Aging and Depression in Older Adults",
+   "parts": []
+  },
+  "Lb2-w7-03.4": {
+   "code": "4",
+   "short": "Depression screening tools",
+   "text": "Learn two standardized tools to screen for late-life depression",
+   "unit": "Mental Health Through Aging and Depression in Older Adults",
+   "parts": []
+  },
+  "Lb2-w7-03.5": {
+   "code": "5",
+   "short": "Late-life presentation",
+   "text": "Identify the unique features of how late life depression presents compared to younger populations",
+   "unit": "Mental Health Through Aging and Depression in Older Adults",
+   "parts": []
+  },
+  "Lb2-w7-05.1": {
+   "code": "1",
+   "short": "Normal memory change",
+   "text": "Differentiate normal changes in memory due to aging from those due to disease.",
+   "unit": "Approach to Cognitive Decline",
+   "parts": []
+  },
+  "Lb2-w7-05.2": {
+   "code": "2",
+   "short": "Cognitive risk factors",
+   "text": "Evaluate risk factors for cognitive impairment",
+   "unit": "Approach to Cognitive Decline",
+   "parts": []
+  },
+  "Lb2-w7-05.3": {
+   "code": "3",
+   "short": "MCI vs dementia",
+   "text": "Differentiate the diagnosis of mild cognitive impairment (minor neurocognitive disorder) from dementia (major neurocognitive disorder) using the DSMV criteria",
+   "unit": "Approach to Cognitive Decline",
+   "parts": []
+  },
+  "Lb2-w7-05.4": {
+   "code": "4",
+   "short": "Dementia lab workup",
+   "text": "List lab investigations suggested by Canadian Consensus Conference on Dementia guidelines for the workup of dementia.",
+   "unit": "Approach to Cognitive Decline",
+   "parts": []
+  },
+  "Lb2-w7-05.5": {
+   "code": "5",
+   "short": "Neuroimaging",
+   "text": "Identify indications for neuroimaging in the workup of dementia.",
+   "unit": "Approach to Cognitive Decline",
+   "parts": []
+  },
+  "Lb2-w7-05.6": {
+   "code": "6",
+   "short": "Managing MCI & dementia",
+   "text": "Describe basic approaches for the management of mild cognitive impairment and dementia.",
+   "unit": "Approach to Cognitive Decline",
+   "parts": []
+  },
+  "Lb2-w7-08.1": {
+   "code": "1",
+   "short": "Frailty vs comorbidity",
+   "text": "Describe how frailty differs from comorbidity",
+   "unit": "Frailty and Falls",
+   "parts": []
+  },
+  "Lb2-w7-08.2": {
+   "code": "2",
+   "short": "Clinical Frailty Scale",
+   "text": "Identify frailty using a frailty screening tool",
+   "unit": "Frailty and Falls",
+   "parts": []
+  },
+  "Lb2-w7-08.3": {
+   "code": "3",
+   "short": "Severity & function",
+   "text": "Determine the severity of frailty and conduct an assessment of function",
+   "unit": "Frailty and Falls",
+   "parts": []
+  },
+  "Lb2-w7-08.4": {
+   "code": "4",
+   "short": "Frailty outcomes",
+   "text": "Describe the common outcomes associated with frailty",
+   "unit": "Frailty and Falls",
+   "parts": []
+  },
+  "Lb2-w7-08.5": {
+   "code": "5",
+   "short": "Preventing frailty",
+   "text": "Discuss ways to prevent frailty in an older adult",
+   "unit": "Frailty and Falls",
+   "parts": []
+  },
+  "Lb2-w7-08.6": {
+   "code": "6",
+   "short": "Atypical presentation",
+   "text": "Discuss how diseases can present in an atypical way in frail older adults",
+   "unit": "Frailty and Falls",
+   "parts": []
+  },
+  "Lb2-w7-08.7": {
+   "code": "7",
+   "short": "Harm & causes of falls",
+   "text": "Identify the morbidity and mortality associated with falls and that they are often multifactorial in etiology",
+   "unit": "Frailty and Falls",
+   "parts": []
+  },
+  "Lb2-w7-08.8": {
+   "code": "8",
+   "short": "Assessing causes of falls",
+   "text": "Describe an approach to the assessment of falls",
+   "unit": "Frailty and Falls",
+   "parts": []
+  },
+  "Lb2-w7-09.1": {
+   "code": "1",
+   "short": "Brain & cord organization",
+   "text": "Discuss organization of the nervous system.",
+   "unit": "Introduction to Neurofunction",
+   "parts": []
+  },
+  "Lb2-w7-09.2": {
+   "code": "2",
+   "short": "Motor, sensory, visual",
+   "text": "Describe the basic motor, sensory and visual pathways within the nervous system.",
+   "unit": "Introduction to Neurofunction",
+   "parts": []
+  },
+  "Lb2-w7-09.3": {
+   "code": "3",
+   "short": "UMN vs LMN",
+   "text": "Recognize the importance of upper motor neuron vs lower motor neuron signs",
+   "unit": "Introduction to Neurofunction",
+   "parts": []
+  },
+  "Lb2-w7-09.4": {
+   "code": "4",
+   "short": "Localizing lesions",
+   "text": "Understand basic localization of lesions in the nervous system.",
+   "unit": "Introduction to Neurofunction",
+   "parts": []
+  },
+  "Lb2-w7-09.5": {
+   "code": "5",
+   "short": "Lesion differential",
+   "text": "Describe an approach to differential diagnosis of lesions within the nervous system.",
+   "unit": "Introduction to Neurofunction",
+   "parts": []
+  },
+  "Lb2-w8-01.1": {
+   "code": "1",
+   "short": "WHO 6 steps",
+   "text": "Outline the 6-steps of the World Health Organization's (WHO) framework to rational prescribing",
+   "unit": "WHO 6 Steps of Rational Prescribing",
+   "parts": []
+  },
+  "Lb2-w8-01.2": {
+   "code": "2",
+   "short": "Patient perspective",
+   "text": "Explore the personal, cultural and ethnic perspective of the patient, their family and/or caregivers and impact of these perspectives on the therapeutic options.",
+   "unit": "WHO 6 Steps of Rational Prescribing",
+   "parts": []
+  },
+  "Lb2-w8-01.3": {
+   "code": "3",
+   "short": "Therapeutic goals",
+   "text": "Explain how therapeutic goals are developed",
+   "unit": "WHO 6 Steps of Rational Prescribing",
+   "parts": []
+  },
+  "Lb2-w8-01.4": {
+   "code": "4",
+   "short": "Evidence-based plan",
+   "text": "Explain treatment plans based on available evidence",
+   "unit": "WHO 6 Steps of Rational Prescribing",
+   "parts": []
+  },
+  "Lb2-w8-01.5": {
+   "code": "5",
+   "short": "Medication history",
+   "text": "Outline the process of collecting a medication history, identifying risk factors for adverse effects",
+   "unit": "WHO 6 Steps of Rational Prescribing",
+   "parts": []
+  },
+  "Lb2-w8-05.1": {
+   "code": "1",
+   "short": "Half-life & steady state",
+   "text": "Define half-life of a drug, therapeutic range, steady-state concentration and loading/maintenance doses",
+   "unit": "Principles of Clinical Pharmacology",
+   "parts": []
+  },
+  "Lb2-w8-05.2": {
+   "code": "2",
+   "short": "Therapeutic window",
+   "text": "Describe the clinical relevance of the therapeutic window of a drug",
+   "unit": "Principles of Clinical Pharmacology",
+   "parts": []
+  },
+  "Lb2-w8-05.3": {
+   "code": "3",
+   "short": "Dosing interval",
+   "text": "Describe how the therapeutic window of a drug can affect its dosing interval",
+   "unit": "Principles of Clinical Pharmacology",
+   "parts": []
+  },
+  "Lb2-w8-05.4": {
+   "code": "4",
+   "short": "Dose regimen",
+   "text": "Explain the effects of pharmacokinetics on drug dose regimen",
+   "unit": "Principles of Clinical Pharmacology",
+   "parts": []
+  },
+  "Lb2-w8-05.5": {
+   "code": "5",
+   "short": "PK and PD together",
+   "text": "Explain how the interplay between pharmacokinetics and pharmacodynamics affects drug response",
+   "unit": "Principles of Clinical Pharmacology",
+   "parts": []
+  },
+  "Lb2-w8-05.6": {
+   "code": "6",
+   "short": "Pharmacology terms",
+   "text": "Define pharmacology, drug, clinical pharmacology, therapeutics and prescribing, proving examples.",
+   "unit": "Introduction to Basic and Clinical Pharmacology",
+   "parts": []
+  },
+  "Lb2-w8-05.7": {
+   "code": "7",
+   "short": "Effective prescribing",
+   "text": "Explain how pharmacology, clinical pharmacology & therapeutics supports effective prescribing practices.",
+   "unit": "Introduction to Basic and Clinical Pharmacology",
+   "parts": []
+  },
+  "Lb2-w8-05.8": {
+   "code": "8",
+   "short": "The written prescription",
+   "text": "Describe the terminology used in prescriptions.",
+   "unit": "Introduction to Basic and Clinical Pharmacology",
+   "parts": []
+  },
+  "Lb2-w8-05.9": {
+   "code": "9",
+   "short": "Pharmacological targets",
+   "text": "Describe what a drug target is providing examples of targets",
+   "unit": "Pharmacodynamics",
+   "parts": []
+  },
+  "Lb2-w8-05.10": {
+   "code": "10",
+   "short": "Ligands & receptors",
+   "text": "Define a receptor and describe its basic characteristics",
+   "unit": "Pharmacodynamics",
+   "parts": []
+  },
+  "Lb2-w8-05.11": {
+   "code": "11",
+   "short": "Dose, occupancy, effect",
+   "text": "Explain the relationship between drug concentration or dose - receptor occupancy and effect",
+   "unit": "Pharmacodynamics",
+   "parts": []
+  },
+  "Lb2-w8-05.12": {
+   "code": "12",
+   "short": "Graded vs quantal curves",
+   "text": "Outline the key differences between graded and quantal dose response curves, describing the relevant parameters that can be obtained from these curves.",
+   "unit": "Pharmacodynamics",
+   "parts": []
+  },
+  "Lb2-w8-05.13": {
+   "code": "13",
+   "short": "Potency vs efficacy",
+   "text": "Define the potency, affinity and efficacy of drugs",
+   "unit": "Pharmacodynamics",
+   "parts": []
+  },
+  "Lb2-w8-05.14": {
+   "code": "14",
+   "short": "Agonists vs antagonists",
+   "text": "Compare and contrast the actions of agonists (full, partial and inverse) and antagonists (competitive and noncompetitive)",
+   "unit": "Pharmacodynamics",
+   "parts": []
+  },
+  "Lb2-w8-05.15": {
+   "code": "15",
+   "short": "4 receptor types",
+   "text": "List the four main types of receptors that mediate the effects of drugs describing their key characteristics.",
+   "unit": "Pharmacodynamics",
+   "parts": []
+  },
+  "Lb2-w8-05.16": {
+   "code": "16",
+   "short": "Ending a response",
+   "text": "Explain how a response to a drug is regulated or terminated",
+   "unit": "Pharmacodynamics",
+   "parts": []
+  },
+  "Lb2-w8-05.17": {
+   "code": "17",
+   "short": "Tolerance, tachyphylaxis",
+   "text": "Define the terms drug tolerance and tachyphylaxis",
+   "unit": "Pharmacodynamics",
+   "parts": []
+  },
+  "Lb2-w8-05.18": {
+   "code": "18",
+   "short": "ADME",
+   "text": "Describe the four basic processes of pharmacokinetics: drug absorption, distribution, metabolism and excretion.",
+   "unit": "Introduction to Pharmacokinetics",
+   "parts": []
+  },
+  "Lb2-w8-05.19": {
+   "code": "19",
+   "short": "Factors affecting ADME",
+   "text": "List factors that affect the rate and extent of drug absorption, distribution, metabolism and excretion.",
+   "unit": "Introduction to Pharmacokinetics",
+   "parts": []
+  },
+  "Lb2-w8-05.20": {
+   "code": "20",
+   "short": "Routes of administration",
+   "text": "Compare the different routes of administration with regards to their main advantages and disadvantages.",
+   "unit": "Introduction to Pharmacokinetics",
+   "parts": []
+  },
+  "Lb2-w8-08.1": {
+   "code": "1",
+   "short": "PK & PD across life",
+   "text": "Compare the pharmacokinetics and pharmacodynamics changes across the lifespan",
+   "unit": "Therapeutics Across the Lifespan",
+   "parts": []
+  },
+  "Lb2-w8-08.2": {
+   "code": "2",
+   "short": "ADRs in children",
+   "text": "Identify factors that lead to adverse drug reactions in children",
+   "unit": "Therapeutics Across the Lifespan",
+   "parts": []
+  },
+  "Lb2-w8-08.3": {
+   "code": "3",
+   "short": "Therapeutics in pediatrics",
+   "text": "Identify factors that affect therapeutics in children",
+   "unit": "Therapeutics Across the Lifespan",
+   "parts": []
+  },
+  "Lb2-w8-08.4": {
+   "code": "4",
+   "short": "Governance & funding",
+   "text": "Describe the governance and funding models of the Canadian Health Care system",
+   "unit": "Canada's Healthcare System",
+   "parts": []
+  },
+  "Lb2-w8-08.5": {
+   "code": "5",
+   "short": "Drug utilization",
+   "text": "Explain drug utilization in the Canadian health care system",
+   "unit": "Canada's Healthcare System",
+   "parts": []
+  },
+  "Lb2-w8-08.6": {
+   "code": "6",
+   "short": "Access to therapies",
+   "text": "Discuss how social determinants of health and healthcare resources may impact access to therapies",
+   "unit": "Canada's Healthcare System",
+   "parts": []
+  },
+  "Lb2-w8-08.7": {
+   "code": "7",
+   "short": "Drug development",
+   "text": "Summarize the process and regulatory control of drug development and funding",
+   "unit": "Canada's Healthcare System",
+   "parts": []
+  },
+  "Lb2-w8-08.8": {
+   "code": "8",
+   "short": "Conflicts of interest",
+   "text": "Identify potential conflicts of interest in the physician-industry relationship as it relates to drug access",
+   "unit": "Canada's Healthcare System",
+   "parts": []
+  },
+  "Lb3-w10-01.1": {
+   "code": "1",
+   "short": "Approach to bleeding",
+   "text": "Describe an approach to bleeding",
+   "unit": "Approach to a Bleeding Patient and Transfusion",
+   "parts": []
+  },
+  "Lb3-w10-01.2": {
+   "code": "2",
+   "short": "Primary vs secondary",
+   "text": "List causes of primary and/or secondary hemostatic problems",
+   "unit": "Approach to a Bleeding Patient and Transfusion",
+   "parts": []
+  },
+  "Lb3-w10-01.3": {
+   "code": "3",
+   "short": "Coagulation cascade",
+   "text": "List the coagulation factors in the intrinsic, extrinsic and common pathways in the classic coagulation cascade",
+   "unit": "Approach to a Bleeding Patient and Transfusion",
+   "parts": []
+  },
+  "Lb3-w10-01.4": {
+   "code": "4",
+   "short": "Massive transfusion",
+   "text": "List two ways a massive transfusion protocol (MTP) is guided",
+   "unit": "Approach to a Bleeding Patient and Transfusion",
+   "parts": []
+  },
+  "Lb3-w10-01.5": {
+   "code": "5",
+   "short": "Transfusion consent",
+   "text": "Describe the elements of informed consent",
+   "unit": "Approach to a Bleeding Patient and Transfusion",
+   "parts": []
+  },
+  "Lb3-w10-01.6": {
+   "code": "6",
+   "short": "Blood bank tests",
+   "text": "Describe blood group, antibody screen and crossmatch",
+   "unit": "Approach to a Bleeding Patient and Transfusion",
+   "parts": []
+  },
+  "Lb3-w10-01.7": {
+   "code": "7",
+   "short": "When to transfuse",
+   "text": "List the indications for red cell, platelet and plasma transfusions",
+   "unit": "Approach to a Bleeding Patient and Transfusion",
+   "parts": []
+  },
+  "Lb3-w10-01.8": {
+   "code": "8",
+   "short": "Transfusion risks",
+   "text": "List the infectious and non-infectious risks of blood transfusions",
+   "unit": "Approach to a Bleeding Patient and Transfusion",
+   "parts": []
+  },
+  "Lb3-w10-01.9": {
+   "code": "9",
+   "short": "Blood products",
+   "text": "Describe the contents and storage of blood and blood products",
+   "unit": "Approach to a Bleeding Patient and Transfusion",
+   "parts": []
+  },
+  "Lb3-w10-02.1": {
+   "code": "1",
+   "short": "Why patients bleed",
+   "text": "Identify the changes in the hemostatic system that may lead to hemorrhagic complications",
+   "unit": "Hemostasis and Coagulation Testing",
+   "parts": []
+  },
+  "Lb3-w10-02.2": {
+   "code": "2",
+   "short": "Why patients clot",
+   "text": "Identify the changes in the hemostatic system that may lead to thrombotic complications",
+   "unit": "Hemostasis and Coagulation Testing",
+   "parts": []
+  },
+  "Lb3-w10-02.3": {
+   "code": "3",
+   "short": "Anticoagulants, lytics",
+   "text": "Describe the mechanism of action of anticoagulant and thrombolytic drugs",
+   "unit": "Hemostasis and Coagulation Testing",
+   "parts": []
+  },
+  "Lb3-w10-02.4": {
+   "code": "4",
+   "short": "Intrinsic vs extrinsic",
+   "text": "Compare and contrast the intrinsic and extrinsic pathways in the classic coagulation cascade",
+   "unit": "Hemostasis and Coagulation Testing",
+   "parts": []
+  },
+  "Lb3-w10-02.5": {
+   "code": "5",
+   "short": "Platelet structure",
+   "text": "Describe the structure of the platelets",
+   "unit": "Hemostasis and Coagulation Testing",
+   "parts": []
+  },
+  "Lb3-w10-02.6": {
+   "code": "6",
+   "short": "Platelet activation",
+   "text": "List the physiologic steps and key regulators of platelet activation",
+   "unit": "Hemostasis and Coagulation Testing",
+   "parts": []
+  },
+  "Lb3-w10-02.7": {
+   "code": "7",
+   "short": "Antiplatelet targets",
+   "text": "Describe the physiological targets of antiplatelet agents",
+   "unit": "Hemostasis and Coagulation Testing",
+   "parts": []
+  },
+  "Lb3-w10-02.8": {
+   "code": "8",
+   "short": "Platelet defects",
+   "text": "List and describe defects in the platelet function leading to hemorrhagic disorders",
+   "unit": "Hemostasis and Coagulation Testing",
+   "parts": []
+  },
+  "Lb3-w10-02.9": {
+   "code": "9",
+   "short": "Managing platelet defects",
+   "text": "Summarize the management of patients with disorders of platelet function",
+   "unit": "Hemostasis and Coagulation Testing",
+   "parts": []
+  },
+  "Lb3-w10-03.1": {
+   "code": "1",
+   "short": "History & exam",
+   "text": "List and interpret critical clinical findings, including results of an appropriate history and physical examination performed with a particular attention to differentiate between various disorders of hemostasis",
+   "unit": "Coagulopathy in Adults",
+   "parts": []
+  },
+  "Lb3-w10-03.2": {
+   "code": "2",
+   "short": "Investigations",
+   "text": "List and interpret investigations relevant to diagnose coagulopathy",
+   "unit": "Coagulopathy in Adults",
+   "parts": []
+  },
+  "Lb3-w10-03.3": {
+   "code": "3",
+   "short": "INR, aPTT and TT",
+   "text": "Define the laboratory tests: INR, aPTT and TT",
+   "unit": "Coagulopathy in Adults",
+   "parts": []
+  },
+  "Lb3-w10-03.4": {
+   "code": "4",
+   "short": "Factors each test checks",
+   "text": "List coagulation factors analyzed by the laboratory investigation of INR, aPTT and TT",
+   "unit": "Coagulopathy in Adults",
+   "parts": []
+  },
+  "Lb3-w10-03.5": {
+   "code": "5",
+   "short": "Abnormal INR or aPTT",
+   "text": "Discuss the differential diagnoses in adults with isolated or combined abnormalities of INR and aPTT",
+   "unit": "Coagulopathy in Adults",
+   "parts": []
+  },
+  "Lb3-w10-04.1": {
+   "code": "1",
+   "short": "Phases of hemostasis",
+   "text": "Review the phases of hemostasis",
+   "unit": "Coagulopathy in Children",
+   "parts": []
+  },
+  "Lb3-w10-04.2": {
+   "code": "2",
+   "short": "The bleeding child",
+   "text": "Develop an approach to the bleeding patient",
+   "unit": "Coagulopathy in Children",
+   "parts": []
+  },
+  "Lb3-w10-04.3": {
+   "code": "3",
+   "short": "Bleeding disorders",
+   "text": "Appreciate the severity and complications of common bleeding disorders",
+   "unit": "Coagulopathy in Children",
+   "parts": []
+  },
+  "Lb3-w10-04.4": {
+   "code": "4",
+   "short": "Treatment options",
+   "text": "List therapeutic options in management of patients with bleeding disorders",
+   "unit": "Coagulopathy in Children",
+   "parts": []
+  },
+  "Lb3-w10-05.1": {
+   "code": "1",
+   "short": "Causes",
+   "text": "Define thrombocytopenia and list the most common causes of thrombocytopenia",
+   "unit": "Thrombocytopenia, Anticoagulants and VTE",
+   "parts": []
+  },
+  "Lb3-w10-05.2": {
+   "code": "2",
+   "short": "Presentation",
+   "text": "Describe the clinical presentation of thrombocytopenia",
+   "unit": "Thrombocytopenia, Anticoagulants and VTE",
+   "parts": []
+  },
+  "Lb3-w10-05.3": {
+   "code": "3",
+   "short": "Lab work-up",
+   "text": "Formulate an initial laboratory work-up of a patient presenting with thrombocytopenia",
+   "unit": "Thrombocytopenia, Anticoagulants and VTE",
+   "parts": []
+  },
+  "Lb3-w10-05.4": {
+   "code": "4",
+   "short": "ITP, TTP/HUS, DIC, HIT",
+   "text": "Compare and contrast: Acute Immune Thrombocytopenic Purpura (ITP), Chronic Immune Thrombocytopenic Purpura (ITP), Thrombotic Thrombocytopenia Purpura/Hemolytic Uremic Syndrome (TTP/HUS), Disseminated Intravascular Coagulopathy (DIC), Heparin Induced Thrombocytopenia (HIT)",
+   "unit": "Thrombocytopenia, Anticoagulants and VTE",
+   "parts": []
+  },
+  "Lb3-w10-05.5": {
+   "code": "5",
+   "short": "Management",
+   "text": "Develop a management plan to treat thrombocytopenia",
+   "unit": "Thrombocytopenia, Anticoagulants and VTE",
+   "parts": []
+  },
+  "Lb3-w10-05.6": {
+   "code": "6",
+   "short": "VTE risk factors",
+   "text": "Understand clinical risk factors for venous thrombosis",
+   "unit": "Thrombosis",
+   "parts": []
+  },
+  "Lb3-w10-05.7": {
+   "code": "7",
+   "short": "Preventing VTE",
+   "text": "Describe ways to prevent venous thrombosis",
+   "unit": "Thrombosis",
+   "parts": []
+  },
+  "Lb3-w10-05.8": {
+   "code": "8",
+   "short": "Diagnosing VTE",
+   "text": "Understand how to diagnose venous thrombosis",
+   "unit": "Thrombosis",
+   "parts": []
+  },
+  "Lb3-w10-05.9": {
+   "code": "9",
+   "short": "Treating VTE",
+   "text": "Understand how to treat venous thrombosis",
+   "unit": "Thrombosis",
+   "parts": []
+  },
+  "Lb3-w10-07.1": {
+   "code": "1",
+   "short": "How heparins work",
+   "text": "Discuss the mechanism of action of heparins",
+   "unit": "Pharmacology and Reversal of Anticoagulants",
+   "parts": []
+  },
+  "Lb3-w10-07.2": {
+   "code": "2",
+   "short": "Heparin side effects",
+   "text": "List the possible common side effects and complications heparins",
+   "unit": "Pharmacology and Reversal of Anticoagulants",
+   "parts": []
+  },
+  "Lb3-w10-07.3": {
+   "code": "3",
+   "short": "Heparin antidotes",
+   "text": "List possible antidotes to heparins",
+   "unit": "Pharmacology and Reversal of Anticoagulants",
+   "parts": []
+  },
+  "Lb3-w10-07.4": {
+   "code": "4",
+   "short": "Oral anticoagulants",
+   "text": "Outline the various modalities of oral anticoagulants",
+   "unit": "Pharmacology and Reversal of Anticoagulants",
+   "parts": []
+  },
+  "Lb3-w10-07.5": {
+   "code": "5",
+   "short": "How oral agents work",
+   "text": "Outline their mechanism of action (oral anticoagulants)",
+   "unit": "Pharmacology and Reversal of Anticoagulants",
+   "parts": []
+  },
+  "Lb3-w10-07.6": {
+   "code": "6",
+   "short": "Oral agent antidotes",
+   "text": "Overview major adverse events and antidotes (oral anticoagulants)",
+   "unit": "Pharmacology and Reversal of Anticoagulants",
+   "parts": []
+  },
+  "Lb3-w10-07.7": {
+   "code": "7",
+   "short": "Fondaparinux",
+   "text": "Overview the mechanism of action and therapeutic indications for: Pentasaccharide - Fondaparinux",
+   "unit": "Pharmacology and Reversal of Anticoagulants",
+   "parts": []
+  },
+  "Lb3-w10-07.8": {
+   "code": "8",
+   "short": "IV thrombin inhibitors",
+   "text": "Overview the mechanism of action and therapeutic indications for: IV Direct Thrombin inhibitors - Hirudin derivatives",
+   "unit": "Pharmacology and Reversal of Anticoagulants",
+   "parts": []
+  },
+  "Lb3-w11-02.1": {
+   "code": "1",
+   "short": "Leukocytosis on the CBC",
+   "text": "Identify and analyze abnormalities on complete blood count (CBC) involving leukocytosis",
+   "unit": "Approach to Leukocytosis and Myeloproliferative Neoplasms",
+   "parts": []
+  },
+  "Lb3-w11-02.2": {
+   "code": "2",
+   "short": "Reactive vs primary causes",
+   "text": "Formulate differential diagnoses for leukocytosis",
+   "unit": "Approach to Leukocytosis and Myeloproliferative Neoplasms",
+   "parts": []
+  },
+  "Lb3-w11-02.3": {
+   "code": "3",
+   "short": "Leukocytosis next steps",
+   "text": "Determine the appropriate action for different cases involving leukocytosis",
+   "unit": "Approach to Leukocytosis and Myeloproliferative Neoplasms",
+   "parts": []
+  },
+  "Lb3-w11-02.4": {
+   "code": "4",
+   "short": "Stem cell origin",
+   "text": "Discuss the \"stem cell\" as an origin for myeloproliferative neoplasms",
+   "unit": "Approach to Leukocytosis and Myeloproliferative Neoplasms",
+   "parts": []
+  },
+  "Lb3-w11-02.5": {
+   "code": "5",
+   "short": "MPN features",
+   "text": "Distinguish the common features of the myeloproliferative neoplasms",
+   "unit": "Approach to Leukocytosis and Myeloproliferative Neoplasms",
+   "parts": []
+  },
+  "Lb3-w11-02.6": {
+   "code": "6",
+   "short": "MPN presentation",
+   "text": "Describe the clinical presentations of myeloproliferative neoplasms",
+   "unit": "Approach to Leukocytosis and Myeloproliferative Neoplasms",
+   "parts": []
+  },
+  "Lb3-w11-02.7": {
+   "code": "7",
+   "short": "Diagnosing MPNs",
+   "text": "Describe how to reach the diagnosis of each myeloproliferative neoplasm",
+   "unit": "Approach to Leukocytosis and Myeloproliferative Neoplasms",
+   "parts": []
+  },
+  "Lb3-w11-02.8": {
+   "code": "8",
+   "short": "MPN mutations",
+   "text": "List the gene mutations in the myeloproliferative neoplasms",
+   "unit": "Approach to Leukocytosis and Myeloproliferative Neoplasms",
+   "parts": []
+  },
+  "Lb3-w11-04.1": {
+   "code": "1",
+   "short": "Acute leukemia",
+   "text": "Acute Leukemia: Definition",
+   "unit": "Approach to Leukemia",
+   "parts": []
+  },
+  "Lb3-w11-04.2": {
+   "code": "2",
+   "short": "Epidemiology",
+   "text": "Acute Leukemia: Epidemiology",
+   "unit": "Approach to Leukemia",
+   "parts": []
+  },
+  "Lb3-w11-04.3": {
+   "code": "3",
+   "short": "Classification",
+   "text": "Acute Leukemia: Classification and Pathophysiology",
+   "unit": "Approach to Leukemia",
+   "parts": []
+  },
+  "Lb3-w11-04.4": {
+   "code": "4",
+   "short": "Treating acute leukemia",
+   "text": "Treatment of the acute leukemias.",
+   "unit": "Approach to Leukemia",
+   "parts": []
+  },
+  "Lb3-w11-04.5": {
+   "code": "5",
+   "short": "CML",
+   "text": "Chronic Leukemia: Chronic Myelogenous Leukemia",
+   "unit": "Approach to Leukemia",
+   "parts": []
+  },
+  "Lb3-w11-04.6": {
+   "code": "6",
+   "short": "CLL",
+   "text": "Chronic Leukemia: Chronic Lymphocytic Leukemia",
+   "unit": "Approach to Leukemia",
+   "parts": []
+  },
+  "Lb3-w11-05.1": {
+   "code": "1",
+   "short": "Erythropoietin",
+   "text": "Understand the role and production of erythropoietin",
+   "unit": "Erythrocytosis",
+   "parts": []
+  },
+  "Lb3-w11-05.2": {
+   "code": "2",
+   "short": "Primary vs secondary causes",
+   "text": "Formulate differential diagnoses for erythrocytosis",
+   "unit": "Erythrocytosis",
+   "parts": []
+  },
+  "Lb3-w11-05.3": {
+   "code": "3",
+   "short": "Next steps",
+   "text": "Determine the appropriate action for different cases involving erythrocytosis",
+   "unit": "Erythrocytosis",
+   "parts": []
+  },
+  "Lb3-w11-06.1": {
+   "code": "1",
+   "short": "Approach to fever",
+   "text": "Describe an approach to the patient with a fever",
+   "unit": "Thrombocytosis and Pancytopenia",
+   "parts": []
+  },
+  "Lb3-w11-06.2": {
+   "code": "2",
+   "short": "Causes of pancytopenia",
+   "text": "List differential diagnoses of pancytopenia",
+   "unit": "Thrombocytosis and Pancytopenia",
+   "parts": []
+  },
+  "Lb3-w11-06.3": {
+   "code": "3",
+   "short": "Marrow biopsy",
+   "text": "Describe the procedure of a bone marrow aspiration and core biopsy with its risk",
+   "unit": "Thrombocytosis and Pancytopenia",
+   "parts": []
+  },
+  "Lb3-w11-06.4": {
+   "code": "4",
+   "short": "Marrow testing",
+   "text": "List and describe appropriate testing for suspected bone marrow disorder",
+   "unit": "Thrombocytosis and Pancytopenia",
+   "parts": []
+  },
+  "Lb3-w11-06.5": {
+   "code": "5",
+   "short": "Aplastic anemia",
+   "text": "Describe the epidemiology and presentation of AA",
+   "unit": "Thrombocytosis and Pancytopenia",
+   "parts": []
+  },
+  "Lb3-w11-06.6": {
+   "code": "6",
+   "short": "Treating aplastic anemia",
+   "text": "List the management options of AA",
+   "unit": "Thrombocytosis and Pancytopenia",
+   "parts": []
+  },
+  "Lb3-w11-06.7": {
+   "code": "7",
+   "short": "Fanconi vs dyskeratosis",
+   "text": "Compare and contrast Fanconi's Anemia and Dyskeratosis Congenita",
+   "unit": "Thrombocytosis and Pancytopenia",
+   "parts": []
+  },
+  "Lb3-w11-06.8": {
+   "code": "8",
+   "short": "APL labs",
+   "text": "Describe laboratory abnormalities of acute promyelocytic leukemia",
+   "unit": "Thrombocytosis and Pancytopenia",
+   "parts": []
+  },
+  "Lb3-w11-06.9": {
+   "code": "9",
+   "short": "Genetics of MDS & APL",
+   "text": "Describe the clinical relevance of the genetic abnormalities in myelodysplastic syndrome and acute promyelocytic leukemia",
+   "unit": "Thrombocytosis and Pancytopenia",
+   "parts": []
+  },
+  "Lb3-w11-08.1": {
+   "code": "1",
+   "short": "Childhood presentation",
+   "text": "Identify the common presentations of leukemia in childhood",
+   "unit": "Leukemia in Pediatrics",
+   "parts": []
+  },
+  "Lb3-w11-08.2": {
+   "code": "2",
+   "short": "ALL risk features",
+   "text": "Describe risk features of acute lymphoblastic leukemia",
+   "unit": "Leukemia in Pediatrics",
+   "parts": []
+  },
+  "Lb3-w11-08.3": {
+   "code": "3",
+   "short": "Treating ALL",
+   "text": "Understand the principles of treatment of ALL",
+   "unit": "Leukemia in Pediatrics",
+   "parts": []
+  },
+  "Lb3-w11-08.4": {
+   "code": "4",
+   "short": "Targeted therapy",
+   "text": "Gain an appreciation for the expansion of targeted therapy for leukemia",
+   "unit": "Leukemia in Pediatrics",
+   "parts": []
+  },
+  "Lb3-w11-08.5": {
+   "code": "5",
+   "short": "ALL vs AML",
+   "text": "Appreciate the difference in treatment and outcome between ALL and AML",
+   "unit": "Leukemia in Pediatrics",
+   "parts": []
+  },
+  "Lb3-w12-02.1": {
+   "code": "1",
+   "short": "Differential",
+   "text": "List the differential diagnoses of lymphadenopathy",
+   "unit": "Approach to Lymphadenopathy",
+   "parts": []
+  },
+  "Lb3-w12-02.2": {
+   "code": "2",
+   "short": "History & exam",
+   "text": "List and interpret pertinent clinical findings, including appropriate history and physical examination in a patient with lymphadenopathy",
+   "unit": "Approach to Lymphadenopathy",
+   "parts": []
+  },
+  "Lb3-w12-02.3": {
+   "code": "3",
+   "short": "Investigations",
+   "text": "List and interpret initial investigations, including laboratory and radiological studies in a patient with lymphadenopathy",
+   "unit": "Approach to Lymphadenopathy",
+   "parts": []
+  },
+  "Lb3-w12-02.4": {
+   "code": "4",
+   "short": "Red flags for biopsy",
+   "text": "Determine whether there is an indication for a biopsy",
+   "unit": "Approach to Lymphadenopathy",
+   "parts": []
+  },
+  "Lb3-w12-04.1": {
+   "code": "1",
+   "short": "Classifying lymphomas",
+   "text": "Understand the concept of classifying lymphomas in different categories",
+   "unit": "Classification and Testing for Lymphomas",
+   "parts": []
+  },
+  "Lb3-w12-04.2": {
+   "code": "2",
+   "short": "Hodgkin vs non-Hodgkin",
+   "text": "Summarize the major differences between Hodgkin and non-Hodgkin lymphomas",
+   "unit": "Classification and Testing for Lymphomas",
+   "parts": []
+  },
+  "Lb3-w12-04.3": {
+   "code": "3",
+   "short": "Lymph node sampling",
+   "text": "Compare and contrast the three procedures used to get a sample of a lymph node",
+   "unit": "Classification and Testing for Lymphomas",
+   "parts": []
+  },
+  "Lb3-w12-04.4": {
+   "code": "4",
+   "short": "Lymphoma lab tests",
+   "text": "Discuss advantages and disadvantages of various lab tests for lymphoma diagnosis",
+   "unit": "Classification and Testing for Lymphomas",
+   "parts": []
+  },
+  "Lb3-w12-05.1": {
+   "code": "1",
+   "short": "Presentation",
+   "text": "Distinguish the clinical presentations of Hodgkin and non-Hodgkin lymphoma",
+   "unit": "Approach to Lymphoma",
+   "parts": []
+  },
+  "Lb3-w12-05.2": {
+   "code": "2",
+   "short": "Biopsy & staging work-up",
+   "text": "Describe the clinical work-up of patients with lymphoma",
+   "unit": "Approach to Lymphoma",
+   "parts": []
+  },
+  "Lb3-w12-05.3": {
+   "code": "3",
+   "short": "Stages: region & diaphragm",
+   "text": "Describe the Ann Arbor staging system",
+   "unit": "Approach to Lymphoma",
+   "parts": []
+  },
+  "Lb3-w12-05.4": {
+   "code": "4",
+   "short": "Prognostic factors",
+   "text": "List the prognostic factors in patients with lymphoma",
+   "unit": "Approach to Lymphoma",
+   "parts": []
+  },
+  "Lb3-w12-05.5": {
+   "code": "5",
+   "short": "Treatment",
+   "text": "Outline the basic principles of treatment of various lymphomas",
+   "unit": "Approach to Lymphoma",
+   "parts": []
+  },
+  "Lb3-w12-06.1": {
+   "code": "1",
+   "short": "Plasma cell dyscrasias",
+   "text": "Provide an overview of the types and spectrum of the various plasma cell dyscrasias including: Multiple Myeloma, Monoclonal gammopathy of undetermined significance, Smoldering myeloma, Plasma cell leukemia, Solitary Plasmacytoma, AL amyloidosis, POEMS syndrome",
+   "unit": "Multiple Myeloma and the Mediastinal Mass",
+   "parts": []
+  },
+  "Lb3-w12-06.2": {
+   "code": "2",
+   "short": "Myeloma features",
+   "text": "Describe Clinical features of Multiple Myeloma",
+   "unit": "Multiple Myeloma and the Mediastinal Mass",
+   "parts": []
+  },
+  "Lb3-w12-06.3": {
+   "code": "3",
+   "short": "Myeloma investigations",
+   "text": "Outline essential investigations",
+   "unit": "Multiple Myeloma and the Mediastinal Mass",
+   "parts": []
+  },
+  "Lb3-w12-06.4": {
+   "code": "4",
+   "short": "Prognostic factors",
+   "text": "Discuss prognostic factors of Myeloma",
+   "unit": "Multiple Myeloma and the Mediastinal Mass",
+   "parts": []
+  },
+  "Lb3-w12-06.5": {
+   "code": "5",
+   "short": "Prognosis",
+   "text": "Prognosis of Myeloma",
+   "unit": "Multiple Myeloma and the Mediastinal Mass",
+   "parts": []
+  },
+  "Lb3-w12-06.6": {
+   "code": "6",
+   "short": "Complications",
+   "text": "Complications of Myeloma",
+   "unit": "Multiple Myeloma and the Mediastinal Mass",
+   "parts": []
+  },
+  "Lb3-w12-06.7": {
+   "code": "7",
+   "short": "Anterior mass differential",
+   "text": "List the differential diagnoses for anterior mediastinal mass",
+   "unit": "Anatomy of a Mediastinal Mass",
+   "parts": []
+  },
+  "Lb3-w12-06.8": {
+   "code": "8",
+   "short": "History & exam",
+   "text": "List and interpret critical clinical findings, including an appropriate history and physical examination in a patient with mediastinal mass",
+   "unit": "Anatomy of a Mediastinal Mass",
+   "parts": []
+  },
+  "Lb3-w12-06.9": {
+   "code": "9",
+   "short": "Mass investigations",
+   "text": "List and interpret relevant investigations, including laboratory and radiological studies; indication for a biopsy",
+   "unit": "Anatomy of a Mediastinal Mass",
+   "parts": []
+  },
+  "Lb3-w12-06.10": {
+   "code": "10",
+   "short": "Mass complications",
+   "text": "Explain the possible complications from a large mediastinal mass.",
+   "unit": "Anatomy of a Mediastinal Mass",
+   "parts": []
+  },
+  "Lb3-w12-06.11": {
+   "code": "11",
+   "short": "Initial management",
+   "text": "Construct an effective initial management plan",
+   "unit": "Anatomy of a Mediastinal Mass",
+   "parts": []
+  },
+  "Lb3-w12-08.1": {
+   "code": "1",
+   "short": "How radiation damages cells",
+   "text": "Describe briefly the mechanism of how radiation causes cellular damage",
+   "unit": "Radiation Oncology, Quality Improvement and Critical Appraisal",
+   "parts": []
+  },
+  "Lb3-w12-08.2": {
+   "code": "2",
+   "short": "Fractionation & the 4 Rs",
+   "text": "Understand the concept of radiation fractionation as it relates to therapeutic efficacy - be able to list the 4 R's",
+   "unit": "Radiation Oncology, Quality Improvement and Critical Appraisal",
+   "parts": []
+  },
+  "Lb3-w12-08.3": {
+   "code": "3",
+   "short": "Curative vs palliative",
+   "text": "Appreciate the role of radiation in curative and palliative cancer therapy",
+   "unit": "Radiation Oncology, Quality Improvement and Critical Appraisal",
+   "parts": []
+  },
+  "Lb3-w12-08.4": {
+   "code": "4",
+   "short": "Radiation in Hodgkin",
+   "text": "Appreciate the role of radiation in Hodgkin lymphoma and the risk of late term toxicities",
+   "unit": "Radiation Oncology, Quality Improvement and Critical Appraisal",
+   "parts": []
+  },
+  "Lb3-w9-01.1": {
+   "code": "1",
+   "short": "Hematopoiesis by age",
+   "text": "Describe the steps of normal hematopoiesis, in fetus, new born and adults",
+   "unit": "Hematopoiesis, Hemoglobin and RBC Morphology",
+   "parts": []
+  },
+  "Lb3-w9-01.2": {
+   "code": "2",
+   "short": "Growth factors",
+   "text": "List factors affecting differentiation, maturation and proliferation of all hematopoietic cell lines",
+   "unit": "Hematopoiesis, Hemoglobin and RBC Morphology",
+   "parts": []
+  },
+  "Lb3-w9-01.3": {
+   "code": "3",
+   "short": "Blood vs marrow cells",
+   "text": "Under normal conditions, compare and contrast hematopoietic cells in the peripheral blood and bone marrow",
+   "unit": "Hematopoiesis, Hemoglobin and RBC Morphology",
+   "parts": []
+  },
+  "Lb3-w9-01.4": {
+   "code": "4",
+   "short": "Marrow sampling sites",
+   "text": "Explain why bone marrow samples are taken at specific sites",
+   "unit": "Hematopoiesis, Hemoglobin and RBC Morphology",
+   "parts": []
+  },
+  "Lb3-w9-02.1": {
+   "code": "1",
+   "short": "Approach to anemia",
+   "text": "Describe an approach to anemia",
+   "unit": "The CBC and the Coulter Counter",
+   "parts": []
+  },
+  "Lb3-w9-02.2": {
+   "code": "2",
+   "short": "CBC indices",
+   "text": "List the indices of the complete blood count (CBC)",
+   "unit": "The CBC and the Coulter Counter",
+   "parts": []
+  },
+  "Lb3-w9-02.3": {
+   "code": "3",
+   "short": "Blood films",
+   "text": "Interpret common blood films in patients with anemia",
+   "unit": "The CBC and the Coulter Counter",
+   "parts": []
+  },
+  "Lb3-w9-02.4": {
+   "code": "4",
+   "short": "Red cell morphology",
+   "text": "Compare and contrast different red cell morphology on blood films",
+   "unit": "The CBC and the Coulter Counter",
+   "parts": []
+  },
+  "Lb3-w9-02.5": {
+   "code": "5",
+   "short": "Morphology to disorder",
+   "text": "List disorders based on red cell morphology on blood films",
+   "unit": "The CBC and the Coulter Counter",
+   "parts": []
+  },
+  "Lb3-w9-02.6": {
+   "code": "6",
+   "short": "Coulter counter",
+   "text": "Describe the Coulter Counter",
+   "unit": "The CBC and the Coulter Counter",
+   "parts": []
+  },
+  "Lb3-w9-04.1": {
+   "code": "1",
+   "short": "Normocytic causes",
+   "text": "Explain the pathophysiology of the major causes of normocytic anemia",
+   "unit": "Normocytic Anemia (MCV 80-100 fL)",
+   "parts": []
+  },
+  "Lb3-w9-04.2": {
+   "code": "2",
+   "short": "Reticulocyte count",
+   "text": "Explain the significance of the reticulocyte count as it relates to anemia",
+   "unit": "Normocytic Anemia (MCV 80-100 fL)",
+   "parts": []
+  },
+  "Lb3-w9-04.3": {
+   "code": "3",
+   "short": "Symptoms & signs",
+   "text": "Compare and contrast the symptoms and signs of diseases associated with normocytic anemia",
+   "unit": "Normocytic Anemia (MCV 80-100 fL)",
+   "parts": []
+  },
+  "Lb3-w9-04.4": {
+   "code": "4",
+   "short": "Lab workup",
+   "text": "Using laboratory investigations differentiate diseases associated with normocytic anemia",
+   "unit": "Normocytic Anemia (MCV 80-100 fL)",
+   "parts": []
+  },
+  "Lb3-w9-04.5": {
+   "code": "5",
+   "short": "Management",
+   "text": "Explain the rationale for the management options of the most common types of normocytic anemia",
+   "unit": "Normocytic Anemia (MCV 80-100 fL)",
+   "parts": []
+  },
+  "Lb3-w9-04.6": {
+   "code": "6",
+   "short": "Hemoglobinopathies",
+   "text": "Discuss a general overview of hemoglobinopathies",
+   "unit": "Hemoglobinopathies",
+   "parts": []
+  },
+  "Lb3-w9-04.7": {
+   "code": "7",
+   "short": "Sickle cell disease",
+   "text": "Discuss the pathophysiology, clinical features and management of sickle cell disease",
+   "unit": "Hemoglobinopathies",
+   "parts": []
+  },
+  "Lb3-w9-04.8": {
+   "code": "8",
+   "short": "Thalassemias",
+   "text": "Discuss pathophysiology, clinical features and management of thalassemias",
+   "unit": "Hemoglobinopathies",
+   "parts": []
+  },
+  "Lb3-w9-05.1": {
+   "code": "1",
+   "short": "Macrocytic causes",
+   "text": "Explain the pathophysiology of the major causes of macrocytic anemia",
+   "unit": "Macrocytic Anemia (MCV > 97 fL)",
+   "parts": []
+  },
+  "Lb3-w9-05.2": {
+   "code": "2",
+   "short": "Megaloblastic or not",
+   "text": "Differentiate between megaloblastic and non-megaloblastic anemias",
+   "unit": "Macrocytic Anemia (MCV > 97 fL)",
+   "parts": []
+  },
+  "Lb3-w9-05.3": {
+   "code": "3",
+   "short": "Symptoms & signs",
+   "text": "Compare and contrast the symptoms and signs of diseases associated with macrocytic anemia",
+   "unit": "Macrocytic Anemia (MCV > 97 fL)",
+   "parts": []
+  },
+  "Lb3-w9-05.4": {
+   "code": "4",
+   "short": "Lab workup",
+   "text": "Using laboratory investigations differentiate diseases associated with macrocytic anemia",
+   "unit": "Macrocytic Anemia (MCV > 97 fL)",
+   "parts": []
+  },
+  "Lb3-w9-05.5": {
+   "code": "5",
+   "short": "Management",
+   "text": "Explain the rationale for the management options of the most common types of macrocytic anemia",
+   "unit": "Macrocytic Anemia (MCV > 97 fL)",
+   "parts": []
+  },
+  "Lb3-w9-06.1": {
+   "code": "1",
+   "short": "Causes of hemolysis",
+   "text": "Explain the pathophysiology of the major causes of hemolytic anemia",
+   "unit": "Approach to Hemolytic Anemia",
+   "parts": []
+  },
+  "Lb3-w9-06.2": {
+   "code": "2",
+   "short": "Hemolysis labs",
+   "text": "List laboratory tests used to evaluate RBCs breakdown/destruction",
+   "unit": "Approach to Hemolytic Anemia",
+   "parts": []
+  },
+  "Lb3-w9-06.3": {
+   "code": "3",
+   "short": "Evaluating hemolysis",
+   "text": "Summarize the clinical steps used to evaluate a case with hemolytic anemia",
+   "unit": "Approach to Hemolytic Anemia",
+   "parts": []
+  },
+  "Lb3-w9-06.4": {
+   "code": "4",
+   "short": "Blood smear findings",
+   "text": "Compare and contrast peripheral blood smear findings in different subtypes of hemolytic anemias",
+   "unit": "Approach to Hemolytic Anemia",
+   "parts": []
+  },
+  "Lb3-w9-06.5": {
+   "code": "5",
+   "short": "Treating iron deficiency",
+   "text": "List treatment options for iron deficiency anemia",
+   "unit": "Pharmacological Treatment of Anemias",
+   "parts": []
+  },
+  "Lb3-w9-06.6": {
+   "code": "6",
+   "short": "Response to iron",
+   "text": "List changes seen in PB and BM after receiving iron treatment",
+   "unit": "Pharmacological Treatment of Anemias",
+   "parts": []
+  },
+  "Lb3-w9-06.7": {
+   "code": "7",
+   "short": "Iron side effects",
+   "text": "List side effects of various iron supplementation",
+   "unit": "Pharmacological Treatment of Anemias",
+   "parts": []
+  },
+  "Lb3-w9-06.8": {
+   "code": "8",
+   "short": "EPO therapy",
+   "text": "List indications for erythropoietin (EPO) therapy and the side effects that are related to treatment",
+   "unit": "Pharmacological Treatment of Anemias",
+   "parts": []
+  },
+  "Lb3-w9-06.9": {
+   "code": "9",
+   "short": "B12 & folate labs",
+   "text": "Describe laboratory changes related to vitamin B12 and folate deficiencies",
+   "unit": "Pharmacological Treatment of Anemias",
+   "parts": []
+  },
+  "Lb3-w9-06.10": {
+   "code": "10",
+   "short": "Treating B12 & folate",
+   "text": "Describe the management of vitamin B12 and folate deficiencies",
+   "unit": "Pharmacological Treatment of Anemias",
+   "parts": []
+  },
+  "Lb3-w9-08.1": {
+   "code": "1",
+   "short": "What MDS is",
+   "text": "Define myelodysplastic syndromes (MDS)",
+   "unit": "Myelodysplastic Syndromes and Iron, Folate and B12 Metabolism",
+   "parts": []
+  },
+  "Lb3-w9-08.2": {
+   "code": "2",
+   "short": "MDS signs & symptoms",
+   "text": "List the signs and symptoms associated with myelodysplastic syndromes (MDS)",
+   "unit": "Myelodysplastic Syndromes and Iron, Folate and B12 Metabolism",
+   "parts": []
+  },
+  "Lb3-w9-08.3": {
+   "code": "3",
+   "short": "MDS mimics",
+   "text": "List the other diseases that may mimic MDS [differential diagnoses] clinically",
+   "unit": "Myelodysplastic Syndromes and Iron, Folate and B12 Metabolism",
+   "parts": []
+  },
+  "Lb3-w9-08.4": {
+   "code": "4",
+   "short": "Diagnosing MDS",
+   "text": "List laboratory investigations used to diagnose myelodysplastic syndromes (MDS)",
+   "unit": "Myelodysplastic Syndromes and Iron, Folate and B12 Metabolism",
+   "parts": []
+  },
+  "Lb3-w9-08.5": {
+   "code": "5",
+   "short": "Treating MDS",
+   "text": "List possible treatment options for myelodysplastic syndromes (MDS)",
+   "unit": "Myelodysplastic Syndromes and Iron, Folate and B12 Metabolism",
+   "parts": []
+  },
+  "Lb4-w13-01.1": {
+   "code": "1",
+   "short": "Organs involved",
+   "text": "List the organs and tissues involved in thermoregulation",
+   "unit": "Homeostatic Control of Body Temperature",
+   "parts": []
+  },
+  "Lb4-w13-01.2": {
+   "code": "2",
+   "short": "Heat production & loss",
+   "text": "Describe the role of the skeletal muscle, skin and blood flow, sweat gland, lungs and adipose tissue in heat production and loss",
+   "unit": "Homeostatic Control of Body Temperature",
+   "parts": []
+  },
+  "Lb4-w13-01.3": {
+   "code": "3",
+   "short": "Response to temperature",
+   "text": "Summarize the homeostatic responses to temperature change",
+   "unit": "Homeostatic Control of Body Temperature",
+   "parts": []
+  },
+  "Lb4-w13-05.1": {
+   "code": "1",
+   "short": "Role of the micro lab",
+   "text": "Understand the role of the micro lab within the healthcare system.",
+   "unit": "The Microbiology Laboratory",
+   "parts": []
+  },
+  "Lb4-w13-05.2": {
+   "code": "2",
+   "short": "Choosing specimens",
+   "text": "Identify appropriate specimens to be collected for common suspected infections.",
+   "unit": "The Microbiology Laboratory",
+   "parts": []
+  },
+  "Lb4-w13-05.3": {
+   "code": "3",
+   "short": "Microscopy",
+   "text": "Explain the role of microscopy in the diagnosis of infections.",
+   "unit": "The Microbiology Laboratory",
+   "parts": []
+  },
+  "Lb4-w13-05.4": {
+   "code": "4",
+   "short": "Culture & susceptibility",
+   "text": "Explain how culture and antimicrobial susceptibility testing are utilized.",
+   "unit": "The Microbiology Laboratory",
+   "parts": []
+  },
+  "Lb4-w13-05.5": {
+   "code": "5",
+   "short": "Molecular testing",
+   "text": "Explain the importance of molecular testing in the microbiology laboratory and understand their advantages and disadvantages.",
+   "unit": "The Microbiology Laboratory",
+   "parts": []
+  },
+  "Lb4-w13-05.6": {
+   "code": "6",
+   "short": "Serology",
+   "text": "Explain the principle of serologic testing and how it is utilized to diagnose infectious diseases.",
+   "unit": "The Microbiology Laboratory",
+   "parts": []
+  },
+  "Lb4-w13-05.7": {
+   "code": "7",
+   "short": "Gram stain",
+   "text": "Interpret a gram stain",
+   "unit": "Interpreting Microbiologic Investigations",
+   "parts": []
+  },
+  "Lb4-w13-05.8": {
+   "code": "8",
+   "short": "Blood culture contaminants",
+   "text": "Outline the guidelines used to determine if agents isolated from blood cultures are true pathogens or probable contaminants.",
+   "unit": "Interpreting Microbiologic Investigations",
+   "parts": []
+  },
+  "Lb4-w13-05.9": {
+   "code": "9",
+   "short": "Meningitis by age",
+   "text": "List the most common causative agents of meningitis among different age groups.",
+   "unit": "Interpreting Microbiologic Investigations",
+   "parts": []
+  },
+  "Lb4-w13-05.10": {
+   "code": "10",
+   "short": "Pneumonia cultures",
+   "text": "List the most prevalent cause of community-acquired pneumonia in adults and how to interpret culture results.",
+   "unit": "Interpreting Microbiologic Investigations",
+   "parts": []
+  },
+  "Lb4-w13-05.11": {
+   "code": "11",
+   "short": "Urethral flora",
+   "text": "Name the organisms that colonize the urethra and are considered normal flora.",
+   "unit": "Interpreting Microbiologic Investigations",
+   "parts": []
+  },
+  "Lb4-w13-05.12": {
+   "code": "12",
+   "short": "Diagnosing UTI",
+   "text": "Correlate patient signs and symptoms with laboratory results for the diagnosis of UTI.",
+   "unit": "Interpreting Microbiologic Investigations",
+   "parts": []
+  },
+  "Lb4-w13-05.13": {
+   "code": "13",
+   "short": "Gastroenteritis bugs",
+   "text": "List the most common organisms responsible for gastroenteritis that can be detected by culture, molecular or microscopy methods.",
+   "unit": "Interpreting Microbiologic Investigations",
+   "parts": []
+  },
+  "Lb4-w13-05.14": {
+   "code": "14",
+   "short": "S, I and R",
+   "text": "Define the susceptible, intermediate, and resistant interpretive categories of antimicrobial susceptibility testing.",
+   "unit": "Interpreting Microbiologic Investigations",
+   "parts": []
+  },
+  "Lb4-w13-05.15": {
+   "code": "15",
+   "short": "PCR & serology",
+   "text": "Interpret polymerase-chain reaction and serologic testing.",
+   "unit": "Interpreting Microbiologic Investigations",
+   "parts": []
+  },
+  "Lb4-w13-07.1": {
+   "code": "1",
+   "short": "Different microbiomes",
+   "text": "Understand that different \"compartments\"/organs on/within the human have different microbiomes",
+   "unit": "The Human Microbiome",
+   "parts": []
+  },
+  "Lb4-w13-07.2": {
+   "code": "2",
+   "short": "Commensal vs infection",
+   "text": "Define Commensal vs Colonisation vs Infection vs Dysbiosis",
+   "unit": "The Human Microbiome",
+   "parts": []
+  },
+  "Lb4-w13-07.3": {
+   "code": "3",
+   "short": "Out of place organisms",
+   "text": "Understand that some organisms which are normal in certain compartments, can cause disease when not in usual compartment",
+   "unit": "The Human Microbiome",
+   "parts": []
+  },
+  "Lb4-w13-07.4": {
+   "code": "4",
+   "short": "Sterile vs non-sterile",
+   "text": "Understand the difference sterile vs non-sterile sites - evolving understanding",
+   "unit": "The Human Microbiome",
+   "parts": []
+  },
+  "Lb4-w13-09.1": {
+   "code": "1",
+   "short": "Fever vs hyperthermia",
+   "text": "Differentiate between fever and hyperthermia based on underlying mechanisms.",
+   "unit": "Approach to a Patient with Fever",
+   "parts": []
+  },
+  "Lb4-w13-09.2": {
+   "code": "2",
+   "short": "Fever & antipyretics",
+   "text": "Describe the pathophysiology of fever and how antipyretics work.",
+   "unit": "Approach to a Patient with Fever",
+   "parts": []
+  },
+  "Lb4-w13-09.3": {
+   "code": "3",
+   "short": "Causes of fever",
+   "text": "Identify common infectious and non-infectious causes of fever, including factitious fever.",
+   "unit": "Approach to a Patient with Fever",
+   "parts": []
+  },
+  "Lb4-w13-09.4": {
+   "code": "4",
+   "short": "Evaluating fever",
+   "text": "Apply a clinical framework to evaluate a patient with fever, including relevant history and exposure review, physical exam priorities (including sepsis screen) and targeted investigations and early management",
+   "unit": "Approach to a Patient with Fever",
+   "parts": []
+  },
+  "Lb4-w13-09.5": {
+   "code": "5",
+   "short": "Red flags",
+   "text": "Recognize red flags and life-threatening conditions (e.g., meningitis, sepsis).",
+   "unit": "Approach to a Patient with Fever",
+   "parts": []
+  },
+  "Lb4-w13-09.6": {
+   "code": "6",
+   "short": "Fever differential",
+   "text": "Interpret real clinical cases and formulate a differential diagnosis",
+   "unit": "Approach to a Patient with Fever",
+   "parts": []
+  },
+  "Lb4-w13-09.7": {
+   "code": "7",
+   "short": "Safety check",
+   "text": "Perform a safety assessment for myself and the patient",
+   "unit": "Approach to the Assessment of a Pediatric Patient with Fever",
+   "parts": []
+  },
+  "Lb4-w13-09.8": {
+   "code": "8",
+   "short": "History & exam",
+   "text": "Perform an appropriate history and physical exam for a patient with fever",
+   "unit": "Approach to the Assessment of a Pediatric Patient with Fever",
+   "parts": []
+  },
+  "Lb4-w13-09.9": {
+   "code": "9",
+   "short": "Fever differential",
+   "text": "Formulate a Differential Diagnosis for a patient with fever",
+   "unit": "Approach to the Assessment of a Pediatric Patient with Fever",
+   "parts": []
+  },
+  "Lb4-w13-09.10": {
+   "code": "10",
+   "short": "Investigations",
+   "text": "Select appropriate investigations for a patient with fever",
+   "unit": "Approach to the Assessment of a Pediatric Patient with Fever",
+   "parts": []
+  },
+  "Lb4-w13-14.1": {
+   "code": "1",
+   "short": "Gross & microscopic",
+   "text": "Describe macroscopic and microscopic features of acute inflammation",
+   "unit": "Patterns of Acute Inflammation",
+   "parts": []
+  },
+  "Lb4-w13-14.2": {
+   "code": "2",
+   "short": "Types & examples",
+   "text": "List the pathologic types of acute inflammation and give clinical examples of each",
+   "unit": "Patterns of Acute Inflammation",
+   "parts": []
+  },
+  "Lb4-w13-16.1": {
+   "code": "1",
+   "short": "Virus structure",
+   "text": "Describe the basic principles of: Virus structure",
+   "unit": "Viruses, Fungi, Parasites and Prions",
+   "parts": []
+  },
+  "Lb4-w13-16.2": {
+   "code": "2",
+   "short": "Virus genomes",
+   "text": "Describe the basic principles of: Virus genomes and classification",
+   "unit": "Viruses, Fungi, Parasites and Prions",
+   "parts": []
+  },
+  "Lb4-w13-16.3": {
+   "code": "3",
+   "short": "Virus replication",
+   "text": "Describe the basic principles of: Virus replication",
+   "unit": "Viruses, Fungi, Parasites and Prions",
+   "parts": []
+  },
+  "Lb4-w13-16.4": {
+   "code": "4",
+   "short": "Fungi, parasites, prions",
+   "text": "Learner should become familiar with biology basics of other microbes resulting in human disease: Fungi, Mycobacteria, Parasite, Prion (not a microbe)",
+   "unit": "Viruses, Fungi, Parasites and Prions",
+   "parts": []
+  },
+  "Lb4-w13-16.5": {
+   "code": "5",
+   "short": "Using the classification",
+   "text": "Employ this understanding/classification to help create differential diagnosis, choose diagnostics, therapeutics for a patient",
+   "unit": "Viruses, Fungi, Parasites and Prions",
+   "parts": []
+  },
+  "Lb4-w14-02.1": {
+   "code": "1",
+   "short": "Anti-infective principles",
+   "text": "Principles of anti-infective therapy",
+   "unit": "Choosing Antibiotics Wisely",
+   "parts": []
+  },
+  "Lb4-w14-02.2": {
+   "code": "2",
+   "short": "Antibiotic classes",
+   "text": "Antibiotic mechanisms of action, spectrum of activity, and adverse effects of commonly prescribed classes",
+   "unit": "Choosing Antibiotics Wisely",
+   "parts": []
+  },
+  "Lb4-w14-02.3": {
+   "code": "3",
+   "short": "Resistance mechanisms",
+   "text": "Antimicrobial resistance mechanisms",
+   "unit": "Choosing Antibiotics Wisely",
+   "parts": []
+  },
+  "Lb4-w14-04.1": {
+   "code": "1",
+   "short": "Infection control program",
+   "text": "Understand the structure and function of a hospital based infection control program",
+   "unit": "Introduction to Infection Prevention and Control",
+   "parts": []
+  },
+  "Lb4-w14-04.2": {
+   "code": "2",
+   "short": "Tiered IPAC measures",
+   "text": "Describe the tiered approach to IPAC control measures",
+   "unit": "Introduction to Infection Prevention and Control",
+   "parts": []
+  },
+  "Lb4-w14-04.3": {
+   "code": "3",
+   "short": "Additional precautions",
+   "text": "Describe the different routes of transmission for infectious pathogens and their associated additional precautions",
+   "unit": "Introduction to Infection Prevention and Control",
+   "parts": []
+  },
+  "Lb4-w14-04.4": {
+   "code": "4",
+   "short": "Chain of infection",
+   "text": "Understand the chain of infection",
+   "unit": "Transmission of Infectious Agents",
+   "parts": []
+  },
+  "Lb4-w14-04.5": {
+   "code": "5",
+   "short": "Routes of transmission",
+   "text": "List the routes of transmission of infectious agents",
+   "unit": "Transmission of Infectious Agents",
+   "parts": []
+  },
+  "Lb4-w14-04.6": {
+   "code": "6",
+   "short": "Outcome of transmission",
+   "text": "Outcome of transmission of an infectious agent",
+   "unit": "Transmission of Infectious Agents",
+   "parts": []
+  },
+  "Lb4-w14-07.1": {
+   "code": "1",
+   "short": "AEFI: an adverse event",
+   "text": "Define AEFI",
+   "unit": "Vaccine Adverse Events and Reporting",
+   "parts": []
+  },
+  "Lb4-w14-07.2": {
+   "code": "2",
+   "short": "Common & serious events",
+   "text": "Review common & serious adverse events",
+   "unit": "Vaccine Adverse Events and Reporting",
+   "parts": []
+  },
+  "Lb4-w14-07.3": {
+   "code": "3",
+   "short": "Vaccine reactions",
+   "text": "Match vaccines with expected reactions",
+   "unit": "Vaccine Adverse Events and Reporting",
+   "parts": []
+  },
+  "Lb4-w14-07.4": {
+   "code": "4",
+   "short": "Managing reactions",
+   "text": "Outline management strategies",
+   "unit": "Vaccine Adverse Events and Reporting",
+   "parts": []
+  },
+  "Lb4-w14-07.5": {
+   "code": "5",
+   "short": "Contraindications",
+   "text": "Identify when to avoid or delay vaccines",
+   "unit": "Vaccine Adverse Events and Reporting",
+   "parts": []
+  },
+  "Lb4-w14-08.1": {
+   "code": "1",
+   "short": "Why people hesitate",
+   "text": "Factors contributing to Vaccine hesitancy",
+   "unit": "Vaccine Development, COVID-19 Vaccines and Hesitancy",
+   "parts": []
+  },
+  "Lb4-w14-08.2": {
+   "code": "2",
+   "short": "Counselling families",
+   "text": "How to counsel families who are vaccine-hesitant?",
+   "unit": "Vaccine Development, COVID-19 Vaccines and Hesitancy",
+   "parts": []
+  },
+  "Lb4-w14-10.1": {
+   "code": "1",
+   "short": "Defining sepsis & shock",
+   "text": "Be able to state a definition of sepsis",
+   "unit": "Introduction to Sepsis",
+   "parts": []
+  },
+  "Lb4-w14-10.2": {
+   "code": "2",
+   "short": "Sepsis criteria",
+   "text": "Be able to explain the criteria used to recognize and grade the severity of sepsis",
+   "unit": "Introduction to Sepsis",
+   "parts": []
+  },
+  "Lb4-w14-10.3": {
+   "code": "3",
+   "short": "Sepsis management",
+   "text": "Understand the basic principles of management for patients with suspected sepsis",
+   "unit": "Introduction to Sepsis",
+   "parts": []
+  },
+  "Lb4-w14-10.4": {
+   "code": "4",
+   "short": "Septic presentations",
+   "text": "Appreciate several common archetypal septic presentations and be able to generally describe their management",
+   "unit": "Introduction to Sepsis",
+   "parts": []
+  },
+  "Lb4-w14-in-class-outbreak-management-and-antibiotics.1": {
+   "code": "1",
+   "short": "Outbreak terms",
+   "text": "Define important epidemiologic terms in outbreak management",
+   "unit": "Approach to Public Health and Outbreak Investigation",
+   "parts": []
+  },
+  "Lb4-w14-in-class-outbreak-management-and-antibiotics.2": {
+   "code": "2",
+   "short": "Managing an outbreak",
+   "text": "Describe an approach to outbreak management",
+   "unit": "Approach to Public Health and Outbreak Investigation",
+   "parts": []
+  },
+  "Lb4-w14-in-class-outbreak-management-and-antibiotics.3": {
+   "code": "3",
+   "short": "Reportable diseases",
+   "text": "Define a reportable disease and provide examples",
+   "unit": "Approach to Public Health and Outbreak Investigation",
+   "parts": []
+  },
+  "Lb4-w14-in-class-outbreak-management-and-antibiotics.4": {
+   "code": "4",
+   "short": "Public health control",
+   "text": "List the components of an effective Infection Control strategy from a Public Health perspective.",
+   "unit": "Approach to Public Health and Outbreak Investigation",
+   "parts": []
+  },
+  "Lb4-w15-01.1": {
+   "code": "1",
+   "short": "Cause & severity",
+   "text": "Diagnose cause, severity, and complications of fever in immunocompromised patients",
+   "unit": "Approach to Fever in the Immunocompromised Host",
+   "parts": []
+  },
+  "Lb4-w15-01.2": {
+   "code": "2",
+   "short": "Initial management",
+   "text": "Initiate appropriate management",
+   "unit": "Approach to Fever in the Immunocompromised Host",
+   "parts": []
+  },
+  "Lb4-w15-01.3": {
+   "code": "3",
+   "short": "Condition, defect & bugs",
+   "text": "Identify immune defect and likely pathogens",
+   "unit": "Approach to Fever in the Immunocompromised Host",
+   "parts": []
+  },
+  "Lb4-w15-01.4": {
+   "code": "4",
+   "short": "Investigations",
+   "text": "Order relevant investigations",
+   "unit": "Approach to Fever in the Immunocompromised Host",
+   "parts": []
+  },
+  "Lb4-w15-01.5": {
+   "code": "5",
+   "short": "Tailoring management",
+   "text": "Tailor management to severity of immunosuppression",
+   "unit": "Approach to Fever in the Immunocompromised Host",
+   "parts": []
+  },
+  "Lb4-w15-05.1": {
+   "code": "1",
+   "short": "Types I-IV: IgE to T cell",
+   "text": "Be able to describe the mechanism of the 4 hypersensitivity reactions and give a clinical example of each",
+   "unit": "Approach to Immunodeficiency, Hypersensitivity and Allergy",
+   "parts": []
+  },
+  "Lb4-w15-05.2": {
+   "code": "2",
+   "short": "Anaphylaxis & epinephrine",
+   "text": "Define anaphylaxis, how describe it, and how it is treated",
+   "unit": "Approach to Immunodeficiency, Hypersensitivity and Allergy",
+   "parts": []
+  },
+  "Lb4-w15-05.3": {
+   "code": "3",
+   "short": "The atopic patient",
+   "text": "Explain an approach to the atopic patient who presents with common allergy issues",
+   "unit": "Approach to Immunodeficiency, Hypersensitivity and Allergy",
+   "parts": []
+  },
+  "Lb4-w15-05.4": {
+   "code": "4",
+   "short": "Food allergy",
+   "text": "Describe the pathogenesis of food allergy",
+   "unit": "Approach to Immunodeficiency, Hypersensitivity and Allergy",
+   "parts": []
+  },
+  "Lb4-w15-05.5": {
+   "code": "5",
+   "short": "Allergy treatment",
+   "text": "Treatment of allergic rhinitis, food allergy, drug allergy, venom allergy",
+   "unit": "Approach to Immunodeficiency, Hypersensitivity and Allergy",
+   "parts": []
+  },
+  "Lb4-w15-05.6": {
+   "code": "6",
+   "short": "Warning signs",
+   "text": "Know the warning signs in a child with suspected immunodeficiency",
+   "unit": "Approach to Immunodeficiency, Hypersensitivity and Allergy",
+   "parts": []
+  },
+  "Lb4-w15-05.7": {
+   "code": "7",
+   "short": "Immunodeficiency history",
+   "text": "Appreciate the general history and physical performed in a child with suspected immunodeficiency",
+   "unit": "Approach to Immunodeficiency, Hypersensitivity and Allergy",
+   "parts": []
+  },
+  "Lb4-w15-05.8": {
+   "code": "8",
+   "short": "Immune system branches",
+   "text": "Recognize immunologic conditions that can affect different branch of the immune system",
+   "unit": "Approach to Immunodeficiency, Hypersensitivity and Allergy",
+   "parts": []
+  },
+  "Lb4-w15-08.1": {
+   "code": "1",
+   "short": "Causes",
+   "text": "Identify potential causes of chronic inflammation",
+   "unit": "Chronic Inflammation, Granulomas, Herpesviruses and Fungi",
+   "parts": []
+  },
+  "Lb4-w15-08.2": {
+   "code": "2",
+   "short": "Granuloma formation",
+   "text": "Describe the pathology of granuloma formation",
+   "unit": "Chronic Inflammation, Granulomas, Herpesviruses and Fungi",
+   "parts": []
+  },
+  "Lb4-w15-08.3": {
+   "code": "3",
+   "short": "Granuloma differential",
+   "text": "Create a differential diagnosis for a patient whose pathology report shows granulomas",
+   "unit": "Chronic Inflammation, Granulomas, Herpesviruses and Fungi",
+   "parts": []
+  }
+ },
+ "lecture_objectives": {
+  "b1-w1-01": [
+   "Lb1-w1-01.1",
+   "Lb1-w1-01.2",
+   "Lb1-w1-01.3"
+  ],
+  "b1-w1-02": [
+   "Lb1-w1-02.1",
+   "Lb1-w1-02.2",
+   "Lb1-w1-02.3",
+   "Lb1-w1-02.4",
+   "Lb1-w1-02.5",
+   "Lb1-w1-02.6",
+   "Lb1-w1-02.7",
+   "Lb1-w1-02.8",
+   "Lb1-w1-02.9",
+   "Lb1-w1-02.10",
+   "Lb1-w1-02.11",
+   "Lb1-w1-02.12",
+   "Lb1-w1-02.13",
+   "Lb1-w1-02.14",
+   "Lb1-w1-02.15",
+   "Lb1-w1-02.16",
+   "Lb1-w1-02.17",
+   "Lb1-w1-02.18",
+   "Lb1-w1-02.19",
+   "Lb1-w1-02.20",
+   "Lb1-w1-02.21",
+   "Lb1-w1-02.22",
+   "Lb1-w1-02.23",
+   "Lb1-w1-02.24",
+   "Lb1-w1-02.25",
+   "Lb1-w1-02.26",
+   "Lb1-w1-02.27",
+   "Lb1-w1-02.28",
+   "Lb1-w1-02.29",
+   "Lb1-w1-02.30",
+   "Lb1-w1-02.31",
+   "Lb1-w1-02.32",
+   "Lb1-w1-02.33",
+   "Lb1-w1-02.34",
+   "Lb1-w1-02.35"
+  ],
+  "b1-w1-07": [
+   "Lb1-w1-07.1",
+   "Lb1-w1-07.2",
+   "Lb1-w1-07.3",
+   "Lb1-w1-07.4"
+  ],
+  "b1-w1-09": [
+   "Lb1-w1-09.1",
+   "Lb1-w1-09.2",
+   "Lb1-w1-09.3",
+   "Lb1-w1-09.4"
+  ],
+  "b1-w1-10": [
+   "Lb1-w1-10.1",
+   "Lb1-w1-10.2",
+   "Lb1-w1-10.3",
+   "Lb1-w1-10.4",
+   "Lb1-w1-10.5"
+  ],
+  "b1-w2-05": [
+   "Lb1-w2-05.1",
+   "Lb1-w2-05.2",
+   "Lb1-w2-05.3",
+   "Lb1-w2-05.4",
+   "Lb1-w2-05.5",
+   "Lb1-w2-05.6",
+   "Lb1-w2-05.7",
+   "Lb1-w2-05.8",
+   "Lb1-w2-05.9",
+   "Lb1-w2-05.10",
+   "Lb1-w2-05.11",
+   "Lb1-w2-05.12",
+   "Lb1-w2-05.13",
+   "Lb1-w2-05.14",
+   "Lb1-w2-05.15",
+   "Lb1-w2-05.16",
+   "Lb1-w2-05.17",
+   "Lb1-w2-05.18",
+   "Lb1-w2-05.19",
+   "Lb1-w2-05.20",
+   "Lb1-w2-05.21",
+   "Lb1-w2-05.22",
+   "Lb1-w2-05.23",
+   "Lb1-w2-05.24",
+   "Lb1-w2-05.25",
+   "Lb1-w2-05.26",
+   "Lb1-w2-05.27"
+  ],
+  "b1-w2-06": [
+   "Lb1-w2-06.1",
+   "Lb1-w2-06.2",
+   "Lb1-w2-06.3",
+   "Lb1-w2-06.4",
+   "Lb1-w2-06.5",
+   "Lb1-w2-06.6"
+  ],
+  "b1-w2-08": [
+   "Lb1-w2-08.1",
+   "Lb1-w2-08.2",
+   "Lb1-w2-08.3",
+   "Lb1-w2-08.4",
+   "Lb1-w2-08.5"
+  ],
+  "b1-w2-09": [
+   "Lb1-w2-09.1",
+   "Lb1-w2-09.2",
+   "Lb1-w2-09.3"
+  ],
+  "b1-w2-10": [
+   "Lb1-w2-10.1",
+   "Lb1-w2-10.2",
+   "Lb1-w2-10.3",
+   "Lb1-w2-10.4",
+   "Lb1-w2-10.5"
+  ],
+  "b1-w3-02": [
+   "Lb1-w3-02.1",
+   "Lb1-w3-02.2",
+   "Lb1-w3-02.3",
+   "Lb1-w3-02.4",
+   "Lb1-w3-02.5",
+   "Lb1-w3-02.6",
+   "Lb1-w3-02.7"
+  ],
+  "b1-w3-05": [
+   "Lb1-w3-05.1",
+   "Lb1-w3-05.2",
+   "Lb1-w3-05.3"
+  ],
+  "b1-w3-07": [
+   "Lb1-w3-07.1",
+   "Lb1-w3-07.2",
+   "Lb1-w3-07.3",
+   "Lb1-w3-07.4",
+   "Lb1-w3-07.5"
+  ],
+  "b1-w3-08": [
+   "Lb1-w3-08.1",
+   "Lb1-w3-08.2",
+   "Lb1-w3-08.3",
+   "Lb1-w3-08.4",
+   "Lb1-w3-08.5"
+  ],
+  "b1-w3-09": [
+   "Lb1-w3-09.1",
+   "Lb1-w3-09.2",
+   "Lb1-w3-09.3",
+   "Lb1-w3-09.4",
+   "Lb1-w3-09.5"
+  ],
+  "b1-w4-01": [
+   "Lb1-w4-01.1",
+   "Lb1-w4-01.2",
+   "Lb1-w4-01.3"
+  ],
+  "b1-w4-03": [
+   "Lb1-w4-03.1",
+   "Lb1-w4-03.2",
+   "Lb1-w4-03.3"
+  ],
+  "b1-w4-05": [
+   "Lb1-w4-05.1",
+   "Lb1-w4-05.2"
+  ],
+  "b1-w4-06": [
+   "Lb1-w4-06.1",
+   "Lb1-w4-06.2",
+   "Lb1-w4-06.3",
+   "Lb1-w4-06.4",
+   "Lb1-w4-06.5",
+   "Lb1-w4-06.6",
+   "Lb1-w4-06.7",
+   "Lb1-w4-06.8",
+   "Lb1-w4-06.9",
+   "Lb1-w4-06.10",
+   "Lb1-w4-06.11"
+  ],
+  "b1-w4-07": [
+   "Lb1-w4-07.1",
+   "Lb1-w4-07.2",
+   "Lb1-w4-07.3",
+   "Lb1-w4-07.4",
+   "Lb1-w4-07.5",
+   "Lb1-w4-07.6",
+   "Lb1-w4-07.7",
+   "Lb1-w4-07.8",
+   "Lb1-w4-07.9",
+   "Lb1-w4-07.10"
+  ],
+  "b1-w4-09": [
+   "Lb1-w4-09.1",
+   "Lb1-w4-09.2",
+   "Lb1-w4-09.3"
+  ],
+  "b2-w5-02": [
+   "Lb2-w5-02.1",
+   "Lb2-w5-02.2",
+   "Lb2-w5-02.3",
+   "Lb2-w5-02.4",
+   "Lb2-w5-02.5",
+   "Lb2-w5-02.6",
+   "Lb2-w5-02.7",
+   "Lb2-w5-02.8",
+   "Lb2-w5-02.9",
+   "Lb2-w5-02.10",
+   "Lb2-w5-02.11",
+   "Lb2-w5-02.12",
+   "Lb2-w5-02.13"
+  ],
+  "b2-w5-03": [
+   "Lb2-w5-03.1",
+   "Lb2-w5-03.2",
+   "Lb2-w5-03.3",
+   "Lb2-w5-03.4",
+   "Lb2-w5-03.5",
+   "Lb2-w5-03.6",
+   "Lb2-w5-03.7",
+   "Lb2-w5-03.8"
+  ],
+  "b2-w5-05": [
+   "Lb2-w5-05.1"
+  ],
+  "b2-w5-06": [
+   "Lb2-w5-06.1",
+   "Lb2-w5-06.2"
+  ],
+  "b2-w5-08": [
+   "Lb2-w5-08.1",
+   "Lb2-w5-08.2",
+   "Lb2-w5-08.3",
+   "Lb2-w5-08.4"
+  ],
+  "b2-w5-10": [
+   "Lb2-w5-10.1",
+   "Lb2-w5-10.2",
+   "Lb2-w5-10.3"
+  ],
+  "b2-w5-11": [
+   "Lb2-w5-11.1",
+   "Lb2-w5-11.2",
+   "Lb2-w5-11.3",
+   "Lb2-w5-11.4"
+  ],
+  "b2-w5-12": [
+   "Lb2-w5-12.1",
+   "Lb2-w5-12.2"
+  ],
+  "b2-w6-03": [
+   "Lb2-w6-03.1",
+   "Lb2-w6-03.2",
+   "Lb2-w6-03.3",
+   "Lb2-w6-03.4",
+   "Lb2-w6-03.5",
+   "Lb2-w6-03.6",
+   "Lb2-w6-03.7",
+   "Lb2-w6-03.8",
+   "Lb2-w6-03.9",
+   "Lb2-w6-03.10",
+   "Lb2-w6-03.11",
+   "Lb2-w6-03.12",
+   "Lb2-w6-03.13"
+  ],
+  "b2-w6-04": [
+   "Lb2-w6-04.1",
+   "Lb2-w6-04.2",
+   "Lb2-w6-04.3",
+   "Lb2-w6-04.4",
+   "Lb2-w6-04.5",
+   "Lb2-w6-04.6",
+   "Lb2-w6-04.7",
+   "Lb2-w6-04.8",
+   "Lb2-w6-04.9",
+   "Lb2-w6-04.10"
+  ],
+  "b2-w6-06": [
+   "Lb2-w6-06.1",
+   "Lb2-w6-06.2",
+   "Lb2-w6-06.3"
+  ],
+  "b2-w7-01": [
+   "Lb2-w7-01.1",
+   "Lb2-w7-01.2",
+   "Lb2-w7-01.3",
+   "Lb2-w7-01.4",
+   "Lb2-w7-01.5",
+   "Lb2-w7-01.6",
+   "Lb2-w7-01.7"
+  ],
+  "b2-w7-03": [
+   "Lb2-w7-03.1",
+   "Lb2-w7-03.2",
+   "Lb2-w7-03.3",
+   "Lb2-w7-03.4",
+   "Lb2-w7-03.5"
+  ],
+  "b2-w7-05": [
+   "Lb2-w7-05.1",
+   "Lb2-w7-05.2",
+   "Lb2-w7-05.3",
+   "Lb2-w7-05.4",
+   "Lb2-w7-05.5",
+   "Lb2-w7-05.6"
+  ],
+  "b2-w7-08": [
+   "Lb2-w7-08.1",
+   "Lb2-w7-08.2",
+   "Lb2-w7-08.3",
+   "Lb2-w7-08.4",
+   "Lb2-w7-08.5",
+   "Lb2-w7-08.6",
+   "Lb2-w7-08.7",
+   "Lb2-w7-08.8"
+  ],
+  "b2-w7-09": [
+   "Lb2-w7-09.1",
+   "Lb2-w7-09.2",
+   "Lb2-w7-09.3",
+   "Lb2-w7-09.4",
+   "Lb2-w7-09.5"
+  ],
+  "b2-w8-01": [
+   "Lb2-w8-01.1",
+   "Lb2-w8-01.2",
+   "Lb2-w8-01.3",
+   "Lb2-w8-01.4",
+   "Lb2-w8-01.5"
+  ],
+  "b2-w8-05": [
+   "Lb2-w8-05.1",
+   "Lb2-w8-05.2",
+   "Lb2-w8-05.3",
+   "Lb2-w8-05.4",
+   "Lb2-w8-05.5",
+   "Lb2-w8-05.6",
+   "Lb2-w8-05.7",
+   "Lb2-w8-05.8",
+   "Lb2-w8-05.9",
+   "Lb2-w8-05.10",
+   "Lb2-w8-05.11",
+   "Lb2-w8-05.12",
+   "Lb2-w8-05.13",
+   "Lb2-w8-05.14",
+   "Lb2-w8-05.15",
+   "Lb2-w8-05.16",
+   "Lb2-w8-05.17",
+   "Lb2-w8-05.18",
+   "Lb2-w8-05.19",
+   "Lb2-w8-05.20"
+  ],
+  "b2-w8-08": [
+   "Lb2-w8-08.1",
+   "Lb2-w8-08.2",
+   "Lb2-w8-08.3",
+   "Lb2-w8-08.4",
+   "Lb2-w8-08.5",
+   "Lb2-w8-08.6",
+   "Lb2-w8-08.7",
+   "Lb2-w8-08.8"
+  ],
+  "b3-w10-01": [
+   "Lb3-w10-01.1",
+   "Lb3-w10-01.2",
+   "Lb3-w10-01.3",
+   "Lb3-w10-01.4",
+   "Lb3-w10-01.5",
+   "Lb3-w10-01.6",
+   "Lb3-w10-01.7",
+   "Lb3-w10-01.8",
+   "Lb3-w10-01.9"
+  ],
+  "b3-w10-02": [
+   "Lb3-w10-02.1",
+   "Lb3-w10-02.2",
+   "Lb3-w10-02.3",
+   "Lb3-w10-02.4",
+   "Lb3-w10-02.5",
+   "Lb3-w10-02.6",
+   "Lb3-w10-02.7",
+   "Lb3-w10-02.8",
+   "Lb3-w10-02.9"
+  ],
+  "b3-w10-03": [
+   "Lb3-w10-03.1",
+   "Lb3-w10-03.2",
+   "Lb3-w10-03.3",
+   "Lb3-w10-03.4",
+   "Lb3-w10-03.5"
+  ],
+  "b3-w10-04": [
+   "Lb3-w10-04.1",
+   "Lb3-w10-04.2",
+   "Lb3-w10-04.3",
+   "Lb3-w10-04.4"
+  ],
+  "b3-w10-05": [
+   "Lb3-w10-05.1",
+   "Lb3-w10-05.2",
+   "Lb3-w10-05.3",
+   "Lb3-w10-05.4",
+   "Lb3-w10-05.5",
+   "Lb3-w10-05.6",
+   "Lb3-w10-05.7",
+   "Lb3-w10-05.8",
+   "Lb3-w10-05.9"
+  ],
+  "b3-w10-07": [
+   "Lb3-w10-07.1",
+   "Lb3-w10-07.2",
+   "Lb3-w10-07.3",
+   "Lb3-w10-07.4",
+   "Lb3-w10-07.5",
+   "Lb3-w10-07.6",
+   "Lb3-w10-07.7",
+   "Lb3-w10-07.8"
+  ],
+  "b3-w11-02": [
+   "Lb3-w11-02.1",
+   "Lb3-w11-02.2",
+   "Lb3-w11-02.3",
+   "Lb3-w11-02.4",
+   "Lb3-w11-02.5",
+   "Lb3-w11-02.6",
+   "Lb3-w11-02.7",
+   "Lb3-w11-02.8"
+  ],
+  "b3-w11-04": [
+   "Lb3-w11-04.1",
+   "Lb3-w11-04.2",
+   "Lb3-w11-04.3",
+   "Lb3-w11-04.4",
+   "Lb3-w11-04.5",
+   "Lb3-w11-04.6"
+  ],
+  "b3-w11-05": [
+   "Lb3-w11-05.1",
+   "Lb3-w11-05.2",
+   "Lb3-w11-05.3"
+  ],
+  "b3-w11-06": [
+   "Lb3-w11-06.1",
+   "Lb3-w11-06.2",
+   "Lb3-w11-06.3",
+   "Lb3-w11-06.4",
+   "Lb3-w11-06.5",
+   "Lb3-w11-06.6",
+   "Lb3-w11-06.7",
+   "Lb3-w11-06.8",
+   "Lb3-w11-06.9"
+  ],
+  "b3-w11-08": [
+   "Lb3-w11-08.1",
+   "Lb3-w11-08.2",
+   "Lb3-w11-08.3",
+   "Lb3-w11-08.4",
+   "Lb3-w11-08.5"
+  ],
+  "b3-w12-02": [
+   "Lb3-w12-02.1",
+   "Lb3-w12-02.2",
+   "Lb3-w12-02.3",
+   "Lb3-w12-02.4"
+  ],
+  "b3-w12-04": [
+   "Lb3-w12-04.1",
+   "Lb3-w12-04.2",
+   "Lb3-w12-04.3",
+   "Lb3-w12-04.4"
+  ],
+  "b3-w12-05": [
+   "Lb3-w12-05.1",
+   "Lb3-w12-05.2",
+   "Lb3-w12-05.3",
+   "Lb3-w12-05.4",
+   "Lb3-w12-05.5"
+  ],
+  "b3-w12-06": [
+   "Lb3-w12-06.1",
+   "Lb3-w12-06.2",
+   "Lb3-w12-06.3",
+   "Lb3-w12-06.4",
+   "Lb3-w12-06.5",
+   "Lb3-w12-06.6",
+   "Lb3-w12-06.7",
+   "Lb3-w12-06.8",
+   "Lb3-w12-06.9",
+   "Lb3-w12-06.10",
+   "Lb3-w12-06.11"
+  ],
+  "b3-w12-08": [
+   "Lb3-w12-08.1",
+   "Lb3-w12-08.2",
+   "Lb3-w12-08.3",
+   "Lb3-w12-08.4"
+  ],
+  "b3-w9-01": [
+   "Lb3-w9-01.1",
+   "Lb3-w9-01.2",
+   "Lb3-w9-01.3",
+   "Lb3-w9-01.4"
+  ],
+  "b3-w9-02": [
+   "Lb3-w9-02.1",
+   "Lb3-w9-02.2",
+   "Lb3-w9-02.3",
+   "Lb3-w9-02.4",
+   "Lb3-w9-02.5",
+   "Lb3-w9-02.6"
+  ],
+  "b3-w9-04": [
+   "Lb3-w9-04.1",
+   "Lb3-w9-04.2",
+   "Lb3-w9-04.3",
+   "Lb3-w9-04.4",
+   "Lb3-w9-04.5",
+   "Lb3-w9-04.6",
+   "Lb3-w9-04.7",
+   "Lb3-w9-04.8"
+  ],
+  "b3-w9-05": [
+   "Lb3-w9-05.1",
+   "Lb3-w9-05.2",
+   "Lb3-w9-05.3",
+   "Lb3-w9-05.4",
+   "Lb3-w9-05.5"
+  ],
+  "b3-w9-06": [
+   "Lb3-w9-06.1",
+   "Lb3-w9-06.2",
+   "Lb3-w9-06.3",
+   "Lb3-w9-06.4",
+   "Lb3-w9-06.5",
+   "Lb3-w9-06.6",
+   "Lb3-w9-06.7",
+   "Lb3-w9-06.8",
+   "Lb3-w9-06.9",
+   "Lb3-w9-06.10"
+  ],
+  "b3-w9-08": [
+   "Lb3-w9-08.1",
+   "Lb3-w9-08.2",
+   "Lb3-w9-08.3",
+   "Lb3-w9-08.4",
+   "Lb3-w9-08.5"
+  ],
+  "b4-w13-01": [
+   "Lb4-w13-01.1",
+   "Lb4-w13-01.2",
+   "Lb4-w13-01.3"
+  ],
+  "b4-w13-05": [
+   "Lb4-w13-05.1",
+   "Lb4-w13-05.2",
+   "Lb4-w13-05.3",
+   "Lb4-w13-05.4",
+   "Lb4-w13-05.5",
+   "Lb4-w13-05.6",
+   "Lb4-w13-05.7",
+   "Lb4-w13-05.8",
+   "Lb4-w13-05.9",
+   "Lb4-w13-05.10",
+   "Lb4-w13-05.11",
+   "Lb4-w13-05.12",
+   "Lb4-w13-05.13",
+   "Lb4-w13-05.14",
+   "Lb4-w13-05.15"
+  ],
+  "b4-w13-07": [
+   "Lb4-w13-07.1",
+   "Lb4-w13-07.2",
+   "Lb4-w13-07.3",
+   "Lb4-w13-07.4"
+  ],
+  "b4-w13-09": [
+   "Lb4-w13-09.1",
+   "Lb4-w13-09.2",
+   "Lb4-w13-09.3",
+   "Lb4-w13-09.4",
+   "Lb4-w13-09.5",
+   "Lb4-w13-09.6",
+   "Lb4-w13-09.7",
+   "Lb4-w13-09.8",
+   "Lb4-w13-09.9",
+   "Lb4-w13-09.10"
+  ],
+  "b4-w13-14": [
+   "Lb4-w13-14.1",
+   "Lb4-w13-14.2"
+  ],
+  "b4-w13-16": [
+   "Lb4-w13-16.1",
+   "Lb4-w13-16.2",
+   "Lb4-w13-16.3",
+   "Lb4-w13-16.4",
+   "Lb4-w13-16.5"
+  ],
+  "b4-w14-02": [
+   "Lb4-w14-02.1",
+   "Lb4-w14-02.2",
+   "Lb4-w14-02.3"
+  ],
+  "b4-w14-04": [
+   "Lb4-w14-04.1",
+   "Lb4-w14-04.2",
+   "Lb4-w14-04.3",
+   "Lb4-w14-04.4",
+   "Lb4-w14-04.5",
+   "Lb4-w14-04.6"
+  ],
+  "b4-w14-07": [
+   "Lb4-w14-07.1",
+   "Lb4-w14-07.2",
+   "Lb4-w14-07.3",
+   "Lb4-w14-07.4",
+   "Lb4-w14-07.5"
+  ],
+  "b4-w14-08": [
+   "Lb4-w14-08.1",
+   "Lb4-w14-08.2"
+  ],
+  "b4-w14-10": [
+   "Lb4-w14-10.1",
+   "Lb4-w14-10.2",
+   "Lb4-w14-10.3",
+   "Lb4-w14-10.4"
+  ],
+  "b4-w14-in-class-outbreak-management-and-antibiotics": [
+   "Lb4-w14-in-class-outbreak-management-and-antibiotics.1",
+   "Lb4-w14-in-class-outbreak-management-and-antibiotics.2",
+   "Lb4-w14-in-class-outbreak-management-and-antibiotics.3",
+   "Lb4-w14-in-class-outbreak-management-and-antibiotics.4"
+  ],
+  "b4-w15-01": [
+   "Lb4-w15-01.1",
+   "Lb4-w15-01.2",
+   "Lb4-w15-01.3",
+   "Lb4-w15-01.4",
+   "Lb4-w15-01.5"
+  ],
+  "b4-w15-05": [
+   "Lb4-w15-05.1",
+   "Lb4-w15-05.2",
+   "Lb4-w15-05.3",
+   "Lb4-w15-05.4",
+   "Lb4-w15-05.5",
+   "Lb4-w15-05.6",
+   "Lb4-w15-05.7",
+   "Lb4-w15-05.8"
+  ],
+  "b4-w15-08": [
+   "Lb4-w15-08.1",
+   "Lb4-w15-08.2",
+   "Lb4-w15-08.3",
+   "Lb4-w15-08.4"
+  ]
+ }
+}

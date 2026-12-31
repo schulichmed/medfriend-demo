@@ -1,0 +1,74 @@
+{
+ "cols": {
+  "frx": {
+   "head": "Compression, wedge or burst fracture",
+   "look": [
+    "t",
+    "**Lateral:** body height lost",
+    "Alignment lines broken",
+    "**C1 ring:** Jefferson. **Dens:** type I-III"
+   ],
+   "next": [
+    "bad",
+    "**Anterior body only:** likely stable",
+    "**Posterior elements:** unstable",
+    "**Vertebroplasty:** pain only, no height"
+   ]
+  },
+  "fac": {
+   "head": "One or both facets dislocated",
+   "look": [
+    "t",
+    "**Lateral:** perched facets, slip forward",
+    "**Both sides** slip further",
+    "**AP:** spinous process off midline"
+   ],
+   "next": [
+    "bad",
+    "**Cord risk:** MRI, urgent neurosurgery",
+    "**Gap, no fracture:** ligament, MRI"
+   ]
+  },
+  "par": {
+   "head": "Defect in the pars interarticularis",
+   "look": [
+    "t",
+    "**Oblique:** collar on the Scottie dog",
+    "**Lateral:** slip, such as L4 on L5"
+   ],
+   "next": [
+    "warn",
+    "**Defect plus slip:** isthmic",
+    "**No defect, older:** degenerative",
+    "**Fixation:** pedicle screws and rods"
+   ]
+  },
+  "sco": {
+   "head": "Curved spine",
+   "look": [
+    "w",
+    "**AP view:** measure the Cobb angle"
+   ]
+  },
+  "as": {
+   "head": "Fused spine with sacroiliitis",
+   "look": [
+    "w",
+    "**Sign:** fused spine, sacroiliitis"
+   ]
+  },
+  "pvs": {
+   "head": "Swelling in front of the cervical spine",
+   "look": [
+    "t",
+    "**Lateral:** over 7 mm at C2",
+    "Or over 22 mm at C6",
+    "Check airway and air pockets"
+   ],
+   "next": [
+    "bad",
+    "**Wide plus air:** retropharyngeal abscess"
+   ]
+  }
+ }
+}

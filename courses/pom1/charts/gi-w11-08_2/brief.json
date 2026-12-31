@@ -1,0 +1,81 @@
+{
+ "cols": {
+  "cd": {
+   "head": "Skip lesions, transmural, mouth to anus",
+   "pres": [
+    "t",
+    "**Right lower quadrant** pain",
+    "**Diarrhea**, fever, weight loss",
+    "**Oral ulcers**, erythema nodosum"
+   ],
+   "inv": [
+    "w",
+    "**Biopsy:** non-caseating granulomas",
+    "**Bloods:** CRP, calprotectin, low B12"
+   ],
+   "tx": [
+    "ok",
+    "**Mild:** budesonide",
+    "**Worse:** prednisone or biologic",
+    "**Maintain:** azathioprine, MTX, anti-TNF",
+    "**No steroids** to maintain"
+   ]
+  },
+  "cx": {
+   "head": "Crohn's: stricture, fistula, abscess",
+   "pres": [
+    "t",
+    "**Obstruction:** fibrotic stricture",
+    "**Fistula, abscess**, perianal disease"
+   ],
+   "inv": [
+    "w",
+    "**CT:** fistulas, abscesses"
+   ],
+   "tx": [
+    "warn",
+    "**Stricture:** balloon dilation",
+    "**Surgery:** common, not curative",
+    "**Stop smoking**"
+   ]
+  },
+  "ucm": {
+   "head": "Colitis from the rectum up, mild-moderate",
+   "pres": [
+    "t",
+    "**Bloody** mucous diarrhea, tenesmus",
+    "**Mild** < 4 stools a day, moderate ≥ 4",
+    "**PSC**, pyoderma gangrenosum"
+   ],
+   "inv": [
+    "w",
+    "**Biopsy:** crypt abscess, no granuloma",
+    "**Colonoscopy:** extent"
+   ],
+   "tx": [
+    "ok",
+    "**Mesalamine:** induce and maintain",
+    "**Steroids:** not to maintain",
+    "**Proctocolectomy:** curative"
+   ]
+  },
+  "ucs": {
+   "head": "Severe colitis: toxic megacolon risk",
+   "pres": [
+    "bad",
+    "**Severe:** > 6 bloody stools + unwell",
+    "**Fulminant:** > 10, transfusion"
+   ],
+   "inv": [
+    "w",
+    "**X-ray:** dilated colon"
+   ],
+   "tx": [
+    "bad",
+    "**No loperamide**",
+    "**Steroids + biologic**",
+    "**Fails or perforates:** colectomy"
+   ]
+  }
+ }
+}

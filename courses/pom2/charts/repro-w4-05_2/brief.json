@@ -1,0 +1,97 @@
+{
+ "cols": {
+  "ca": {
+   "head": "Yeast: the itchy one",
+   "pres": [
+    "t",
+    "**Itch** and burning",
+    "**Thick white** cottage cheese discharge"
+   ],
+   "inv": [
+    "w",
+    "**pH under 4.5**, whiff negative",
+    "**KOH:** pseudohyphae, budding yeast"
+   ],
+   "cause": [
+    "t",
+    "**Candida albicans** 90%",
+    "**Risk:** diabetes, pregnancy, antibiotics"
+   ],
+   "tx": [
+    "ok",
+    "**Azole:** fluconazole 150 mg once, or topical",
+    "**Pregnancy:** topical azole only if symptoms",
+    "**Avoid** boric acid in pregnancy"
+   ]
+  },
+  "bv": {
+   "head": "Lost lactobacilli: the fishy one",
+   "pres": [
+    "t",
+    "**Fishy** odour",
+    "**Thin grey** discharge coating the walls"
+   ],
+   "inv": [
+    "w",
+    "**pH over 4.5**, whiff positive",
+    "**Wet mount:** over 20% clue cells"
+   ],
+   "cause": [
+    "t",
+    "**Anaerobes** (Gardnerella), not an STI"
+   ],
+   "tx": [
+    "ok",
+    "**Metronidazole** 500 mg twice daily, 7 days",
+    "**Pregnancy:** oral only, test of cure"
+   ]
+  },
+  "tv": {
+   "head": "Protozoan STI",
+   "pres": [
+    "t",
+    "**Frothy yellow-green**, malodorous",
+    "**Strawberry cervix** is rare"
+   ],
+   "inv": [
+    "w",
+    "**pH over 4.5**",
+    "**Wet mount:** trichomonads",
+    "**Confirm:** NAAT"
+   ],
+   "cause": [
+    "t",
+    "**Sexually transmitted**"
+   ],
+   "tx": [
+    "ok",
+    "**Oral metronidazole** 2 g once or 7 days",
+    "**Treat partners**",
+    "**Never** the vaginal gel"
+   ]
+  },
+  "av": {
+   "head": "Low estrogen, not infection",
+   "pres": [
+    "t",
+    "**Scant** discharge, dyspareunia",
+    "**Friable**, lost rugae, post-coital bleeding"
+   ],
+   "inv": [
+    "w",
+    "**pH** can be over 4.5",
+    "**Smear:** parabasal cells"
+   ],
+   "cause": [
+    "t",
+    "**Menopause** or breastfeeding"
+   ],
+   "tx": [
+    "ok",
+    "**Vaginal estrogen**, no progestin needed",
+    "Moisturizer, regular sexual activity",
+    "**Postmenopausal bleeding:** work it up"
+   ]
+  }
+ }
+}

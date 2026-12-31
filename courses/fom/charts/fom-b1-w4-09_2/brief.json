@@ -1,0 +1,110 @@
+{
+ "cols": {
+  "mea": {
+   "head": "Measles: live vaccine, airborne",
+   "pres": [
+    "t",
+    "**Shared airspace**"
+   ],
+   "vax": [
+    "ok",
+    "**Within 72 h**",
+    "Immunocompetent, over 6 months"
+   ],
+   "ig": [
+    "warn",
+    "**Within 6 days**",
+    "Immunocompromised, pregnant",
+    "Infant under 6 months"
+   ],
+   "prep": [
+    "w",
+    "**Vaccine:** non-immune, travel"
+   ]
+  },
+  "var": {
+   "head": "Varicella: live vaccine",
+   "pres": [
+    "t",
+    "**Airspace** or lesion contact"
+   ],
+   "vax": [
+    "ok",
+    "**Within 3–5 days**",
+    "Immunocompetent, over 1 year"
+   ],
+   "ig": [
+    "warn",
+    "**Within 96 h**",
+    "Immunocompromised, pregnant, neonate"
+   ],
+   "prep": [
+    "w",
+    "**Vaccine:** non-immune, over 1 year"
+   ]
+  },
+  "hea": {
+   "head": "Hepatitis A: non-live vaccine",
+   "pres": [
+    "t",
+    "**Contact**"
+   ],
+   "vax": [
+    "ok",
+    "**Within 2 weeks**, 6 months and up"
+   ],
+   "ig": [
+    "warn",
+    "**Within 2 weeks**",
+    "Under 6 months (instead of vaccine)",
+    "Immunosuppressed, liver disease, over 40"
+   ],
+   "prep": [
+    "w",
+    "**Travel:** vaccine if 6 months and up",
+    "**IG** if younger or leaving within 2 weeks"
+   ]
+  },
+  "rab": {
+   "head": "Rabies: non-live vaccine",
+   "pres": [
+    "t",
+    "**Bite, scratch,** or any bat exposure"
+   ],
+   "vax": [
+    "ok",
+    "**ASAP, everyone**",
+    "**Unvaccinated:** 4 doses (5 if immunosupp.)",
+    "**Vaccinated:** 2 boosters"
+   ],
+   "ig": [
+    "warn",
+    "**Unvaccinated only**, ASAP"
+   ],
+   "prep": [
+    "w",
+    "**Vaccine:** travel, wildlife, spelunkers"
+   ]
+  },
+  "hiv": {
+   "head": "HIV: no vaccine, use drugs",
+   "pres": [
+    "t",
+    "**Needlestick**, assault, unprotected sex"
+   ],
+   "vax": [
+    "ok",
+    "**Anti-HIV drugs within 72 h**",
+    "**Continue** 28 days"
+   ],
+   "ig": [
+    "w",
+    "No IG"
+   ],
+   "prep": [
+    "w",
+    "**Daily Truvada** if high risk"
+   ]
+  }
+ }
+}

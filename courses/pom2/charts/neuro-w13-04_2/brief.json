@@ -1,0 +1,91 @@
+{
+ "cols": {
+  "vest": {
+   "head": "Cerebellum: balance",
+   "sign": [
+    "t",
+    "**Balance:** wide-based gait",
+    "**Romberg:** worse with eyes closed",
+    "**Nystagmus**"
+   ],
+   "circuit": [
+    "w",
+    "**Flocculonodular lobe**",
+    "**In:** vestibular organs",
+    "**Out:** vestibular nuclei"
+   ]
+  },
+  "spin": {
+   "head": "Cerebellum: gait and tone",
+   "sign": [
+    "t",
+    "**Gait:** ataxic, fails heel-to-toe",
+    "**Low tone** (hypotonia)"
+   ],
+   "circuit": [
+    "w",
+    "**Vermis + intermediate zone**",
+    "**In:** senses, skin and muscle",
+    "**Out:** fastigial, interposed nuclei"
+   ]
+  },
+  "cereb": {
+   "head": "Cerebellum: skilled movement",
+   "sign": [
+    "t",
+    "**Dysmetria:** misses finger-to-nose",
+    "**Intention tremor**",
+    "**Dyssynergia:** uncoordinated"
+   ],
+   "circuit": [
+    "w",
+    "**Lateral hemispheres**",
+    "**In:** copy of cortical command",
+    "**Out:** dentate nucleus to motor cortex"
+   ]
+  },
+  "pd": {
+   "head": "Basal ganglia: too little movement",
+   "sign": [
+    "t",
+    "**Can't start:** slow, freezing",
+    "**Rest tremor:** pill-rolling",
+    "**Rigidity**"
+   ],
+   "circuit": [
+    "w",
+    "**Pars compacta** dopamine cells die",
+    "Thalamus **over-inhibited**",
+    "**Treat:** L-dopa"
+   ]
+  },
+  "chor": {
+   "head": "Basal ganglia: too much movement",
+   "sign": [
+    "t",
+    "**Can't suppress:** unwanted movements",
+    "**Tourette:** utterances released"
+   ],
+   "circuit": [
+    "w",
+    "**Huntington:** indirect pathway lost",
+    "**Excess L-dopa:** direct over-driven",
+    "Thalamus **under-inhibited**"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "t",
+   "**Only output:** Purkinje inhibits deep nuclei",
+   "**Learning:** climbing fibre is the error signal",
+   "**Cerebellar lesion:** no prism adaptation"
+  ],
+  [
+   "t",
+   "**Path:** striatum, pallidus, thalamus",
+   "**Direct:** disinhibits thalamus, move",
+   "**Indirect:** via subthalamus, inhibits"
+  ]
+ ]
+}

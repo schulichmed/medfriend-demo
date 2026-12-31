@@ -1,0 +1,76 @@
+{
+ "cols": {
+  "sle": {
+   "head": "Lupus: multi-organ autoimmune disease",
+   "pres": [
+    "t",
+    "**Malar rash** spares nasolabial folds",
+    "**Ulcers**, non-erosive arthritis",
+    "Serositis, nephritis, low counts"
+   ],
+   "tx": [
+    "ok",
+    "**Hydroxychloroquine** for everyone",
+    "**Minor:** steroid, NSAIDs, methotrexate",
+    "**Major organ:** steroid + mycophenolate"
+   ]
+  },
+  "aps": {
+   "head": "Antibodies that cause clots",
+   "pres": [
+    "t",
+    "**Recurrent clots** or pregnancy loss",
+    "Livedo, low platelets"
+   ],
+   "tx": [
+    "ok",
+    "**No event:** nothing or ASA 81 mg",
+    "**Thrombosis:** long-term warfarin",
+    "**Fetal loss:** ASA + heparin",
+    "**Catastrophic:** IV heparin + steroids"
+   ]
+  },
+  "sjo": {
+   "head": "Gland inflammation: dry eyes and mouth",
+   "pres": [
+    "t",
+    "**Dry eyes and dry mouth**",
+    "Caries, parotid swelling"
+   ],
+   "tx": [
+    "bad",
+    "**Watch** for B-cell lymphoma (MALT)"
+   ]
+  },
+  "myo": {
+   "head": "Muscle inflammation",
+   "pres": [
+    "t",
+    "**Painless proximal** weakness",
+    "**Dermatomyositis:** heliotrope, Gottron",
+    "**Polymyositis:** no rash"
+   ],
+   "tx": [
+    "ok",
+    "**High-dose steroids**, then sparing drug",
+    "**Danger:** aspiration, heart, lungs",
+    "**Older dermatomyositis:** look for cancer"
+   ]
+  },
+  "ssc": {
+   "head": "Scleroderma: fibrosis and vessel disease",
+   "pres": [
+    "t",
+    "**Raynaud's, reflux**, tight fingers",
+    "**Limited:** anticentromere",
+    "**Diffuse:** Scl-70, trunk and upper arms"
+   ],
+   "tx": [
+    "ok",
+    "**Raynaud's:** avoid cold, nifedipine",
+    "**Renal crisis:** ACE inhibitor, urgent",
+    "**Treat** each organ involved"
+   ]
+  }
+ }
+}

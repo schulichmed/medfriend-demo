@@ -1,0 +1,83 @@
+{
+ "style": "tree",
+ "cols": {
+  "tx": {
+   "head": "Replace the heart with a donor heart",
+   "who": [
+    "w",
+    "Advanced, willing, no contraindication",
+    "Donors are scarce"
+   ],
+   "tx": [
+    "ok",
+    "**Bridge:** VAD or inotropes",
+    "**After:** tacrolimus, mycophenolate, pred",
+    "**Prophylaxis:** pneumocystis, CMV"
+   ],
+   "watch": [
+    "warn",
+    "**Rejection:** routine biopsies",
+    "**Late:** allograft vasculopathy",
+    "Cancer, infection"
+   ]
+  },
+  "vad": {
+   "head": "Implanted pump from ventricle to arteries",
+   "who": [
+    "w",
+    "**Destination:** not transplant candidate",
+    "**Bridge** to transplant or decision"
+   ],
+   "tx": [
+    "ok",
+    "Driveline to controller and battery"
+   ],
+   "watch": [
+    "bad",
+    "**Pulseless:** continuous flow",
+    "Driveline infection, GI bleeding",
+    "Stroke, pump thrombosis"
+   ]
+  },
+  "ino": {
+   "head": "Dobutamine, milrinone, dopamine",
+   "who": [
+    "w",
+    "**Cold** patient",
+    "**Bridge**, or symptom relief"
+   ],
+   "tx": [
+    "warn",
+    "Consider **reducing beta blocker**"
+   ],
+   "watch": [
+    "bad",
+    "**No survival gain**",
+    "Can trigger arrhythmias"
+   ]
+  },
+  "pal": {
+   "head": "Symptom care: start early",
+   "who": [
+    "w",
+    "Course is unpredictable: **start early**"
+   ],
+   "tx": [
+    "ok",
+    "Destination VAD, home inotropes",
+    "Home IV diuretics, telehomecare"
+   ],
+   "watch": [
+    "warn",
+    "**Goal:** symptoms, not promised longevity"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "bad",
+   "**Contraindications:** recent cancer, organs",
+   "Psychosocial, surgical, age"
+  ]
+ ]
+}

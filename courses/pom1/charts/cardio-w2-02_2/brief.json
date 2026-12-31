@@ -1,0 +1,124 @@
+{
+ "cols": {
+  "no": {
+   "head": "No test: asymptomatic, low risk",
+   "use": [
+    "t",
+    "**No symptoms**, Framingham < 10%"
+   ],
+   "read": [
+    "ok",
+    "Lifestyle advice, recheck in 5 years"
+   ],
+   "watch": [
+    "warn",
+    "**New pain or risk factors:** stress test"
+   ]
+  },
+  "ct": {
+   "head": "CT coronary angiogram: rules disease out",
+   "use": [
+    "t",
+    "**Low to moderate** probability",
+    "Beta blocker first"
+   ],
+   "read": [
+    "w",
+    "Plaque and anatomy",
+    "**Calcium > 300:** more events"
+   ],
+   "watch": [
+    "bad",
+    "**Misses** whether a lesion limits flow",
+    "Contrast allergy, kidney disease, radiation"
+   ]
+  },
+  "ex": {
+   "head": "Exercise stress ECG: simple, cheap",
+   "use": [
+    "t",
+    "**Can walk** + normal resting ECG"
+   ],
+   "read": [
+    "w",
+    "**ST depression** = ischemia",
+    "**< 6 min:** strongest prognostic sign"
+   ],
+   "watch": [
+    "bad",
+    "**Not in** MI < 2 days, unstable angina",
+    "Severe AS with symptoms, uncontrolled HF"
+   ]
+  },
+  "im": {
+   "head": "Stress imaging: nuclear or echo",
+   "use": [
+    "t",
+    "**Abnormal resting ECG**"
+   ],
+   "read": [
+    "w",
+    "**Reversible defect** = ischemia",
+    "**Fixed defect** = infarct"
+   ],
+   "watch": [
+    "warn",
+    "**Nuclear:** radiation",
+    "**Echo:** limited by body habitus"
+   ]
+  },
+  "ph": {
+   "head": "Drug stress: when they cannot exercise",
+   "use": [
+    "t",
+    "**Dipyridamole:** no caffeine, theophylline",
+    "**Dobutamine:** preferred for stress echo"
+   ],
+   "read": [
+    "w",
+    "**Reversible defect** = ischemia"
+   ],
+   "watch": [
+    "bad",
+    "**No dipyridamole:** asthma, sick sinus",
+    "**No dobutamine:** VT, recent MI, high BP"
+   ]
+  },
+  "an": {
+   "head": "Invasive angiogram: gold standard, can treat",
+   "use": [
+    "t",
+    "**High-risk** stress result",
+    "**Unstable**, shock, severe LV dysfunction",
+    "**Angina** despite drugs"
+   ],
+   "read": [
+    "warn",
+    "**Tight lesion** may not be the cause"
+   ],
+   "watch": [
+    "bad",
+    "**MI, stroke, death:** 1 in 1000 each",
+    "Vascular injury, contrast kidney injury"
+   ]
+  },
+  "sx": {
+   "head": "Not arteries: chambers, valves, LV",
+   "use": [
+    "t",
+    "**Valves:** echo (TEE if TTE falls short)",
+    "**Chambers, function:** MRI",
+    "**Start:** chest X-ray + TTE"
+   ],
+   "read": [
+    "w",
+    "**LV function** best predicts post-MI survival"
+   ],
+   "watch": [
+    "warn",
+    "**EF normal > 50%**",
+    "**< 30–35%:** prognosis falls"
+   ]
+  }
+ }
+}

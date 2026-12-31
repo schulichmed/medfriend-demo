@@ -1,0 +1,80 @@
+{
+ "style": "tree",
+ "cols": {
+  "ra": {
+   "head": "ACE inhibitor or ARB (step 1)",
+   "when": [
+    "ok",
+    "**IHD, LV dysfunction, kidney disease**",
+    "**Diabetic neuropathy:** ARB",
+    "**ACE cough:** switch to ARB"
+   ],
+   "avoid": [
+    "bad",
+    "**Never** in pregnancy",
+    "**Renovascular:** high K+, kidney injury",
+    "**Black patients:** not alone"
+   ]
+  },
+  "di": {
+   "head": "Indapamide, chlorthalidone (steps 2–3)",
+   "when": [
+    "ok",
+    "First line or with RAAS inhibitor",
+    "**Cerebrovascular disease**",
+    "**Step 6, K+ > 3.7:** more diuretic"
+   ],
+   "avoid": [
+    "warn",
+    "**Low K+:** pair with ACEi or ARB"
+   ]
+  },
+  "cc": {
+   "head": "Amlodipine, nifedipine (steps 2–3)",
+   "when": [
+    "ok",
+    "First line or with RAAS inhibitor",
+    "**Cerebrovascular disease**",
+    "**3 drugs:** CCB + diuretic + ACEi/ARB"
+   ],
+   "avoid": [
+    "warn",
+    "**Watch** for pedal edema",
+    "**Diuretic + CCB:** add RAAS inhibitor"
+   ]
+  },
+  "sp": {
+   "head": "Spironolactone, an MRA (step 4)",
+   "when": [
+    "ok",
+    "**4th drug** if K+ allows",
+    "**Step 6, K+ < 3.7:** more of it"
+   ],
+   "avoid": [
+    "warn",
+    "**2 RAAS drugs:** monitor K+"
+   ]
+  },
+  "bb": {
+   "head": "Bisoprolol or doxazosin (step 4)",
+   "when": [
+    "ok",
+    "**Beta blocker:** IHD, recent STEMI",
+    "**Fast heart rate** at step 4"
+   ],
+   "avoid": [
+    "bad",
+    "**Not first line** at 60 or older",
+    "Unless angina or heart failure"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "warn",
+   "**Still high on 4:** check adherence",
+   "**Observe** all 4 taken, ambulatory BP",
+   "**Poor kidneys:** renal algorithm"
+  ]
+ ]
+}

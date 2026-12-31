@@ -1,0 +1,79 @@
+{
+ "style": "tree",
+ "cols": {
+  "life": {
+   "head": "Base for everyone, whatever the BMI",
+   "clue": [
+    "w",
+    "**SMART goals**, assess readiness",
+    "**Cardiology** before exercise if needed"
+   ],
+   "inv": [
+    "ok",
+    "**Healthy eating**, dietitian",
+    "**Activity** 30-60 min most days",
+    "**Sleep, stress**, CBT"
+   ],
+   "tx": [
+    "w",
+    "**Lose** 0.5-1 kg a week",
+    "**Exercise:** keeps weight off"
+   ]
+  },
+  "glp": {
+   "head": "Weekly injection, most effective drugs",
+   "clue": [
+    "bad",
+    "**Not** in pregnancy",
+    "**BMI** 30+, or 27+ with complications"
+   ],
+   "inv": [
+    "w",
+    "**Tirzepatide** over **semaglutide**",
+    "**GLP-1** agonists, raise dose every 4 weeks"
+   ],
+   "tx": [
+    "warn",
+    "**Slows stomach:** changes drug absorption",
+    "**Switch** if under 5% loss by 12 weeks"
+   ]
+  },
+  "nb": {
+   "head": "Naltrexone-bupropion, one oral tablet",
+   "clue": [
+    "bad",
+    "**Not** in pregnancy or with opioids",
+    "**Not** with seizure risk or MAOI",
+    "**Not** in uncontrolled BP, liver, kidney"
+   ],
+   "inv": [
+    "w",
+    "**Build up** to 2 tablets twice daily"
+   ],
+   "tx": [
+    "warn",
+    "**May worsen depression** at first"
+   ]
+  },
+  "bar": {
+   "head": "Surgery: sleeve or Roux-en-Y bypass",
+   "clue": [
+    "bad",
+    "**BMI** 40+, or 35+ with complication",
+    "**Or 30+** with poorly controlled T2DM",
+    "**Not** if unstable psych, cancer, poor follow-up",
+    "**Must** stop smoking first"
+   ],
+   "inv": [
+    "ok",
+    "**25-30% loss**, lives longer",
+    "**Diabetes, apnea** improve or remit"
+   ],
+   "tx": [
+    "warn",
+    "**Deficiencies:** protein, iron, B12, Ca, D",
+    "**Thiamine before glucose** (Wernicke)"
+   ]
+  }
+ }
+}

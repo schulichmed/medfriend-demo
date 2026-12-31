@@ -1,0 +1,125 @@
+{
+ "style": "tree",
+ "cols": {
+  "ufh": {
+   "head": "IIa + Xa via antithrombin, hospital",
+   "use": [
+    "ok",
+    "**Renal failure**, dialysis, bypass",
+    "**MI** or unstable angina",
+    "**Watch** platelets (HIT)"
+   ],
+   "mon": [
+    "w",
+    "**aPTT** 1.5-2.5×"
+   ],
+   "rev": [
+    "bad",
+    "**Stop** 4 h before surgery",
+    "**Protamine**"
+   ]
+  },
+  "lmwh": {
+   "head": "Mainly Xa, injected at home",
+   "use": [
+    "ok",
+    "**VTE** prevention and treatment",
+    "**Cancer** clot, **pregnancy**"
+   ],
+   "mon": [
+    "w",
+    "**Usually none**",
+    "**Anti-Xa** if needed, not aPTT"
+   ],
+   "rev": [
+    "warn",
+    "**Stop** 12-24 h before",
+    "**Protamine:** partial only"
+   ]
+  },
+  "fon": {
+   "head": "Synthetic, Xa only, injected",
+   "use": [
+    "ok",
+    "**DVT**, PE",
+    "**Avoid** in severe renal failure"
+   ],
+   "mon": [
+    "w",
+    "**Usually none** (anti-Xa)"
+   ],
+   "rev": [
+    "warn",
+    "**Stop** 24 h to 2 days before",
+    "**Protamine no effect:** factor VIIa"
+   ]
+  },
+  "war": {
+   "head": "Vitamin K antagonist",
+   "use": [
+    "ok",
+    "**Mechanical valve**, renal failure, AF, VTE",
+    "**Avoid:** pregnancy, liver disease"
+   ],
+   "mon": [
+    "w",
+    "**INR** 2.0-3.0"
+   ],
+   "rev": [
+    "bad",
+    "**Stop** 5 days before",
+    "**Vitamin K + PCC** if bleeding"
+   ]
+  },
+  "xa": {
+   "head": "Rivaroxaban, apixaban, edoxaban",
+   "use": [
+    "ok",
+    "**VTE** prevention and treatment",
+    "**Caution:** renal failure"
+   ],
+   "mon": [
+    "w",
+    "**None**",
+    "**CYP3A4/P-gp** interactions"
+   ],
+   "rev": [
+    "bad",
+    "**Bleeding:** PCC",
+    "**Andexanet:** pending approval"
+   ]
+  },
+  "dab": {
+   "head": "Oral direct thrombin inhibitor",
+   "use": [
+    "ok",
+    "**Fixed dose**",
+    "**Fewer** interactions than warfarin"
+   ],
+   "mon": [
+    "w",
+    "**None**"
+   ],
+   "rev": [
+    "bad",
+    "**Idarucizumab** in emergencies"
+   ]
+  },
+  "ivd": {
+   "head": "IV direct thrombin: bivalirudin, argatroban",
+   "use": [
+    "ok",
+    "**ACS**, coronary stenting, HIT",
+    "**Avoid:** renal or liver failure"
+   ],
+   "mon": [
+    "w",
+    "**aPTT** 1.5-3× baseline"
+   ],
+   "rev": [
+    "w",
+    "**Short half-life:** 25-45 min"
+   ]
+  }
+ }
+}

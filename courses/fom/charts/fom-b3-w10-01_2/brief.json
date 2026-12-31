@@ -1,0 +1,72 @@
+{
+ "cols": {
+  "vwd": {
+   "head": "Most common inherited bleeding disorder",
+   "pres": [
+    "t",
+    "**Mucosal:** heavy menses, bruising",
+    "**Autosomal**"
+   ],
+   "inv": [
+    "w",
+    "**vWF antigen**, activity, factor VIII",
+    "**Then** type 1, 2 or 3"
+   ],
+   "tx": [
+    "ok",
+    "**Type 1:** DDAVP",
+    "**Types 2, 3:** vWF/FVIII concentrate",
+    "**Mucosal:** tranexamic acid"
+   ]
+  },
+  "pfd": {
+   "head": "Platelets do not work properly",
+   "pres": [
+    "t",
+    "**Mucosal:** heavy menses, bruising",
+    "**Either sex**"
+   ],
+   "inv": [
+    "w",
+    "**Exclude:** ASA, NSAIDs, kidney disease",
+    "**Then** platelet function testing"
+   ],
+   "tx": [
+    "ok",
+    "**DDAVP** or tranexamic acid",
+    "**Platelet** transfusion",
+    "**Life-threatening:** recombinant VIIa"
+   ]
+  },
+  "hem": {
+   "head": "X-linked lack of factor VIII (A) or IX (B)",
+   "pres": [
+    "t",
+    "**Joint and muscle** bleeds",
+    "**Males**"
+   ],
+   "inv": [
+    "w",
+    "**Factor VIII low:** A",
+    "**Factor IX low:** B"
+   ],
+   "tx": [
+    "ok",
+    "**Replace** the missing factor",
+    "**DDAVP:** mild A only",
+    "**RICE**, tranexamic acid (mucosal)"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Platelet count normal**",
+   "**High bleeding score:** screen for vWD"
+  ],
+  [
+   "t",
+   "**aPTT long, PT/INR normal**"
+  ]
+ ]
+}

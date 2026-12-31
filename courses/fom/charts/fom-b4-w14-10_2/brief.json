@@ -1,0 +1,56 @@
+{
+ "style": "tree",
+ "cols": {
+  "re": {
+   "head": "Spot organ dysfunction early",
+   "spot": [
+    "bad",
+    "**Fast breathing**, low BP, low urine",
+    "**New confusion**, fever or hypothermia"
+   ],
+   "do": [
+    "warn",
+    "**Suspect early:** surgery, chemo",
+    "**Immunosuppressed**, elderly"
+   ]
+  },
+  "ab": {
+   "head": "Antibiotics save the most lives",
+   "spot": [
+    "bad",
+    "**Each hour** of delay raises mortality"
+   ],
+   "do": [
+    "ok",
+    "**Cultures first** if no delay",
+    "**Broad spectrum** immediately"
+   ]
+  },
+  "so": {
+   "head": "Find and control the source",
+   "spot": [
+    "w",
+    "**Exam:** wound, rash",
+    "**CT** or ultrasound"
+   ],
+   "do": [
+    "ok",
+    "**Surgery**, drain abscess",
+    "**Remove** infected line or implant"
+   ]
+  },
+  "ls": {
+   "head": "Support failing organs",
+   "spot": [
+    "bad",
+    "**Septic shock:** BP unresponsive to fluids"
+   ],
+   "do": [
+    "ok",
+    "**Vasopressors** ± inotropes",
+    "**Lung-protective** ventilation",
+    "**Dialysis** for kidneys"
+   ]
+  }
+ }
+}

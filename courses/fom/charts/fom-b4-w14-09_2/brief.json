@@ -1,0 +1,105 @@
+{
+ "style": "tree",
+ "cols": {
+  "ac": {
+   "head": "Guanosine analogue for HSV and VZV",
+   "use": [
+    "ok",
+    "**HSV** 1 and 2, **shingles/varicella**"
+   ],
+   "dose": [
+    "w",
+    "**Valacyclovir** 1 g TID or 2 g BID",
+    "**Acyclovir** 10 mg/kg IV q8h"
+   ],
+   "watch": [
+    "warn",
+    "**Kidneys:** adjust dose",
+    "**Cytopenias**"
+   ]
+  },
+  "ga": {
+   "head": "Guanosine analogue for CMV",
+   "use": [
+    "ok",
+    "**CMV**"
+   ],
+   "dose": [
+    "w",
+    "**Valganciclovir** 900 mg oral",
+    "**Ganciclovir** 5 mg/kg IV q12h"
+   ],
+   "watch": [
+    "warn",
+    "**Kidneys**, fever",
+    "**Cytopenias**"
+   ]
+  },
+  "fo": {
+   "head": "Pyrophosphate analogue, resistant virus",
+   "use": [
+    "ok",
+    "**Drug-resistant** virus, CMV"
+   ],
+   "dose": [
+    "w",
+    "**IV only:** q8h or q12h"
+   ],
+   "watch": [
+    "bad",
+    "**Electrolyte** disturbances",
+    "**Kidneys**, cytopenias"
+   ]
+  },
+  "os": {
+   "head": "Oral neuraminidase inhibitor",
+   "use": [
+    "ok",
+    "**Influenza:** treat or prevent"
+   ],
+   "dose": [
+    "w",
+    "**Treat:** 75 mg q12h × 5 days",
+    "**Prevent:** 75 mg daily"
+   ],
+   "watch": [
+    "warn",
+    "**Adjust** for kidneys",
+    "**Nausea**, headache"
+   ]
+  },
+  "za": {
+   "head": "Inhaled neuraminidase inhibitor",
+   "use": [
+    "ok",
+    "**Influenza:** treat or prevent"
+   ],
+   "dose": [
+    "w",
+    "**Treat:** 10 mg inhaled q12h × 5 days",
+    "**Prevent:** daily"
+   ],
+   "watch": [
+    "ok",
+    "**No** renal dose adjustment"
+   ]
+  },
+  "ba": {
+   "head": "Single-dose RNA replication blocker",
+   "use": [
+    "warn",
+    "**Influenza**, one dose",
+    "**Not** available in Canada"
+   ],
+   "dose": [
+    "w",
+    "**40-80 kg:** 40 mg",
+    "**80 kg+:** 80 mg"
+   ],
+   "watch": [
+    "warn",
+    "**Nausea**, nasopharyngitis"
+   ]
+  }
+ }
+}

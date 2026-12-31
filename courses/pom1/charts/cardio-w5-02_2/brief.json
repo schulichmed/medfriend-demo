@@ -1,0 +1,101 @@
+{
+ "cols": {
+  "snd": {
+   "head": "SA node too slow or pausing",
+   "ecg": [
+    "t",
+    "**Slow or missing P waves**, pauses",
+    "**Tachy-brady:** pause after AF"
+   ],
+   "risk": [
+    "w",
+    "No sudden death: fatigue, presyncope"
+   ],
+   "tx": [
+    "ok",
+    "**Symptomatic:** pacemaker",
+    "**No symptoms:** no treatment"
+   ]
+  },
+  "d1": {
+   "head": "Delay only: every P conducts",
+   "ecg": [
+    "t",
+    "**PR > 200 ms**"
+   ],
+   "risk": [
+    "ok",
+    "Benign"
+   ],
+   "tx": [
+    "ok",
+    "No treatment"
+   ]
+  },
+  "m1": {
+   "head": "AV node block, often vagal",
+   "ecg": [
+    "t",
+    "**PR lengthens**, then dropped QRS"
+   ],
+   "risk": [
+    "w",
+    "Relatively benign"
+   ],
+   "tx": [
+    "ok",
+    "**Pacemaker** only if symptomatic"
+   ]
+  },
+  "m2": {
+   "head": "Block below the AV node",
+   "ecg": [
+    "t",
+    "**Fixed PR**, then dropped QRS",
+    "**2:1:** cannot tell I from II"
+   ],
+   "risk": [
+    "bad",
+    "**Sudden death:** complete block, asystole"
+   ],
+   "tx": [
+    "bad",
+    "**Pacemaker**, even without symptoms"
+   ]
+  },
+  "d3": {
+   "head": "No P wave conducts",
+   "ecg": [
+    "t",
+    "**AV dissociation**, regular QRS",
+    "**AF with regular QRS** = complete block"
+   ],
+   "risk": [
+    "warn",
+    "**Junctional:** narrow, > 40 bpm",
+    "**Ventricular:** wide, < 40 bpm"
+   ],
+   "tx": [
+    "bad",
+    "**Pacemaker**, even without symptoms"
+   ]
+  },
+  "bb": {
+   "head": "One bundle blocked: wide QRS",
+   "ecg": [
+    "t",
+    "**LBBB:** V1 negative",
+    "**RBBB:** V1 positive, rabbit ears",
+    "**Fascicular:** axis shifts"
+   ],
+   "risk": [
+    "warn",
+    "May progress to complete block"
+   ],
+   "tx": [
+    "ok",
+    "No treatment"
+   ]
+  }
+ }
+}

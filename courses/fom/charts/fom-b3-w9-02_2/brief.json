@@ -1,0 +1,32 @@
+{
+ "cols": {
+  "mi": {
+   "head": "Small cells: too little hemoglobin made",
+   "next": [
+    "t",
+    "**Iron?** Ferritin + film"
+   ]
+  },
+  "no": {
+   "head": "Normal size, too few cells",
+   "next": [
+    "t",
+    "**Marrow responding?** Reticulocyte count"
+   ]
+  },
+  "ma": {
+   "head": "Big cells, too few of them",
+   "next": [
+    "t",
+    "**Megaloblastic?** Film first"
+   ]
+  },
+  "he": {
+   "head": "Red cells destroyed, any size",
+   "next": [
+    "t",
+    "**Immune?** Direct antiglobulin test"
+   ]
+  }
+ }
+}

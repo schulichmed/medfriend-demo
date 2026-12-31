@@ -1,0 +1,84 @@
+{
+ "cols": {
+  "bl": {
+   "head": "Blood lost, marrow responds",
+   "clue": [
+    "t",
+    "**Pallor** with obvious bleeding",
+    "**GI**, menstrual, urinary"
+   ],
+   "inv": [
+    "w",
+    "**Find the source**"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the cause**",
+    "**Transfuse** if necessary"
+   ]
+  },
+  "sc": {
+   "head": "HbS from a beta-chain mutation",
+   "clue": [
+    "t",
+    "**After 3-6 months** of age",
+    "**Pain crisis**, dactylitis",
+    "**Acute chest**, stroke"
+   ],
+   "inv": [
+    "w",
+    "**Newborn screen**",
+    "**Electrophoresis:** sickle cells, high HbF"
+   ],
+   "tx": [
+    "bad",
+    "**Crisis:** O₂, fluids, analgesia",
+    "**Long term:** hydroxyurea, folate",
+    "**Penicillin** to age 5"
+   ]
+  },
+  "em": {
+   "head": "Empty marrow, no big spleen",
+   "clue": [
+    "t",
+    "**Red cell aplasia:** red cells only",
+    "**Aplastic anemia:** all lines"
+   ],
+   "inv": [
+    "w",
+    "**Red cell aplasia:** very low retics",
+    "**Aplastic:** pancytopenia, fatty marrow"
+   ],
+   "tx": [
+    "bad",
+    "**Febrile neutropenia:** antibiotics",
+    "**Immunosuppress:** ATG, cyclosporine",
+    "**Marrow transplant** if eligible"
+   ]
+  },
+  "my": {
+   "head": "Marrow crowded out",
+   "clue": [
+    "t",
+    "**Myelofibrosis** or blood cancer",
+    "**Metastatic** solid cancer"
+   ],
+   "inv": [
+    "w",
+    "**Film:** teardrops, leukoerythroblastic"
+   ],
+   "tx": [
+    "ok",
+    "**Manage as marrow failure**"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "w",
+   "**Marrow aspirate + biopsy**",
+   "**Abnormal:** myelodysplasia",
+   "**Normal:** chronic disease or kidney"
+  ]
+ ]
+}

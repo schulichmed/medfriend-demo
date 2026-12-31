@@ -1,0 +1,96 @@
+{
+ "cols": {
+  "at": {
+   "head": "SVT that does not need the AV node",
+   "ecg": [
+    "t",
+    "**Sinus:** P upright in I, II, III",
+    "**Atrial:** P inverted",
+    "**Flutter:** waves persist through AV block"
+   ],
+   "tx": [
+    "ok",
+    "**Sinus:** treat the driver",
+    "**Flutter/atrial:** cardiovert",
+    "Or procainamide, ibutilide"
+   ]
+  },
+  "nr": {
+   "head": "Circuit inside the AV node",
+   "ecg": [
+    "t",
+    "**Regular, narrow**, sudden bursts"
+   ],
+   "tx": [
+    "ok",
+    "**Acute:** vagal or adenosine",
+    "**Then:** verapamil or diltiazem",
+    "**Long term:** BB, CCB or ablation"
+   ]
+  },
+  "rt": {
+   "head": "Uses an accessory pathway (WPW)",
+   "ecg": [
+    "t",
+    "**Delta wave** in sinus rhythm",
+    "Narrow or wide in tachycardia",
+    "**With AF:** irregular"
+   ],
+   "tx": [
+    "ok",
+    "**Acute:** vagal or adenosine",
+    "**Long term:** ablation"
+   ]
+  },
+  "ab": {
+   "head": "SVT that looks wide",
+   "ecg": [
+    "t",
+    "**Wide but AV-node dependent**"
+   ],
+   "tx": [
+    "ok",
+    "Treat as the SVT it is"
+   ]
+  },
+  "mv": {
+   "head": "VT, identical beats: scar",
+   "ecg": [
+    "t",
+    "**Wide, regular**, odd axis",
+    "Adenosine does **not** stop it"
+   ],
+   "tx": [
+    "bad",
+    "**IV procainamide** (ischemic: lidocaine)",
+    "**Unsure:** cardiovert",
+    "**Long term:** drugs, ICD, ablation"
+   ]
+  },
+  "pv": {
+   "head": "Polymorphic VT or VF: ischemia, long QT",
+   "ecg": [
+    "bad",
+    "**Syncope or arrest**",
+    "**Torsades:** long QT"
+   ],
+   "tx": [
+    "bad",
+    "**Shock + IV amiodarone**, not for long QT",
+    "**Ischemia:** primary PCI",
+    "**Long term:** ICD"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Vagal or adenosine:** does it stop?"
+  ],
+  [
+   "t",
+   "**Stable, unsure:** adenosine",
+   "**Doubt:** cardiovert"
+  ]
+ ]
+}

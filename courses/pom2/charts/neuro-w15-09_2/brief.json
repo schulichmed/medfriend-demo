@@ -1,0 +1,136 @@
+{
+ "cols": {
+  "eac": {
+   "head": "Ear canal: wax, otitis externa",
+   "pres": [
+    "t",
+    "**Bacterial:** pain on pulling pinna",
+    "**Fungal:** severe itch"
+   ],
+   "inv": [
+    "w",
+    "**Otoscopy**",
+    "**Bacterial:** Pseudomonas",
+    "**Fungal:** black or white spores"
+   ],
+   "tx": [
+    "ok",
+    "**Debride**, keep Q-tips out",
+    "**Antibiotic + steroid** or antifungal drops",
+    "**Perforated:** no ototoxic drops"
+   ]
+  },
+  "om": {
+   "head": "Otitis media",
+   "pres": [
+    "t",
+    "**Acute:** fever, pain, bulging drum",
+    "**Effusion:** hearing loss, no infection"
+   ],
+   "inv": [
+    "w",
+    "**Pneumatic otoscopy:** drum is still"
+   ],
+   "tx": [
+    "ok",
+    "**Acute:** high-dose amoxicillin or watch",
+    "**Tubes:** effusion over 3 months + loss",
+    "**Watch:** mastoiditis, meningitis"
+   ]
+  },
+  "fix": {
+   "head": "Drum or ossicle problem",
+   "pres": [
+    "t",
+    "**Perforation:** infection, trauma",
+    "**Otosclerosis:** normal drum",
+    "**Fracture:** side blow, ear bleeding"
+   ],
+   "inv": [
+    "w",
+    "**Otosclerosis:** Carhart's notch",
+    "**CT:** bone"
+   ],
+   "tx": [
+    "ok",
+    "**Keep dry**, tympanoplasty",
+    "**Stapedectomy**",
+    "**Hearing aid**"
+   ]
+  },
+  "ssnhl": {
+   "head": "Sudden sensorineural loss: emergency",
+   "pres": [
+    "bad",
+    "**Onset under 3 days**",
+    "**Tinnitus**, fullness"
+   ],
+   "inv": [
+    "w",
+    "**Tuning forks**, audiogram",
+    "**ENT**, MRI"
+   ],
+   "tx": [
+    "ok",
+    "**Steroids** (oral or in ear)",
+    "**Start within 10 days**"
+   ]
+  },
+  "grad": {
+   "head": "Gradual, both ears",
+   "pres": [
+    "t",
+    "**Age:** high pitches first",
+    "**Noise** or ototoxic drugs"
+   ],
+   "inv": [
+    "w",
+    "**Age:** high-frequency loss",
+    "**Noise:** 4,000 Hz notch"
+   ],
+   "tx": [
+    "ok",
+    "**Hearing protection**, aid",
+    "**Failing:** cochlear implant"
+   ]
+  },
+  "vs": {
+   "head": "One ear, progressive: schwannoma",
+   "pres": [
+    "t",
+    "**One-sided** loss + tinnitus",
+    "**Both sides:** NF2"
+   ],
+   "inv": [
+    "w",
+    "**MRI** with gadolinium"
+   ],
+   "tx": [
+    "ok",
+    "**Observe**, radiation or surgery"
+   ]
+  },
+  "oth": {
+   "head": "Congenital, fracture or systemic",
+   "pres": [
+    "t",
+    "**GJB2:** non-syndromic",
+    "**Usher:** retina; **Pendred:** thyroid",
+    "**Jervell:** long QT",
+    "**Transverse fracture:** facial nerve"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Weber** to the bad ear",
+   "**Rinne:** bone beats air"
+  ],
+  [
+   "t",
+   "**Weber** to the good ear",
+   "**Rinne:** air beats bone"
+  ]
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "cols": {
+  "rw": {
+   "head": "Narrow spot: ring, web or acid stricture",
+   "pres": [
+    "t",
+    "**Schatzki ring:** intermittent solids",
+    "**Web + iron deficiency:** Plummer-Vinson",
+    "**Stricture:** peptic (GERD)"
+   ],
+   "inv": [
+    "w",
+    "**Barium:** symmetric narrowing",
+    "**Endoscopy:** see and biopsy"
+   ],
+   "tx": [
+    "ok",
+    "**Dilate**",
+    "**Stricture:** PPI or H2 blocker"
+   ]
+  },
+  "eoe": {
+   "head": "Allergic inflammation with eosinophils",
+   "pres": [
+    "t",
+    "**Food bolus impaction**",
+    "**Young male** with asthma or rhinitis"
+   ],
+   "inv": [
+    "w",
+    "**Biopsy:** > 15 eosinophils per HPF",
+    "**Furrows and rings**"
+   ],
+   "tx": [
+    "ok",
+    "**PPI** or swallowed topical steroid",
+    "**Or:** dilation, food elimination"
+   ]
+  },
+  "ca": {
+   "head": "Adenocarcinoma distal, squamous proximal",
+   "pres": [
+    "bad",
+    "**Progressive** solid dysphagia",
+    "**Adeno:** GERD, Barrett, obesity",
+    "**Squamous:** smoking, alcohol, hot drinks"
+   ],
+   "inv": [
+    "w",
+    "**Barium:** asymmetric narrowing",
+    "**Endoscopy + biopsy**"
+   ],
+   "tx": [
+    "warn",
+    "**See** the GI malignancies lecture"
+   ]
+  },
+  "ach": {
+   "head": "Lower sphincter fails to relax",
+   "pres": [
+    "t",
+    "**Solids and liquids** stick"
+   ],
+   "inv": [
+    "w",
+    "**Manometry:** absent peristalsis",
+    "**Barium:** bird beak"
+   ],
+   "tx": [
+    "ok",
+    "**Mild:** sublingual nifedipine",
+    "**Pneumatic dilatation**",
+    "**Myotomy:** POEM or Heller"
+   ]
+  },
+  "spa": {
+   "head": "Spasm or jackhammer contractions",
+   "pres": [
+    "t",
+    "**Solids and liquids** stick"
+   ],
+   "inv": [
+    "w",
+    "**Manometry:** strong contractions",
+    "**Barium:** corkscrew"
+   ],
+   "tx": [
+    "ok",
+    "**Reassure**",
+    "**Calcium channel blocker** relaxant"
+   ]
+  },
+  "scl": {
+   "head": "Autoimmune scarring, weak muscle",
+   "pres": [
+    "t",
+    "**Dysphagia + heartburn**",
+    "**Raynaud**, women"
+   ],
+   "inv": [
+    "w",
+    "**Manometry:** no peristalsis, weak LES",
+    "**Leads to:** stricture, Barrett"
+   ],
+   "tx": [
+    "warn",
+    "**Aggressive** anti-reflux therapy",
+    "**No Nissen** fundoplication"
+   ]
+  }
+ }
+}

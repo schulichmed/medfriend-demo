@@ -1,0 +1,125 @@
+{
+ "cols": {
+  "fss": {
+   "head": "Normal variant: short parents",
+   "clue": [
+    "t",
+    "**Short parents**",
+    "**Puberty on time**"
+   ],
+   "inv": [
+    "t",
+    "**Bone age** = real age"
+   ],
+   "tx": [
+    "ok",
+    "**Reassure**"
+   ]
+  },
+  "cdgp": {
+   "head": "Normal variant: late bloomer",
+   "clue": [
+    "t",
+    "**Late puberty** in the family",
+    "**Puberty delayed**"
+   ],
+   "inv": [
+    "t",
+    "**Bone age delayed**"
+   ],
+   "tx": [
+    "ok",
+    "**Reassure:** normal adult height"
+   ]
+  },
+  "ill": {
+   "head": "Illness or poor nutrition",
+   "clue": [
+    "t",
+    "**Weight falls** before height",
+    "**Celiac**, Crohn, kidney, heart, SGA"
+   ],
+   "inv": [
+    "t",
+    "**CBC, ESR, renal panel**",
+    "**Celiac antibodies**"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the cause:** nutrition, gluten-free"
+   ]
+  },
+  "ghd": {
+   "head": "Growth hormone deficiency",
+   "clue": [
+    "t",
+    "**Chubby**, frontal bossing, micropenis",
+    "**Newborn:** low glucose, long jaundice",
+    "**Normal** birth size"
+   ],
+   "inv": [
+    "t",
+    "**Random GH** is useless",
+    "**Screen:** IGF-1, IGFBP-3",
+    "**Confirm:** 2 stimulation tests"
+   ],
+   "tx": [
+    "ok",
+    "**Recombinant GH** until growth ends"
+   ]
+  },
+  "hypo": {
+   "head": "Low thyroid hormone",
+   "clue": [
+    "t",
+    "**Slow growth, weight gain**",
+    "**Dry skin**, fatigue, goitre"
+   ],
+   "inv": [
+    "t",
+    "**TSH** in every first work-up",
+    "**Bone age delayed**"
+   ],
+   "tx": [
+    "ok",
+    "**Levothyroxine**"
+   ]
+  },
+  "ts": {
+   "head": "Girl missing all or part of an X",
+   "clue": [
+    "t",
+    "**Short girl**, webbed neck",
+    "**Streak ovaries**, no puberty",
+    "**Coarctation**, horseshoe kidney"
+   ],
+   "inv": [
+    "t",
+    "**Karyotype** every short girl"
+   ],
+   "tx": [
+    "ok",
+    "**GH** from first growth failure",
+    "**Estrogen** replacement"
+   ]
+  },
+  "sk": {
+   "head": "Genetic bone disorder",
+   "clue": [
+    "t",
+    "**Disproportionate** short stature",
+    "**Achondroplasia:** FGFR3",
+    "**OI:** fractures, blue sclerae"
+   ],
+   "inv": [
+    "t",
+    "**Proportions**, skeletal survey, genetics"
+   ],
+   "tx": [
+    "ok",
+    "**Supportive**",
+    "**Limb lengthening** in some"
+   ]
+  }
+ }
+}

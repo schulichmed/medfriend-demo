@@ -1,0 +1,93 @@
+{
+ "style": "tree",
+ "cols": {
+  "rp": {
+   "head": "Fix your own valve: best for leaks",
+   "use": [
+    "t",
+    "**Myxomatous or flail** mitral valve",
+    "Operate early, before NYHA III–IV"
+   ],
+   "gain": [
+    "ok",
+    "Normal life expectancy",
+    "No anticoagulation, less infection, clot"
+   ],
+   "cost": [
+    "warn",
+    "**Not** if stenotic or unrepairable",
+    "Endocarditis destroyed: replace"
+   ]
+  },
+  "sv": {
+   "head": "Open surgical aortic replacement",
+   "use": [
+    "t",
+    "**Life expectancy > 5–7 years:** gold standard",
+    "**Other cardiac surgery** needed too"
+   ],
+   "gain": [
+    "ok",
+    "Mortality 1–2%, survival improves"
+   ],
+   "cost": [
+    "warn",
+    "Bypass and cardioplegic arrest",
+    "4–5 days in hospital, 1 month recovery"
+   ]
+  },
+  "ta": {
+   "head": "Catheter aortic valve via femoral artery",
+   "use": [
+    "t",
+    "**Elderly**, moderate to high risk",
+    "Low risk: long-term data awaited"
+   ],
+   "gain": [
+    "ok",
+    "Saves lives, better quality of life"
+   ],
+   "cost": [
+    "bad",
+    "**Heart block**, VSD",
+    "**Coronary block**, paravalvular leak",
+    "**Mitral leaflet injury:** MR"
+   ]
+  },
+  "me": {
+   "head": "Carbon bileaflet valve: lasts",
+   "use": [
+    "t",
+    "**Younger** patient",
+    "**Tissue wears fast:** dialysis, diabetes"
+   ],
+   "gain": [
+    "ok",
+    "No structural failure"
+   ],
+   "cost": [
+    "bad",
+    "**Lifelong anticoagulation**",
+    "**INR:** aortic 2–3, mitral 2.5–3.5",
+    "**Avoid:** pregnancy, bleeding, elderly"
+   ]
+  },
+  "bi": {
+   "head": "Tissue valve: pig or cow",
+   "use": [
+    "t",
+    "**Older** patient",
+    "**Cannot** take anticoagulation"
+   ],
+   "gain": [
+    "ok",
+    "No long-term anticoagulation"
+   ],
+   "cost": [
+    "warn",
+    "**Wears out** in about 15 years",
+    "Mitral faster than aortic"
+   ]
+  }
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "cols": {
+  "ap": {
+   "head": "Sudden inflammation: gallstones, alcohol",
+   "pres": [
+    "bad",
+    "**Sudden** epigastric pain to the back",
+    "**Better** leaning forward"
+   ],
+   "inv": [
+    "w",
+    "**Lipase** beats amylase",
+    "**Ultrasound:** gallstones",
+    "**Severe:** early CT for necrosis"
+   ],
+   "tx": [
+    "ok",
+    "**Fluids, NPO, analgesia**",
+    "**No** prophylactic antibiotics",
+    "**Severe:** jejunal feed or PN",
+    "**Gallstone:** ERCP, then cholecystectomy"
+   ]
+  },
+  "cp": {
+   "head": "Chronic damage, mostly alcohol",
+   "pres": [
+    "t",
+    "**Deep pain**, worse with fat, alcohol",
+    "**Steatorrhea**, diabetes"
+   ],
+   "inv": [
+    "w",
+    "**CT:** calcification",
+    "**Lipase, amylase** not helpful"
+   ],
+   "tx": [
+    "ok",
+    "**Stop** alcohol and smoking",
+    "**Pain relief**",
+    "**Enzyme** replacement"
+   ]
+  },
+  "pc": {
+   "head": "Juice collection with no epithelial lining",
+   "pres": [
+    "t",
+    "**Pain, vomiting**, jaundice"
+   ],
+   "inv": [
+    "w",
+    "**Pancreatitis > 4 weeks** ago"
+   ],
+   "tx": [
+    "warn",
+    "**No symptoms:** leave it",
+    "**Symptoms:** drain",
+    "**Risks:** infection, bleeding, rupture"
+   ]
+  },
+  "cn": {
+   "head": "True cyst that may turn malignant",
+   "pres": [
+    "t",
+    "**Pancreatic cyst**"
+   ],
+   "inv": [
+    "w",
+    "**Serous:** female, many small cysts",
+    "**Mucinous:** female, body or tail",
+    "**Intraductal papillary:** male, head"
+   ],
+   "tx": [
+    "warn",
+    "**Serous:** benign",
+    "**Mucinous:** 15-30% harbour cancer",
+    "**Intraductal:** risk depends on duct"
+   ]
+  },
+  "ca": {
+   "head": "Ductal cancer: older male smoker",
+   "pres": [
+    "bad",
+    "**Painless jaundice**, weight loss",
+    "**Trousseau**, new diabetes"
+   ],
+   "inv": [
+    "w",
+    "**CT**",
+    "**Biopsy:** EUS FNA",
+    "**CA 19-9:** to monitor"
+   ],
+   "tx": [
+    "warn",
+    "**Early:** Whipple or distal resection",
+    "**Plus** chemotherapy",
+    "**Late:** stent, celiac plexus block"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Most cysts:** benign pseudocysts",
+   "**5-15%** are neoplasms"
+  ]
+ ]
+}

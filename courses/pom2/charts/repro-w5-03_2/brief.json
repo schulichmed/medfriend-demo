@@ -1,0 +1,126 @@
+{
+ "cols": {
+  "pe": {
+   "head": "Around menopause, periods not yet stopped",
+   "clue": [
+    "t",
+    "**Cycle length** changes"
+   ],
+   "inv": [
+    "w",
+    "**Early:** cycles vary by 7 days or more",
+    "**Late:** 60+ days no period, FSH over 25"
+   ],
+   "tx": [
+    "warn",
+    "**Irregular bleeding:** harder to treat"
+   ]
+  },
+  "me": {
+   "head": "No period for 12 months",
+   "clue": [
+    "t",
+    "**Amenorrhea 12 months**",
+    "Average age 51-52"
+   ],
+   "inv": [
+    "w",
+    "**Early:** hot flashes",
+    "**Late:** genitourinary atrophy"
+   ],
+   "tx": [
+    "ok",
+    "**Hot flashes:** MHT or non-hormonal",
+    "**Genitourinary:** local therapy"
+   ]
+  },
+  "ea": {
+   "head": "Menopause at 40-45",
+   "clue": [
+    "t",
+    "**Higher risk:** heart, stroke, bone, death"
+   ],
+   "inv": [
+    "w",
+    "**Amenorrhea 12 months** at 40-45"
+   ],
+   "tx": [
+    "ok",
+    "**MHT before 50** lowers mortality"
+   ]
+  },
+  "po": {
+   "head": "Ovarian insufficiency before 40",
+   "clue": [
+    "t",
+    "**Disordered menses** 4 months or more",
+    "**FSH over 25**"
+   ],
+   "inv": [
+    "w",
+    "**Ask:** chemo, radiation, surgery",
+    "**All:** karyotype and FMR1",
+    "**Autoimmune:** 21-hydroxylase, TSH"
+   ],
+   "tx": [
+    "warn",
+    "**Genetic cause:** counsel, check relatives"
+   ]
+  },
+  "my": {
+   "head": "Hormone therapy: best for hot flashes",
+   "clue": [
+    "t",
+    "**Uterus:** add progesterone",
+    "**No uterus:** estrogen alone"
+   ],
+   "inv": [
+    "w",
+    "**Estrogen:** pill, patch or gel",
+    "**Progesterone:** pill or IUD"
+   ],
+   "tx": [
+    "ok",
+    "**75% fewer** hot flashes"
+   ]
+  },
+  "mn": {
+   "head": "When hormones are unsafe",
+   "clue": [
+    "t",
+    "**Contraindication**, or age 60+",
+    "**10+ years** post menopause"
+   ],
+   "inv": [
+    "bad",
+    "**No hormones:** breast cancer, unknown bleed",
+    "**No estrogen:** clot, stroke, heart, liver"
+   ],
+   "tx": [
+    "ok",
+    "**Antidepressants:** venlafaxine, paroxetine",
+    "**Gabapentin**, pregabalin",
+    "**Fezolinetant**, elinzanetant",
+    "Clonidine"
+   ]
+  },
+  "gs": {
+   "head": "Genitourinary atrophy from low estrogen",
+   "clue": [
+    "t",
+    "**Dryness**, dyspareunia",
+    "**Urgency**, recurrent UTI"
+   ],
+   "inv": [
+    "w",
+    "**Examine vulva:** pale, thin, pH over 5"
+   ],
+   "tx": [
+    "ok",
+    "**First:** lubricant, moisturizer",
+    "**Then:** vaginal estrogen or DHEA",
+    "**Incontinence:** oxybutynin, dry mouth"
+   ]
+  }
+ }
+}

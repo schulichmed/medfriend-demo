@@ -1,0 +1,55 @@
+{
+ "cols": {
+  "hl": {
+   "head": "Hodgkin: young, spreads node to node",
+   "clue": [
+    "t",
+    "**Painless neck node**, contiguous",
+    "**Alcohol** node pain, itch"
+   ],
+   "inv": [
+    "w",
+    "**Reed-Sternberg:** CD15+, CD30+"
+   ],
+   "tx": [
+    "ok",
+    "**Early:** short chemo + radiation",
+    "**Advanced or bulky:** ABVD then AVD"
+   ]
+  },
+  "dl": {
+   "head": "Aggressive B-cell, most common NHL",
+   "clue": [
+    "t",
+    "**Rapidly growing** painless mass"
+   ],
+   "inv": [
+    "w",
+    "**Diffuse large** B cells: CD10+"
+   ],
+   "tx": [
+    "bad",
+    "**R-CHOP** now",
+    "**Stage I-II:** 3 cycles; III-IV: 6"
+   ]
+  },
+  "fl": {
+   "head": "Indolent B-cell, mostly incurable",
+   "clue": [
+    "t",
+    "**Often asymptomatic**, late stage",
+    "**Relapses** and remits"
+   ],
+   "inv": [
+    "w",
+    "**Follicles:** t(14;18), BCL-2"
+   ],
+   "tx": [
+    "ok",
+    "**Well:** watch and wait",
+    "**Stage I:** radiation",
+    "**Symptomatic:** bendamustine-rituximab"
+   ]
+  }
+ }
+}

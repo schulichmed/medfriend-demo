@@ -1,0 +1,95 @@
+{
+ "cols": {
+  "sys": {
+   "head": "Still's disease: fever and rash",
+   "pres": [
+    "t",
+    "**Daily fever 39°C**, well between",
+    "**Salmon rash** with the fever",
+    "Big liver, spleen, nodes; serositis"
+   ],
+   "inv": [
+    "t",
+    "**High** white cells and platelets, anemia",
+    "**Exclude** infection and leukemia"
+   ],
+   "tx": [
+    "ok",
+    "**First:** NSAID and steroids",
+    "**Persists:** IL-1 or IL-6 biologic",
+    "**Danger:** macrophage activation"
+   ]
+  },
+  "oli": {
+   "head": "Few joints, young girls",
+   "pres": [
+    "t",
+    "**Painless limp**, knee or ankle",
+    "**Silent uveitis:** slit lamp 3-monthly",
+    "Almost never the hip"
+   ],
+   "inv": [
+    "t",
+    "**ANA +:** highest uveitis risk",
+    "**One joint:** X-ray to exclude tumour"
+   ],
+   "tx": [
+    "ok",
+    "**NSAIDs** ± joint injection",
+    "**5 or more joints:** poly course"
+   ]
+  },
+  "pol": {
+   "head": "Five or more joints",
+   "pres": [
+    "w",
+    "**RF negative:** younger, asymmetric",
+    "**RF positive:** teens, like adult RA",
+    "Silent uveitis: screen"
+   ],
+   "inv": [
+    "t",
+    "**RF:** classifies and predicts"
+   ],
+   "tx": [
+    "ok",
+    "**First:** NSAIDs ± steroid bridge",
+    "**Next:** methotrexate or leflunomide",
+    "**Then:** etanercept or adalimumab"
+   ]
+  },
+  "era": {
+   "head": "Entheses and spine, older boys",
+   "pres": [
+    "t",
+    "**Enthesitis**, sacroiliitis",
+    "**Painful red eye:** symptomatic uveitis"
+   ],
+   "inv": [
+    "t",
+    "**HLA-B27** in 50%"
+   ],
+   "tx": [
+    "ok",
+    "**First:** exercise and NSAIDs",
+    "**Axial:** TNF blocker"
+   ]
+  },
+  "pso": {
+   "head": "Arthritis with psoriasis history",
+   "pres": [
+    "t",
+    "**Family psoriasis**",
+    "Nail pitting, dactylitis"
+   ],
+   "inv": [
+    "w",
+    "**Two categories or none:** undifferentiated"
+   ],
+   "tx": [
+    "ok",
+    "**Treat** by joint count"
+   ]
+  }
+ }
+}

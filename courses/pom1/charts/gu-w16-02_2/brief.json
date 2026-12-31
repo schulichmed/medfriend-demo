@@ -1,0 +1,75 @@
+{
+ "cols": {
+  "inf": {
+   "head": "Infected blocked kidney: emergency",
+   "clue": [
+    "bad",
+    "**Fever** + obstructing stone",
+    "**Sepsis** can come fast"
+   ],
+   "tx": [
+    "bad",
+    "**Drain now:** stent or nephrostomy",
+    "**Then IV antibiotics**"
+   ]
+  },
+  "sm": {
+   "head": "Small stone, likely to pass",
+   "clue": [
+    "t",
+    "**Under 4 mm:** 90% pass",
+    "**4-8 mm:** 50% pass"
+   ],
+   "tx": [
+    "ok",
+    "**Analgesia:** ketorolac, short opioid",
+    "**Fluids**",
+    "**Tamsulosin** relaxes the ureter"
+   ]
+  },
+  "lg": {
+   "head": "Stone needs removing",
+   "clue": [
+    "t",
+    "**Over 8 mm**, ongoing pain",
+    "**Kidney failing**, pilot or bus driver"
+   ],
+   "tx": [
+    "warn",
+    "**Over 2 cm:** percutaneous",
+    "**2 cm or less:** shock wave",
+    "**Ureter:** ureteroscopic laser"
+   ]
+  },
+  "ret": {
+   "head": "Cannot void: bladder outlet",
+   "clue": [
+    "t",
+    "**Men:** BPH most often",
+    "**Check** K and acid"
+   ],
+   "tx": [
+    "ok",
+    "**Urethral catheter** first",
+    "**Watch:** post-obstructive diuresis"
+   ],
+   "next": [
+    "w",
+    "**Treat the prostate**"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "ok",
+   "**Prevent:** fluids, normal calcium, less salt",
+   "**Find cause:** PTH, gut, RTA, topiramate"
+  ]
+ ],
+ "tiers": [
+  [
+   "t",
+   "**Fever?** Then stone size"
+  ]
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "cols": {
+  "sdm": {
+   "head": "Substitute decision maker",
+   "when": [
+    "t",
+    "**Cannot understand** or appreciate"
+   ],
+   "check": [
+    "w",
+    "**Clinician** offering the treatment"
+   ],
+   "do": [
+    "ok",
+    "**Guardian**, personal care attorney",
+    "**Board representative**, then spouse",
+    "**Child or parent**, sibling, relative",
+    "**Last:** Public Guardian"
+   ]
+  },
+  "pal": {
+   "head": "Palliative care: quality of life",
+   "when": [
+    "t",
+    "**Declines** or futile treatment",
+    "**Hard symptoms** or severe disability"
+   ],
+   "check": [
+    "w",
+    "**Performance Scale:** progression",
+    "**Edmonton:** symptoms"
+   ],
+   "do": [
+    "ok",
+    "**Comfort**, at home if possible",
+    "**Symptom drugs** do not hasten death"
+   ],
+   "how": [
+    "w",
+    "**Reassure:** not starving",
+    "**Mottling:** call the family"
+   ]
+  },
+  "s1": {
+   "head": "MAiD: death reasonably foreseeable",
+   "when": [
+    "t",
+    "**Written request**, independent witness"
+   ],
+   "check": [
+    "w",
+    "**2** physicians or NPs"
+   ],
+   "do": [
+    "ok",
+    "**Consent again** at MAiD",
+    "**Unless** waiver was signed"
+   ]
+  },
+  "s2": {
+   "head": "MAiD: death not foreseeable",
+   "when": [
+    "t",
+    "**Written request**, independent witness"
+   ],
+   "check": [
+    "w",
+    "**2** assessors",
+    "**One** with condition expertise"
+   ],
+   "do": [
+    "bad",
+    "**90-day** wait",
+    "**No waiver:** consent again"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "ok",
+   "**IV:** benzodiazepine, propofol, blocker",
+   "**Ontario:** report to coroner",
+   "**May object**, must refer and not impede"
+  ]
+ ],
+ "pres": [
+  [
+   "t",
+   "**Publicly insured**, 18+, capable",
+   "**Grievous and irremediable** condition",
+   "**Voluntary** and informed"
+  ]
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "cols": {
+  "cen": {
+   "head": "Central hypotonia: the brain",
+   "pres": [
+    "t",
+    "**Low consciousness**, global delay",
+    "**Strength** normal",
+    "**Reflexes** normal or brisk"
+   ],
+   "cause": [
+    "w",
+    "**At birth:** HIE, trisomy 21, Prader-Willi",
+    "**After day 1:** metabolic, infection"
+   ],
+   "inv": [
+    "w",
+    "**Brain** CT or MRI",
+    "**Electrolytes, TSH, ammonia**",
+    "**Genetic** tests"
+   ]
+  },
+  "per": {
+   "head": "Peripheral hypotonia: nerve or muscle",
+   "pres": [
+    "t",
+    "**Alert but weak**",
+    "**Motor delay** only",
+    "**Reflexes** low or absent"
+   ],
+   "cause": [
+    "w",
+    "**Neuron:** spinal muscular atrophy",
+    "**Junction:** botulism, myasthenic syndrome",
+    "**Muscle:** dystrophy; **drug:** aminoglycosides"
+   ],
+   "inv": [
+    "w",
+    "**Creatine kinase**",
+    "**EMG**",
+    "**Muscle biopsy**"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "ok",
+   "**Treat the cause**, refer early",
+   "**Physio, OT**, nutrition, speech"
+  ]
+ ]
+}

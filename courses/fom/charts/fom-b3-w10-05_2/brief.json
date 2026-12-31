@@ -1,0 +1,147 @@
+{
+ "cols": {
+  "prod": {
+   "head": "Marrow makes too few",
+   "clue": [
+    "t",
+    "**Marrow disease**, B12/folate lack",
+    "**Liver disease**, drugs, viruses"
+   ],
+   "inv": [
+    "w",
+    "**History**, liver tests",
+    "**Marrow biopsy**"
+   ],
+   "tx": [
+    "ok",
+    "**Treat cause**, stop drug",
+    "**Supportive** transfusion"
+   ]
+  },
+  "itp": {
+   "head": "Antibodies clear platelets: bleeds",
+   "clue": [
+    "t",
+    "**Mucocutaneous** bleeding or none",
+    "**Otherwise well**"
+   ],
+   "inv": [
+    "w",
+    "**Diagnosis of exclusion**",
+    "**Rule out** lupus, HIV, hep C, drugs"
+   ],
+   "tx": [
+    "ok",
+    "**Steroids** first",
+    "**Then** IVIG, rituximab, splenectomy",
+    "**Platelets:** emergency, count < 10"
+   ]
+  },
+  "ttp": {
+   "head": "Low ADAMTS-13: clots",
+   "clue": [
+    "t",
+    "**Very sick**, neuro signs",
+    "**Hemolytic anemia**"
+   ],
+   "inv": [
+    "w",
+    "**ADAMTS-13 low**"
+   ],
+   "tx": [
+    "bad",
+    "**Plasma exchange**, steroids, rituximab",
+    "**No platelets**"
+   ]
+  },
+  "hus": {
+   "head": "Shiga toxin: clots, kidney injury",
+   "clue": [
+    "t",
+    "**After diarrhea**, young child",
+    "**Low urine output**"
+   ],
+   "inv": [
+    "w",
+    "**ADAMTS-13 normal**"
+   ],
+   "tx": [
+    "bad",
+    "**Supportive:** fluids, dialysis",
+    "**No antibiotics**, no platelets"
+   ]
+  },
+  "dic": {
+   "head": "Uses up platelets and factors",
+   "clue": [
+    "t",
+    "**Bleeds and clots**",
+    "**Sepsis**, cancer, APL, abruption"
+   ],
+   "inv": [
+    "w",
+    "**D-dimer and INR high**",
+    "**Fibrinogen low**"
+   ],
+   "tx": [
+    "bad",
+    "**Treat the cause**",
+    "**Cryo** if fibrinogen < 1",
+    "**Platelets** < 50, **plasma** INR > 1.5"
+   ]
+  },
+  "hit": {
+   "head": "Heparin antibodies: clots",
+   "clue": [
+    "t",
+    "**New clots** on heparin, no bleeding",
+    "**Unfractionated** more than LMWH"
+   ],
+   "inv": [
+    "w",
+    "**4 T's** score",
+    "**Anti-PF4**, then serotonin release"
+   ],
+   "tx": [
+    "bad",
+    "**Stop all heparin**, no platelets",
+    "**Fondaparinux**, argatroban, danaparoid",
+    "**Warfarin** once platelets recover"
+   ]
+  },
+  "oth": {
+   "head": "Pooled, diluted or clumped",
+   "clue": [
+    "t",
+    "**Big spleen**",
+    "**Massive** transfusion or fluids",
+    "**EDTA** clumping"
+   ],
+   "inv": [
+    "w",
+    "**Film:** clumps = pseudo",
+    "**Spleen** exam or imaging"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the cause**"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Only platelets low**"
+  ],
+  [
+   "warn",
+   "**Schistocytes**",
+   "**Clotting deranged:** DIC",
+   "**Clotting normal:** check ADAMTS-13"
+  ],
+  [
+   "warn",
+   "**Heparin, day 5-10:** clots"
+  ]
+ ]
+}

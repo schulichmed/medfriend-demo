@@ -1,0 +1,59 @@
+{
+ "style": "tree",
+ "cols": {
+  "slow": {
+   "head": "Slow the decline",
+   "aim": [
+    "w",
+    "**No diabetes:** BP under 140/80",
+    "**Diabetes:** BP under 130/80"
+   ],
+   "do": [
+    "ok",
+    "**ACE inhibitor or ARB**",
+    "**Less protein** if heavy meat eater",
+    "**HbA1c** under 7%"
+   ]
+  },
+  "prot": {
+   "head": "Prevent a second injury",
+   "aim": [
+    "w",
+    "**No new insult** on top"
+   ],
+   "do": [
+    "bad",
+    "**Avoid** NSAIDs, aminoglycosides, contrast",
+    "**Avoid** pregnancy",
+    "**Treat early:** dehydration, UTI, block"
+   ]
+  },
+  "comp": {
+   "head": "Treat the complications",
+   "aim": [
+    "w",
+    "**Na low, K high**, fluid overload",
+    "**Anemia**, metabolic acidosis",
+    "**PO4 high, Ca low:** high PTH"
+   ],
+   "do": [
+    "ok",
+    "**Low phosphate** diet",
+    "**Activated vitamin D**",
+    "**Calcium carbonate** binds phosphate"
+   ]
+  },
+  "rrt": {
+   "head": "Plan renal replacement",
+   "aim": [
+    "w",
+    "**Plan early:** transplant or dialysis"
+   ],
+   "do": [
+    "bad",
+    "**Dialyse** for AEIOU",
+    "**Uremic:** encephalopathy, pericarditis"
+   ]
+  }
+ }
+}

@@ -1,0 +1,1088 @@
+[
+ {
+  "qid": "cardio-w1-meds2024-q32-32",
+  "num": "32",
+  "week": 1,
+  "weekLabel": "Week 1 - Cardiac Physiology, ECG & Cardiac Pharmacology",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Match the state of the ion channels to the phase of the ventricular cardiac action potential.</p>",
+  "kind": "pairing",
+  "options": [],
+  "correct": [],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>Depolarization (phase 0):</strong> voltage-gated sodium channels open and sodium flows into the cell. <strong>Plateau (phase 2):</strong> the membrane potential is held as potassium flows out and calcium flows in. <strong>Repolarization (phase 3):</strong> only the potassium channels are open, and potassium flowing out returns the cell to rest.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Three questions merged",
+    "html": "<p>The source asked this as three questions matching each set of channels to a section (A, B, C) of an action potential figure the bank does not have. They are one dropdown match now, with the sections named by phase.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 1,
+    "n": "01",
+    "t": "Cardiac Electrical Physiology"
+   }
+  ],
+  "pairs": {
+   "leftLabel": "Ion channels",
+   "rightLabel": "Phase",
+   "items": [
+    {
+     "left": "Voltage-gated Na+ open; voltage-gated K+ closed; Ca2+ closed",
+     "right": "Depolarization (phase 0)"
+    },
+    {
+     "left": "Voltage-gated Na+ closed; voltage-gated K+ open; Ca2+ open",
+     "right": "Plateau (phase 2)"
+    },
+    {
+     "left": "Voltage-gated Na+ closed; voltage-gated K+ open; Ca2+ closed",
+     "right": "Repolarization (phase 3)"
+    }
+   ]
+  }
+ },
+ {
+  "qid": "cardio-w3-meds2024-q23-23",
+  "num": "23",
+  "week": 3,
+  "weekLabel": "Week 3 - Ischemic Heart Disease & Vascular Pathology",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which statement regarding coronary artery bypass graft (CABG) surgery is true?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "During CABG surgery, the heart is injected with a high sodium solution to pause the heartbeat."
+   },
+   {
+    "letter": "B",
+    "html": "CABG surgery with the internal thoracic artery is associated with increased mortality relative to CABG surgery with the saphenous vein."
+   },
+   {
+    "letter": "C",
+    "html": "The estimated overall mortality of CABG is 2-3%, but mortality is higher in older patients."
+   },
+   {
+    "letter": "D",
+    "html": "CABG surgery increases short-term survival of patients (0-5 years), but medical treatments are more effective long-term (5+ years)."
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><strong></strong>As of 2001, the mortality associated with CABG surgery is overall 2-3%. The heartbeat is paused with an injection of high potassium solution. The internal thoracic artery is the best artery to use for long-term survival. Finally, CABG is ideal for long-term management of heart disease, whereas survival benefit associated with medical treatment is superior only in the short-term (0-1.5 years).</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 3,
+    "n": "07",
+    "t": "Surgical Management of Cardiovascular Disease"
+   }
+  ],
+  "noteTerms": [
+   [
+    "internal thoracic artery",
+    "cardio",
+    "cardio-w3-04",
+    3,
+    "Internal thoracic artery"
+   ]
+  ]
+ },
+ {
+  "qid": "cardio-w3-meds2024-q25-25",
+  "num": "25",
+  "week": 3,
+  "weekLabel": "Week 3 - Ischemic Heart Disease & Vascular Pathology",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p><em>Use the following passage to answer the next </em><em><strong>TWO</strong></em><em> questions. </em></p><p>A 70-year-old patient presents to your clinic with leg pain in both calves. The patient explains</p><p>the pain has been persistent over the past 6 months but it’s only noticeable when he does</p><p>laborious tasks such as mowing the lawn or shoveling the snow. Other than a few instances the</p><p>patient does not describe this as a large hindrance in his life. The patient lives a sedentary life, he</p><p>is a chronic smoker, and a recent lipid panel indicated hyperlipidemia.</p>"
+  },
+  "stem": "<p>Which of the following pathologies is most likely causing these symptoms?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Acute Arterial Embolic Ischemia"
+   },
+   {
+    "letter": "B",
+    "html": "Acute Arterial Thrombotic Ischemia"
+   },
+   {
+    "letter": "C",
+    "html": "Intermittent Claudication"
+   },
+   {
+    "letter": "D",
+    "html": "Chronic Limb Ischemia"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><strong></strong>These patient’s symptoms align with intermittent claudication – there is pain in his calf that is brought upon by exertion and relieved by rest. This patient might have narrowing of both of his femoral arteries from atherosclerotic plaques.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 3,
+    "n": "08",
+    "t": "Peripheral Vascular Disease"
+   }
+  ]
+ },
+ {
+  "qid": "cardio-w4-meds2024-q33-33",
+  "num": "33",
+  "week": 4,
+  "weekLabel": "Week 4 - Heart Failure, Hypertension & Congenital Disease",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A 2-month-old child presents to your clinic with severe congestion. The baby appears to be well perfused and displays no signs of cyanosis. Further tests reveal increased pulmonary blood flow and a large left heart. A pansystolic ejection murmur is also heard. Which of the following pathologies best explains the patient’s symptoms?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Atrial septal defect"
+   },
+   {
+    "letter": "B",
+    "html": "Moderate ventricular septal defect"
+   },
+   {
+    "letter": "C",
+    "html": "Coarctation of the aorta"
+   },
+   {
+    "letter": "D",
+    "html": "Tetralogy of Fallot"
+   },
+   {
+    "letter": "E",
+    "html": "Truncus arteriosus"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong>The patient most likely has a ventricular septal defect. In VSD there is a shunting of blood from the left ventricle into the right ventricle, which leads to an equalization of pressure in the right and left ventricle. The increased volume in the right ventricle gets pumped into the pulmonary arteries which can lead to pulmonary edema. In ASD patients do not experience right and left ventricular pressure equalization. Coarctation of the aorta does not explain the increased pulmonary blood flow. Tetralogy of Fallot and Truncus Arteriosus would both result in cyanosis of the child.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 4,
+    "n": "07",
+    "t": "Congenital Heart Disease"
+   }
+  ],
+  "noteTerms": [
+   [
+    "pulmonary arteries",
+    "cardio",
+    "cardio-w1-03",
+    1,
+    "pulmonary arteries"
+   ],
+   [
+    "Coarctation of the aorta",
+    "cardio",
+    "cardio-w4-07",
+    4,
+    "Coarctation of the aorta"
+   ],
+   [
+    "Truncus Arteriosus",
+    "cardio",
+    "cardio-w4-07",
+    4,
+    "Truncus arteriosus"
+   ]
+  ]
+ },
+ {
+  "qid": "cardio-w1-new-q16-16",
+  "num": "16",
+  "week": 1,
+  "weekLabel": "Week 1 - Cardiac Physiology, ECG & Cardiac Pharmacology",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>What is TRUE about the pericardial sac?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "It is a double layer sac"
+   },
+   {
+    "letter": "B",
+    "html": "The fibrous pericardium consists of the parietal and visceral laters"
+   },
+   {
+    "letter": "C",
+    "html": "The visceral pericardium lines the heart"
+   },
+   {
+    "letter": "D",
+    "html": "The parietal pericardium lines the heart"
+   },
+   {
+    "letter": "E",
+    "html": "The fibrous pericardium secretes serous fluid"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><strong></strong>The visceral pericardium is closest to the heart.</p><p><em>From 03 - Anatomy of the Heart and Mediastinum.</em> The <strong>visceral pericardium lines the heart</strong> and the roots of the great vessels. The <strong>parietal</strong> layer lines the inside of the fibrous pericardium, and serous fluid in the cavity between them reduces friction.</p><ul><li><strong>A</strong>: the lecture calls the sac <strong>triple</strong>-layered: fibrous, then the two serous layers. Only the serous pericardium is double.</li><li><strong>B</strong>: the parietal and visceral layers make up the <em>serous</em> pericardium, not the fibrous one.</li><li><strong>D</strong>: parietal lines the fibrous pericardium, not the heart.</li><li><strong>E</strong>: the serous pericardium secretes the fluid. The fibrous layer is dense, inelastic tissue that anchors the heart to the diaphragm.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>03 - Anatomy of the Heart and Mediastinum</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 1,
+    "n": "03",
+    "t": "Anatomy of the Heart and Mediastinum"
+   }
+  ],
+  "noteTerms": [
+   [
+    "visceral pericardium",
+    "cardio",
+    "cardio-w1-03",
+    1,
+    "Visceral pericardium"
+   ],
+   [
+    "fibrous pericardium",
+    "cardio",
+    "cardio-w1-03",
+    1,
+    "Fibrous pericardium"
+   ],
+   [
+    "serous pericardium",
+    "cardio",
+    "cardio-w1-03",
+    1,
+    "Serous pericardium"
+   ]
+  ]
+ },
+ {
+  "qid": "cardio-w4-new-q8-8",
+  "num": "8",
+  "week": 4,
+  "weekLabel": "Week 4 - Heart Failure, Hypertension & Congenital Disease",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": {
+   "title": "The case",
+   "html": "<p><strong>The case.</strong> A patient presents to the ER with SOB at rest, orthopena, confusion and dizziness. On examination you hear crackles in the lungs, and find a narrow pulse pressure. A chest x ray reveals pulmonary edema.</p>"
+  },
+  "stem": "<p>For the patient mentioned in question 7, what additional initial tests would you order? Select all that apply.</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Blood work: CBC, Cr, electrolytes"
+   },
+   {
+    "letter": "B",
+    "html": "ECG"
+   },
+   {
+    "letter": "C",
+    "html": "Echo"
+   },
+   {
+    "letter": "D",
+    "html": "Endomyocardial biopsy"
+   },
+   {
+    "letter": "E",
+    "html": "Cardiac MRI"
+   }
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A, B, C.</strong></p><p><strong></strong> Endomyocardial biopsy and cardiac MRI are more invasive tests that would not be done initially.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 4,
+    "n": "03",
+    "t": "Heart Failure Clinical Features and Evaluation"
+   }
+  ]
+ },
+ {
+  "qid": "cardio-w4-new-q13-13",
+  "num": "13",
+  "week": 4,
+  "weekLabel": "Week 4 - Heart Failure, Hypertension & Congenital Disease",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>You confirm that your patient is in end-stage heart failure and need to consider whether they could be a candidate for a heart transplant. What should you consider when assessing a patient for a heart transplant? Select all the apply.</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Does the patient want a transplant?"
+   },
+   {
+    "letter": "B",
+    "html": "Is the patient’s condition advanced enough to warrant a transplant?"
+   },
+   {
+    "letter": "C",
+    "html": "Does the patient have significant co-morbidities?"
+   },
+   {
+    "letter": "D",
+    "html": "Does the patient have any immunological issues?"
+   },
+   {
+    "letter": "E",
+    "html": "Are there any surgical considerations that could complicate surgery or bring about unnecessary risk to the patient?"
+   }
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A, B, C, D, E.</strong></p><p><em>From 09 - Heart Failure Advanced Therapies and Transplant.</em> The lecture lists three components of transplant assessment, and every option falls under one of them:</p><ul><li><strong>A</strong>: does the patient <strong>want</strong> transplant or advanced options?</li><li><strong>B</strong>: is the condition <strong>advanced enough</strong>? That means severe symptoms, backed by cardiopulmonary exercise testing and invasive hemodynamics.</li><li><strong>C, D, E</strong>: are there <strong>contraindications</strong>? These are significant comorbidities (e.g. cancer in the last 5 years, lung, kidney or liver disease), psychosocial factors, immunological issues, surgical considerations (a prior sternotomy) and age.</li></ul><p>Donors are scarce, so justice matters. Ontario rarely has more than 50 people on the waitlist.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>09 - Heart Failure Advanced Therapies and Transplant</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 4,
+    "n": "09",
+    "t": "Heart Failure Advanced Therapies and Transplant"
+   }
+  ]
+ },
+ {
+  "qid": "cardio-w5-new-q2-2",
+  "num": "2",
+  "week": 5,
+  "weekLabel": "Week 5 - Arrhythmias, Syncope & Atrial Fibrillation",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following examples of tachycardia are caused by re-entry?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Scar related ventricular tachycardia"
+   },
+   {
+    "letter": "B",
+    "html": "AV re-entrant tachycardia"
+   },
+   {
+    "letter": "C",
+    "html": "Both A and B"
+   },
+   {
+    "letter": "D",
+    "html": "None of the above"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><strong></strong> Both scar related ventricular tachycardia and AV re-entrant tachycardia involved circuit re-entry. Circuit re-entry requires slow conduction in one region of the circuit, which allows previously activated tissue to recover and become re-excited. Temporary conduction block in one direction is caused (uni-directional block). The refractoriness in each limb of these circuits is different as well, which is another requirement for re-entry.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 5,
+    "n": "01",
+    "t": "Mechanism of Arrhythmia"
+   }
+  ],
+  "noteTerms": [
+   [
+    "uni-directional block",
+    "cardio",
+    "cardio-w5-01",
+    5,
+    "uni-directional block"
+   ]
+  ]
+ },
+ {
+  "qid": "cardio-wb-cardio0-q17",
+  "num": "17",
+  "week": 2,
+  "weekLabel": "Week 2 - Valvular Disease, Heart Sounds & Endocarditis",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Cardiology",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Cardiology chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>What are the physiological basis of S1, S2, S3, and S4? In sequence:</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Atrio-ventricular valve closure, ventriculo-arterial valve closure, rapid ventricular filling, non-compliant ventricle."
+   },
+   {
+    "letter": "B",
+    "html": "Atrio-ventricular valve closure, ventriculo-arterial valve closure, non-compliant ventricle, rapid ventricular filling."
+   },
+   {
+    "letter": "C",
+    "html": "Ventriculo-arterial valve closure, atrio-ventricular valve closure, rapid ventricular filling, non-compliant ventricle."
+   },
+   {
+    "letter": "D",
+    "html": "Ventriculo-arterial valve closure, atrio-ventricular valve closure, non-compliant ventricle, rapid ventricular filling."
+   },
+   {
+    "letter": "E",
+    "html": "Atrio-ventricular valve closure, ventriculo-arterial valve closure, splitting due to respiration, noncompliant ventricle."
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p><p><em>From 01 - Intro to Valvular Disease, Heart Sounds, and Clinical Assessment.</em></p><ul><li><strong>S1</strong>: the atrioventricular (mitral and tricuspid) valves close.</li><li><strong>S2</strong>: the ventriculo-arterial (aortic and pulmonary) valves close.</li><li><strong>S3</strong>: early diastole, from rapid filling into a volume-loaded ventricle, as in MR or severe systolic dysfunction. It can be normal in the young.</li><li><strong>S4</strong>: late diastole, from atrial contraction into a <strong>stiff, non-compliant</strong> ventricle, as in hypertension, LVH or CAD. It is always pathological.</li></ul><p><strong>B</strong> and <strong>D</strong> swap S3 and S4. <strong>C</strong> and <strong>D</strong> swap S1 and S2. <strong>E</strong> calls S3 respiratory splitting, but splitting is a feature of S2 (A2 and P2), not an extra sound.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>01 - Intro to Valvular Disease, Heart Sounds, and Clinical Assessment</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 2,
+    "n": "01",
+    "t": "Intro to Valvular Disease, Heart Sounds, and Clinical Assessment"
+   }
+  ],
+  "noteTerms": [
+   [
+    "volume-loaded ventricle",
+    "cardio",
+    "cardio-w1-04",
+    1,
+    "Volume-loaded ventricle"
+   ]
+  ]
+ },
+ {
+  "qid": "cardio-wb-cardio0-q81",
+  "num": "81",
+  "week": 2,
+  "weekLabel": "Week 2 - Valvular Disease, Heart Sounds & Endocarditis",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Cardiology",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Cardiology chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following provides the most accurate measure of the ejection fraction?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "MUGA Scan."
+   },
+   {
+    "letter": "B",
+    "html": "MIBI Scan."
+   },
+   {
+    "letter": "C",
+    "html": "Transesophageal echocardiogram."
+   },
+   {
+    "letter": "D",
+    "html": "CT angiogram."
+   },
+   {
+    "letter": "E",
+    "html": "Dobutamine stress echo."
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p><p>MUGA Scan.</p><p><em>From 02 - Imaging in Cardiovascular Disease.</em> A <strong>MUGA scan</strong> tags red cells with technetium, images the blood pool in systole and diastole, and calculates EF from the volume curve. The lecture calls it <strong>highly accurate for heart function and EF</strong>, and it is used to follow EF after MI and during anthracycline chemotherapy. Cardiac MRI is the overall gold standard, but it is not an option here.</p><ul><li><strong>B (MIBI)</strong>: a perfusion scan for ischemia and infarction. It can estimate EF, but that is not what it is for.</li><li><strong>C (TEE)</strong>: used for valves and endocarditis when a transthoracic echo is inadequate.</li><li><strong>D (CT angiogram)</strong>: coronary anatomy, a rule-out test with an NPV of 99%.</li><li><strong>E (dobutamine stress echo)</strong>: detects inducible ischemia.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Filed by best guess",
+    "html": "<p>The workbook files by organ system, not by week, and nothing in this question matched the vocabulary of any week in the block strongly enough to place it. It is parked in week 2. The block it sits in is the workbook&rsquo;s own.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>02 - Imaging in Cardiovascular Disease</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 2,
+    "n": "02",
+    "t": "Imaging in Cardiovascular Disease"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Imaging in Cardiovascular Disease",
+    "cardio",
+    "cardio-w2-02",
+    2,
+    "Imaging in cardiovascular disease"
+   ]
+  ]
+ },
+ {
+  "qid": "cardio-wb-cardio0-q55",
+  "num": "55",
+  "week": 5,
+  "weekLabel": "Week 5 - Arrhythmias, Syncope & Atrial Fibrillation",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Cardiology",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Cardiology chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>How would you characterize this bradyarrythmia?</p><figure><img loading=\"lazy\" src=\"assets/figures/2f74667b7944.jpg\" alt=\"Figure from the Pre-Clerkship Workbook, page 65\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "First degree AV block."
+   },
+   {
+    "letter": "B",
+    "html": "Sinus Node Disease."
+   },
+   {
+    "letter": "C",
+    "html": "Second degree AV block, Mobitz II."
+   },
+   {
+    "letter": "D",
+    "html": "Complete Heart Block/3rd Degree AV Block, Junctional Escape."
+   },
+   {
+    "letter": "E",
+    "html": "Complete Heart Block/3rd Degree AV Block, Ventricular Escape."
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p>This is complete heart block because there is no relation between the rhythm or rate of the P- waves and the QRS complexes. A P-wave embedded within a QRS complex is a dead giveaway for this. Examining the width of the QRS complex tells us the origin of the ventricular rhythm (and thereby how proximal or distal the conduction disease is). A narrow QRS complex, as seen here, indicates that both ventricles are contracting simultaneously, which implies that the His-Purkinje conduction system is functioning normally and the rhythm is originating in the AV node. The conduction disease must be proximal. A is incorrect because there is no regular PR interval. Firstdegree heart block occurs when there is a one-to-one relation of P waves to QRS complexes, but the PR interval (from beginning of P wave to beginning of QRS) exceeds 200 ms, or one large square. B is false because there is no sign of sinus node disease on this ECG. The P-waves have a regular rhythm and morphology. C is incorrect. Mobitz II occurs when there is a steady pattern of 1 or more dropped P waves before every transmitted P wave and PR intervals are regular where they exist. E is incorrect. A ventricular escape rhythm would have wide QRS morphology as one ventricle is depolarized by slower myocardial transmission rather than the His-Purkinje transmission.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 5,
+    "n": "02",
+    "t": "Bradycardia"
+   }
+  ],
+  "noteTerms": [
+   [
+    "ventricular escape",
+    "cardio",
+    "cardio-w1-02",
+    1,
+    "Ventricular escape"
+   ]
+  ]
+ },
+ {
+  "qid": "cardio-wb-cardio0-q72",
+  "num": "72",
+  "week": 5,
+  "weekLabel": "Week 5 - Arrhythmias, Syncope & Atrial Fibrillation",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Cardiology",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Cardiology chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A patient is treated for an arrhythmia. They develop nausea, yellow vision, halos in their eyes, delirium, and further arrhythmia. This suggests that the dose of which of the following agents is too high?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Procainamide."
+   },
+   {
+    "letter": "B",
+    "html": "Atenolol."
+   },
+   {
+    "letter": "C",
+    "html": "Sotalol."
+   },
+   {
+    "letter": "D",
+    "html": "Verapamil."
+   },
+   {
+    "letter": "E",
+    "html": "Digoxin."
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p>Digoxin may cause arrhythmias including supraventricular tachycardias, ventricular tachycardia, and bradycardia, as well as yellow-green visual changes, nausea, vomiting, and confusion. A is incorrect. Procainamide can cause rash, myalgia, hypersensitivity reactions (fever, agranulocytosis), SLE-like effects, and proarrhythmic effects (torsade). B is incorrect. Beta blockers such as atenolol can cause bradycardia, bronchospasm, worsening peripheral vascular disease, Raynaud’s phenomenon, depression, elevated triglycerides, and lowered HDL. C is incorrect. Sotalol can cause both ventricular tachycardia and torsade. It can also cause bradycardia, fatigue, and bronchospasm due to beta blockade. D is incorrect. Verapamil can cause hypotension, negative inotropic effects, bradycardia, AV block or even systole.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 5,
+    "n": "06",
+    "t": "Antiarrhythmic Therapies"
+   }
+  ],
+  "noteTerms": [
+   [
+    "supraventricular tachycardias",
+    "cardio",
+    "cardio-w4-08",
+    4,
+    "Supraventricular tachycardia"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-cardio-Q4",
+  "num": "4",
+  "week": 1,
+  "weekLabel": "Week 1 - Cardiac Physiology, ECG & Cardiac Pharmacology",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Introduction to Cardiac Physiology",
+  "lectureMeta": "Source: Schulich Reviews - Cardiology Weeks 1-3 (Ally Welten; updated 2026 by Hamzah Algodi and Nima Malakoti-Negad), slide 61.",
+  "preamble": null,
+  "stem": "<p>A 68-year-old man with long-standing hypertension is found to have a fourth heart sound (S4) on auscultation. This finding is most consistent with which underlying cardiac abnormality?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Dilated ventricle with volume overload"
+   },
+   {
+    "letter": "B",
+    "html": "Rapid ventricular filling"
+   },
+   {
+    "letter": "C",
+    "html": "Ventricular hypertrophy with reduced compliance"
+   },
+   {
+    "letter": "D",
+    "html": "Mitral valve regurgitation"
+   },
+   {
+    "letter": "E",
+    "html": "Pulmonary hypertension"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> Deck explanation (slide 62): S4 occurs when atrial contraction forces blood into a stiff, non-compliant ventricle, commonly seen in ventricular hypertrophy from chronic hypertension. Introduction to Cardiac Physiology agrees: S4 = LVH with a stiff noncompliant ventricle (chronic hypertension, aortic stenosis, ischemia); S3 = a dilated, volume-loaded ventricle.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 1,
+    "n": "04",
+    "t": "Introduction to Cardiac Physiology"
+   },
+   {
+    "w": 2,
+    "n": "01",
+    "t": "Intro to Valvular Disease, Heart Sounds, and Clinical Assessment"
+   }
+  ],
+  "noteTerms": [
+   [
+    "volume-loaded ventricle",
+    "cardio",
+    "cardio-w1-04",
+    1,
+    "Volume-loaded ventricle"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-cardio-Q11",
+  "num": "11",
+  "week": 2,
+  "weekLabel": "Week 2 - Valvular Disease, Heart Sounds & Endocarditis",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Pericardial Disease",
+  "lectureMeta": "Source: Schulich Reviews - Cardio Weeks 4-5 + Resp Week 1 Review (Arjun Patel; updated 2026 by Hamzah Algodi and Nima Malakoti-Negad), slide 86. ECG image transcribed from the slide.",
+  "preamble": null,
+  "stem": "<p>A 50yo M presents with positional chest pain. His ECG is below</p><figure><img loading=\"lazy\" src=\"assets/figures/9b5b047dee6a.jpg\" alt=\"12-lead ECG with widespread concave ST elevation and PR depression\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Anterior STEMI"
+   },
+   {
+    "letter": "B",
+    "html": "Pericarditis"
+   },
+   {
+    "letter": "C",
+    "html": "Ventricular Fibrillation"
+   },
+   {
+    "letter": "D",
+    "html": "Triple Vessel Disease"
+   },
+   {
+    "letter": "E",
+    "html": "Sinus Rhythm"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> Deck explanation (slide 87): widespread concave ST elevation and PR depression is present. Pericardial Disease: stage 1 pericarditis = widespread concave-up ST elevation with PR depression (PR elevation in aVR); positional pain fits.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 2,
+    "n": "03",
+    "t": "Pericardial Disease"
+   }
+  ]
+ },
+ {
+  "qid": "reviews-cardio-Q20",
+  "num": "20",
+  "week": 1,
+  "weekLabel": "Week 1 - Cardiac Physiology, ECG & Cardiac Pharmacology",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Cholinergic Pharmacology",
+  "lectureMeta": "Source: Schulich Reviews - Cardiology Weeks 1-3 (Ally Welten; updated 2026 by Hamzah Algodi and Nima Malakoti-Negad), slide 24.",
+  "preamble": null,
+  "stem": "<p>A farm worker exposed to an organophosphate insecticide has drooling, tearing, bronchorrhea, bradycardia and pinpoint pupils. Which drug treats these muscarinic effects?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Bethanechol"
+   },
+   {
+    "letter": "B",
+    "html": "Neostigmine"
+   },
+   {
+    "letter": "C",
+    "html": "Atropine"
+   },
+   {
+    "letter": "D",
+    "html": "Succinylcholine"
+   },
+   {
+    "letter": "E",
+    "html": "Nicotine"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> Organophosphates are irreversible <strong>acetylcholinesterase inhibitors</strong>: ACh accumulates, giving muscarinic (SLUDGE, bradycardia, miosis, bronchospasm) and nicotinic effects. <strong>Atropine</strong> blocks muscarinic receptors and is the antidote in AChE inhibitor poisoning. Bethanechol is a muscarinic agonist and neostigmine is itself an AChE inhibitor.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on acetylcholinesterase inhibitors; checked against Cholinergic Pharmacology.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 1,
+    "n": "09",
+    "t": "Cholinergic Pharmacology"
+   },
+   {
+    "w": 1,
+    "n": "08",
+    "t": "Cardiac Pharmacology"
+   }
+  ],
+  "noteTerms": [
+   [
+    "acetylcholinesterase inhibitors",
+    "cardio",
+    "cardio-w1-08",
+    1,
+    "Acetylcholinesterase inhibitor"
+   ],
+   [
+    "SLUDGE",
+    "cardio",
+    "cardio-w1-08",
+    1,
+    "SLUDGE"
+   ],
+   [
+    "AChE inhibitor",
+    "cardio",
+    "cardio-w1-08",
+    1,
+    "AChE inhibitors"
+   ],
+   [
+    "muscarinic agonist",
+    "cardio",
+    "cardio-w1-08",
+    1,
+    "Muscarinic agonists"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-cardio-Q38",
+  "num": "38",
+  "week": 3,
+  "weekLabel": "Week 3 - Ischemic Heart Disease & Vascular Pathology",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Peripheral Vascular Disease",
+  "lectureMeta": "Source: Schulich Reviews - Cardiology Weeks 1-3 (Ally Welten; updated 2026 by Hamzah Algodi and Nima Malakoti-Negad), slide 52.",
+  "preamble": null,
+  "stem": "<p>A 72-year-old with atrial fibrillation, not anticoagulated, has sudden severe pain in the right leg. It is cold, pale and pulseless with numbness; pulses in the left leg are normal and he has never had claudication. What is the first step?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Supervised exercise"
+   },
+   {
+    "letter": "B",
+    "html": "Start IV heparin"
+   },
+   {
+    "letter": "C",
+    "html": "ASA and outpatient review"
+   },
+   {
+    "letter": "D",
+    "html": "Compression stockings"
+   },
+   {
+    "letter": "E",
+    "html": "Duplex in 2 weeks"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> Sudden 6 Ps with a <strong>cardiac source (AF)</strong>, no claudication history and normal contralateral pulses point to an <strong>embolus</strong>, which is catastrophic because there are no collaterals. Management: <strong>IV heparin bolus then infusion</strong>, oxygen, IV fluids with urine-output monitoring, analgesia, then urgent imaging and endovascular or open revascularization.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on acute limb ischemia; checked against Peripheral Vascular Disease.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 3,
+    "n": "08",
+    "t": "Peripheral Vascular Disease"
+   },
+   {
+    "w": 3,
+    "n": "06",
+    "t": "Cardiac Rehab & Secondary Prevention"
+   }
+  ],
+  "noteTerms": [
+   [
+    "catastrophic",
+    "cardio",
+    "cardio-w3-06",
+    3,
+    "Catastrophic"
+   ]
+  ]
+ }
+]

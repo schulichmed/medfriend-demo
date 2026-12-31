@@ -1,0 +1,101 @@
+{
+ "style": "tree",
+ "cols": {
+  "bb": {
+   "head": "Metoprolol: phase 4, slows SA and AV node",
+   "use": [
+    "ok",
+    "**Fast AF** rate control",
+    "**After MI**, systolic HF"
+   ],
+   "avoid": [
+    "bad",
+    "**Low BP** or unstable: cardiovert",
+    "**Bradycardia**"
+   ]
+  },
+  "ccb": {
+   "head": "Verapamil, diltiazem: slow AV node",
+   "use": [
+    "ok",
+    "**SVT**, AF rate control",
+    "IV acutely, then oral"
+   ],
+   "avoid": [
+    "bad",
+    "**Never** in heart failure",
+    "**No effect** on ventricular rhythms",
+    "**IV:** low BP, bradycardia"
+   ]
+  },
+  "dig": {
+   "head": "Na+/K+ ATPase block + vagal",
+   "use": [
+    "ok",
+    "**AF rate control** if sedentary"
+   ],
+   "avoid": [
+    "bad",
+    "**Cannot** convert AF",
+    "**Fails** with exercise, ICU stress",
+    "**Toxicity:** any arrhythmia"
+   ]
+  },
+  "ade": {
+   "head": "Blocks the AV node for seconds",
+   "use": [
+    "ok",
+    "**Stops AVNRT**, diagnoses others",
+    "Vagal first, then fast IV push",
+    "**Fails:** double the dose"
+   ],
+   "avoid": [
+    "bad",
+    "**Avoid** in asthma or COPD",
+    "**Warn:** flushing, chest pain, asystole"
+   ]
+  },
+  "c1": {
+   "head": "Na+ block: widens QRS",
+   "use": [
+    "ok",
+    "**Ia procainamide:** SVT, AF, VT",
+    "**Ib lidocaine:** ventricular only"
+   ],
+   "avoid": [
+    "warn",
+    "**Procainamide:** long QT",
+    "**Lidocaine:** does not slow AF",
+    "**Liver failure:** CNS toxicity"
+   ]
+  },
+  "c3": {
+   "head": "K+ block: prolongs QT",
+   "use": [
+    "ok",
+    "**Amiodarone:** SVT, VT, refractory VF",
+    "**Sotalol:** also a beta blocker"
+   ],
+   "avoid": [
+    "warn",
+    "**Amiodarone:** low BP, half-life months",
+    "Lung, thyroid, cornea, skin",
+    "**Sotalol:** QT up, proarrhythmia"
+   ]
+  },
+  "tdp": {
+   "head": "Polymorphic VT from long QT",
+   "use": [
+    "w",
+    "**Cause:** low K+ + QT drugs",
+    "Haloperidol, levofloxacin, methadone"
+   ],
+   "avoid": [
+    "bad",
+    "**Give Mg2+**, correct K+ slowly",
+    "**Stop** QT drugs (not methadone)",
+    "**Raise** heart rate"
+   ]
+  }
+ }
+}

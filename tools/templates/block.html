@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{name} &middot; {course}</title>
+<meta name="description" content="{desc}">
+<meta name="robots" content="noindex, nofollow">
+{favicon}
+
+{nocache}
+{theme}
+{fonts}
+<link rel="stylesheet" href="{base_css}">
+<link rel="stylesheet" href="{portal_css}">
+<style>
+:root{{{accent}}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<div class="hub-page">
+
+<nav class="blocknav" aria-label="Blocks">
+{blocknav}
+{toggle}
+</nav>
+
+<header class="q-masthead" id="content" tabindex="-1">
+<div class="mh-title">
+<div>
+<p class="eyebrow" id="m-eyebrow">{eyebrow}</p>
+<h1>{name}</h1>
+<p class="lead">{lead}</p>
+</div>
+</div>
+</header>
+
+<main>
+
+<div class="tabs">
+<div class="tabset" role="tablist" aria-label="Notes or Anki">
+<button type="button" id="tab-notes" role="tab" aria-selected="true" aria-controls="panel-notes">Notes <span class="tc" id="tc-notes">{written}/{lectures}</span></button>
+<button type="button" id="tab-anki" role="tab" aria-selected="false" aria-controls="panel-anki" tabindex="-1">Anki{ankitc}</button>
+</div>
+<a class="tab-out" id="to-qbank" href="qbank.html#block={slug}"><span class="tab-wide">Practice questions</span><span class="tab-narrow" aria-hidden="true">Questions</span> <span class="tc">{questions}</span><span class="done" id="qb-done" hidden></span></a>
+</div>
+
+<div class="q-shell is-solo" id="panel-anki" role="tabpanel" aria-labelledby="tab-anki" hidden>
+{anki}
+</div>
+
+<div class="q-shell" id="panel-notes" role="tabpanel" aria-labelledby="tab-notes">
+<div class="notefilter" id="note-filter">
+<div class="nf-search">
+<label class="sr-only" for="note-q">Search every note</label>
+<div class="notesearch">
+<input type="search" id="note-q" placeholder="Search every note" autocomplete="off" spellcheck="false" title="Every word must appear somewhere in the note; the best matches come first. Put &quot;quotes&quot; round words that belong together. Press / to jump here, Escape to clear.">
+<button class="ns-clear" id="note-q-clear" type="button" title="Clear the search" aria-label="Clear the search" hidden>&times;</button>
+</div>
+<div class="nsnav" id="note-nav" hidden>
+<button class="ns-step" id="note-nav-prev" type="button" title="Previous match (Shift+Enter)" aria-label="Previous match">&uarr;</button>
+<button class="ns-step" id="note-nav-next" type="button" title="Next match (Enter)" aria-label="Next match">&darr;</button>
+<span class="ns-pos" id="note-nav-pos" aria-live="polite"></span>
+</div>
+</div>
+<div class="chips nf-weeks" id="note-week-chips" role="group" aria-label="Week"></div>
+<p class="railnote hits" id="note-q-count" hidden></p>
+</div>
+
+<aside class="rail">
+
+<section>
+<p class="panel-h">Lectures</p>
+<nav class="lecindex" id="note-index" aria-label="Jump to a lecture"></nav>
+</section>
+
+</aside>
+
+<div class="stream" id="note-stream">
+<div class="q-loading">Loading notes&hellip;</div>
+</div>
+
+<div class="posbar notebar" id="notebar" hidden>
+<button class="pb-step pb-top" id="nb-top" type="button" title="Back to the top" aria-label="Back to the top">Top</button>
+</div>
+</div>
+
+</main>
+
+<script>
+window.QUIZ_BLOCK = {block_json};
+</script>
+<script src="{animfull_js}"></script>
+<script src="{notes_js}"></script>
+<script src="{portal_js}"></script>
+<script defer src="{glossary_js}"></script>
+
+{footer}
+
+</div>
+
+</body>
+</html>

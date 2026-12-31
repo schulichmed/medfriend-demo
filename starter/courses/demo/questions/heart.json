@@ -1,0 +1,270 @@
+[
+  {
+    "qid": "heart-w1-q1",
+    "num": "1",
+    "week": 1,
+    "weekLabel": "Week 1 - Blood flow",
+    "retired": false,
+    "family": "classbank",
+    "source": "classbank",
+    "sourceLabel": "Class bank",
+    "lecture": "01 - Path of blood through the heart",
+    "lectureMeta": "",
+    "tags": [
+      "Anatomy"
+    ],
+    "preamble": null,
+    "stem": "<p>Which chamber pumps blood into the aorta?</p>",
+    "kind": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "html": "Right atrium"
+      },
+      {
+        "letter": "B",
+        "html": "Right ventricle"
+      },
+      {
+        "letter": "C",
+        "html": "Left atrium"
+      },
+      {
+        "letter": "D",
+        "html": "Left ventricle"
+      }
+    ],
+    "correct": [
+      "D"
+    ],
+    "multi": false,
+    "free": false,
+    "unscorable": false,
+    "keyed": true,
+    "answerTitle": "Answer",
+    "answer": "<p><strong>The correct answer is D.</strong> The left ventricle pumps oxygenated blood into the aorta.</p><p>The right ventricle pumps to the lungs through the pulmonary artery.</p>",
+    "flags": [],
+    "review": [
+      {
+        "w": 1,
+        "n": "01",
+        "t": "Path of blood through the heart"
+      }
+    ]
+  },
+  {
+    "qid": "heart-w1-q2",
+    "num": "2",
+    "week": 1,
+    "weekLabel": "Week 1 - Blood flow",
+    "retired": false,
+    "family": "classbank",
+    "source": "classbank",
+    "sourceLabel": "Class bank",
+    "lecture": "01 - Path of blood through the heart",
+    "lectureMeta": "",
+    "tags": [
+      "Anatomy"
+    ],
+    "preamble": null,
+    "stem": "<p>Blood returning from the lungs enters which chamber first?</p>",
+    "kind": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "html": "Right atrium"
+      },
+      {
+        "letter": "B",
+        "html": "Left atrium"
+      },
+      {
+        "letter": "C",
+        "html": "Right ventricle"
+      },
+      {
+        "letter": "D",
+        "html": "Left ventricle"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "multi": false,
+    "free": false,
+    "unscorable": false,
+    "keyed": true,
+    "answerTitle": "Answer",
+    "answer": "<p><strong>The correct answer is B.</strong> The pulmonary veins drain into the left atrium.</p>",
+    "flags": [
+      {
+        "type": "note",
+        "title": "Key corrected",
+        "html": "<p>This key read A until a reader reported it. The Week 1 sample note says the pulmonary veins drain into the left atrium, so the key is now B. <strong>This is a sample of the note a corrected question carries.</strong></p>"
+      }
+    ],
+    "review": [
+      {
+        "w": 1,
+        "n": "01",
+        "t": "Path of blood through the heart"
+      }
+    ]
+  },
+  {
+    "qid": "heart-w2-q1",
+    "num": "1",
+    "week": 2,
+    "weekLabel": "Week 2 - The heartbeat",
+    "retired": false,
+    "family": "weekly",
+    "source": "weekly",
+    "sourceLabel": "Weekly quiz",
+    "lecture": "01 - The cardiac cycle",
+    "lectureMeta": "",
+    "tags": [
+      "Physiology"
+    ],
+    "preamble": null,
+    "stem": "<p>During which phase do the ventricles fill with blood?</p>",
+    "kind": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "html": "Systole"
+      },
+      {
+        "letter": "B",
+        "html": "Diastole"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "multi": false,
+    "free": false,
+    "unscorable": false,
+    "keyed": true,
+    "answerTitle": "Answer",
+    "answer": "<p><strong>The correct answer is B.</strong> The ventricles relax and fill in diastole, then contract in systole.</p>",
+    "flags": [],
+    "review": [
+      {
+        "w": 2,
+        "n": "01",
+        "t": "The cardiac cycle"
+      }
+    ]
+  },
+  {
+    "qid": "heart-w2-q2",
+    "num": "2",
+    "week": 2,
+    "weekLabel": "Week 2 - The heartbeat",
+    "retired": false,
+    "family": "weekly",
+    "source": "weekly",
+    "sourceLabel": "Weekly quiz",
+    "lecture": "01 - The cardiac cycle",
+    "lectureMeta": "",
+    "tags": [
+      "Physiology"
+    ],
+    "preamble": null,
+    "stem": "<p>Closure of which valves makes the first heart sound? <strong>Select all that apply.</strong></p>",
+    "kind": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "html": "Mitral"
+      },
+      {
+        "letter": "B",
+        "html": "Tricuspid"
+      },
+      {
+        "letter": "C",
+        "html": "Aortic"
+      },
+      {
+        "letter": "D",
+        "html": "Pulmonary"
+      }
+    ],
+    "correct": [
+      "A",
+      "B"
+    ],
+    "multi": true,
+    "free": false,
+    "unscorable": false,
+    "keyed": true,
+    "answerTitle": "Answer",
+    "answer": "<p><strong>The correct answers are A and B.</strong> The first heart sound is the mitral and tricuspid valves closing as systole begins. The aortic and pulmonary valves make the second.</p>",
+    "flags": [],
+    "review": [
+      {
+        "w": 2,
+        "n": "01",
+        "t": "The cardiac cycle"
+      }
+    ]
+  },
+  {
+    "qid": "heart-w2-q3",
+    "num": "3",
+    "week": 2,
+    "weekLabel": "Week 2 - The heartbeat",
+    "retired": false,
+    "family": "offcurriculum",
+    "source": "classbank",
+    "sourceLabel": "Class bank",
+    "lecture": "01 - The cardiac cycle",
+    "lectureMeta": "",
+    "tags": [],
+    "preamble": null,
+    "stem": "<p>A heart beats 70 times a minute and ejects 70 mL with each beat. What is the cardiac output?</p>",
+    "kind": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "html": "1.0 L/min"
+      },
+      {
+        "letter": "B",
+        "html": "4.9 L/min"
+      },
+      {
+        "letter": "C",
+        "html": "7.0 L/min"
+      },
+      {
+        "letter": "D",
+        "html": "49 L/min"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "multi": false,
+    "free": false,
+    "unscorable": false,
+    "keyed": true,
+    "answerTitle": "Answer",
+    "answer": "<p><strong>The correct answer is B.</strong> Cardiac output is heart rate times stroke volume: 70 × 70 mL = 4900 mL/min, or 4.9 L/min.</p>",
+    "flags": [
+      {
+        "type": "note",
+        "title": "Off-curriculum",
+        "html": "<p>Sample of a question moved out of the counted set because the current lecture no longer covers it.</p>"
+      }
+    ],
+    "review": [
+      {
+        "w": 2,
+        "n": "01",
+        "t": "The cardiac cycle"
+      }
+    ]
+  }
+]

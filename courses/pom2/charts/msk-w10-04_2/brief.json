@@ -1,0 +1,95 @@
+{
+ "cols": {
+  "view": {
+   "head": "Get more than one view",
+   "pres": [
+    "t",
+    "**Ankle:** mortise. **Shoulder:** Y-view",
+    "**Scaphoid:** ulnar deviation"
+   ],
+   "inv": [
+    "w",
+    "**Spiral** may show on one view only"
+   ]
+  },
+  "loc": {
+   "head": "Which bone and which part",
+   "pres": [
+    "t",
+    "Epiphysis, physis, metaphysis, shaft",
+    "**Apophysis:** traction site"
+   ],
+   "inv": [
+    "w",
+    "**Physis:** immature, use Salter-Harris"
+   ]
+  },
+  "type": {
+   "head": "Complete or incomplete break",
+   "pres": [
+    "t",
+    "**Complete:** transverse, oblique, comminuted",
+    "**Spiral:** twisting injury",
+    "**Incomplete:** bowing, buckle, greenstick"
+   ],
+   "inv": [
+    "w",
+    "**Avulsion:** tendon pulls off a piece"
+   ]
+  },
+  "desc": {
+   "head": "How the distal piece has moved",
+   "pres": [
+    "t",
+    "**Translation:** over a shaft is off-ended",
+    "**Angulation:** named by the apex",
+    "**Rotation:** check joints above and below"
+   ],
+   "inv": [
+    "w",
+    "**Length:** distraction, impaction, override"
+   ]
+  },
+  "joint": {
+   "head": "Does it enter the joint?",
+   "pres": [
+    "t",
+    "**Step or depression** in the cartilage line",
+    "**Hidden fracture:** fat-fluid level"
+   ],
+   "inv": [
+    "bad",
+    "**Intra-articular:** anatomic reduction",
+    "Risk of osteoarthritis",
+    "**Extra-articular:** bone remodels"
+   ]
+  },
+  "other": {
+   "head": "Wounds, hardware and bone quality",
+   "pres": [
+    "t",
+    "**Open**, foreign body, hardware",
+    "Diastasis"
+   ],
+   "inv": [
+    "bad",
+    "**Pathological:** weak bone, trivial trauma",
+    "Usually transverse"
+   ]
+  },
+  "heal": {
+   "head": "Follow-up films",
+   "pres": [
+    "t",
+    "**10-14 days:** line widens",
+    "**From 2 weeks:** callus",
+    "**Union:** bridging callus"
+   ],
+   "inv": [
+    "ok",
+    "**Healed is clinical:** no pain, bears weight",
+    "**Delayed union:** twice as long"
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "cols": {
+  "mot": {
+   "head": "Gross or fine motor behind",
+   "flag": [
+    "bad",
+    "**4 months:** hands fisted",
+    "**9 months:** not sitting",
+    "**18 months:** not walking",
+    "**Before 2:** hand preference"
+   ],
+   "do": [
+    "t",
+    "**Think:** cerebral palsy",
+    "**Check:** tone, asymmetry"
+   ]
+  },
+  "spl": {
+   "head": "Speech and language behind",
+   "flag": [
+    "bad",
+    "**No response** to sound",
+    "**18 months:** no single words",
+    "**2 years:** no 2-word phrases",
+    "**3 years:** not intelligible"
+   ],
+   "do": [
+    "t",
+    "**Hearing test**, always",
+    "**Think:** hearing, neglect, DLD, autism"
+   ]
+  },
+  "soc": {
+   "head": "Social behind",
+   "flag": [
+    "bad",
+    "**2 months:** no social smile",
+    "**15 months:** not pointing",
+    "**2 years:** poor eye contact"
+   ],
+   "do": [
+    "t",
+    "**Think:** autism",
+    "Little pretend play, rituals, echolalia"
+   ]
+  },
+  "gdd": {
+   "head": "2+ domains behind, age 5 or under",
+   "flag": [
+    "bad",
+    "**Motor, speech, cognition, social, ADLs**"
+   ],
+   "do": [
+    "t",
+    "**History + exam** first",
+    "**Microarray:** first-tier test",
+    "**Refer:** developmental paeds or neuro"
+   ]
+  },
+  "reg": {
+   "head": "Regression: skills lost",
+   "flag": [
+    "bad",
+    "**Any age:** lost language or social skill",
+    "Persisting primitive reflexes, concern"
+   ],
+   "do": [
+    "t",
+    "**Evaluate further:** may be autism"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "ok",
+   "**Refer early**, before any diagnosis",
+   "**Check** hearing and vision"
+  ]
+ ]
+}

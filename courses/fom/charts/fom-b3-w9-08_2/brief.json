@@ -1,0 +1,41 @@
+{
+ "cols": {
+  "lo": {
+   "head": "Lower-risk myelodysplasia",
+   "aim": [
+    "t",
+    "**Quality of life**"
+   ],
+   "tx": [
+    "ok",
+    "**Transfuse** if Hb < 70",
+    "**EPO**, G-CSF",
+    "**Chelate** if ferritin > 1000"
+   ]
+  },
+  "hi": {
+   "head": "Higher-risk myelodysplasia",
+   "aim": [
+    "t",
+    "**Slow** progression to AML"
+   ],
+   "tx": [
+    "ok",
+    "**Azacitidine** or decitabine",
+    "**Transfuse** if Hb < 70",
+    "**Chemo**, stem cell transplant"
+   ]
+  },
+  "q5": {
+   "head": "del(5q) subtype",
+   "aim": [
+    "t",
+    "**Macrocytic anemia**, high platelets"
+   ],
+   "tx": [
+    "ok",
+    "**Lenalidomide**"
+   ]
+  }
+ }
+}

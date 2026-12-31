@@ -1,0 +1,103 @@
+{
+ "cols": {
+  "alc": {
+   "head": "Alcohol: fatty liver to cirrhosis",
+   "pres": [
+    "t",
+    "**Chronic heavy drinking**",
+    "**Higher risk:** female, hepatitis B or C"
+   ],
+   "inv": [
+    "w",
+    "**AST > ALT**"
+   ],
+   "tx": [
+    "ok",
+    "**Abstinence first**"
+   ]
+  },
+  "psc": {
+   "head": "Scarred bile ducts inside and outside liver",
+   "pres": [
+    "t",
+    "**Male** with IBD",
+    "**RUQ pain**"
+   ],
+   "inv": [
+    "w",
+    "**ALP** raised",
+    "**Imaging:** beaded ducts"
+   ],
+   "tx": [
+    "warn",
+    "**Liver transplant**"
+   ]
+  },
+  "pbc": {
+   "head": "Bile ducts inside the liver only",
+   "pres": [
+    "t",
+    "**Female**",
+    "**Fatigue, itch**, jaundice"
+   ],
+   "inv": [
+    "w",
+    "**Anti-mitochondrial antibody**"
+   ],
+   "tx": [
+    "ok",
+    "**Ursodiol**"
+   ]
+  },
+  "var": {
+   "head": "Portal hypertension veins that can bleed",
+   "pres": [
+    "bad",
+    "**Variceal bleed**: find them first"
+   ],
+   "inv": [
+    "w",
+    "**Endoscopy** at cirrhosis diagnosis",
+    "**Decompensated:** every year"
+   ],
+   "tx": [
+    "ok",
+    "**Small, low risk:** rescope in 2-3 years",
+    "**Small high or large low:** beta blocker",
+    "**Large, high risk:** band ligation"
+   ]
+  },
+  "asc": {
+   "head": "Fluid in the belly: commonest complication",
+   "pres": [
+    "t",
+    "**Abdominal distension**"
+   ],
+   "inv": [
+    "w",
+    "**Tell apart** from distended bowel"
+   ],
+   "tx": [
+    "ok",
+    "**Sodium < 2 g/day** + diuretics",
+    "**Restrict fluid** only if Na < 125"
+   ]
+  },
+  "he": {
+   "head": "Ammonia and toxins reach the brain",
+   "pres": [
+    "t",
+    "**Subtle change** through to coma"
+   ],
+   "inv": [
+    "warn",
+    "**Do not follow** ammonia levels"
+   ],
+   "tx": [
+    "ok",
+    "**Lactulose**",
+    "**Recurrent:** add rifaximin"
+   ]
+  }
+ }
+}

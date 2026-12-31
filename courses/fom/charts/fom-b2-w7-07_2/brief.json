@@ -1,0 +1,61 @@
+{
+ "cols": {
+  "de": {
+   "head": "Triggers: drugs and surroundings",
+   "look": [
+    "t",
+    "**Drugs:** benzos, anticholinergics, opioids",
+    "**Senses:** no glasses or hearing aids",
+    "**Ward:** noise, poor sleep, restraints"
+   ],
+   "find": [
+    "w",
+    "**Medication + alcohol** history"
+   ],
+   "tx": [
+    "ok",
+    "**Stop** offending drugs",
+    "**Reorient**, sleep, mobilize, family",
+    "**Alcohol withdrawal:** benzodiazepine"
+   ]
+  },
+  "ims": {
+   "head": "Triggers: acute medical illness",
+   "look": [
+    "t",
+    "**Infection**",
+    "**Metabolic:** sodium, calcium, glucose",
+    "**Brain** event"
+   ],
+   "find": [
+    "w",
+    "**Bloods:** CBC, lytes, glucose, renal",
+    "**Liver tests**, TSH, B12"
+   ],
+   "tx": [
+    "ok",
+    "**Treat** each trigger",
+    "**Slow to clear:** look for new ones"
+   ]
+  },
+  "ppp": {
+   "head": "Triggers: pee, poo, pain",
+   "look": [
+    "t",
+    "**Pee:** UTI, retention",
+    "**Poo:** constipation, impaction",
+    "**Pain:** uncontrolled, or its drugs"
+   ],
+   "find": [
+    "warn",
+    "**Collateral** from caregivers, nurses",
+    "**Examine** even if denied"
+   ],
+   "tx": [
+    "ok",
+    "**Treat** each one",
+    "**Keep** hydrated and fed"
+   ]
+  }
+ }
+}

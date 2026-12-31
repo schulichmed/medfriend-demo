@@ -1,0 +1,70 @@
+{
+ "cols": {
+  "ana": {
+   "head": "First screen for connective tissue disease",
+   "when": [
+    "t",
+    "**Disease suspected** on clinical grounds"
+   ],
+   "means": [
+    "w",
+    "**Positive:** does not rule in",
+    "**Negative:** disease less likely"
+   ],
+   "dont": [
+    "bad",
+    "**No features:** don't order",
+    "**Never repeat** to follow it"
+   ]
+  },
+  "dna": {
+   "head": "Specific test for lupus",
+   "when": [
+    "t",
+    "**ANA positive** and lupus suspected"
+   ],
+   "means": [
+    "w",
+    "**Very specific**, only half positive",
+    "**Tracks** kidney lupus and activity"
+   ],
+   "dont": [
+    "bad",
+    "**Not before** a positive ANA"
+   ]
+  },
+  "ena": {
+   "head": "Finds which antibody it is",
+   "when": [
+    "t",
+    "**After** a positive screen"
+   ],
+   "means": [
+    "w",
+    "**Ro, La:** Sjögren's. **Sm:** lupus",
+    "**Scl-70:** scleroderma, lung",
+    "**Jo1:** polymyositis, lung"
+   ],
+   "dont": [
+    "bad",
+    "**Never diagnose** by antibody alone"
+   ]
+  },
+  "cpl": {
+   "head": "Complement levels",
+   "when": [
+    "t",
+    "**Specialists** only"
+   ],
+   "means": [
+    "w",
+    "**Low:** active lupus, mostly nephritis",
+    "Or inherited deficiency"
+   ],
+   "dont": [
+    "bad",
+    "**Not** a family practice test"
+   ]
+  }
+ }
+}

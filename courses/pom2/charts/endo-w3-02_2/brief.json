@@ -1,0 +1,121 @@
+{
+ "cols": {
+  "pit": {
+   "head": "Mass pressing, or too little hormone",
+   "pres": [
+    "t",
+    "**Bitemporal field loss**, headache",
+    "**Fatigue, cold, low libido**",
+    "**No pigmentation**, no salt craving"
+   ],
+   "inv": [
+    "t",
+    "**8-9 am fasting panel** of every axis",
+    "**Cortisol, GH:** stimulation test",
+    "**MRI** + formal visual fields"
+   ],
+   "cause": [
+    "t",
+    "**Steroid drugs:** always ask",
+    "**Pituitary:** mass, surgery, radiation"
+   ],
+   "tx": [
+    "ok",
+    "**Hydrocortisone** alone, usually",
+    "**Levothyroxine** by free T4",
+    "**Adrenal before thyroid**"
+   ]
+  },
+  "cd": {
+   "head": "Pituitary adenoma making ACTH",
+   "pres": [
+    "t",
+    "**Cushing signs:** bruising, pink striae",
+    "**Mimics:** alcohol, depression, obesity"
+   ],
+   "inv": [
+    "t",
+    "**ACTH** normal or high",
+    "**MRI:** often a tiny or unseen adenoma"
+   ],
+   "cause": [
+    "t",
+    "**Corticotroph microadenoma**"
+   ],
+   "tx": [
+    "ok",
+    "**Ketoconazole** while waiting",
+    "**Transsphenoidal surgery**",
+    "**Steroids after surgery**"
+   ]
+  },
+  "prl": {
+   "head": "Adenoma making prolactin",
+   "pres": [
+    "t",
+    "**Women:** amenorrhea, galactorrhea",
+    "**Men:** low libido, ED, headache, vision"
+   ],
+   "inv": [
+    "t",
+    "**Serum prolactin:** normal under 25",
+    "**Over 200:** macroadenoma"
+   ],
+   "cause": [
+    "w",
+    "**Rule out:** pregnancy, dopamine blockers",
+    "**Hypothyroid**, kidney, liver, stalk"
+   ],
+   "tx": [
+    "ok",
+    "**Cabergoline** (dopamine agonist) first",
+    "**Surgery not first**, even with field loss"
+   ]
+  },
+  "acro": {
+   "head": "Adenoma making growth hormone",
+   "pres": [
+    "t",
+    "**Bigger hands, feet**, jaw, gapped teeth",
+    "**Sleep apnea**, carpal tunnel, diabetes"
+   ],
+   "inv": [
+    "t",
+    "**Screen:** IGF-1",
+    "**Confirm:** GH not suppressed by glucose",
+    "**Then** MRI pituitary"
+   ],
+   "cause": [
+    "t",
+    "**GH adenoma**"
+   ],
+   "tx": [
+    "ok",
+    "**Transsphenoidal surgery**",
+    "**Somatostatin analogue**, pegvisomant",
+    "**Radiotherapy**"
+   ]
+  },
+  "tsh": {
+   "head": "Adenoma making TSH, very rare",
+   "pres": [
+    "t",
+    "**Hyperthyroid** symptoms"
+   ],
+   "inv": [
+    "t",
+    "**TSH high or high-normal**",
+    "**Free T4 and T3 high**"
+   ],
+   "cause": [
+    "t",
+    "**Thyrotroph adenoma**"
+   ],
+   "tx": [
+    "ok",
+    "**Surgery**",
+    "**Or** somatostatin analogue"
+   ]
+  }
+ }
+}

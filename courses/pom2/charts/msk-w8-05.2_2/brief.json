@@ -1,0 +1,94 @@
+{
+ "cols": {
+  "dis": {
+   "head": "Humero-ulnar dislocation, usually posterior",
+   "pres": [
+    "t",
+    "**Fall on outstretched hand**",
+    "Capsule and ligaments rupture"
+   ],
+   "inv": [
+    "bad",
+    "**Check ulnar nerve**, most at risk",
+    "Skin, compartment syndrome"
+   ],
+   "tx": [
+    "ok",
+    "**Closed reduction**, splint at 90°",
+    "**Blocked or unstable:** ORIF"
+   ]
+  },
+  "nm": {
+   "head": "Nursemaid's elbow in a small child",
+   "pres": [
+    "t",
+    "Child **pulled** by the arm",
+    "Holds it flexed, **won't use it**"
+   ],
+   "inv": [
+    "w",
+    "**Clinical** diagnosis",
+    "**X-ray** only to rule out fracture"
+   ],
+   "tx": [
+    "ok",
+    "**Reduce:** pronation and extension",
+    "No cast or orthosis"
+   ]
+  },
+  "ucl": {
+   "head": "Medial ligament tear in a pitcher",
+   "pres": [
+    "t",
+    "**Medial** pain, tender",
+    "**Pop** with a sudden tear"
+   ],
+   "inv": [
+    "w",
+    "**Valgus stress:** no end point",
+    "MRI may help"
+   ],
+   "tx": [
+    "ok",
+    "**First:** physio, orthosis, topical NSAID",
+    "**Tommy John:** functional goals only"
+   ]
+  },
+  "oa": {
+   "head": "Elbow wear, earlier if post-traumatic",
+   "pres": [
+    "t",
+    "**Gradual** ache with flares",
+    "Stiffness, locking"
+   ],
+   "inv": [
+    "w",
+    "**X-ray:** lost space, osteophytes",
+    "Sclerosis or cysts"
+   ],
+   "tx": [
+    "ok",
+    "**First:** physio, analgesia, injection",
+    "**End stage:** debridement or arthroplasty"
+   ]
+  },
+  "bur": {
+   "head": "Inflamed bursa over the olecranon",
+   "pres": [
+    "t",
+    "**Blow or leaning**, over months",
+    "**Infected:** skin break, redness, fever"
+   ],
+   "inv": [
+    "w",
+    "**X-ray** if trauma",
+    "**Infected:** aspirate"
+   ],
+   "tx": [
+    "ok",
+    "**Not infected:** ice, pad, stop leaning",
+    "**Septic:** antibiotics, may need drainage"
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "cols": {
+  "ww": {
+   "head": "Congested but perfused",
+   "clue": [
+    "t",
+    "**Orthopnea**, crackles, S3, high JVP",
+    "Edema, ascites"
+   ],
+   "tx": [
+    "ok",
+    "**IV furosemide** + oxygen, vasodilators",
+    "**Resistant:** ultrafiltration"
+   ]
+  },
+  "cw": {
+   "head": "Congested and hypoperfused: worst",
+   "clue": [
+    "bad",
+    "Congestion **plus** cold, sweaty limbs",
+    "Low urine, confusion, narrow pulse"
+   ],
+   "tx": [
+    "bad",
+    "**SBP < 90:** inotrope ± pressor, diuretic",
+    "**SBP > 90:** vasodilator, diuretic",
+    "**Failing:** balloon pump, LVAD, transplant"
+   ]
+  },
+  "cd": {
+   "head": "Hypoperfused, not congested",
+   "clue": [
+    "t",
+    "**Cold limbs, clear lungs**",
+    "Dizzy, low urine"
+   ],
+   "tx": [
+    "ok",
+    "**Fluid challenge** first",
+    "**Still cold:** inotropes"
+   ]
+  },
+  "rf": {
+   "head": "Dilated LV that cannot pump",
+   "clue": [
+    "t",
+    "**Ischemia** commonest cause",
+    "Cardiomyopathy, valves, hypertension"
+   ],
+   "tx": [
+    "ok",
+    "**Diuretic + ACEi, beta blocker, MRA**",
+    "**Symptomatic:** ARNI, SGLT2, ivabradine",
+    "**EF ≤ 35%:** ICD; CRT if LBBB",
+    "**NYHA IV:** hydralazine-nitrate, referral"
+   ]
+  },
+  "pf": {
+   "head": "Stiff LV that cannot fill",
+   "clue": [
+    "t",
+    "**Pressure load:** hypertension, LVH, AS",
+    "Constrictive pericarditis"
+   ],
+   "tx": [
+    "ok",
+    "**Diuretics** for congestion, plus an **SGLT2 inhibitor**",
+    "**Treat:** BP, heart rate, diabetes"
+   ]
+  }
+ }
+}

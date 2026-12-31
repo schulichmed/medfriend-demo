@@ -1,0 +1,1136 @@
+[
+ {
+  "qid": "workbook-neuro-Q85",
+  "num": "85",
+  "week": 13,
+  "weekLabel": "Week 13 - Localization, the Spinal Cord, Vision & Neuroradiology",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-neuro",
+  "sourceLabel": "Workbook · Neurology",
+  "lecture": "Tone, reflexes & the approach to weakness",
+  "lectureMeta": "Workbook Q35, Q38, Q48-Q49, Q54, Q65, Q85. Tests [[05 - Neurophysiology of Reflexes]], [[09 - Approach to Weakness]].",
+  "preamble": null,
+  "stem": "<p><strong>Match the following terms to the correct definitions:</strong></p>\n<div class=\"tw\"><table><thead><tr><th>Term</th><th></th><th>Definition</th></tr></thead><tbody><tr><td>A) Hypotonia</td><td></td><td>i. Muscle response to a rapid stretch, mediated by deep tendon reflexes</td></tr><tr><td>B) Phasic tone</td><td></td><td>ii. Low muscle tone with a passive stretch around a joint</td></tr><tr><td>C) Postural tone</td><td></td><td>iii. Muscle response to low intensity (gravity) forces</td></tr></tbody></table></div>",
+  "kind": "pairing",
+  "options": [],
+  "correct": [],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>A-ii, B-i, C-iii.</strong></p>\n<div class=\"tw\"><table><thead><tr><th>Term</th><th>Definition</th></tr></thead><tbody><tr><td><strong>Hypotonia</strong></td><td><strong>low</strong> muscle tone with a <strong>passive stretch</strong> around a joint</td></tr><tr><td><strong>Phasic tone</strong></td><td>response to a <strong>rapid stretch</strong>, mediated by <strong>deep tendon reflexes</strong></td></tr><tr><td><strong>Postural tone</strong></td><td>response to <strong>low intensity (gravity)</strong> forces</td></tr></tbody></table></div><p>Tone is the resistance of a muscle to passive movement, and hypotonia means that resistance is low. The two types of tone differ in the stimulus. <strong>Phasic</strong> tone is the response to a <strong>rapid</strong> stretch, which is what a tendon tap tests.</p><p><strong>Postural</strong> tone is the response to a sustained, low intensity force such as gravity, and it is what holds the body upright. Hypotonia is not the same as weakness, which is reduced power.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>05 - Neurophysiology of Reflexes and 09 - Approach to Weakness</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "pairs": {
+   "leftLabel": "Term",
+   "rightLabel": "Definition",
+   "items": [
+    {
+     "left": "Hypotonia",
+     "right": "low muscle tone with a passive stretch around a joint"
+    },
+    {
+     "left": "Phasic tone",
+     "right": "response to a rapid stretch, mediated by deep tendon reflexes"
+    },
+    {
+     "left": "Postural tone",
+     "right": "response to low intensity (gravity) forces"
+    }
+   ]
+  },
+  "review": [
+   {
+    "w": 13,
+    "n": "05",
+    "t": "Neurophysiology of Reflexes"
+   },
+   {
+    "w": 13,
+    "n": "09",
+    "t": "Approach to Weakness"
+   }
+  ],
+  "noteTerms": [
+   [
+    "tendon reflexes",
+    "neuro",
+    "neuro-w12-04",
+    12,
+    "Tendon reflexes"
+   ]
+  ]
+ },
+ {
+  "qid": "hippo-neuro-Q15",
+  "num": "15",
+  "week": 12,
+  "weekLabel": "Week 12 - Introduction to Neurology, Neuroanatomy & the Cranial Nerves",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Introduction to Neurology, Neuroanatomy & the Cranial Nerves",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>53-year-old man presents with a history of daily stabbing headache associated with dizziness, progressive blurred vision, right ocular pain, ptosis and ophthalmoplegia. Upon examination, he is found to have a CN III palsy and ipsilateral Horner syndrome. Brain MRI identified a lesion homogeneously enhanced after gadolinium administration on T1-weighted images. Findings were consistent with a meningioma. What is at the top of your differential diagnosis?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Diabetic third nerve palsy"
+   },
+   {
+    "letter": "B",
+    "html": "Cavernous sinus syndrome"
+   },
+   {
+    "letter": "C",
+    "html": "Third nerve compression via posterior communicating artery aneurysm"
+   },
+   {
+    "letter": "D",
+    "html": "Midbrain stroke"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> Cavernous sinus syndrome (CSS) is a condition caused by any pathology involving the cavernous sinus which may present as a combination of unilateral ophthalmoplegia (cranial nerve (CN) III, IV, VI), autonomic dysfunction (Horner syndrome) or sensory CN V1- CN V2 loss. The common clinical findings of CSS are as follows: Total/partial ophthalmoplegia: CN III palsy, CN IV palsy, CN VI palsy, Facial sensory loss: CN V1 loss and CN V2 loss, Horner syndrome: loss of sympathetic tone due to damage of sympathetic plexus, and Proptosis and chemosis: due to increased pressure within cavernous sinus. A CSS is caused by any pathology or lesion present within the cavernous sinus that disrupts the function of other anatomical structures. The most common cause of CSS is mass effect from tumor. Other common causes of CSS include trauma and self-limited inflammatory disease. Less common causes are vascular etiologies and infections.</p>",
+  "flags": [],
+  "tags": [],
+  "review": [
+   {
+    "w": 12,
+    "n": "06",
+    "t": "Cranial Nerve Anatomy and Function"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Cavernous sinus syndrome",
+    "neuro",
+    "neuro-w12-08",
+    12,
+    "Cavernous sinus syndrome"
+   ],
+   [
+    "autonomic dysfunction",
+    "neuro",
+    "neuro-w13-06",
+    13,
+    "autonomic dysfunction"
+   ],
+   [
+    "Horner syndrome",
+    "neuro",
+    "neuro-w13-12",
+    13,
+    "Horner syndrome"
+   ],
+   [
+    "CN V2",
+    "neuro",
+    "neuro-w12-08",
+    12,
+    "CN V2"
+   ],
+   [
+    "CN III palsy",
+    "neuro",
+    "neuro-w13-12",
+    13,
+    "CN III palsy"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "hippo-neuro-Q46",
+  "num": "46",
+  "week": 12,
+  "weekLabel": "Week 12 - Introduction to Neurology, Neuroanatomy & the Cranial Nerves",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Localization, the Spinal Cord, Vision & Neuroradiology",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Which component of the eye is responsible for accommodation</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "The lens and ciliary muscles"
+   },
+   {
+    "letter": "B",
+    "html": "The iris and pupil"
+   },
+   {
+    "letter": "C",
+    "html": "The ciliary muscle and pupil"
+   },
+   {
+    "letter": "D",
+    "html": "The pupil and cornea"
+   },
+   {
+    "letter": "E",
+    "html": "The posterior chamber and fovea"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong> </p><p><em>From 11 - Neurophysiology of Vision.</em> Accommodation is the lens changing shape to keep the image focused on the retina. The <strong>ciliary muscles</strong> change its shape through the suspensory fibres. When they contract, the lens rounds up for near vision. When they relax, the lens flattens for distance.</p><ul><li><strong>B:</strong> the iris and pupil control how much light enters (the pupillary light reflex), not focus.</li><li><strong>C:</strong> only half right. The pupil constricts along with accommodation (both are driven by CN III through the ciliary ganglion) but does no focusing itself.</li><li><strong>D:</strong> light passes through the cornea first, but the lecture gives the focusing change to the lens.</li><li><strong>E:</strong> the fovea receives the image, and the posterior chamber is a fluid space.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week’s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>11 - Neurophysiology of Vision</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [
+   "anatomy"
+  ],
+  "review": [
+   {
+    "w": 12,
+    "n": "11",
+    "t": "Neurophysiology of Vision"
+   }
+  ],
+  "noteTerms": [
+   [
+    "pupillary light",
+    "neuro",
+    "neuro-w14-07",
+    14,
+    "Pupillary light"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "hippo-neuro-Q47",
+  "num": "47",
+  "week": 12,
+  "weekLabel": "Week 12 - Introduction to Neurology, Neuroanatomy & the Cranial Nerves",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Localization, the Spinal Cord, Vision & Neuroradiology",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Which of the following eye pathology is caused by increased intra-ocular pressure compressing axons of retinal ganglion cell</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "cataract"
+   },
+   {
+    "letter": "B",
+    "html": "Horner syndrome"
+   },
+   {
+    "letter": "C",
+    "html": "Macular degeneration"
+   },
+   {
+    "letter": "D",
+    "html": "Glaucoma"
+   },
+   {
+    "letter": "E",
+    "html": "Myopia"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong> </p><p><em>From 11 - Neurophysiology of Vision.</em> The lecture defines <strong>glaucoma</strong> as raised intraocular pressure <strong>compressing the axons of retinal ganglion cells</strong>, the axons that form the optic nerve. It takes peripheral vision first, giving \"tunnel vision\". (<em>06 - Monocular Vision Impairment</em> refines this: glaucoma is the optic neuropathy itself, and it can occur at normal pressure.)</p><ul><li><strong>A</strong> fails: cataract is clouding of the lens from misfolded proteins.</li><li><strong>B</strong> fails: Horner syndrome is a sympathetic-chain lesion (ptosis, miosis, anhidrosis), not a pressure problem.</li><li><strong>C</strong> fails: macular degeneration is deposits or new vessels under the fovea, distorting central vision.</li><li><strong>E</strong> fails: myopia is a refractive error.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week’s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>11 - Neurophysiology of Vision</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 12,
+    "n": "11",
+    "t": "Neurophysiology of Vision"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Horner syndrome",
+    "neuro",
+    "neuro-w13-12",
+    13,
+    "Horner syndrome"
+   ],
+   [
+    "miosis",
+    "neuro",
+    "neuro-w12-10",
+    12,
+    "Miosis"
+   ],
+   [
+    "anhidrosis",
+    "neuro",
+    "neuro-w12-10",
+    12,
+    "anhidrosis"
+   ],
+   [
+    "macular degeneration",
+    "neuro",
+    "neuro-w12-11",
+    12,
+    "Macular degeneration"
+   ],
+   [
+    "myopia",
+    "neuro",
+    "neuro-w12-11",
+    12,
+    "myopia"
+   ],
+   [
+    "refractive error",
+    "neuro",
+    "neuro-w15-08",
+    15,
+    "Refractive error"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "reviews-neuro-Q9",
+  "num": "9",
+  "week": 12,
+  "weekLabel": "Week 12 - Introduction to Neurology, Neuroanatomy & the Cranial Nerves",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Cranial Nerve Anatomy and Function",
+  "lectureMeta": "Source: Schulich Reviews - Neurology Review (Hannah Skarnikat 2026; Retage Al Bader 2025), slide 87. Image-only slide, transcribed by hand.",
+  "preamble": null,
+  "stem": "<p>45M brought presents to ER with sudden onset new R facial droop and slurred speech. They are unable to blink on the right side and have complete paralysis of facial muscles including on their forehead. They have had a recent viral infection. There is no rash. They deny any headache or symptoms in the limbs. Where does this localize and what is the likely cause?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "CNVII, Ramsay Hunt Syndrome"
+   },
+   {
+    "letter": "B",
+    "html": "L MCA territory, stroke"
+   },
+   {
+    "letter": "C",
+    "html": "CNVII, Bell’s Palsy"
+   },
+   {
+    "letter": "D",
+    "html": "CNVII nucleus, infection"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> The deck's notes: complete paralysis of facial muscles (CN VII); Ramsay Hunt is more shingles/rash; Bell's palsy is more post-viral. Forehead involvement and an eye that cannot close mean a peripheral (LMN) lesion; a central lesion such as an MCA stroke spares the forehead.</p>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "Typo in the source",
+    "html": "<p>\"brought presents to ER\" is as written on the slide.</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Not yet checked against this year's lectures",
+    "html": "<p>Neurology has not been taught yet this year, so this was checked only against the inherited notes.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 12,
+    "n": "06",
+    "t": "Cranial Nerve Anatomy and Function"
+   }
+  ],
+  "noteTerms": [
+   [
+    "complete paralysis",
+    "neuro",
+    "neuro-w13-06",
+    13,
+    "Complete paralysis"
+   ],
+   [
+    "CN VII",
+    "neuro",
+    "neuro-w13-12",
+    13,
+    "CN VII"
+   ],
+   [
+    "Ramsay Hunt",
+    "neuro",
+    "neuro-w12-06",
+    12,
+    "Ramsay Hunt"
+   ],
+   [
+    "Bell's palsy",
+    "neuro",
+    "neuro-w12-06",
+    12,
+    "Bell's palsy"
+   ]
+  ],
+  "hy": 1,
+  "tags": [
+   "anatomy"
+  ]
+ },
+ {
+  "qid": "reviews-neuro-Q1",
+  "num": "1",
+  "week": 13,
+  "weekLabel": "Week 13 - Localization, the Spinal Cord, Vision & Neuroradiology",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Cranial Nerve Anatomy and Function",
+  "lectureMeta": "Source: Schulich Reviews - Neurology Review (Hannah Skarnikat 2026; Retage Al Bader 2025), slide 83. Image-only slide, transcribed by hand.",
+  "preamble": null,
+  "stem": "<p>32M makes appointment to see family doctor because of diplopia. He is alert with droopy right eyelid and larger right pupil. Most likely diagnosis?</p><figure><img loading=\"lazy\" src=\"assets/figures/fd6a5536899e.jpg\" alt=\"Photo of the patient's eyes: right upper lid drooping and right pupil larger than the left\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Uncal herniation"
+   },
+   {
+    "letter": "B",
+    "html": "PComm aneurysm"
+   },
+   {
+    "letter": "C",
+    "html": "Horner Syndrome"
+   },
+   {
+    "letter": "D",
+    "html": "Strabismus"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> The deck's notes: dysconjugate gaze, ptosis, blown pupil = CN III palsy; a PComm aneurysm is one of the most common causes of CN III palsy while the patient is awake.</p><p>Horner syndrome gives a constricted, not dilated, pupil with mild ptosis. Uncal herniation also blows the pupil, but the patient would not be alert. (Reasoning on the distractors ours, checked against the Cranial Nerve Anatomy and Function and Neurophthalmology notes.)</p>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "Inherited notes disagree with each other",
+    "html": "<p>The Cranial Nerve Anatomy note lists \"third nerve compression via PCOM aneurysm\", and the Neurophthalmology summary calls the blown pupil compressive. The embedded <em>third nerve palsy</em> page instead lists PComm aneurysm under the pupil-sparing \"down &amp; out\" presentation. The deck's key follows the compressive reading. Check it against this year's lecture.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 12,
+    "n": "06",
+    "t": "Cranial Nerve Anatomy and Function"
+   },
+   {
+    "w": 13,
+    "n": "07",
+    "t": "Neurophthalmology"
+   }
+  ],
+  "noteTerms": [
+   [
+    "CN III palsy",
+    "neuro",
+    "neuro-w13-12",
+    13,
+    "CN III palsy"
+   ],
+   [
+    "Horner syndrome",
+    "neuro",
+    "neuro-w13-07",
+    13,
+    "Horner syndrome"
+   ],
+   [
+    "constricted",
+    "neuro",
+    "neuro-w13-12",
+    13,
+    "Constricted"
+   ]
+  ],
+  "tags": [
+   "anatomy"
+  ]
+ },
+ {
+  "qid": "workbook-neuro-Q138",
+  "num": "138",
+  "week": 14,
+  "weekLabel": "Week 14 - Head Injury, Stroke, Headache, Seizures & Neuroinfections",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-neuro",
+  "sourceLabel": "Workbook · Neurology",
+  "lecture": "Stroke: localization, investigation & prevention",
+  "lectureMeta": "Workbook Q50, Q84, Q102, Q114, Q128-Q130, Q134, Q138. Tests [[03 - Approach to Stroke]].",
+  "preamble": null,
+  "stem": "<p><strong>Where is the lesion likely located in this patient with a stroke presenting with right-sided weakness of the face, arm and leg, but no sensory deficits?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Left primary motor cortex"
+   },
+   {
+    "letter": "B",
+    "html": "Left thalamus"
+   },
+   {
+    "letter": "C",
+    "html": "Left internal capsule"
+   },
+   {
+    "letter": "D",
+    "html": "Left insula"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> <em>From 03 - Approach to Stroke.</em> Weakness of the face, arm and leg together with no sensory symptoms is a <strong>pure motor stroke</strong>, one of the five lacunar syndromes, and <em>10 - Approach to Localization</em> lists pure motor hemiparesis (face = arm = leg) as a subcortical sign. The motor fibres run packed together in the <span class=\"wl\">internal capsule</span>, so one small infarct there weakens all three and spares sensation. Right-sided weakness means a left-sided lesion.</p><ul><li><strong>A</strong>: a cortical lesion big enough to weaken face, arm and leg would also catch the neighbouring sensory cortex and bring cortical signs such as aphasia.</li><li><strong>B</strong>: a thalamic lacune gives the pure <em>sensory</em> stroke, the opposite deficit.</li><li><strong>D</strong>: the insula is not primary motor cortex.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key repaired",
+    "html": "<p>The workbook keyed D, the left insula, on the premise that the left insula moves the left side of the body. That is wrong twice: the left hemisphere moves the right side, and the insula is not motor cortex. The patient's weakness was on the left while every option said left, so no option fit. The stem now gives right-sided weakness, keeping the source's options. 03 - Approach to Stroke: weakness of the face, arm and leg with no sensory loss is the pure motor lacunar stroke, and 10 - Approach to Localization places it subcortically, in the internal capsule. The bank now scores C. Reader report #752.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 14,
+    "n": "03",
+    "t": "Approach to Stroke"
+   }
+  ],
+  "noteTerms": [
+   [
+    "lacunar",
+    "neuro",
+    "neuro-w14-03",
+    14,
+    "Lacunar"
+   ],
+   [
+    "pure motor hemiparesis",
+    "neuro",
+    "neuro-w13-10",
+    13,
+    "Pure motor hemiparesis"
+   ],
+   [
+    "primary motor cortex",
+    "neuro",
+    "neuro-w13-02",
+    13,
+    "primary motor cortex"
+   ]
+  ],
+  "sourceKey": [],
+  "tags": [
+   "anatomy"
+  ]
+ },
+ {
+  "qid": "workbook-neuro-Q100",
+  "num": "100",
+  "week": 14,
+  "weekLabel": "Week 14 - Head Injury, Stroke, Headache, Seizures & Neuroinfections",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-neuro",
+  "sourceLabel": "Workbook · Neurology",
+  "lecture": "Headache",
+  "lectureMeta": "Workbook Q97-Q101. Tests [[06 - Approach to Headache]].",
+  "preamble": null,
+  "stem": "<p><strong>A 75-year-old woman comes to see you in your family practice complaining of a severe headache most severe around her jaws and forehead, with worsening of pain when chewing food. She describes the pain as constant for 2 days now, and was not relieved with aspirin or ibuprofen. You suspect a diagnosis of __________ which is caused by __________ and the most appropriate next step is _________.</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Temporal arteritis, atherosclerosis, high-dose prednisone."
+   },
+   {
+    "letter": "B",
+    "html": "Temporal arteritis, atherosclerosis, high-dose prednisone."
+   },
+   {
+    "letter": "C",
+    "html": "Temporal arteritis, inflammation, high-dose prednisone."
+   },
+   {
+    "letter": "D",
+    "html": "Temporal arteritis, inflammation, high-dose prednisone."
+   },
+   {
+    "letter": "E",
+    "html": "Temporal arteritis, inflammation, biopsy the temporal artery."
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> <strong>Temporal arteritis (<span class=\"wl\">giant cell arteritis</span>) is a vasculitis caused by <em>inflammation</em> of the large and medium arteries of the head</strong> — not atherosclerosis, which rules out A and B. It causes headache <strong>localized around the jaw, temple or cheek, worsened with movement of the jaw</strong> (jaw claudication).</p>\n<p><strong>Why treatment comes before biopsy (the C-vs-E discriminator):</strong> <strong>other arteries such as the ophthalmic artery can be affected, and half of those presenting with the headache of temporal arteritis go on to develop blindness or another vascular catastrophe.</strong> So <strong>high-dose corticosteroids (1 mg/kg/day <span class=\"wl\">prednisone</span>) are required as soon as the diagnosis is <em>suspected</em>, even before confirmatory biopsy results.</strong></p>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "Duplicate options",
+    "html": "<p><strong>Options A and B are verbatim identical, and so are C and D.</strong> The question as printed has only three distinct choices. C and D are equally correct; the key prints C.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 14,
+    "n": "06",
+    "t": "Approach to Headache"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Temporal arteritis",
+    "neuro",
+    "neuro-w14-06",
+    14,
+    "Temporal arteritis"
+   ],
+   [
+    "giant cell arteritis",
+    "neuro",
+    "neuro-w14-06",
+    14,
+    "giant cell arteritis"
+   ],
+   [
+    "jaw claudication",
+    "neuro",
+    "neuro-w14-06",
+    14,
+    "jaw claudication"
+   ],
+   [
+    "ophthalmic artery",
+    "neuro",
+    "neuro-w12-10",
+    12,
+    "Ophthalmic artery"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "hippo-neuro-Q87",
+  "num": "87",
+  "week": 15,
+  "weekLabel": "Week 15 - Brain Tumours, Movement Disorders, Pediatrics, the Eye, the Ear & End of Life",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Brain Tumours, Movement Disorders, Pediatrics & Ophthalmology",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Which of the following are early symptoms associated with increased ICP? Select all that apply.</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Decreased LOC"
+   },
+   {
+    "letter": "B",
+    "html": "Headache"
+   },
+   {
+    "letter": "C",
+    "html": "Nausea and vomiting"
+   },
+   {
+    "letter": "D",
+    "html": "Papilledema"
+   },
+   {
+    "letter": "E",
+    "html": "Cushing response"
+   },
+   {
+    "letter": "F",
+    "html": "Herniation"
+   }
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "E"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answers are A, B, C and E.</strong></p><p><em>From 02 - Brain Tumors (Week 15).</em> Once compensation fails, the lecture lists the symptoms of raised ICP as decreased LOC (pressure on the reticular activating system), headache, nausea and vomiting, and the <strong>Cushing response</strong> (hypertension with reflex bradycardia). It marks only <strong>papilledema</strong> as late.</p><ul><li><strong>D, papilledema</strong> fails: the lecture calls it a late sign.</li><li><strong>F, herniation</strong> fails: it is the end stage of raised ICP, a shift of brain between compartments with cranial nerve palsies, PCA compression and infarction, and death.</li></ul><p>Do not confuse the Cushing response with the full <strong>Cushing's triad</strong> (hypertension, bradycardia and apnea). The lecture places the triad with descending herniation, and it is a late, preterminal sign.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key repaired",
+    "html": "<p>The key stands. 02 - Brain Tumors (Week 15) lists decreased LOC, headache, nausea and vomiting and the Cushing response (hypertension with reflex bradycardia) as symptoms of raised ICP, and marks only papilledema as late. The full Cushing's triad, with apnea, is the late sign, and the lecture puts it with descending herniation. The explanation now separates the two. Reader report #579.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 15,
+    "n": "02",
+    "t": "Brain Tumors"
+   }
+  ],
+  "noteTerms": [
+   [
+    "symptoms of raised ICP",
+    "neuro",
+    "neuro-w15-02",
+    15,
+    "Symptoms of raised ICP"
+   ],
+   [
+    "Cushing response",
+    "neuro",
+    "neuro-w15-02",
+    15,
+    "Cushing response"
+   ],
+   [
+    "descending herniation",
+    "neuro",
+    "neuro-w15-02",
+    15,
+    "Descending herniation"
+   ]
+  ],
+  "sourceKey": [
+   "A",
+   "B",
+   "C",
+   "E"
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "workbook-neuro-Q71",
+  "num": "71",
+  "week": 15,
+  "weekLabel": "Week 15 - Brain Tumours, Movement Disorders, Pediatrics, the Eye, the Ear & End of Life",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-neuro",
+  "sourceLabel": "Workbook · Neurology",
+  "lecture": "Vertigo & the vestibular system",
+  "lectureMeta": "Workbook Q64, Q68, Q70-Q72. Tests [[10 - Vertigo]]. Q70-Q72 are one BPPV case.",
+  "preamble": {
+   "title": "The case",
+   "html": "<p><strong>The case.</strong> A 65-year-old woman presents to your clinic complaining of episodic vertigo over the past three weeks. Her initial episode occurred when she was lying down in bed and rolled over from her right to left side. She stated that the vertigo woke her up and felt like the \"room was spinning.\" The episodes only last for seconds and are aggravated by very specific head movements, such as when looking up to reach for something from her cupboard. She claims the vertigo is associated with nausea but no vomiting.</p>"
+  },
+  "stem": "<p><strong>How would you confirm her diagnosis?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "head MRI"
+   },
+   {
+    "letter": "B",
+    "html": "Dix-Hallpike maneuver"
+   },
+   {
+    "letter": "C",
+    "html": "cranial nerve exam"
+   },
+   {
+    "letter": "D",
+    "html": "audiometry"
+   },
+   {
+    "letter": "E",
+    "html": "tilt table test"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> BPPV is diagnosed on a <strong>positive <span class=\"wl\">Dix-Hallpike maneuver</span></strong>.</p>\n<p><strong>How it is performed:</strong> patient sits upright with legs extended; the <strong>head is rotated 45° to the right</strong>; the clinician helps them <strong>lie back quickly with the head held in ~20° of extension</strong>; the <strong>eyes are observed for about 45 seconds</strong>.</p>\n<p><strong>The characteristic positive finding</strong> is a <strong>direction-specific rotatory <span class=\"wl\">nystagmus</span> with a 2-5 second latency</strong>. The nystagmus is of <strong>limited duration (15-20 seconds)</strong>, <strong>reverses direction when the patient sits up</strong>, and is <strong>fatiguable</strong> — repeated testing produces less and less nystagmus.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 15,
+    "n": "10",
+    "t": "Vertigo"
+   }
+  ],
+  "noteTerms": [
+   [
+    "BPPV",
+    "neuro",
+    "neuro-w15-10",
+    15,
+    "BPPV"
+   ],
+   [
+    "Dix-Hallpike",
+    "neuro",
+    "neuro-w15-10",
+    15,
+    "Dix-Hallpike"
+   ],
+   [
+    "nystagmus",
+    "neuro",
+    "neuro-w15-10",
+    15,
+    "nystagmus"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "hippo-neuro-Q97",
+  "num": "97",
+  "week": 15,
+  "weekLabel": "Week 15 - Brain Tumours, Movement Disorders, Pediatrics, the Eye, the Ear & End of Life",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Hearing, Vertigo & Neurology in Medical Illness",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>A 2-year old boy is brought into your family practice clinic for the well baby visit. You noticed the following image when checking his eyes with the ophthalmoscope. What is the most appropriate next step?</strong></p><figure><img loading=\"lazy\" alt=\"A young child's eyes: the pupil of his right eye reflects white, the left a normal red\" src=\"assets/figures/bad74e027d9e.jpg\"></figure><ol class=\"match-items\"><li>Make an urgent referral to ophthalmology</li><li>Start topical steroid eyedrops immediately</li><li>Ask parents for previous close-up shots of the eyes for comparison</li><li>Refer to optometry for a more extensive eye exam</li><li>Provide parents with reassurance that this is a self limiting condition and their son will grow out of it</li><li>Try ophthalmoscope from an different angle and reassess</li></ol>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "i, ii, vi"
+   },
+   {
+    "letter": "B",
+    "html": "i, iii"
+   },
+   {
+    "letter": "C",
+    "html": "ii, iv, v"
+   },
+   {
+    "letter": "D",
+    "html": "v, vi"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong> The photo shows leukocoria, a white reflex, in the right eye. <em>08 - Pediatric Ophthalmology</em> (Week 15): a white reflex is retinoblastoma until proven otherwise, so refer to ophthalmology urgently (i), and ask the family to bring old photographs (iii). A physiologic white reflex, from light about 15° off axis catching the optic nerve head, is not dismissed without referral and a full eye exam, so reassurance (v) and re-checking from another angle (vi) are wrong. Topical steroids (ii) are not a primary care treatment for this, and optometry (iv) delays the urgent referral.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Re-filed",
+    "html": "<p>The photo was missing; it is restored from the source's Week 16 questions. The question tests the red reflex, not MAiD: 08 - Pediatric Ophthalmology (Week 15) teaches leukocoria as retinoblastoma until proven otherwise, immediate referral, and asking the family for old photographs, and says a physiologic white reflex is not dismissed without a full eye exam. Re-filed to Week 15 with that lecture; key unchanged. Reader reports #477, #476.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 15,
+    "n": "08",
+    "t": "Pediatric Ophthalmology"
+   }
+  ],
+  "noteTerms": [
+   [
+    "retinoblastoma",
+    "neuro",
+    "neuro-w15-08",
+    15,
+    "Retinoblastoma"
+   ],
+   [
+    "physiologic white reflex",
+    "neuro",
+    "neuro-w15-08",
+    15,
+    "Physiologic white reflex"
+   ],
+   [
+    "optic nerve head",
+    "neuro",
+    "neuro-w15-08",
+    15,
+    "optic nerve head"
+   ],
+   [
+    "Topical steroids",
+    "msk",
+    "msk-w11-06",
+    11,
+    "topical steroid"
+   ],
+   [
+    "urgent referral",
+    "neuro",
+    "neuro-w15-07",
+    15,
+    "Urgent referral"
+   ]
+  ],
+  "sourceKey": [
+   "B"
+  ],
+  "refiled": {
+   "from": {
+    "week": 16,
+    "review": [
+     {
+      "w": 16,
+      "n": "01",
+      "t": "The Dying Patient and MAiD"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "qid": "reviews-neuro-Q61",
+  "num": "61",
+  "week": 14,
+  "weekLabel": "Week 14 - Head Injury, Stroke, Headache, Seizures & Neuroinfections",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Approach to Seizures",
+  "lectureMeta": "Source: upper-year practice set for Year 2 neuro, Q10.",
+  "preamble": null,
+  "stem": "<p>A 28-year-old woman has a 90-second episode of staring with lip-smacking and picking at her clothes. She is confused for about 10 minutes afterward with no memory of the event. On a later occasion her family describes the same start followed by stiffening and jerking of all four limbs. If epilepsy is confirmed, which classification and first-line long-term agent are correct?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Automatism focal seizure progressing to generalized clonic seizure; ethosuximide."
+   },
+   {
+    "letter": "B",
+    "html": "Focal aware seizure; no treatment is needed."
+   },
+   {
+    "letter": "C",
+    "html": "Focal impaired-awareness seizure, evolving to bilateral tonic-clonic; lamotrigine."
+   },
+   {
+    "letter": "D",
+    "html": "Focal impaired-awareness seizure, evolving to bilateral tonic-clonic; Valproate."
+   },
+   {
+    "letter": "E",
+    "html": "Generalized tonic-clonic seizure; valproate."
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> Staring, lip-smacking and picking at clothes with impaired awareness, and later bilateral convulsions from the same start, is a <strong>focal impaired-awareness seizure</strong> with automatisms <strong>evolving to bilateral tonic-clonic</strong>. Long-term first line for focal seizures is <strong>lamotrigine</strong>.</p><ul><li><strong>A</strong>: the seizure begins focally, and ethosuximide is for absence seizures.</li><li><strong>B</strong>: awareness was impaired, and a seizure that evolves to bilateral tonic-clonic needs treatment.</li><li><strong>D</strong>: right classification, but valproate is first line for generalized seizures, and it is the worst teratogen for a 28-year-old woman; lamotrigine is the safer choice.</li><li><strong>E</strong>: the onset is focal, not generalized.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Corrected from the source",
+    "html": "<p>Option A read \"colonic\" for clonic, and option D was labelled \"D:\". The source explanation called A and D generalized-onset patterns, but D is the same focal classification with valproate; the explanation now says why lamotrigine is preferred, following the Approach to Seizures lecture.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 14,
+    "n": "08",
+    "t": "Approach to Seizures"
+   }
+  ],
+  "noteTerms": [
+   [
+    "impaired awareness",
+    "neuro",
+    "neuro-w14-08",
+    14,
+    "impaired awareness"
+   ],
+   [
+    "focal seizures",
+    "neuro",
+    "neuro-w14-11",
+    14,
+    "Focal seizures"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "reviews-neuro-Q64",
+  "num": "64",
+  "week": 15,
+  "weekLabel": "Week 15 - Brain Tumours, Movement Disorders, Pediatrics, the Eye, the Ear & End of Life",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Movement Disorders",
+  "lectureMeta": "Source: upper-year practice set for Year 2 neuro, Q14.",
+  "preamble": null,
+  "stem": "<p>A 66-year-old man has a right-hand rest tremor, slowness getting out of a chair and reduced arm swing. On the pull test he needs three steps to regain his balance. Levodopa/carbidopa is started and helps. Which statement is correct?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Dopamine itself is given because it crosses the blood-brain barrier, and carbidopa increases its central uptake."
+   },
+   {
+    "letter": "B",
+    "html": "His rigidity is velocity-dependent, like spasticity."
+   },
+   {
+    "letter": "C",
+    "html": "A rest tremor in this disease is expected to be symmetric and worse with action."
+   },
+   {
+    "letter": "D",
+    "html": "Levodopa is the precursor of dopamine and carbidopa blocks its peripheral breakdown; the drug should not be stopped suddenly, and dyskinesias such as athetosis or dystonia can emerge as side effects."
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong> <strong>Levodopa</strong> is the dopamine precursor that crosses the blood-brain barrier, and <strong>carbidopa</strong> blocks its peripheral breakdown. It must not be stopped suddenly, and dyskinesias can emerge.</p><ul><li><strong>A</strong>: dopamine itself does not cross the blood-brain barrier.</li><li><strong>B</strong>: parkinsonian rigidity is velocity independent; spasticity is velocity dependent.</li><li><strong>C</strong>: the tremor of Parkinson disease is asymmetric and at rest.</li></ul>",
+  "flags": [],
+  "review": [
+   {
+    "w": 15,
+    "n": "03",
+    "t": "Movement Disorders"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Levodopa",
+    "neuro",
+    "neuro-w15-03",
+    15,
+    "Levodopa"
+   ],
+   [
+    "dyskinesias",
+    "neuro",
+    "neuro-w15-03",
+    15,
+    "dyskinesias"
+   ]
+  ]
+ }
+]

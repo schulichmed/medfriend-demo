@@ -1,0 +1,70 @@
+{
+ "cols": {
+  "lhb": {
+   "head": "Long head of biceps overuse, then tear",
+   "pres": [
+    "t",
+    "**Bicipital groove** tender",
+    "Worse flexing, forearm supinated",
+    "**Tear:** weakness, visible defect"
+   ],
+   "inv": [
+    "w",
+    "**First:** clinical exam",
+    "**Unclear:** ultrasound"
+   ],
+   "tx": [
+    "ok",
+    "**First:** educate, most improve",
+    "**Active physio**, rest from overhead",
+    "**Refractory:** surgery"
+   ]
+  },
+  "rc": {
+   "head": "Cuff tendinopathy or subacromial bursitis",
+   "pres": [
+    "t",
+    "Sits **right beside** the biceps tendon"
+   ],
+   "inv": [
+    "w",
+    "**Ultrasound:** cuff and bursa at once"
+   ],
+   "tx": [
+    "w",
+    "Manage as shoulder cuff disease"
+   ]
+  },
+  "slap": {
+   "head": "Superior labral tear",
+   "pres": [
+    "t",
+    "**Biceps starts on the labrum**"
+   ],
+   "inv": [
+    "w",
+    "**Suspected:** MR arthrogram"
+   ],
+   "tx": [
+    "w",
+    "Not covered in this lecture"
+   ]
+  },
+  "ref": {
+   "head": "Arthritis or pain referred from elsewhere",
+   "pres": [
+    "t",
+    "**C4 or C5:** shoulder pain",
+    "**C8:** hand symptoms, less likely"
+   ],
+   "inv": [
+    "w",
+    "Look at **neck facets** and **viscera**"
+   ],
+   "tx": [
+    "w",
+    "Treat by the source: shoulder or neck"
+   ]
+  }
+ }
+}

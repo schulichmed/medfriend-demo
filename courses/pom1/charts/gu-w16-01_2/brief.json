@@ -1,0 +1,73 @@
+{
+ "cols": {
+  "sc": {
+   "head": "Uncomplicated bladder infection",
+   "who": [
+    "t",
+    "**Bladder symptoms only**"
+   ],
+   "inv": [
+    "w",
+    "**Women:** no culture",
+    "**Men:** always culture"
+   ],
+   "tx": [
+    "ok",
+    "**Nitrofurantoin** 5 days",
+    "**Or fosfomycin** once",
+    "**Or TMP-SMX** 3 days"
+   ]
+  },
+  "cc": {
+   "head": "UTI with a complicating factor",
+   "who": [
+    "t",
+    "**Fever**, flank pain",
+    "**Immunosuppressed**, poor diabetes control"
+   ],
+   "inv": [
+    "w",
+    "**Urine culture**"
+   ],
+   "tx": [
+    "warn",
+    "**Mild:** 7 days",
+    "**Severe:** 14 days",
+    "**Not improving:** IV antibiotics"
+   ]
+  },
+  "rc": {
+   "head": "Keeps coming back",
+   "who": [
+    "t",
+    "**2 in 6 months** or 3 in 12 months"
+   ],
+   "inv": [
+    "w",
+    "**Over 2 weeks:** reinfection, new organism",
+    "**Under 2 weeks:** relapse, same organism"
+   ],
+   "tx": [
+    "ok",
+    "**Prevent:** drink more water",
+    "**Re-treat:** new drug or longer course"
+   ]
+  },
+  "ab": {
+   "head": "Bacteria but no symptoms",
+   "who": [
+    "t",
+    "**No urinary symptoms**, often older"
+   ],
+   "inv": [
+    "bad",
+    "**Do not test** for confusion or falls"
+   ],
+   "tx": [
+    "warn",
+    "**Do not treat**",
+    "**Except:** pregnancy, urologic procedure"
+   ]
+  }
+ }
+}

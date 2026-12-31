@@ -1,0 +1,68 @@
+{
+ "cols": {
+  "coc": {
+   "head": "Gram-negative cocci",
+   "org": [
+    "t",
+    "**Neisseria:** gonorrhoeae, meningitidis",
+    "**Moraxella**"
+   ]
+  },
+  "ana": {
+   "head": "Anaerobic rods of gut and mouth",
+   "org": [
+    "t",
+    "**Bacteroides fragilis**",
+    "**Fusobacterium**, Prevotella"
+   ]
+  },
+  "ng": {
+   "head": "Fastidious rods",
+   "org": [
+    "t",
+    "**Haemophilus influenzae**",
+    "**Legionella pneumophila**"
+   ]
+  },
+  "oxp": {
+   "head": "Oxidase positive rods",
+   "org": [
+    "t",
+    "**Ferments glucose:** Vibrio cholerae",
+    "**Non-fermenters:** Bordetella, Campylobacter"
+   ]
+  },
+  "lac": {
+   "head": "Oxidase negative, ferments lactose",
+   "org": [
+    "t",
+    "**E. coli**, Klebsiella, Enterobacter",
+    "**O157:H7:** bloody diarrhea, HUS"
+   ]
+  },
+  "nlf": {
+   "head": "Oxidase negative, no lactose",
+   "org": [
+    "t",
+    "**Salmonella typhi**, Shigella, Yersinia",
+    "**Invade** the gut: colitis"
+   ]
+  },
+  "afb": {
+   "head": "Acid-fast rods",
+   "org": [
+    "t",
+    "**TB complex:** M. tuberculosis, bovis",
+    "**Rapid:** M. abscessus, fortuitum",
+    "**Slow:** M. avium, kansasii, marinum",
+    "**Test:** AFB stain, culture, PCR"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "w",
+   "**Grows:** oxidase test, then lactose"
+  ]
+ ]
+}

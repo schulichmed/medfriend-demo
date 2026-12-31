@@ -1,0 +1,326 @@
+{
+  "siteName": "MedFriend",
+  "tagline": "Lecture notes, practice questions, clinical skills and pattern trainers in one place, kept current by the students who use them.",
+  "contact": "you@example.org",
+  "reportUrl": "",
+  "disclaimer": "Unofficial and student-run. Not reviewed by faculty and not medical advice.",
+  "notice": {
+    "title": "This is a demo",
+    "text": "Made to be customized by other schools and groups. It is not the live MedFriend site."
+  },
+  "indexed": false,
+  "mascot": "mascot.webp",
+  "timeZone": "America/Toronto",
+  "dailyStart": "2027-01-01",
+  "courses": [
+    {
+      "slug": "fom",
+      "short": "FoM",
+      "name": "Foundations of Medicine",
+      "year": "Year 1",
+      "accent": "#4f2683",
+      "blocks": [
+        {
+          "slug": "b1",
+          "name": "Principles & Development",
+          "weeks": "1–4",
+          "blurb": "Weeks 1 to 4: what a physician actually does, the ethics and epidemiology underneath it, then cells and tissues, genetics and the newborn, and the health of children and adolescents.",
+          "accent": "#8a5320"
+        },
+        {
+          "slug": "b2",
+          "name": "Regulation, Neoplasia & Aging",
+          "weeks": "5–8",
+          "blurb": "Weeks 5 to 8: how the body holds its fluids and pressure steady, what goes wrong when growth stops obeying, how ageing changes the encounter, and the pharmacology that runs underneath all of it.",
+          "accent": "#2f6b4f"
+        },
+        {
+          "slug": "b3",
+          "name": "Hematology",
+          "weeks": "9–12",
+          "blurb": "Weeks 9 to 12: the anemias, then bleeding and clotting, then the white cells and the malignancies that arise from them, ending in lymphoma and myeloma.",
+          "accent": "#9c2b2b"
+        },
+        {
+          "slug": "b4",
+          "name": "Infection & Immunity",
+          "weeks": "13–15",
+          "blurb": "Weeks 13 to 15: fever and the microbes behind it, how infection travels and what is used against it, and what happens when the immune system is absent, overreacting, or turned on its owner.",
+          "accent": "#3d4f8f"
+        }
+      ],
+      "families": [
+        {
+          "key": "meds2024",
+          "name": "Meds 2024 bank",
+          "tip": "Class of 2024 bank, mostly faculty-edited"
+        },
+        {
+          "key": "new",
+          "name": "Meds 2025",
+          "tip": "Meds 2025 volunteers' bank, not faculty-checked"
+        },
+        {
+          "key": "workbook",
+          "name": "Pre-Clerkship Workbook",
+          "tip": "Handed-down peer bank; key has errors"
+        },
+        {
+          "key": "reviews",
+          "name": "Schulich Reviews",
+          "tip": "Upper-year exam review sessions"
+        }
+      ]
+    },
+    {
+      "slug": "pom1",
+      "short": "PoM 1",
+      "name": "Principles of Medicine 1",
+      "year": "Year 1",
+      "accent": "#6b3fb8",
+      "blocks": [
+        {
+          "slug": "cardio",
+          "name": "Cardiology",
+          "weeks": "1–5",
+          "blurb": "Weeks 1 to 5: the heart as an electrical system and as a pump, then the valves and the sounds they make, the coronary arteries and what happens when one closes, failure and hypertension, and the rhythms.",
+          "accent": "#9c2b2b"
+        },
+        {
+          "slug": "resp",
+          "name": "Respirology",
+          "weeks": "6–8",
+          "blurb": "Weeks 6 to 8: how air gets in and out and how gas crosses, what obstructs and what stiffens, then the infections, the nodules and the pleura.",
+          "accent": "#2f6b8f",
+          "imaging": {
+            "resp-w7-07": [
+              "Chest imaging",
+              "../pom2/xray/#/resp"
+            ]
+          }
+        },
+        {
+          "slug": "ent",
+          "name": "Ear, Nose & Throat",
+          "weeks": "9",
+          "blurb": "Week 9, one week on its own: the anatomy of the neck, the masses found in it at every age, and the infections that fill it.",
+          "accent": "#7a4a9c"
+        },
+        {
+          "slug": "gi",
+          "name": "Gastroenterology",
+          "weeks": "10–13",
+          "blurb": "Weeks 10 to 13: the gut from mouth to anus - motility and acid, then absorption and the inflamed bowel, then the liver, biliary tree and pancreas, ending on the acute abdomen.",
+          "accent": "#2f6b4f"
+        },
+        {
+          "slug": "gu",
+          "name": "Nephrology & Urology",
+          "weeks": "14–17",
+          "blurb": "Weeks 14 to 17: the nephron and the electrolytes it sets, then failing kidneys acute and chronic, then the urinary tract - infection, obstruction, cancer and stones.",
+          "accent": "#8a5320"
+        }
+      ],
+      "families": [
+        {
+          "key": "meds2024",
+          "name": "Meds 2024 bank",
+          "tip": "Class of 2024 bank, partly faculty-reviewed"
+        },
+        {
+          "key": "new",
+          "name": "Meds 2025",
+          "tip": "Meds 2025 volunteers' bank, not faculty-checked"
+        },
+        {
+          "key": "workbook",
+          "name": "Pre-Clerkship Workbook",
+          "tip": "Handed-down peer bank; key has errors"
+        },
+        {
+          "key": "reviews",
+          "name": "Schulich Reviews",
+          "tip": "Upper-year exam review sessions"
+        }
+      ]
+    },
+    {
+      "slug": "pom2",
+      "short": "PoM 2",
+      "name": "Principles of Medicine 2",
+      "year": "Year 2",
+      "accent": "#7a3fb0",
+      "blocks": [
+        {
+          "slug": "endo",
+          "name": "Endocrinology",
+          "weeks": "1–3",
+          "blurb": "Diabetes and endocrine pharmacology, thyroid, parathyroid and bone, adrenal, pituitary, puberty and growth.",
+          "accent": "#0d6154"
+        },
+        {
+          "slug": "repro",
+          "name": "Reproduction",
+          "weeks": "4–6",
+          "blurb": "Gynecology and contraception, pregnancy and antenatal care, labour, the puerperium and the newborn.",
+          "accent": "#8c3566"
+        },
+        {
+          "slug": "msk",
+          "name": "Musculoskeletal",
+          "weeks": "7–11",
+          "blurb": "Spine and shoulder girdle, the upper limb, hip and knee, ankle and foot, arthritis, fractures and pediatric orthopedics.",
+          "accent": "#2f5d7c"
+        },
+        {
+          "slug": "neuro",
+          "name": "Neurology",
+          "weeks": "12–15",
+          "blurb": "Neuroanatomy and the cranial nerves, localization and the spinal cord, stroke, seizures, tumours, movement disorders, the eye and the ear.",
+          "accent": "#4b3f96"
+        },
+        {
+          "slug": "psych",
+          "name": "Psychiatry",
+          "weeks": "17–20",
+          "blurb": "Mood disorders and antidepressants, anxiety and personality, psychosis and eating disorders, sleep, delirium and cognition.",
+          "accent": "#175f6e"
+        }
+      ],
+      "families": [
+        {
+          "key": "reviews",
+          "name": "Schulich Reviews",
+          "tip": "Upper-year exam review sessions"
+        },
+        {
+          "key": "hipponotes",
+          "name": "HippoNotes",
+          "tip": "Meds 2025 peer bank; check the key"
+        },
+        {
+          "key": "workbook",
+          "name": "Pre-Clerkship Workbook",
+          "tip": "Handed-down peer bank; key has errors"
+        },
+        {
+          "key": "extracases",
+          "name": "Extra case-based learning",
+          "tip": "Small-group (DSSG) and in-class cases"
+        }
+      ]
+    },
+    {
+      "slug": "t2c",
+      "short": "T2C",
+      "name": "Transition to Clerkship",
+      "year": "Year 2",
+      "accent": "#3a2a6e",
+      "blocks": [
+        {
+          "slug": "peds",
+          "name": "Pediatrics",
+          "weeks": "1–2",
+          "blurb": "Weeks 1 and 2: prescribing for a child, the acute asthma exacerbation, and the developmental surveillance that runs under every well-child visit.",
+          "accent": "#0f6b6b"
+        },
+        {
+          "slug": "surg",
+          "name": "Surgery",
+          "weeks": "3–4",
+          "blurb": "Weeks 3 and 4: the GI bleed from anatomy to disposition, then the paperwork that surgery actually runs on - perioperative care, the OR note, admission orders and a courteous consult.",
+          "accent": "#7a4a9c"
+        },
+        {
+          "slug": "psych",
+          "name": "Psychiatry, Palliative & Geriatrics",
+          "weeks": "5–6",
+          "blurb": "Weeks 5 and 6: psychiatry on the wards, then delirium, the palliative emergencies, and managing pain and dyspnea at the end of life.",
+          "accent": "#2f6b4f"
+        },
+        {
+          "slug": "em",
+          "name": "Emergency Medicine",
+          "weeks": "7",
+          "blurb": "Week 7, and the largest block here by some way: resuscitation and shock, cardiac arrest, trauma and ATLS, toxicology - and a 37-question ER practice test sat as one paper.",
+          "accent": "#a83232"
+        },
+        {
+          "slug": "fmob",
+          "name": "Family Medicine & Obstetrics",
+          "weeks": "8–9",
+          "blurb": "Weeks 8 and 9: family medicine and obstetrics. The thinnest block in the bank - eight questions between two rotations - and the gap is left visible rather than padded.",
+          "accent": "#8a5320"
+        },
+        {
+          "slug": "dermim",
+          "name": "Dermatology & Internal Medicine",
+          "weeks": "10–13",
+          "blurb": "Weeks 10 to 13: the dermatology rotation, then internal medicine - the last two rotations before clerkship proper.",
+          "accent": "#35608f"
+        }
+      ],
+      "families": [
+        {
+          "key": "hipponotes",
+          "name": "HippoNotes",
+          "tip": "Meds 2025 peer bank; check the key"
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "name": "Clinical Skills",
+      "when": "Alongside every course",
+      "links": [
+        [
+          "Histories",
+          "clinical-skills/history.html",
+          "history interview"
+        ],
+        [
+          "Physical exams",
+          "clinical-skills/exam.html",
+          "osce exam"
+        ],
+        [
+          "Ultrasound",
+          "clinical-skills/ultrasound.html",
+          "pocus"
+        ],
+        [
+          "OSCE prep",
+          "clinical-skills/osce.html",
+          "osce stations"
+        ]
+      ]
+    },
+    {
+      "name": "Pattern Recognition",
+      "when": "Trainers",
+      "links": [
+        [
+          "Chest imaging",
+          "pom2/xray/",
+          "xray x-ray radiology ct films chest"
+        ],
+        [
+          "ECG",
+          "pom2/ecg/",
+          "ekg rhythm arrhythmia"
+        ],
+        [
+          "Auscultation",
+          "pom2/auscultation/",
+          "heart lung sounds murmur stethoscope"
+        ],
+        [
+          "Daily Dx",
+          "dailydx/",
+          "daily diagnosis puzzle case"
+        ]
+      ]
+    }
+  ]
+}

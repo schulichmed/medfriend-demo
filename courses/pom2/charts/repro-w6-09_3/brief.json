@@ -1,0 +1,114 @@
+{
+ "cols": {
+  "res": {
+   "head": "Help the newborn breathe",
+   "clue": [
+    "t",
+    "**Term**, good tone, crying? Routine care",
+    "**If not:** warm, dry, stimulate, airway"
+   ],
+   "inv": [
+    "bad",
+    "**Apnea, gasping, HR < 100:** ventilate",
+    "**Laboured or blue:** oximeter, O₂, CPAP"
+   ],
+   "tx": [
+    "ok",
+    "**Goal:** chest rise, HR > 100",
+    "**Sats 85–95%** by 10 min is enough"
+   ]
+  },
+  "resp": {
+   "head": "Grunting, working to breathe",
+   "clue": [
+    "t",
+    "**TTN:** term cesarean, improves",
+    "**RDS:** preterm, worsens to day 3–4",
+    "**Stressed baby:** meconium, pneumonia"
+   ],
+   "inv": [
+    "t",
+    "**TTN:** fluid in fissures",
+    "**RDS:** ground glass, low volume",
+    "**Patchy:** meconium or pneumonia",
+    "**Black rim:** pneumothorax"
+   ],
+   "tx": [
+    "bad",
+    "**Pneumonia** or septic risk: treat as sepsis"
+   ]
+  },
+  "cold": {
+   "head": "Low temperature: newborns cannot shiver",
+   "clue": [
+    "t",
+    "**Wet, naked**, little fat"
+   ],
+   "inv": [
+    "w",
+    "**Burns glucose:** check sugar"
+   ],
+   "tx": [
+    "ok",
+    "**Dry**, wrap, hat, warm room",
+    "**< 1500 g:** incubator"
+   ]
+  },
+  "glu": {
+   "head": "Low blood sugar",
+   "clue": [
+    "t",
+    "**Jittery**, lethargic, poor feeding",
+    "**Risk:** small, large, preterm, diabetes"
+   ],
+   "inv": [
+    "t",
+    "**Glucose** 2 h after first feed",
+    "**Goal ≥ 2.6** mmol/L"
+   ],
+   "tx": [
+    "bad",
+    "**Symptoms:** IV dextrose now",
+    "**Well:** feed early and often"
+   ]
+  },
+  "sep": {
+   "head": "Serious infection, subtle signs",
+   "clue": [
+    "t",
+    "**Temperature** low or high, apnea",
+    "**Mottled**, poor feeding, floppy",
+    "**Risk:** chorioamnionitis, GBS, long rupture"
+   ],
+   "inv": [
+    "bad",
+    "**Unwell or preterm:** full cultures, CSF",
+    "**Well with risks:** observe 24 h"
+   ],
+   "tx": [
+    "bad",
+    "**Ampicillin + gentamicin** at once",
+    "**Add acyclovir** for HSV"
+   ]
+  },
+  "jaun": {
+   "head": "Yellow skin",
+   "clue": [
+    "bad",
+    "**Red flag:** first 24 h, > 2 weeks",
+    "**Red flag:** unwell or high direct bilirubin"
+   ],
+   "inv": [
+    "t",
+    "**Bilirubin** on every baby at 24 h",
+    "**Red flag:** DAT, blood groups, Hb"
+   ],
+   "tx": [
+    "ok",
+    "**Phototherapy**, treat cause",
+    "**Failing:** IVIG or exchange transfusion",
+    "**Untreated:** kernicterus"
+   ]
+  }
+ }
+}

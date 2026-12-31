@@ -1,0 +1,95 @@
+{
+ "cols": {
+  "safe": {
+   "head": "Pregnancy: most drugs are probably safe",
+   "clue": [
+    "w",
+    "**Untreated** asthma, epilepsy, depression harms"
+   ],
+   "inv": [
+    "w",
+    "**Baseline** malformation risk: 2–4%",
+    "**Drugs** cause very few (~1%)"
+   ],
+   "tx": [
+    "ok",
+    "**Treat:** fewest drugs, lowest amount",
+    "**Caution:** newer drugs"
+   ]
+  },
+  "terat": {
+   "head": "Pregnancy: known major teratogens",
+   "clue": [
+    "bad",
+    "**Isotretinoin**, thalidomide, valproate",
+    "**Mycophenolate**, methotrexate, warfarin",
+    "**Lithium** (Ebstein), ACE inhibitors, ARBs",
+    "**Carbamazepine:** neural tube defect"
+   ],
+   "inv": [
+    "w",
+    "**SSRIs:** risk uncertain",
+    "**Statins:** probably a myth"
+   ],
+   "tx": [
+    "ok",
+    "**Planning:** switch first",
+    "**e.g.** mycophenolate to azathioprine",
+    "**Exposed:** counsel on timing and dose"
+   ]
+  },
+  "rid": {
+   "head": "Breastfeeding: most drugs are usually safe",
+   "clue": [
+    "w",
+    "**Enters milk:** fat-soluble, not protein-bound",
+    "**Large** (insulin, heparin) stays out"
+   ],
+   "inv": [
+    "w",
+    "**Relative infant dose < 10%:** safe",
+    "**Slow** infant clearance: accumulates"
+   ],
+   "tx": [
+    "ok",
+    "**Continue** the drug and breastfeeding"
+   ]
+  },
+  "ci": {
+   "head": "Breastfeeding: drugs to avoid",
+   "clue": [
+    "bad",
+    "**Atenolol**",
+    "**Cancer drugs**, radioactive iodine",
+    "**Cocaine**, heroin"
+   ],
+   "inv": [
+    "warn",
+    "**Atenolol:** slow heart, cyanosis in baby",
+    "**Caution:** lithium, amiodarone"
+   ],
+   "tx": [
+    "bad",
+    "**Do not** use while breastfeeding"
+   ]
+  },
+  "soc": {
+   "head": "Alcohol, tobacco, cannabis, coffee",
+   "clue": [
+    "w",
+    "**Alcohol** does not increase milk"
+   ],
+   "inv": [
+    "warn",
+    "**Alcohol:** wait ≥ 2 h before feeding",
+    "**Tobacco:** SIDS, not near the baby"
+   ],
+   "tx": [
+    "ok",
+    "**Coffee:** fine",
+    "**Cannabis:** encourage quitting"
+   ]
+  }
+ },
+ "style": "tree"
+}

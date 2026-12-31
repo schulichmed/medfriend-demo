@@ -1,0 +1,144 @@
+{
+ "cols": {
+  "srd": {
+   "head": "46,XY: cannot make DHT",
+   "pres": [
+    "t",
+    "**Birth:** ambiguous genitalia",
+    "**Puberty:** some virilising, sparse hair"
+   ],
+   "inv": [
+    "t",
+    "**hCG stimulation test**",
+    "**Testosterone:DHT ratio high**"
+   ],
+   "cause": [
+    "w",
+    "**Autosomal recessive**"
+   ],
+   "tx": [
+    "w",
+    "**Many raised female** identify as male"
+   ]
+  },
+  "ais": {
+   "head": "46,XY: androgen receptor fails",
+   "pres": [
+    "t",
+    "**Complete:** female, breasts, no periods",
+    "**Incomplete:** ambiguous, gynecomastia"
+   ],
+   "inv": [
+    "t",
+    "**Androgen receptor DNA test**",
+    "**Testosterone and DHT** both high"
+   ],
+   "cause": [
+    "w",
+    "**X-linked recessive**"
+   ],
+   "tx": [
+    "w",
+    "**Complete:** identify as female"
+   ]
+  },
+  "oxy": {
+   "head": "46,XY: testis or androgen synthesis fails",
+   "pres": [
+    "t",
+    "**Dysgenesis:** female, streak gonads",
+    "**No puberty:** no breasts or menses"
+   ],
+   "inv": [
+    "t",
+    "**Dysgenesis:** LH + FSH high"
+   ],
+   "cause": [
+    "w",
+    "**Gonadal dysgenesis**, Leydig hypoplasia",
+    "**Enzyme** or AMH defect"
+   ],
+   "tx": [
+    "warn",
+    "**Dysgenesis:** discuss gonadectomy"
+   ]
+  },
+  "sw": {
+   "head": "46,XX CAH with salt loss, most severe",
+   "pres": [
+    "bad",
+    "**Girl:** virilised",
+    "**Boy:** looks normal",
+    "**Crisis** at 1-3 weeks: vomiting, shock"
+   ],
+   "inv": [
+    "t",
+    "**17-OHP high**",
+    "**Na low, K high**, low glucose"
+   ],
+   "cause": [
+    "w",
+    "**CYP21A2:** under 1% activity",
+    "**Cortisol, aldosterone low**, androgen high"
+   ],
+   "tx": [
+    "bad",
+    "**Crisis:** saline + IV hydrocortisone",
+    "**Life:** hydrocortisone + fludrocortisone",
+    "**Stress:** more steroid"
+   ]
+  },
+  "sv": {
+   "head": "46,XX CAH without salt loss",
+   "pres": [
+    "t",
+    "**Girl:** virilised",
+    "**No** significant salt loss"
+   ],
+   "inv": [
+    "t",
+    "**17-OHP high**"
+   ],
+   "cause": [
+    "w",
+    "**21-hydroxylase** 1-5% activity",
+    "**Cortisol low**, androgen high"
+   ],
+   "tx": [
+    "ok",
+    "**Hydrocortisone for life** + fludrocortisone",
+    "**Stress:** more steroid"
+   ]
+  },
+  "oxx": {
+   "head": "46,XX virilised, not CAH",
+   "pres": [
+    "t",
+    "**Virilised** girl"
+   ],
+   "inv": [
+    "w",
+    "**Labs** by your differential"
+   ],
+   "cause": [
+    "t",
+    "**Tumour:** ovary or adrenal",
+    "**Mother:** tumour or androgen drugs"
+   ],
+   "tx": [
+    "w",
+    "**Ask:** maternal health and drugs"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "w",
+   "**46,XY:** testosterone, DHT, receptor"
+  ],
+  [
+   "t",
+   "**CAH:** 21-hydroxylase in about 95%"
+  ]
+ ]
+}

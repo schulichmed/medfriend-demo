@@ -1,0 +1,108 @@
+{
+ "cols": {
+  "b12": {
+   "head": "Megaloblastic with nerve signs",
+   "clue": [
+    "t",
+    "**Neuro:** proprioception, cognition",
+    "**Pernicious anemia**, ileal resection, vegan"
+   ],
+   "inv": [
+    "w",
+    "**Low B12**, MMA + homocysteine high",
+    "**Antibody** workup"
+   ],
+   "tx": [
+    "ok",
+    "**IM cobalamin** daily or oral 1 mg"
+   ]
+  },
+  "fol": {
+   "head": "Megaloblastic, no nerve signs",
+   "clue": [
+    "t",
+    "**No neuro signs**, glossitis",
+    "**Alcohol**, anticonvulsants, pregnancy"
+   ],
+   "inv": [
+    "w",
+    "**Homocysteine high only**"
+   ],
+   "tx": [
+    "ok",
+    "**Oral folate** 1-5 mg",
+    "**Pregnancy:** 0.4 mg to prevent"
+   ]
+  },
+  "liv": {
+   "head": "Extra lipid in the membrane",
+   "clue": [
+    "t",
+    "**Alcohol** or liver disease"
+   ],
+   "inv": [
+    "w",
+    "**Round** macrocytes, target cells",
+    "**Neutrophils normal**"
+   ],
+   "tx": [
+    "ok",
+    "**Stop alcohol**, treat liver",
+    "**Replace** deficiencies"
+   ]
+  },
+  "ret": {
+   "head": "Marrow compensating",
+   "clue": [
+    "t",
+    "**Bleeding** or hemolysis"
+   ],
+   "inv": [
+    "w",
+    "**Reticulocytes high**"
+   ],
+   "tx": [
+    "ok",
+    "**Treat** the bleed or hemolysis"
+   ]
+  },
+  "ps": {
+   "head": "False: clumps counted as big cells",
+   "clue": [
+    "t",
+    "**Myeloma:** rouleaux",
+    "**Cold agglutinins:** clumping"
+   ],
+   "inv": [
+    "w",
+    "**MCV falsely high**"
+   ],
+   "tx": [
+    "w",
+    "**Not true** macrocytosis"
+   ]
+  },
+  "thy": {
+   "head": "Low thyroid",
+   "clue": [
+    "t",
+    "**Cold intolerance**, weight gain",
+    "**Constipation**, slow heart rate"
+   ],
+   "inv": [
+    "w",
+    "**May coexist** with pernicious anemia"
+   ],
+   "tx": [
+    "ok",
+    "**Thyroid replacement**"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "w",
+   "**Check MMA + homocysteine**"
+  ]
+ ]
+}

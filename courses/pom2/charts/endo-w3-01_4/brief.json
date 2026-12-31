@@ -1,0 +1,99 @@
+{
+ "cols": {
+  "add": {
+   "head": "Whole cortex fails: cortisol and aldosterone low",
+   "pres": [
+    "t",
+    "**Dark skin**, salt craving",
+    "Weight loss, weakness, vomiting"
+   ],
+   "inv": [
+    "w",
+    "**AM cortisol:** under 80 rules in",
+    "**ACTH:** high",
+    "**Confirm:** cosyntropin stimulation"
+   ],
+   "cause": [
+    "t",
+    "**Autoimmune:** 80-90%",
+    "**Other:** TB, metastases, drugs"
+   ],
+   "tx": [
+    "bad",
+    "**Hydrocortisone + fludrocortisone**",
+    "**Sick:** 3× the dose for 3 days",
+    "**Crisis:** treat before results"
+   ]
+  },
+  "cs": {
+   "head": "Too much cortisol",
+   "pres": [
+    "t",
+    "**Bruising**, fractures",
+    "**Proximal weakness**"
+   ],
+   "inv": [
+    "w",
+    "**Screen:** 2 positive cortisol tests",
+    "**ACTH normal or high:** dependent",
+    "**ACTH suppressed:** adrenal"
+   ],
+   "cause": [
+    "t",
+    "**Most common:** steroid medication",
+    "**Pituitary:** Cushing disease"
+   ],
+   "tx": [
+    "ok",
+    "**Resect** the culprit tumour",
+    "**Keep monitoring:** it can recur"
+   ]
+  },
+  "pa": {
+   "head": "Too much aldosterone",
+   "pres": [
+    "t",
+    "**Resistant hypertension** on over 3 drugs",
+    "Low K⁺, **no edema**"
+   ],
+   "inv": [
+    "w",
+    "**Screen:** aldosterone/renin ratio",
+    "**Confirm:** saline suppression",
+    "**Localise:** adrenal vein sampling"
+   ],
+   "cause": [
+    "t",
+    "**One side:** adenoma",
+    "**Both sides:** hyperplasia"
+   ],
+   "tx": [
+    "ok",
+    "**One side:** consider removing it",
+    "**Both sides:** mineralocorticoid blocker"
+   ]
+  },
+  "pc": {
+   "head": "Too much catecholamine",
+   "pres": [
+    "t",
+    "**Spells:** headache, palpitations, sweating"
+   ],
+   "inv": [
+    "w",
+    "**Screen:** plasma metanephrines",
+    "**Localise:** CT abdomen",
+    "**Everyone:** genetic testing"
+   ],
+   "cause": [
+    "t",
+    "**Familial:** 30-40%"
+   ],
+   "tx": [
+    "bad",
+    "**Alpha blocker first**",
+    "**Then** beta blocker, then surgery"
+   ]
+  }
+ }
+}

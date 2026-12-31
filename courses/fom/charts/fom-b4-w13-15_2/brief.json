@@ -1,0 +1,55 @@
+{
+ "cols": {
+  "cdi": {
+   "head": "Colitis after antibiotics",
+   "pres": [
+    "t",
+    "**Diarrhea**, pseudomembranous colitis",
+    "**Test:** toxin PCR or ELISA, not culture"
+   ],
+   "tox": [
+    "w",
+    "**TcdA + TcdB:** tight junctions lost",
+    "**Binary toxin:** severe strains"
+   ]
+  },
+  "gang": {
+   "head": "Tissue infection and gangrene",
+   "pres": [
+    "bad",
+    "**Perfringens:** gangrene",
+    "**Septicum:** gangrene, sepsis",
+    "**Sordellii:** toxic shock, gynecologic"
+   ],
+   "tox": [
+    "w",
+    "**Blood supply** cut off: tissue dies"
+   ]
+  },
+  "tet": {
+   "head": "Spastic paralysis",
+   "pres": [
+    "t",
+    "**Lockjaw**, sardonic grin",
+    "**Arched back**"
+   ],
+   "tox": [
+    "w",
+    "**Blocks GABA + glycine** release"
+   ]
+  },
+  "bot": {
+   "head": "Flaccid paralysis",
+   "pres": [
+    "t",
+    "**Floppy infant:** honey, dust, soil",
+    "**Home-canned food**, wound",
+    "**No honey** under 1 year"
+   ],
+   "tox": [
+    "w",
+    "**Blocks acetylcholine** release"
+   ]
+  }
+ }
+}

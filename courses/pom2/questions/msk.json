@@ -1,0 +1,1093 @@
+[
+ {
+  "qid": "workbook-msk-Q59",
+  "num": "59",
+  "week": 7,
+  "weekLabel": "Week 7 - Approach to MSK, the Spine & the Shoulder Girdle",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-msk",
+  "sourceLabel": "Workbook · MSK",
+  "lecture": "Spine anatomy, back & neck pain, and spinal imaging",
+  "lectureMeta": "Workbook Q4-Q7, Q42, Q59-Q60. Tests [[02.1 - Anatomy of the Back & Neck]], [[02.2 - Clinical Approach to Mechanical Back & Neck Pain]], [[03.1 - Anatomy of the Back & Spinal Cord]], [[03.2 - Clinical Approach to Non-Mechanical Back & Neck Pain]], [[04 - Axial Spine Radiology]].",
+  "preamble": null,
+  "stem": "<p><strong>Which of the following correctly matches the number of vertebrae with their anatomic region?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Cervical - 4, Thoracic - 12"
+   },
+   {
+    "letter": "B",
+    "html": "Thoracic – 7, lumbar - 4"
+   },
+   {
+    "letter": "C",
+    "html": "Cervical - 7, lumbar - 5"
+   },
+   {
+    "letter": "D",
+    "html": "Thoracic - 12, coccyx - 5"
+   },
+   {
+    "letter": "E",
+    "html": "Coccyx - 1, sacral – 1"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> <strong>7 cervical, 12 thoracic, 5 lumbar.</strong></p><p><em>From Anatomy of the Back &amp; Spinal Cord.</em> The notes' counts are <strong>7 <em>cervical</em>, 12 <em>thoracic</em>, 5 <em>lumbar</em></strong>, a <em>sacrum</em> of <strong>5 fused</strong> segments and a <em>coccyx</em> of <strong>4 fused</strong>. C is the only option with both numbers right. The spinal-cord lecture gives a cross-check: there are <strong>8 cervical spinal nerves</strong> for 7 cervical vertebrae (C8 exits below C7), whereas the 12 thoracic and 5 lumbar nerves match their vertebrae one-to-one.</p><ul><li><strong>A</strong> fails: cervical is 7, not 4.</li><li><strong>B</strong> fails: it hands the cervical count (7) to the thoracic region; lumbar is 5.</li><li><strong>D</strong> fails: the coccyx is 4 fused segments; 5 is the sacrum.</li><li><strong>E</strong> fails: neither is a single bone's worth of segments - sacrum 5, coccyx 4.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "The key's own counts are loosely worded",
+    "html": "<p>The key adds \"<strong>4 coccyx vertebrae, and 1 sacrum/sacral vertebra</strong>\" — treating the fused sacrum as a single bone while counting the coccygeal segments separately. Conventionally there are <strong>5 fused sacral</strong> and <strong>4 fused coccygeal</strong> segments. Option <strong>D</strong> (coccyx 5) and <strong>E</strong> (coccyx 1, sacral 1) are both wrong under either count, so the answer is unaffected.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>02.1 - Anatomy of the Back & Neck and 02.2 - Clinical Approach to Mechanical Back & Neck Pain and 03.1 - Anatomy of the Back & Spinal Cord and 03.2 - Clinical Approach to Non-Mechanical Back & Neck Pain and 04 - Axial Spine Radiology</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 7,
+    "n": "02.1",
+    "t": "Anatomy of the Back & Neck"
+   },
+   {
+    "w": 7,
+    "n": "02.2",
+    "t": "Clinical Approach to Mechanical Back & Neck Pain"
+   },
+   {
+    "w": 7,
+    "n": "03.1",
+    "t": "Anatomy of the Back & Spinal Cord"
+   },
+   {
+    "w": 7,
+    "n": "03.2",
+    "t": "Clinical Approach to Non-Mechanical Back & Neck Pain"
+   },
+   {
+    "w": 7,
+    "n": "04",
+    "t": "Axial Spine Radiology"
+   }
+  ],
+  "noteTerms": [
+   [
+    "below C7",
+    "msk",
+    "msk-w7-03.1",
+    7,
+    "Below C7"
+   ]
+  ],
+  "hy": 1,
+  "tags": [
+   "anatomy"
+  ]
+ },
+ {
+  "qid": "workbook-msk-Q9",
+  "num": "9",
+  "week": 7,
+  "weekLabel": "Week 7 - Approach to MSK, the Spine & the Shoulder Girdle",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-msk",
+  "sourceLabel": "Workbook · MSK",
+  "lecture": "Shoulder girdle osteology & joint injuries",
+  "lectureMeta": "Workbook Q9, Q40, Q69-Q70, Q76. Tests [[05.1 - Anatomy of the Proximal Upper Extremity]], [[05.2 - Clinical Approach to Osteology and Joints of the Proximal Upper Extremity]].",
+  "preamble": null,
+  "stem": "<p>This picture depicts a:</p><figure><img loading=\"lazy\" src=\"assets/figures/47cb8e397220.jpg\" alt=\"Anteroposterior shoulder radiograph\"><figcaption>Radiograph: Mikael Häggström, CC0, via Wikimedia Commons</figcaption></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Anterior glenohumeral dislocation"
+   },
+   {
+    "letter": "B",
+    "html": "Posterior glenohumeral dislocation"
+   },
+   {
+    "letter": "C",
+    "html": "Anterior femoral dislocation"
+   },
+   {
+    "letter": "D",
+    "html": "Posterior femoral dislocation"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong> <strong>Anterior <span class=\"wl\">glenohumeral</span> dislocation</strong> — by far the most common direction (compare <strong>Q83</strong>, where posterior dislocation and its causes are the subject).</p>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "Image not reproduced",
+    "html": "<p>This question depends on a radiograph printed in the PDF (p. 160) that is not carried across into this note. The letter answer is preserved so the item is still usable as a recall prompt.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 7,
+    "n": "05.1",
+    "t": "Anatomy of the Proximal Upper Extremity"
+   },
+   {
+    "w": 7,
+    "n": "05.2",
+    "t": "Clinical Approach to Osteology and Joints of the Proximal Upper Extremity"
+   }
+  ],
+  "noteTerms": [
+   [
+    "glenohumeral",
+    "msk",
+    "msk-w7-05.1",
+    7,
+    "Glenohumeral"
+   ],
+   [
+    "posterior dislocation",
+    "msk",
+    "msk-w9-03.1",
+    9,
+    "posterior dislocation"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "reviews-msk-Q5",
+  "num": "5",
+  "week": 7,
+  "weekLabel": "Week 7 - Approach to MSK, the Spine & the Shoulder Girdle",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Clinical Approach to Non-Mechanical Back & Neck Pain",
+  "lectureMeta": "Source: Schulich Reviews - MSK Review (Schulich Reviews, December 18, 2024), slide 25.",
+  "preamble": null,
+  "stem": "<p>A 16-year-old gymnast has low back pain that is worse when she arches her back. Imaging shows a defect of the pars interarticularis of L5 without slippage. What is the diagnosis?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Spondylosis"
+   },
+   {
+    "letter": "B",
+    "html": "Degenerative spondylolisthesis"
+   },
+   {
+    "letter": "C",
+    "html": "Vertebral compression fracture"
+   },
+   {
+    "letter": "D",
+    "html": "Facet arthropathy"
+   },
+   {
+    "letter": "E",
+    "html": "Spondylolysis"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong> Spondylolysis is a fracture of the pars interarticularis, typical of young athletes who repeatedly extend the back (gymnasts, football players, weightlifters), and it can progress to spondylolisthesis. Spondylosis is degenerative disc disease plus facet arthropathy. (The review slide labels this entity \"spondylosis\"; the inherited note calls it spondylolysis, which is the standard term.)</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on spondylolysis; checked against the upper-year note 03.2 - Clinical Approach to Non-Mechanical Back & Neck Pain.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 7,
+    "n": "03.2",
+    "t": "Clinical Approach to Non-Mechanical Back & Neck Pain"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Spondylolysis",
+    "msk",
+    "msk-w7-03.1",
+    7,
+    "spondylolysis"
+   ],
+   [
+    "pars interarticularis",
+    "msk",
+    "msk-w7-03.1",
+    7,
+    "pars interarticularis"
+   ],
+   [
+    "Spondylosis",
+    "msk",
+    "msk-w7-03.1",
+    7,
+    "Spondylosis"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "reviews-msk-Q6",
+  "num": "6",
+  "week": 7,
+  "weekLabel": "Week 7 - Approach to MSK, the Spine & the Shoulder Girdle",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Clinical Approach to Osteology and Joints of the Proximal Upper Extremity",
+  "lectureMeta": "Source: Schulich Reviews - MSK Review (Schulich Reviews, December 18, 2024), slide 31.",
+  "preamble": null,
+  "stem": "<p>A 58-year-old woman has deep aching shoulder pain. Active range of motion is reduced but passive range is full, and rotator cuff strength is poor. X-ray shows symmetric joint space loss, erosions and osteopenia. What is the most likely diagnosis?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Inflammatory shoulder arthritis"
+   },
+   {
+    "letter": "B",
+    "html": "Primary glenohumeral osteoarthritis"
+   },
+   {
+    "letter": "C",
+    "html": "Adhesive capsulitis"
+   },
+   {
+    "letter": "D",
+    "html": "AC joint osteoarthritis"
+   },
+   {
+    "letter": "E",
+    "html": "Post-traumatic arthritis"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong> Passive ROM separates the two: inflammatory arthritis loses active but not passive motion and has weak cuff muscles, with symmetric joint space, erosions and osteopenia on x-ray (reverse arthroplasty if surgery). Non-inflammatory (OA, post-traumatic) loses both active and passive motion with strength intact and an asymmetric joint space with osteophytes. Adhesive capsulitis has a normal x-ray.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on inflammatory versus non-inflammatory shoulder arthritis; checked against the upper-year note 05.2 - Clinical Approach to Osteology and Joints of the Proximal Upper Extremity.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 7,
+    "n": "05.2",
+    "t": "Clinical Approach to Osteology and Joints of the Proximal Upper Extremity"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Adhesive capsulitis",
+    "msk",
+    "msk-w7-05.1",
+    7,
+    "Adhesive capsulitis"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "workbook-msk-Q86",
+  "num": "86",
+  "week": 8,
+  "weekLabel": "Week 8 - Brachial Plexus, Rotator Cuff & the Distal Upper Limb",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-msk",
+  "sourceLabel": "Workbook · MSK",
+  "lecture": "Upper limb nerve & vascular supply",
+  "lectureMeta": "Workbook Q12, Q14-Q15, Q61-Q65, Q85-Q86. Tests [[01 - Anatomy of the Brachial Plexus]], [[04 - Neurovascular Supply of the Proximal Upper Extremity]], [[07.1 - Anatomy of the Neurovascular Supply of the Distal Upper Extremity]], [[07.2 - Clinical Approach to the Neurovascular Supply of the Distal Upper Extremity]].",
+  "preamble": null,
+  "stem": "<p><strong>A 25-year-old female patient presents to the clinic with numbness and tingling in her right arm and hand. She reports that the symptoms are worse at night and interfere with her sleep. On examination, you note weakness of flexor pollicis longus, of flexor digitorum profundus to the index and middle fingers, and of pronator teres. Which nerve is most likely affected in this patient?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Radial nerve"
+   },
+   {
+    "letter": "B",
+    "html": "Ulnar nerve"
+   },
+   {
+    "letter": "C",
+    "html": "Median nerve"
+   },
+   {
+    "letter": "D",
+    "html": "Axillary nerve"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The answer is C, the <span class=\"wl\">median nerve</span>.</strong></p><p><em>From 07.1 - Anatomy of the Neurovascular Supply of the Distal Upper Extremity.</em> The median nerve supplies <strong>pronator teres</strong> directly, and its anterior interosseous branch supplies <strong>flexor pollicis longus</strong> and the <strong>lateral half of flexor digitorum profundus</strong> (index and middle fingers). The lecture gives the nerve two compression sites: <strong>between the heads of pronator teres</strong> at the elbow (<em>pronator syndrome</em>) and <strong>under the flexor retinaculum</strong> at the wrist (<em>carpal tunnel syndrome</em>). All three weak muscles are supplied <strong>above</strong> the carpal tunnel, so the lesion is proximal, even though night-time paresthesia sounds like carpal tunnel.</p><ul><li><strong>A</strong> fails: the radial nerve supplies the extensors (wrist drop), none of the listed flexors.</li><li><strong>B</strong> fails: the ulnar nerve supplies the medial half of flexor digitorum profundus (ring and little fingers) and the hand intrinsics, not flexor pollicis longus or pronator teres.</li><li><strong>D</strong> fails: the axillary nerve supplies deltoid and teres minor at the shoulder.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>01 - Anatomy of the Brachial Plexus and 04 - Neurovascular Supply of the Proximal Upper Extremity and 07.1 - Anatomy of the Neurovascular Supply of the Distal Upper Extremity and 07.2 - Clinical Approach to the Neurovascular Supply of the Distal Upper Extremity</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Key repaired",
+    "html": "<p>The stem said the weak muscles were those innervated by the median nerve, then asked which nerve was affected. It now names only the muscles; 07.1 - Anatomy of the Neurovascular Supply of the Distal Upper Extremity (Week 8) puts pronator teres, flexor pollicis longus and the index and middle finger half of flexor digitorum profundus on the median nerve, and the ring and little finger half on the ulnar. Key unchanged. Reader report #496.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 8,
+    "n": "01",
+    "t": "Anatomy of the Brachial Plexus"
+   },
+   {
+    "w": 8,
+    "n": "04",
+    "t": "Neurovascular Supply of the Proximal Upper Extremity"
+   },
+   {
+    "w": 8,
+    "n": "07.1",
+    "t": "Anatomy of the Neurovascular Supply of the Distal Upper Extremity"
+   },
+   {
+    "w": 8,
+    "n": "07.2",
+    "t": "Clinical Approach to the Neurovascular Supply of the Distal Upper Extremity"
+   }
+  ],
+  "noteTerms": [
+   [
+    "median nerve",
+    "msk",
+    "msk-w9-01.1",
+    9,
+    "Median nerve"
+   ],
+   [
+    "anterior interosseous branch",
+    "msk",
+    "msk-w8-07.1",
+    8,
+    "anterior interosseous branch"
+   ],
+   [
+    "pronator syndrome",
+    "msk",
+    "msk-w8-07.1",
+    8,
+    "Pronator syndrome"
+   ],
+   [
+    "carpal tunnel syndrome",
+    "msk",
+    "msk-w10-03",
+    10,
+    "carpal tunnel syndrome"
+   ]
+  ],
+  "sourceKey": [
+   "C"
+  ],
+  "hy": 1,
+  "tags": [
+   "anatomy"
+  ]
+ },
+ {
+  "qid": "reviews-msk-Q10",
+  "num": "10",
+  "week": 8,
+  "weekLabel": "Week 8 - Brachial Plexus, Rotator Cuff & the Distal Upper Limb",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Clinical Approach to the Muscles of the Shoulder",
+  "lectureMeta": "Source: Schulich Reviews - MSK Review (Schulich Reviews, December 18, 2024), slide 35.",
+  "preamble": null,
+  "stem": "<p>A 47-year-old painter has had shoulder pain with overhead work for a year despite education, NSAIDs and physiotherapy. MRI shows an inflamed but structurally intact rotator cuff (stage I). Which procedure fits this stage?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Rotator cuff repair"
+   },
+   {
+    "letter": "B",
+    "html": "Reverse shoulder arthroplasty"
+   },
+   {
+    "letter": "C",
+    "html": "Arthroscopic capsulectomy"
+   },
+   {
+    "letter": "D",
+    "html": "Inferior capsular shift"
+   },
+   {
+    "letter": "E",
+    "html": "Subacromial decompression"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong> Rotator cuff disease: stage I intact but inflamed, stage II partial-thickness defect, stage III full-thickness defect with the humeral head migrating up, and cuff arthropathy when the head abuts the acromion. Surgery (for ongoing pain, weakness or acute injury) is subacromial decompression for stage I, cuff repair for II-III, and arthroplasty for arthropathy.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on rotator cuff disease staging; checked against the upper-year note 02.2 - Clinical Approach to the Muscles of the Shoulder.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 8,
+    "n": "02.2",
+    "t": "Clinical Approach to the Muscles of the Shoulder"
+   }
+  ],
+  "noteTerms": [
+   [
+    "partial-thickness defect",
+    "msk",
+    "msk-w8-02.1",
+    8,
+    "Partial-thickness defect"
+   ],
+   [
+    "full-thickness defect",
+    "msk",
+    "msk-w8-02.1",
+    8,
+    "Full-thickness defect"
+   ],
+   [
+    "subacromial decompression",
+    "msk",
+    "msk-w8-02.1",
+    8,
+    "subacromial decompression"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "reviews-msk-Q20",
+  "num": "20",
+  "week": 9,
+  "weekLabel": "Week 9 - Wrist & Hand, Hip & Knee",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Clinical Approach to the Wrist and Hand - PART 2",
+  "lectureMeta": "Source: Schulich Reviews - MSK Review (Schulich Reviews, December 18, 2024), slide 65.",
+  "preamble": null,
+  "stem": "<p>A 50-year-old woman has numbness of the thumb and index finger. Which finding most favours C6 radiculopathy over carpal tunnel syndrome?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Symptoms that wake her at night"
+   },
+   {
+    "letter": "B",
+    "html": "A positive Phalen sign"
+   },
+   {
+    "letter": "C",
+    "html": "Weakness of thumb abduction and opposition"
+   },
+   {
+    "letter": "D",
+    "html": "Symptoms worse with wrist flexion"
+   },
+   {
+    "letter": "E",
+    "html": "Numbness extending up the lateral forearm"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong> In carpal tunnel syndrome, median nerve function proximal to the wrist is normal, so sensory change stays in the hand; symptoms are nocturnal and worse with wrist flexion or extension, with Tinel/Phalen positive and possible thumb (LOAF) weakness. C6 radiculopathy extends to the lateral forearm and weakens the wrist extensors. EMG/NCS distinguishes the two.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on carpal tunnel syndrome versus C6 radiculopathy; checked against the upper-year note 01.2 - Clinical Approach to the Wrist and Hand - PART 2.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 9,
+    "n": "01.2",
+    "t": "Clinical Approach to the Wrist and Hand - PART 2"
+   }
+  ],
+  "noteTerms": [
+   [
+    "carpal tunnel syndrome",
+    "msk",
+    "msk-w10-03",
+    10,
+    "carpal tunnel syndrome"
+   ],
+   [
+    "C6 radiculopathy",
+    "msk",
+    "msk-w10-03",
+    10,
+    "C6 radiculopathy"
+   ]
+  ]
+ },
+ {
+  "qid": "workbook-msk-Q66",
+  "num": "66",
+  "week": 10,
+  "weekLabel": "Week 10 - Ankle & Foot, Nerve Injury, Fractures, Chronic Pain & Pediatric Orthopedics",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-msk",
+  "sourceLabel": "Workbook · MSK",
+  "lecture": "Nerve injury & neuropathic pain",
+  "lectureMeta": "Workbook Q11, Q16-Q17, Q24, Q66. Tests [[03 - Nerve Injury]].",
+  "preamble": null,
+  "stem": "<p><strong>Which of the following correctly describes neuropraxia?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Damage to a neuron's outer sheath progressing to Wallerian degeneration, often resulting from severe crush injuries"
+   },
+   {
+    "letter": "B",
+    "html": "Complete severance of both the nerve and its sheath"
+   },
+   {
+    "letter": "C",
+    "html": "Temporary loss of sensory and motor function from transient neural ischemia &amp; edema. Patients usually make a full recovery"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> The three-tier classification, with all three options accounted for:</p>\n<div class=\"tw\"><table><thead><tr><th>Grade</th><th>Definition</th><th>Option</th></tr></thead><tbody><tr><td><strong>Neuropraxia</strong></td><td><strong>Temporary</strong> loss of sensory and motor function from <strong>transient neural ischemia &amp; edema</strong>; usually <strong>full recovery</strong></td><td><strong>C</strong></td></tr><tr><td><strong>Axonotmesis</strong></td><td>Damage to the <strong>outer sheath</strong>, progressing to <strong>Wallerian degeneration</strong>; severe crush injuries</td><td>A</td></tr><tr><td><strong>Neurotmesis</strong></td><td><strong>Complete severance</strong> of both nerve and sheath</td><td>B</td></tr></tbody></table></div>\n<p>See Q16 for Wallerian degeneration and Q17 for the recovery rate.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 10,
+    "n": "03",
+    "t": "Nerve Injury"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Axonotmesis",
+    "msk",
+    "msk-w10-03",
+    10,
+    "Axonotmesis"
+   ],
+   [
+    "Wallerian degeneration",
+    "msk",
+    "msk-w10-03",
+    10,
+    "Wallerian degeneration"
+   ],
+   [
+    "Neurotmesis",
+    "msk",
+    "msk-w10-03",
+    10,
+    "Neurotmesis"
+   ]
+  ]
+ },
+ {
+  "qid": "hippo-msk-Q36",
+  "num": "36",
+  "week": 10,
+  "weekLabel": "Week 10 - Ankle & Foot, Nerve Injury, Fractures, Chronic Pain & Pediatric Orthopedics",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Ankle & Foot, Nerve Injury, Arthritis & Pain",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": {
+   "title": "The case",
+   "html": "<p><strong>The case.</strong> <strong>Patient with a family history of neurofibromatosis presents with a mass that is less than 5cm, tethered, and deep on the hip.</strong></p>"
+  },
+  "stem": "<p><strong>The biopsy sample confirms sarcoma. What are the next management steps?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Pre op chemo"
+   },
+   {
+    "letter": "B",
+    "html": "Pre op radiation"
+   },
+   {
+    "letter": "C",
+    "html": "Surgery"
+   },
+   {
+    "letter": "D",
+    "html": "Adjuvant chemo"
+   },
+   {
+    "letter": "E",
+    "html": "Post op chest CT"
+   }
+  ],
+  "correct": [
+   "B",
+   "C",
+   "E"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B, C, E.</strong> treatment is pre op radiation, then surgery. These tumors are resistant to chemotherapy, so no chemo done. Post op chest CT important to monitor recovery.</p>",
+  "flags": [],
+  "tags": [],
+  "review": [
+   {
+    "w": 10,
+    "n": "11",
+    "t": "MSK Oncology"
+   }
+  ]
+ },
+ {
+  "qid": "hippo-msk-Q43",
+  "num": "43",
+  "week": 9,
+  "weekLabel": "Week 9 - Wrist & Hand, Hip & Knee",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Ankle & Foot, Nerve Injury, Arthritis & Pain",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>You are a family medicine resident seeing Kavi, 58 years old, who complains to you about pain in their legs. They have aching pain in both legs that sometimes feels itchy. Kavi works in customer service and finds the pain to be worse after a long shift standing. On physical exam, you see dilated, tortuous veins on both legs. Which of the following is not recommended for Kavi?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Daily exercise"
+   },
+   {
+    "letter": "B",
+    "html": "Compression stockings"
+   },
+   {
+    "letter": "C",
+    "html": "Daily hot water soak"
+   },
+   {
+    "letter": "D",
+    "html": "Laser therapy"
+   },
+   {
+    "letter": "E",
+    "html": "Daily elevation of the legs"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> Kavi has varicose veins. <em>08 - Anatomy of the Leg</em> (Week 9): the great saphenous vein and its tributaries dilate until the valve cusps no longer close, so blood pools in the superficial veins of the posteromedial leg. The measures that help venous return are recommended: <strong>daily exercise</strong> (A) works the musculovenous pump, <strong>compression stockings</strong> (B) and <strong>leg elevation</strong> (E) help blood back toward the heart, and <strong>laser therapy</strong> (D) is the lecture's treatment, where heat damages the vein and scar tissue closes it. A <strong>daily hot water soak</strong> (C) dilates the veins further and worsens the pooling, so it is the one not recommended.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key corrected",
+    "html": "<p>The source keyed <strong>A, B, D, E</strong>; the bank now scores <strong>C</strong>.</p><p>The stem asks which option is not recommended, but the bank keyed the four recommended measures as select-all. 08 - Anatomy of the Leg (Week 9) teaches varicose veins and laser therapy, and venous return by the musculovenous pump; a hot soak dilates the veins further, so C is the one answer. Re-filed to Week 9 with that lecture. Reader report #399.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 9,
+    "n": "08",
+    "t": "Anatomy of the Leg"
+   }
+  ],
+  "sourceKey": [
+   "A",
+   "B",
+   "D",
+   "E"
+  ],
+  "refiled": {
+   "from": {
+    "week": 10,
+    "review": []
+   }
+  },
+  "noteTerms": [
+   [
+    "varicose veins",
+    "msk",
+    "msk-w9-08",
+    9,
+    "Varicose veins"
+   ],
+   [
+    "great saphenous vein",
+    "msk",
+    "msk-w9-08",
+    9,
+    "Great saphenous vein"
+   ],
+   [
+    "musculovenous pump",
+    "msk",
+    "msk-w9-08",
+    9,
+    "musculovenous pump"
+   ]
+  ]
+ },
+ {
+  "qid": "new-msk-Q134",
+  "num": "134",
+  "week": 10,
+  "weekLabel": "Week 10 - Ankle & Foot, Nerve Injury, Fractures, Chronic Pain & Pediatric Orthopedics",
+  "retired": false,
+  "family": "extracases",
+  "source": "dssg",
+  "sourceLabel": "DSSG case",
+  "lecture": "Fractures Case Review",
+  "lectureMeta": "Source: the Week 10 small-group case studies on fractures (<code>cassidy_fractures_dssg_student.pdf</code>, OneNote <code>B3 MSK/Sych W10</code>, page \"cassidy_fractures_dssg_student D.Naudie - HSA66\"), 6 cases, Q129-143, added 2026-11-09. <strong>Stems are the session's own questions</strong>, with the case text trimmed to what the question needs. ⚠ <strong>The student handout carries no key and prints none of its X-rays</strong>, so every answer is reasoned from the lecture notes and ships unkeyed. The films are stand-ins: this year's own deck images where one matches the case (Cases 1, 3, 4, 6), and an openly licensed film from Wikimedia Commons for the femur (Case 5), which no deck shows. Open-ended prompts (list a differential, what else to ask) are folded into the options rather than banked on their own. Tests <span class=\"wl\">05 - Fracture Management</span>. Case 3, question 1. Written for this bank 2026-11-09.",
+  "preamble": {
+   "title": "The case",
+   "html": "<p>A 42 year-old man was <strong>hit by a car</strong> while walking. His leg is bleeding from a <strong>0.5 cm laceration</strong> over the anterolateral leg. HR 95, BP 138/75, temperature 37°C. No other injuries.</p>"
+  },
+  "stem": "<p><strong>What is your initial management plan for this patient?</strong></p><figure><img loading=\"lazy\" alt=\"X-ray for the case\" src=\"assets/figures/6a3cb4b5f75a.jpg\"></figure><p><em>Stand-in film from this year's Fracture Management and Complications Part 1 deck (slide 12, \"Let's Review a Case!\": an open spiral fracture of the distal third of the tibial diaphysis).</em></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Close the laceration in the ED, cast the leg and arrange outpatient follow-up"
+   },
+   {
+    "letter": "B",
+    "html": "Probe the wound to see whether it reaches the bone, then decide on antibiotics"
+   },
+   {
+    "letter": "C",
+    "html": "Oral antibiotics and a CT of the leg before deciding whether the fracture is open"
+   },
+   {
+    "letter": "D",
+    "html": "IV cefazolin, tetanus prophylaxis, sterile dressing, splint, then urgent debridement and stabilization"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": false,
+  "answerTitle": "Reasoned answer",
+  "answer": "<p><strong>The correct answer is D.</strong> The lecture: <strong>any fracture with a wound is open</strong>, however small, until proven otherwise. <strong>Early antibiotics</strong> (the lecture's case: <strong>2 g IV cefazolin</strong>) · <strong>tetanus prophylaxis</strong> in the emergency department · closed reduction and splint while waiting for orthopedics · then <strong>early surgery</strong>: remove devitalized tissue including bone fragments, gently irrigate with sterile saline, and <strong>stabilize</strong> (the case: an intramedullary nail).</p><ul><li><strong>A</strong> An open fracture is never closed in the ED and sent home; it needs the operating room.</li><li><strong>C</strong> The wound sits over the fracture, so it is treated as open now; antibiotics are IV and early.</li><li><strong>B</strong> Probing adds contamination and does not change the plan.</li></ul>",
+  "flags": [],
+  "review": [
+   {
+    "w": 10,
+    "n": "05",
+    "t": "Fracture Management"
+   }
+  ],
+  "noteTerms": [
+   [
+    "tetanus prophylaxis",
+    "msk",
+    "msk-w10-05",
+    10,
+    "tetanus prophylaxis"
+   ]
+  ],
+  "relettered": {
+   "on": "2026-12-22",
+   "map": {
+    "B": "D",
+    "D": "B"
+   }
+  }
+ },
+ {
+  "qid": "hippo-msk-Q49",
+  "num": "49",
+  "week": 11,
+  "weekLabel": "Week 11 - Arthritis, Connective Tissue Disease, Vasculitis & Body Pain",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Fractures, Rheumatology Treatment & Pediatric Orthopedics",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Match the rheumatologic condition to its best corresponding investigation.</strong></p>",
+  "kind": "pairing",
+  "options": [],
+  "correct": [],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The pairings:</strong></p><table><thead><tr><th>Condition</th><th>Investigation</th></tr></thead><tbody><tr><td>Systemic lupus erythematosus</td><td>ANA, then anti-DNA (if ANA is positive), anti-Smith</td></tr><tr><td>Inflammatory myositis</td><td>CK, ESR, ANA</td></tr><tr><td>Sjogren’s</td><td>CBC, ANA, ESR, RF, anti-Ro (aka SSA), anti-La (aka SSB)</td></tr><tr><td>Scleroderma</td><td>ANA nucleolar pattern, Scl70 (topoisomerase 1)</td></tr><tr><td>ANCA vasculitis</td><td>ANCA, PR3, MPO</td></tr><tr><td>Enthesitis-related arthritis</td><td>HLA B27, ESR, CRP, CBC</td></tr></tbody></table><ul><li><strong>Inflammatory myositis:</strong> anti-Jo1 and anti-PM-Scl can also be ordered to check for interstitial lung disease and scleroderma polymyositis respectively, which are disease correlations.</li><li><strong>ANCA vasculitis:</strong> PR3 stands for anti-proteinase 3 aka c-ANCA; MPO stands for anti-myeloperoxidase aka p-ANCA.</li><li><strong>Enthesitis-related arthritis:</strong> 30-50% of enthesitis-related arthritis have a positive HLA B27; CBC might show anemia and leukocytosis &amp; thrombocytosis, ESR may be normal or elevated.</li></ul>",
+  "flags": [],
+  "tags": [],
+  "review": [
+   {
+    "w": 11,
+    "n": "09",
+    "t": "Rheumatology Investigations"
+   }
+  ],
+  "pairs": {
+   "leftLabel": "Condition",
+   "rightLabel": "Investigation",
+   "items": [
+    {
+     "left": "Systemic lupus erythematosus",
+     "right": "ANA, then anti-DNA (if ANA is positive), anti-Smith"
+    },
+    {
+     "left": "Inflammatory myositis",
+     "right": "CK, ESR, ANA"
+    },
+    {
+     "left": "Sjogren’s",
+     "right": "CBC, ANA, ESR, RF, anti-Ro (aka SSA), anti-La (aka SSB)"
+    },
+    {
+     "left": "Scleroderma",
+     "right": "ANA nucleolar pattern, Scl70 (topoisomerase 1)"
+    },
+    {
+     "left": "ANCA vasculitis",
+     "right": "ANCA, PR3, MPO"
+    },
+    {
+     "left": "Enthesitis-related arthritis",
+     "right": "HLA B27, ESR, CRP, CBC"
+    }
+   ]
+  },
+  "noteTerms": [
+   [
+    "Inflammatory myositis",
+    "msk",
+    "msk-w11-06",
+    11,
+    "Inflammatory myositis"
+   ],
+   [
+    "CK",
+    "neuro",
+    "neuro-w15-11",
+    15,
+    "CK"
+   ],
+   [
+    "c-ANCA",
+    "msk",
+    "msk-w11-09",
+    11,
+    "c-ANCA"
+   ],
+   [
+    "p-ANCA",
+    "msk",
+    "msk-w11-09",
+    11,
+    "p-ANCA"
+   ]
+  ]
+ },
+ {
+  "qid": "hippo-msk-Q64",
+  "num": "64",
+  "week": 11,
+  "weekLabel": "Week 11 - Arthritis, Connective Tissue Disease, Vasculitis & Body Pain",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Fractures, Rheumatology Treatment & Pediatric Orthopedics",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Which of the following - if found in your patient highly suspicious of pseudogout - does not necessarily support the diagnosis of CPPD? (Choose multiple answers)</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Chondrocalcinosis (deposition of calcium pyrophosphate) on imaging"
+   },
+   {
+    "letter": "B",
+    "html": "Osteoarthritis"
+   },
+   {
+    "letter": "C",
+    "html": "High uric acid level"
+   },
+   {
+    "letter": "D",
+    "html": "Dehydration"
+   },
+   {
+    "letter": "E",
+    "html": "Attack lasting 7-10 days"
+   }
+  ],
+  "correct": [
+   "C",
+   "E"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answers are C and E.</strong> <em>08 - Acute Monoarthritis</em> (Week 11) separates the two crystal arthritides.</p><ul><li><strong>C</strong>: uric acid belongs to gout, and even there it can be normal during an attack and cannot make the diagnosis. It says nothing for calcium pyrophosphate.</li><li><strong>E</strong>: 7-10 days is the lecture's length of an untreated <strong>gout</strong> attack. An untreated pseudogout attack lasts <strong>several days to a few weeks</strong>, so a 7-10 day attack does not rule pseudogout out, but it does not point to it either. The question asks which findings fail to support the diagnosis, not which exclude it.</li><li><strong>A</strong> supports it: chondrocalcinosis is calcium pyrophosphate seen in cartilage on X-ray.</li><li><strong>B</strong> supports it: pseudogout affects older people, often with osteoarthritis.</li><li><strong>D</strong>: the source counts dehydration among the features that fit, and the lecture's care for a pseudogout attack includes hydration.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Re-filed",
+    "html": "<p>The key stands. 08 - Acute Monoarthritis (Week 11): untreated gout lasts about 7-10 days and untreated pseudogout several days to a few weeks, so a 7-10 day attack does not exclude pseudogout, but it is gout's pattern and does not support calcium pyrophosphate disease, which is what the question asks. The explanation now says so. Re-filed from Week 12, 10 - Rheumatology Treatments to Week 11 with the lecture that teaches gout and pseudogout. Reader report #569.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 11,
+    "n": "08",
+    "t": "Acute Monoarthritis"
+   }
+  ],
+  "sourceKey": [
+   "C",
+   "E"
+  ],
+  "refiled": {
+   "from": {
+    "week": 12,
+    "review": [
+     {
+      "w": 12,
+      "n": "02",
+      "t": "Rheumatology Treatments"
+     }
+    ]
+   }
+  },
+  "hy": 2,
+  "noteTerms": [
+   [
+    "calcium pyrophosphate",
+    "msk",
+    "msk-w11-08",
+    11,
+    "Calcium pyrophosphate"
+   ],
+   [
+    "chondrocalcinosis",
+    "msk",
+    "msk-w11-08",
+    11,
+    "chondrocalcinosis"
+   ],
+   [
+    "in cartilage on X-ray",
+    "msk",
+    "msk-w11-08",
+    11,
+    "in cartilage on X-ray"
+   ]
+  ]
+ }
+]

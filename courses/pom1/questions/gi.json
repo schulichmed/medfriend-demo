@@ -1,0 +1,1112 @@
+[
+ {
+  "qid": "gi-w10-meds2024-q12-12",
+  "num": "12",
+  "week": 10,
+  "weekLabel": "Week 10 - Motility, Dysphagia & Acid-Related Disease",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p><em><strong>Use the following stem to answer the next TWO Questions</strong></em><em>. </em></p><p>You are a third-year clerk interviewing a patient during your family medicine rotation. Mr.</p><p>Wiggum, a 53-year-old police officer, is concerned about some difficulty swallowing. He reports</p><p>that both foods and liquids feel like they get stuck in his chest, and that this has been fairly</p><p>constant over the past 4 years. Upon questioning, he admits that he rarely experiences associated</p><p>heartburn or chest pain, and that his symptoms are worse at night.</p>"
+  },
+  "stem": "<p>Of these options, what is the most likely diagnosis?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Peptic stricture"
+   },
+   {
+    "letter": "B",
+    "html": "Adenocarcinoma"
+   },
+   {
+    "letter": "C",
+    "html": "Esophageal achalasia"
+   },
+   {
+    "letter": "D",
+    "html": "Scleroderma"
+   },
+   {
+    "letter": "E",
+    "html": "Jackhammer esophagus"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><strong></strong> Dysphagia of solids and liquids indicates a motility issue, and the onset of four years indicates a progressive nature. This could be scleroderma or achalasia. The patient reports no heartburn and nocturnal symptoms, characteristic of achalasia. Presence of heartburn could be achalasia or scleroderma.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 10,
+    "n": "04",
+    "t": "Esophageal Dysphagia"
+   }
+  ],
+  "noteTerms": [
+   [
+    "scleroderma",
+    "gi",
+    "gi-w10-04",
+    10,
+    "scleroderma"
+   ]
+  ]
+ },
+ {
+  "qid": "gi-w10-meds2024-q31-31",
+  "num": "31",
+  "week": 10,
+  "weekLabel": "Week 10 - Motility, Dysphagia & Acid-Related Disease",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A 65-year-old patient arrives at your clinic with complaints of heartburn and regurgitation. He states this occurs very intermittently (perhaps once every month), and only after eating a very large meal. The patient currently takes many medications on a daily basis and expresses a strong preference against adding any more regular medications to his routine. The patient has a habit of routinely forgetting to take his medication for sometimes days at a time. Which of the following medications would you likely prescribe this patient for his intermittent GERD?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "H2 receptor antagonists"
+   },
+   {
+    "letter": "B",
+    "html": "Antacids"
+   },
+   {
+    "letter": "C",
+    "html": "Proton pump inhibitors"
+   },
+   {
+    "letter": "D",
+    "html": "Warfarin"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong>Antacids are likely the best choice for this patient. Antacids are fast acting and provide symptomatic relief, used in uncomplicated symptoms. Proton pump inhibitors and H2 receptor antagonists would likely need to be included into his regular routine which is not ideal if the patient is only intermittently experiencing symptoms. Furthermore, with H2 receptor antagonists and PPIs patients can experience tachyphylaxis or a rebound effect (from the built-up gastrin) respectively if the patient skips doses.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 10,
+    "n": "08",
+    "t": "PUD, Dyspepsia, & Acid-Lowering Drugs"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Proton pump inhibitors",
+    "gi",
+    "gi-w10-08",
+    10,
+    "Proton pump inhibitors"
+   ]
+  ]
+ },
+ {
+  "qid": "gi-w10-meds2024-q33-33",
+  "num": "33",
+  "week": 10,
+  "weekLabel": "Week 10 - Motility, Dysphagia & Acid-Related Disease",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Regis visited an urgent care clinic worried about possible stomach cancer. For the past two months, he’s had intense upper abdominal pain after eating, and when he was sick with the flu last week, he noticed that his vomit had blood in it. An endoscopy was requisitioned, and the following was observed in his pyloric antrum. What is Regis’s most likely diagnosis?</p><figure><img loading=\"lazy\" src=\"assets/figures/325a81ad9c15.jpg\" alt=\"Figure from the question bank, page 30\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Malignant gastric ulcer"
+   },
+   {
+    "letter": "B",
+    "html": "Benign gastric ulcer"
+   },
+   {
+    "letter": "C",
+    "html": "Duodenal ulcer"
+   },
+   {
+    "letter": "D",
+    "html": "Gastric erosion"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong>The question stem indicates that the lesion was observed in the pyloric antrum (or in the stomach). Based on the flat, “punched out” appearance, this would likely be a benign gastric ulcer. Note, this is not an erosion as it is clearly a complete breach in the mucosa. Erosions are lesions which are less deep.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 10,
+    "n": "08",
+    "t": "PUD, Dyspepsia, & Acid-Lowering Drugs"
+   }
+  ]
+ },
+ {
+  "qid": "gi-w13-meds2024-q9-9",
+  "num": "9",
+  "week": 13,
+  "weekLabel": "Week 13 - Abdominal Pain, Obstruction & Anorectal Disease",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A 63-year-old patient with excruciating “ten-out-of-ten” abdominal pain in the umbilical region presents to the emergency room, but physical examination is unremarkable. His past medical history includes a past appendectomy and previous anterolateral myocardial infection and subsequent left ventricular aneurysm. What is the most likely diagnosis for this patient given his presentation and past medical history?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Diverticulitis"
+   },
+   {
+    "letter": "B",
+    "html": "Appendicitis"
+   },
+   {
+    "letter": "C",
+    "html": "Venous occlusive disease"
+   },
+   {
+    "letter": "D",
+    "html": "Acute intestinal ischemia"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p><strong></strong>Based on this presentation of pain out of proportion to physical exam findings, centrally located, this is indicative of a small bowel ischemia. Small bowel ischemia could be an arterial occlusive ischemia (rapid onset, caused by thrombolism or embolism), or a venous occlusive ischemia (gradual onset). His presence in the emergency room indicates a rapid onset. The patient’s history of left ventricular aneurysm also fits with this diagnosis, as this creates an environment within the heart for embolisms to develop.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 13,
+    "n": "04",
+    "t": "Abdominal Pain"
+   }
+  ],
+  "noteTerms": [
+   [
+    "arterial occlusive",
+    "gi",
+    "gi-w13-01",
+    13,
+    "Arterial occlusive"
+   ],
+   [
+    "venous occlusive",
+    "gi",
+    "gi-w13-01",
+    13,
+    "Venous occlusive"
+   ]
+  ]
+ },
+ {
+  "qid": "gi-w11-new-q16-16",
+  "num": "16",
+  "week": 11,
+  "weekLabel": "Week 11 - Absorption, Diarrhea, IBD & Luminal Malignancy",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": {
+   "title": "The case - Diane",
+   "html": "<p><strong>The case.</strong> Diane comes into your clinic and describes recurrent abdominal pain at least once a week as well as an associated increase in bowel movements. She notes her stools have been very water as well. She has been experiencing this for the past year and is otherwise healthy.</p>"
+  },
+  "stem": "<p>What dietary advice would you give Diane? Select all that apply.</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Consider a low FODMAP diet"
+   },
+   {
+    "letter": "B",
+    "html": "Avoid caffeine"
+   },
+   {
+    "letter": "C",
+    "html": "Increase soluble fibre intake"
+   },
+   {
+    "letter": "D",
+    "html": "Schedule time for regular meals"
+   },
+   {
+    "letter": "E",
+    "html": "Decrease soluble fibre intake"
+   }
+  ],
+  "correct": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A, B, C, D.</strong></p><p><em>From 07 - Functional Gut Disorders.</em> Diane (the previous question) has IBS with diarrhea. The lecture's IBS dietary management is: <strong>avoid caffeine</strong> for anxiety and diarrhea (B); <strong>increase soluble fibre</strong>, which helps both IBS-C and IBS-D (C); and try a <strong>low-FODMAP diet</strong> short term (A), because FODMAPs are osmotic and fermented. Regular routines (sleep, activity) are part of the same education, and <strong>regular meals</strong> (D) fits that. It is also the key's choice, though the lecture does not list meals by name.</p><ul><li><strong>E</strong>: reducing soluble fibre is the opposite of the lecture's advice. The target in the IBD overview chart is 20-25 g a day of psyllium-type fibre.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Option D is not in the lecture",
+    "html": "<p>The Functional Gut Disorders lecture does not mention scheduled meals. Option D is supported only by general principles of IBS routine. Verify it before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>07 - Functional Gut Disorders</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 11,
+    "n": "07",
+    "t": "Functional Gut Disorders"
+   }
+  ]
+ },
+ {
+  "qid": "gi-w11-new-q18-18",
+  "num": "18",
+  "week": 11,
+  "weekLabel": "Week 11 - Absorption, Diarrhea, IBD & Luminal Malignancy",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following statements is correct?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "The superior mesenteric artery supplies the distal duodenum, the remainder of the small intestine and 2/3rd of the large intestine up to the hepatic flexure."
+   },
+   {
+    "letter": "B",
+    "html": "The intestines are completely intraperitoneal"
+   },
+   {
+    "letter": "C",
+    "html": "Lymphatic drainage from the anal canal below the pectinate line drains into the superficial inguinal lymph nodes"
+   },
+   {
+    "letter": "D",
+    "html": "Parasympathetic innervation to the intestines comes from thoracic, lumbar, sacral splanchnic nerves"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><em>From 01 - Anatomy of the Midgut &amp; Hindgut.</em> Below the pectinate line, the anal canal comes from proctodeum ectoderm. It is lined by squamous epithelium, and its lymph drains to the <strong>superficial inguinal nodes</strong>. Above the line, lymph drains to the internal iliac nodes. So C is correct.</p><ul><li><strong>A</strong>: the SMA supplies the colon to about <strong>two-thirds of the way along the transverse colon</strong>, not only to the hepatic (right colic) flexure.</li><li><strong>B</strong>: the duodenum (parts 2-4), ascending colon, descending colon and rectum are <strong>retroperitoneal</strong>.</li><li><strong>D</strong>: thoracic, lumbar and sacral splanchnic nerves are <strong>sympathetic</strong>. Parasympathetic supply is the vagus (midgut) and the pelvic splanchnics, S2-S4 (hindgut).</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>01 - Anatomy of the Midgut & Hindgut</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 11,
+    "n": "01",
+    "t": "Anatomy of the Midgut & Hindgut"
+   }
+  ],
+  "noteTerms": [
+   [
+    "superficial inguinal",
+    "gu",
+    "gu-w15-01",
+    15,
+    "Superficial inguinal"
+   ],
+   [
+    "internal iliac",
+    "gu",
+    "gu-w15-01",
+    15,
+    "Internal iliac"
+   ]
+  ]
+ },
+ {
+  "qid": "gi-w11-new-q19-19",
+  "num": "19",
+  "week": 11,
+  "weekLabel": "Week 11 - Absorption, Diarrhea, IBD & Luminal Malignancy",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which label on the image below is correct?</p><figure><img loading=\"lazy\" src=\"assets/figures/c009afd8e105.jpg\" alt=\"Figure from the question bank, page 71\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "A. \"Middle colic\""
+   },
+   {
+    "letter": "B",
+    "html": "B. \"Intestinal arcades\""
+   },
+   {
+    "letter": "C",
+    "html": "C. \"Right colic artery\""
+   },
+   {
+    "letter": "D",
+    "html": "D. \"Celiac trunk\""
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><em>From 01 - Anatomy of the Midgut &amp; Hindgut.</em> In the figure the transverse colon is lifted up and the small bowel has been removed. The labelled vessels are:</p><ul><li><strong>C. Right colic artery</strong>: an SMA branch running to the <strong>ascending colon</strong> on the right. The label and its pointer match, so this is the correct one.</li><li><strong>A. &quot;Middle colic&quot;</strong>: the pointer ends on the highlighted loop that runs along the inner edge of the transverse colon. That loop is the <strong>marginal artery (of Drummond)</strong>, which runs the length of the colon. The middle colic is the SMA branch that heads up into the transverse mesocolon.</li><li><strong>B. &quot;Intestinal arcades&quot;</strong>: points at the same marginal loop beside the descending colon. The arcades are the loops in the <em>small-bowel</em> mesentery that feed the vasa recta.</li><li><strong>D. &quot;Celiac trunk&quot;</strong>: points at the descending colon wall. The celiac trunk is a foregut vessel above the pancreas not shown here.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Diagram read at low resolution",
+    "html": "<p>The bank's figure is small (about 250 px). The readings of where each pointer ends are my interpretation of it, and they agree with the key's C. If the prose and the image seem to disagree, trust the image.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>01 - Anatomy of the Midgut & Hindgut</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Now multiple choice",
+    "html": "<p>The bank listed no options; the letters A to D are the labels printed on the figure, and the options name them with their labels.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 11,
+    "n": "01",
+    "t": "Anatomy of the Midgut & Hindgut"
+   }
+  ],
+  "sourceKey": []
+ },
+ {
+  "qid": "gi-w13-new-q2-2",
+  "num": "2",
+  "week": 13,
+  "weekLabel": "Week 13 - Abdominal Pain, Obstruction & Anorectal Disease",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Jada Pinkett Smith presents to the ER with involuntary guarding, rebound tenderness, and pain to percussion. A preliminary diagnosis of peritonitis is made. To confirm this diagnosis, which of the following investigations should be ordered? (Select all that apply)</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "CBC"
+   },
+   {
+    "letter": "B",
+    "html": "Pelvic ultrasound"
+   },
+   {
+    "letter": "C",
+    "html": "Colonoscopy"
+   },
+   {
+    "letter": "D",
+    "html": "Abdominal X-Ray series"
+   },
+   {
+    "letter": "E",
+    "html": "HCG"
+   },
+   {
+    "letter": "F",
+    "html": "Urease breath test"
+   },
+   {
+    "letter": "G",
+    "html": "Liver enzymes and liver function tests"
+   },
+   {
+    "letter": "H",
+    "html": "CT chest"
+   }
+  ],
+  "correct": [
+   "A",
+   "B",
+   "D",
+   "E",
+   "G"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A, B, D, E, G.</strong></p><p><strong></strong> A CBC should be ordered to investigate the possibility of anemia and/or an infectious etiology. A pelvic ultrasound and HCG test are needed to rule out ectopic pregnancy. An abdominal X-Ray series can offer clues to a potential diagnosis, as would liver enzymes and liver function tests. A chest CT, urease breath test, and colonoscopy do not fit as well with the clinical picture described here. They are not included in the investigation of peritonitis.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 13,
+    "n": "04",
+    "t": "Abdominal Pain"
+   }
+  ]
+ },
+ {
+  "qid": "gi-wb-gi0-q51",
+  "num": "51",
+  "week": 10,
+  "weekLabel": "Week 10 - Motility, Dysphagia & Acid-Related Disease",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Gastroenterology",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Gastroenterology chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following are red flags to take note of when a patient presents with dyspepsia like symptoms?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Age of onset &lt;12"
+   },
+   {
+    "letter": "B",
+    "html": "Vomiting"
+   },
+   {
+    "letter": "C",
+    "html": "Nausea"
+   },
+   {
+    "letter": "D",
+    "html": "Heart burn &amp; belching"
+   },
+   {
+    "letter": "E",
+    "html": "Upper Abdominal Pain"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><em>From 07 - Functional Gut Disorders.</em> Before calling dyspepsia functional, the lecture has you check for red flags: dysphagia, <strong>vomiting</strong>, nocturnal pain, GI bleeding or anemia, an abdominal mass, weight loss, and <strong>onset after age 40</strong>.</p><ul><li><strong>B. Vomiting</strong> is on the list, because persistent emesis suggests obstruction, such as gastric outlet obstruction from an ulcer or a tumour.</li><li><strong>A.</strong> Age matters at the <em>older</em> end, so onset under 12 is not a flag.</li><li><strong>C. Nausea</strong>, <strong>D. heartburn and belching</strong>, and <strong>E. upper abdominal pain</strong> are the ordinary symptoms of dyspepsia and reflux. They are what brings the patient in, not warnings.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Filed by best guess",
+    "html": "<p>The workbook files by organ system, not by week, and nothing in this question matched the vocabulary of any week in the block strongly enough to place it. It is parked in week 10. The block it sits in is the workbook&rsquo;s own.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>07 - Functional Gut Disorders</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 11,
+    "n": "07",
+    "t": "Functional Gut Disorders"
+   }
+  ],
+  "noteTerms": [
+   [
+    "abdominal mass",
+    "gi",
+    "gi-w12-04",
+    12,
+    "Abdominal mass"
+   ]
+  ]
+ },
+ {
+  "qid": "gi-wb-gi0-q77",
+  "num": "77",
+  "week": 11,
+  "weekLabel": "Week 11 - Absorption, Diarrhea, IBD & Luminal Malignancy",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Gastroenterology",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Gastroenterology chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following statements is correct?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "The superior mesenteric artery supplies the distal duodenum, the remainder of the small intestine and 2/3rd of the large intestine up to the hepatic flexure."
+   },
+   {
+    "letter": "B",
+    "html": "The intestines are completely intraperitoneal"
+   },
+   {
+    "letter": "C",
+    "html": "Lymphatic drainage from the anal canal below the pectinate line drains into the superficial inguinal lymph nodes"
+   },
+   {
+    "letter": "D",
+    "html": "Parasympathetic innervation to the intestines comes from thoracic, lumbar, sacral splanchnic nerves"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><em>From 01 - Anatomy of the Midgut &amp; Hindgut.</em> Below the pectinate line, the anal canal comes from proctodeum ectoderm. It is lined by squamous epithelium, and its lymph drains to the <strong>superficial inguinal nodes</strong>. Above the line, lymph drains to the internal iliac nodes. So C is correct.</p><ul><li><strong>A</strong>: the SMA supplies the colon to about <strong>two-thirds of the way along the transverse colon</strong>, not only to the hepatic (right colic) flexure.</li><li><strong>B</strong>: the duodenum (parts 2-4), ascending colon, descending colon and rectum are <strong>retroperitoneal</strong>.</li><li><strong>D</strong>: thoracic, lumbar and sacral splanchnic nerves are <strong>sympathetic</strong>. Parasympathetic supply is the vagus (midgut) and the pelvic splanchnics, S2-S4 (hindgut).</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>01 - Anatomy of the Midgut & Hindgut</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 11,
+    "n": "01",
+    "t": "Anatomy of the Midgut & Hindgut"
+   }
+  ],
+  "noteTerms": [
+   [
+    "superficial inguinal",
+    "gu",
+    "gu-w15-01",
+    15,
+    "Superficial inguinal"
+   ],
+   [
+    "internal iliac",
+    "gu",
+    "gu-w15-01",
+    15,
+    "Internal iliac"
+   ]
+  ]
+ },
+ {
+  "qid": "gi-wb-gi0-q79",
+  "num": "79",
+  "week": 12,
+  "weekLabel": "Week 12 - Liver, Biliary Tract & Pancreas",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Gastroenterology",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Gastroenterology chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following does not have the potential to cause conjugated hyperbilirubinemia?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Pregnancy"
+   },
+   {
+    "letter": "B",
+    "html": "Gilbert’s Syndrome"
+   },
+   {
+    "letter": "C",
+    "html": "Miliary Tuberculosis"
+   },
+   {
+    "letter": "D",
+    "html": "Pancreatic Cancer"
+   },
+   {
+    "letter": "E",
+    "html": "Biliary atresia"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p>Gilbert’s disease is a problem of unconjugated hyperbilirubinemia, not conjugated. This is because the enzyme responsible for conjugation is sluggish or deficient. Pregnancy (A) can lead to conjugated hyperbilirubinemia, usually early in pregnancy as a benign recurrence of cholestasis, or late in pregnancy as acute fatty liver of pregnancy or preeclampsia. Miliary TB (C) can cause obstruction of bile outflow (among other multi-organ problems) that would present with conjugated hyperbilirubinemia. Pancreatic cancer (D) can lead to conjugated hyperbilirubinemia if, for instance, the tumour compresses the bile duct. Biliary atresia (E) is a common cause of conjugated hyperbilirubinemia in infancy.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 12,
+    "n": "10",
+    "t": "Approach to Jaundice"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Biliary atresia",
+    "gi",
+    "gi-w12-10",
+    12,
+    "Biliary atresia"
+   ]
+  ]
+ },
+ {
+  "qid": "gi-wb-gi0-q107",
+  "num": "107",
+  "week": 12,
+  "weekLabel": "Week 12 - Liver, Biliary Tract & Pancreas",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Gastroenterology",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Gastroenterology chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Match each of the following to either ALT &gt; AST or AST &gt; ALT.</p>",
+  "kind": "pairing",
+  "options": [],
+  "correct": [],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The pairings:</strong></p><table><thead><tr><th>Condition</th><th>Enzyme pattern</th></tr></thead><tbody><tr><td>NAFLD</td><td>ALT &gt; AST</td></tr><tr><td>Acute Budd-Chiari syndrome</td><td>AST &gt; ALT</td></tr><tr><td>Alcoholic liver disease</td><td>AST &gt; ALT</td></tr><tr><td>Viral hepatitis</td><td>ALT &gt; AST</td></tr><tr><td>Celiac disease</td><td>ALT &gt; AST</td></tr><tr><td>Ischemic hepatitis</td><td>AST &gt; ALT</td></tr></tbody></table><p><em>From 03 - Approach to Abnormal Liver Enzymes.</em> AST is found outside the liver (muscle, red cells, brain) and falls in mitochondria-heavy, <strong>alcoholic, ischemic or vascular injury</strong>; ALT is the more liver-specific enzyme and dominates in most <strong>inflammatory or metabolic hepatocellular injury</strong>. The lecture's lists sort each item:</p><ul><li><strong>NAFLD = ALT &gt; AST</strong>: steatosis and NASH are ALT-predominant.</li><li><strong>Acute Budd-Chiari = AST &gt; ALT</strong>: hepatic venous outflow obstruction behaves like ischemic or congestive injury.</li><li><strong>Alcoholic liver disease = AST &gt; ALT</strong>: classically at 2:1 or more.</li><li><strong>Viral hepatitis = ALT &gt; AST</strong>: acute or chronic.</li><li><strong>Celiac disease = ALT &gt; AST</strong>: a systemic cause of mild ALT elevation.</li><li><strong>Ischemic hepatitis = AST &gt; ALT</strong>, grouped with congestive hepatopathy.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>03 - Approach to Abnormal Liver Enzymes</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 12,
+    "n": "03",
+    "t": "Approach to Abnormal Liver Enzymes"
+   }
+  ],
+  "pairs": {
+   "leftLabel": "Condition",
+   "rightLabel": "Enzyme pattern",
+   "items": [
+    {
+     "left": "NAFLD",
+     "right": "ALT > AST"
+    },
+    {
+     "left": "Acute Budd-Chiari syndrome",
+     "right": "AST > ALT"
+    },
+    {
+     "left": "Alcoholic liver disease",
+     "right": "AST > ALT"
+    },
+    {
+     "left": "Viral hepatitis",
+     "right": "ALT > AST"
+    },
+    {
+     "left": "Celiac disease",
+     "right": "ALT > AST"
+    },
+    {
+     "left": "Ischemic hepatitis",
+     "right": "AST > ALT"
+    }
+   ]
+  },
+  "noteTerms": [
+   [
+    "hepatocellular",
+    "gi",
+    "gi-w12-07",
+    12,
+    "Hepatocellular"
+   ],
+   [
+    "venous outflow",
+    "cardio",
+    "cardio-w3-04",
+    3,
+    "Venous outflow"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-gi-Q18",
+  "num": "18",
+  "week": 13,
+  "weekLabel": "Week 13 - Abdominal Pain, Obstruction & Anorectal Disease",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-practice",
+  "sourceLabel": "Review practice question",
+  "lecture": "Anorectal Disease",
+  "lectureMeta": "Source: Schulich Reviews - GI 2-4 (Hamzah Algodi and Sinthuja Mahendran, updated April 2026), slide 200-201.",
+  "preamble": null,
+  "stem": "<p>A 35-year-old presents with acute severe anal pain after lifting heavy weight yesterday. Exam shows a tender, bluish perianal mass.</p><p>What is the most appropriate treatment?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Rubber band ligation"
+   },
+   {
+    "letter": "B",
+    "html": "Sitz Bath"
+   },
+   {
+    "letter": "C",
+    "html": "Excisional thrombectomy"
+   },
+   {
+    "letter": "D",
+    "html": "Sclerotherapy"
+   },
+   {
+    "letter": "E",
+    "html": "Colonoscopy"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> Deck: painful thrombosed external hemorrhoid → excision within 72 hours; beyond 72 hours, conservative care and sitz baths; banding and sclerotherapy are internal-hemorrhoid treatments. The Anorectal Disease lecture gives the same 72-hour split.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 13,
+    "n": "08",
+    "t": "Anorectal Disease"
+   }
+  ],
+  "noteTerms": [
+   [
+    "sitz baths",
+    "gi",
+    "gi-w12-04",
+    12,
+    "sitz bath"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-gi-Q28",
+  "num": "28",
+  "week": 13,
+  "weekLabel": "Week 13 - Abdominal Pain, Obstruction & Anorectal Disease",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Bowel Obstruction",
+  "lectureMeta": "Source: Schulich Reviews - GI 2-4 (Hamzah Algodi and Sinthuja Mahendran, updated April 2026), slide 172.",
+  "preamble": null,
+  "stem": "<p>A 74-year-old has 5 days of progressive constipation, then no stool or flatus, and distension. AXR shows a colon dilated to 8 cm with a 10 cm cecum and little small-bowel gas. He has never had surgery. There is no peritonitis.</p><p>What is the most appropriate management?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "NG tube and observe 48 hours"
+   },
+   {
+    "letter": "B",
+    "html": "Gastrografin challenge"
+   },
+   {
+    "letter": "C",
+    "html": "Surgery"
+   },
+   {
+    "letter": "D",
+    "html": "Colonoscopic decompression"
+   },
+   {
+    "letter": "E",
+    "html": "Laxatives and enema"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> Large bowel obstruction (&gt; 6 cm colon, &gt; 9 cm cecum; #1 cause neoplasm) with a competent ileocecal valve behaves as a <strong>closed loop</strong> – it cannot decompress back through the small bowel, so <strong>surgery</strong> is indicated once LBO is diagnosed. NG decompression, observation and Gastrografin are for <strong>adhesive SBO</strong>.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on small vs large bowel obstruction; checked against the Bowel Obstruction lecture.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 13,
+    "n": "02",
+    "t": "Bowel Obstruction"
+   }
+  ],
+  "noteTerms": [
+   [
+    "adhesive SBO",
+    "gi",
+    "gi-w13-01",
+    13,
+    "Adhesive SBO"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-gi-Q32",
+  "num": "32",
+  "week": 12,
+  "weekLabel": "Week 12 - Liver, Biliary Tract & Pancreas",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Approach to Jaundice",
+  "lectureMeta": "Source: Schulich Reviews - GI 2-4 (Hamzah Algodi and Sinthuja Mahendran, updated April 2026), slide 65.",
+  "preamble": null,
+  "stem": "<p>A 3-week-old breastfed infant is still jaundiced. He is feeding and growing well.</p><p>What is the most appropriate next step?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Reassure – breast milk jaundice"
+   },
+   {
+    "letter": "B",
+    "html": "Increase feeding frequency"
+   },
+   {
+    "letter": "C",
+    "html": "Start phototherapy"
+   },
+   {
+    "letter": "D",
+    "html": "Total and conjugated bilirubin"
+   },
+   {
+    "letter": "E",
+    "html": "Recheck in 2 weeks"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong> Physiologic jaundice (low UGT1A1 at birth) peaks days 2–5. <strong>Jaundice persisting beyond 2 weeks</strong> needs <strong>total and conjugated bilirubin</strong> without delay: conjugated hyperbilirubinemia → prompt referral for <strong>biliary atresia</strong>, where timely Kasai surgery matters. Phototherapy/exchange is for a rapidly rising unconjugated bilirubin (&gt; 340 μmol/L).</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on neonatal jaundice; checked against the Approach to Jaundice lecture.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 12,
+    "n": "10",
+    "t": "Approach to Jaundice"
+   }
+  ],
+  "noteTerms": [
+   [
+    "biliary atresia",
+    "gi",
+    "gi-w12-10",
+    12,
+    "Biliary atresia"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-gi-Q33",
+  "num": "33",
+  "week": 12,
+  "weekLabel": "Week 12 - Liver, Biliary Tract & Pancreas",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Approach to Abnormal Liver Enzymes",
+  "lectureMeta": "Source: Schulich Reviews - GI 2-4 (Hamzah Algodi and Sinthuja Mahendran, updated April 2026), slide 69.",
+  "preamble": null,
+  "stem": "<p>A 70-year-old with a Roux-en-Y gastric bypass has cholangitis from an obstructing hilar stricture; endoscopic access to the papilla failed.</p><p>What is the best procedure to image and drain the bile ducts?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "PTC and biliary drainage"
+   },
+   {
+    "letter": "B",
+    "html": "Repeat standard ERCP attempt"
+   },
+   {
+    "letter": "C",
+    "html": "MRCP with secretin stimulation"
+   },
+   {
+    "letter": "D",
+    "html": "HIDA scan with cholecystokinin"
+   },
+   {
+    "letter": "E",
+    "html": "Ultrasound-guided liver biopsy"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong> <strong>PTC</strong> = percutaneous transhepatic cholangiogram. <strong>MRCP</strong> is diagnostic only – it <strong>cannot offer therapy</strong>. <strong>ERCP</strong> is diagnostic and therapeutic but needs endoscopic access (Roux-en-Y anatomy is a limitation). <strong>PTC</strong> is indicated when <strong>ERCP is contraindicated or failed</strong>, gives the best view of the proximal tree and allows percutaneous drainage.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on biliary imaging; checked against the Approach to Abnormal Liver Enzymes lecture (biliary imaging table).</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 12,
+    "n": "03",
+    "t": "Approach to Abnormal Liver Enzymes"
+   }
+  ],
+  "noteTerms": [
+   [
+    "PTC",
+    "gi",
+    "gi-w12-03",
+    12,
+    "PTC"
+   ]
+  ]
+ }
+]

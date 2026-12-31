@@ -1,0 +1,108 @@
+{
+ "cols": {
+  "met": {
+   "head": "Metastasis: most common CNS tumour",
+   "pres": [
+    "t",
+    "**Lung**, breast, melanoma, kidney",
+    "**Often multiple**, enhancing"
+   ],
+   "tx": [
+    "ok",
+    "**Resect** if accessible, symptomatic",
+    "**Then radiation**",
+    "**Treat the primary**"
+   ]
+  },
+  "hgg": {
+   "head": "High-grade glioma (grade 3-4)",
+   "pres": [
+    "t",
+    "**Short history:** weeks to months"
+   ],
+   "tx": [
+    "bad",
+    "**Max safe resection**",
+    "**Radiation + temozolomide**",
+    "**Not curative**"
+   ]
+  },
+  "lgg": {
+   "head": "Low-grade glioma (grade 2)",
+   "pres": [
+    "t",
+    "**Long history**",
+    "**May be seizures** only"
+   ],
+   "tx": [
+    "ok",
+    "**Controlled:** serial MRI",
+    "**Treat if** progressing",
+    "**Resect**, then radiation"
+   ]
+  },
+  "pcl": {
+   "head": "Primary CNS lymphoma",
+   "pres": [
+    "t",
+    "**HIV** or immunosuppressed",
+    "**Also** immunocompetent"
+   ],
+   "tx": [
+    "w",
+    "**Biopsy** for tissue diagnosis"
+   ]
+  },
+  "icp": {
+   "head": "Raised intracranial pressure",
+   "pres": [
+    "t",
+    "**Mass**, hydrocephalus or edema",
+    "**Compensates** only to a point"
+   ],
+   "tx": [
+    "bad",
+    "**Caution:** LP with a mass",
+    "**Monitor** or ventricular drain"
+   ]
+  },
+  "hern": {
+   "head": "Herniation: brain pushed through",
+   "pres": [
+    "bad",
+    "**Uncal:** same pupil, other side weak",
+    "**Central:** low consciousness",
+    "**Tonsillar:** medulla, fatal"
+   ],
+   "tx": [
+    "warn",
+    "**Descending:** CN III, IV, VI",
+    "**PCA, ACA stroke**, Duret bleed"
+   ]
+  },
+  "para": {
+   "head": "Paraneoplastic: immune, before cancer",
+   "pres": [
+    "w",
+    "**Lambert-Eaton:** small cell lung",
+    "**Cerebellar** (anti-Yo): ovary, breast",
+    "**Limbic** (anti-Hu): small cell lung",
+    "**Opsoclonus:** neuroblastoma"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "t",
+   "**Diagnosis:** histology + grade + biomarkers",
+   "**Better:** IDH mutant, 1p/19q co-deleted",
+   "**Worse:** IDH wild-type"
+  ]
+ ],
+ "tiers": [
+  [
+   "t",
+   "**Enhances** with contrast: high grade"
+  ]
+ ]
+}

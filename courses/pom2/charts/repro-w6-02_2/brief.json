@@ -1,0 +1,103 @@
+{
+ "cols": {
+  "mat": {
+   "head": "Cause in the pregnant parent",
+   "clue": [
+    "t",
+    "**Hypertension**, kidney, lupus",
+    "**Smoking**, substances, prior IUGR"
+   ],
+   "inv": [
+    "w",
+    "**Growth scans:** 26–28 and 34–36 weeks"
+   ],
+   "tx": [
+    "ok",
+    "**Stop** smoking",
+    "**Treat** hypertension"
+   ]
+  },
+  "fet": {
+   "head": "Cause in the fetus",
+   "clue": [
+    "t",
+    "**Trisomy** 21, 18, 13",
+    "**Infection**, multiple gestation"
+   ],
+   "inv": [
+    "w",
+    "**Genes:** screen, NIPT, amniocentesis",
+    "**Infection:** toxoplasmosis, CMV"
+   ],
+   "tx": [
+    "warn",
+    "**No** catch-up growth in utero"
+   ]
+  },
+  "pla": {
+   "head": "Cause in the placenta",
+   "clue": [
+    "t",
+    "**Insufficiency**, abruption, small clots"
+   ],
+   "inv": [
+    "w",
+    "**UA Doppler**, worsening in order:",
+    "**High resistance**, absent, reversed EDF"
+   ],
+   "tx": [
+    "warn",
+    "**Delivery** is the only true fix"
+   ]
+  },
+  "lt32": {
+   "head": "Under 32 weeks: usually monitor",
+   "clue": [
+    "t",
+    "**Distress:** abnormal NST",
+    "**Absent or reversed EDF**"
+   ],
+   "inv": [
+    "w",
+    "**NST, Doppler, fluid**, as severity needs"
+   ],
+   "tx": [
+    "bad",
+    "**No distress:** monitor",
+    "**Distress:** deliver"
+   ]
+  },
+  "mid": {
+   "head": "32 to 37 weeks",
+   "clue": [
+    "t",
+    "**Oligohydramnios** or abnormal Doppler"
+   ],
+   "inv": [
+    "w",
+    "**NST, Doppler, fluid**, as severity needs"
+   ],
+   "tx": [
+    "bad",
+    "**Normal:** monitor",
+    "**Either abnormal:** deliver"
+   ]
+  },
+  "ge37": {
+   "head": "37 weeks or more",
+   "clue": [
+    "t",
+    "**Little gain** from waiting"
+   ],
+   "inv": [
+    "w",
+    "**Mode:** usual obstetric reasons",
+    "**Bad Doppler, low fluid:** more cesareans"
+   ],
+   "tx": [
+    "ok",
+    "**Deliver**"
+   ]
+  }
+ }
+}

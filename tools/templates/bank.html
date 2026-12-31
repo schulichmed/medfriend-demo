@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Question bank &middot; {course}</title>
+<meta name="description" content="{desc}">
+<meta name="robots" content="noindex, nofollow">
+{favicon}
+
+{nocache}
+{theme}
+{fonts}
+<link rel="stylesheet" href="{base_css}">
+<link rel="stylesheet" href="{portal_css}">
+<style>
+:root{{{accent}}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<div class="hub-page">
+
+<nav class="blocknav" aria-label="Blocks">
+{blocknav}
+{toggle}
+</nav>
+
+<header class="q-masthead" id="content" tabindex="-1">
+<div>
+<p class="eyebrow" id="m-eyebrow">{eyebrow}</p>
+<h1>Question bank</h1>
+<p class="lead">{lead}</p>
+</div>
+<div class="scoreboard" id="sb-questions">
+<div class="score"><b><span id="sc-done">0</span><span class="of" id="sc-of">/{total}</span></b><span>Attempted</span></div>
+<div class="score"><b id="sc-first">&ndash;</b><span>Correct</span></div>
+<div class="score is-bad"><b id="sc-wrong">0</b><span>Wrong</span></div>
+<div class="score is-star"><b id="sc-star">0</b><span>Starred</span></div>
+</div>
+</header>
+
+<main>
+{qpanel}
+</main>
+
+<script>
+window.QUIZ_BLOCK = {block_json};
+</script>
+<script src="{quiz_js}"></script>
+<script src="{portal_js}"></script>
+<script defer src="{glossary_js}"></script>
+
+{footer}
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+{
+ "cols": {
+  "pre": {
+   "head": "Low blood flow to the kidney",
+   "clue": [
+    "t",
+    "**Volume loss**, heart failure, sepsis",
+    "**NSAIDs**, contrast"
+   ],
+   "inv": [
+    "t",
+    "**Urine Na** under 20, **FENa** under 1%",
+    "**Urine Osm** 500+, hyaline casts"
+   ],
+   "tx": [
+    "ok",
+    "**Restore blood flow**"
+   ]
+  },
+  "post": {
+   "head": "Blocked outflow",
+   "clue": [
+    "t",
+    "**Sudden anuria**",
+    "**Prostate**, stones, cervical cancer"
+   ],
+   "inv": [
+    "w",
+    "**Ultrasound:** hydronephrosis"
+   ],
+   "tx": [
+    "bad",
+    "**Relieve the block now**"
+   ]
+  },
+  "atn": {
+   "head": "Tubule injury: ischemia or toxin",
+   "clue": [
+    "t",
+    "**Long pre-renal** insult",
+    "**Toxins:** contrast, aminoglycoside, myoglobin"
+   ],
+   "inv": [
+    "t",
+    "**Muddy brown** granular casts"
+   ],
+   "tx": [
+    "ok",
+    "**Supportive**, dialysis if needed"
+   ]
+  },
+  "ain": {
+   "head": "Allergic reaction in the interstitium",
+   "clue": [
+    "t",
+    "**Drugs:** antibiotics, NSAIDs, allopurinol"
+   ],
+   "inv": [
+    "t",
+    "**Fever, rash, eosinophilia**",
+    "**White cell casts**"
+   ],
+   "tx": [
+    "warn",
+    "**Review every drug**, any dose"
+   ]
+  },
+  "gn": {
+   "head": "Glomerulonephritis",
+   "clue": [
+    "t",
+    "**Hematuria, red cell casts**",
+    "**IgA** most common"
+   ],
+   "inv": [
+    "w",
+    "**Biopsy:** crescents = RPGN"
+   ],
+   "tx": [
+    "bad",
+    "**RPGN:** prednisone",
+    "**Cyclophosphamide** or rituximab",
+    "**Plasmapheresis**"
+   ]
+  },
+  "ath": {
+   "head": "Debris from aortic plaque",
+   "clue": [
+    "t",
+    "**Livedo reticularis**",
+    "**Stroke, gut** ischemia"
+   ],
+   "inv": [
+    "w",
+    "**Clinical** diagnosis",
+    "**No biopsy**"
+   ],
+   "tx": [
+    "warn",
+    "**Supportive**, fluids do not help"
+   ]
+  }
+ }
+}

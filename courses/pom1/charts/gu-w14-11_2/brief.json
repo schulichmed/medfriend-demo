@@ -1,0 +1,76 @@
+{
+ "cols": {
+  "rac": {
+   "head": "CO2 retained: hypoventilation",
+   "inv": [
+    "t",
+    "**pH low, pCO2 high**",
+    "**HCO3 up per 10 CO2:** 1 acute, 4 chronic"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the cause**"
+   ]
+  },
+  "ag": {
+   "head": "Added acid: MUDPILES",
+   "inv": [
+    "t",
+    "**Anion gap high**",
+    "**Check** lactate, ketones, ASA, uremia",
+    "**Osmolar gap:** methanol, ethylene glycol"
+   ],
+   "tx": [
+    "bad",
+    "**DKA:** insulin",
+    "**Toxic alcohol:** fomepizole, dialysis",
+    "**Aspirin:** hemodialysis"
+   ]
+  },
+  "nag": {
+   "head": "HCO3 lost, or acid not excreted",
+   "inv": [
+    "t",
+    "**Anion gap normal:** diarrhea, drugs",
+    "**Urine AG negative:** GI or proximal RTA",
+    "**Urine AG positive:** distal RTA (I, IV)"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the cause**"
+   ]
+  },
+  "ral": {
+   "head": "CO2 blown off: hyperventilation",
+   "inv": [
+    "t",
+    "**pH high, pCO2 low**",
+    "**HCO3 down per 10 CO2:** 2 acute, 4 chronic"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the cause**"
+   ]
+  },
+  "mal": {
+   "head": "HCO3 high, often aldosterone, low K",
+   "inv": [
+    "t",
+    "**Renin low:** primary (Conn), high BP",
+    "**Renin high:** vomiting, diuretics",
+    "**Urine Cl** under 10: secondary"
+   ],
+   "tx": [
+    "ok",
+    "**ECF low:** NaCl + KCl",
+    "**ECF high, high BP:** block aldosterone"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Low HCO3:** check the anion gap"
+  ]
+ ]
+}

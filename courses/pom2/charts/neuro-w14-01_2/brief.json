@@ -1,0 +1,154 @@
+{
+ "cols": {
+  "fx": {
+   "head": "Skull fracture",
+   "clue": [
+    "t",
+    "**Basilar:** raccoon eyes, Battle sign",
+    "**CSF leak**, hemotympanum"
+   ],
+   "inv": [
+    "bad",
+    "**Basilar:** may be missed on CT"
+   ],
+   "tx": [
+    "bad",
+    "**Watch for meningitis** with CSF leak"
+   ]
+  },
+  "edh": {
+   "head": "Epidural: skull to dura, artery",
+   "clue": [
+    "t",
+    "**Contact** injury with skull fracture",
+    "**LOC, lucid interval**, then coma"
+   ],
+   "inv": [
+    "w",
+    "**Lens** shaped"
+   ],
+   "tx": [
+    "bad",
+    "**Craniotomy:** symptoms, over 1 cm, child",
+    "**Conservative** only if very small"
+   ]
+  },
+  "sdh": {
+   "head": "Subdural: torn bridging veins",
+   "clue": [
+    "t",
+    "**Fall** or acceleration-deceleration",
+    "**Comatose** from the scene"
+   ],
+   "inv": [
+    "w",
+    "**Crescent** shaped"
+   ],
+   "tx": [
+    "bad",
+    "**Surgery within 4 h**",
+    "**Deaths:** from the brain injury beneath"
+   ]
+  },
+  "cont": {
+   "head": "Bruised brain: coup and contrecoup",
+   "clue": [
+    "t",
+    "**Varies** with site and size",
+    "**E.g.** confusion, personality change"
+   ],
+   "inv": [
+    "w",
+    "**Mixed density**, often several",
+    "**Repeat CT** at 24-48 h"
+   ],
+   "tx": [
+    "warn",
+    "**Small or deep:** no surgery",
+    "**Large + mass effect:** surgery"
+   ]
+  },
+  "ich": {
+   "head": "Bleed within the brain tissue",
+   "clue": [
+    "t",
+    "**Confluent bleed**, frontal or temporal"
+   ],
+   "inv": [
+    "w",
+    "**Homogeneous**, well-defined, bright"
+   ],
+   "tx": [
+    "bad",
+    "**Surgery** if large with shift",
+    "**And** low consciousness, focal deficits"
+   ]
+  },
+  "pen": {
+   "head": "Penetrating: knife or gunshot, focal"
+  },
+  "dai": {
+   "head": "Acceleration injury: axons torn, SAH",
+   "clue": [
+    "t",
+    "**LOC at scene**, persistent coma",
+    "**Seen** in shaken baby syndrome"
+   ],
+   "inv": [
+    "w",
+    "**Petechiae:** grey-white, callosum, pons",
+    "**Hard to see** on CT"
+   ],
+   "tx": [
+    "warn",
+    "**High** morbidity and mortality"
+   ]
+  },
+  "conc": {
+   "head": "Concussion: mild brain injury",
+   "clue": [
+    "t",
+    "**No focal deficit**, LOC uncommon",
+    "**Headache, dizziness**, nausea"
+   ],
+   "inv": [
+    "w",
+    "**Clinical** diagnosis: no imaging test",
+    "**SCAT5** symptom score"
+   ],
+   "tx": [
+    "ok",
+    "**Remove from play** if in doubt",
+    "**Rest** 24-48 h",
+    "**Learn** first, then graded **play**",
+    "**Full contact** after medical clearance"
+   ],
+   "later": [
+    "bad",
+    "**Second-impact:** brain swelling",
+    "**Post-concussion:** over 2 wk adult, 4 youth",
+    "**Epilepsy**, depression, suicide",
+    "**CTE** (tau) with repeated hits"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "bad",
+   "**Intubate**, head up, mannitol or 3% saline",
+   "**STAT CT**"
+  ]
+ ],
+ "pres": [
+  [
+   "bad",
+   "**Uncal:** same pupil blown, other side weak",
+   "**Tonsillar:** Cushing's triad"
+  ],
+  [
+   "bad",
+   "**GCS under 15** or worsening",
+   "**New neuro signs** or possible spine injury"
+  ]
+ ]
+}

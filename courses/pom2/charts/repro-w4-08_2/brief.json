@@ -1,0 +1,121 @@
+{
+ "cols": {
+  "ct": {
+   "head": "Commonest STI, usually silent",
+   "pres": [
+    "t",
+    "**Mostly asymptomatic**",
+    "**Mucopurulent** cervicitis"
+   ],
+   "inv": [
+    "w",
+    "**Swab or first-catch urine**, not culture",
+    "**Test of cure:** if pregnant or symptoms"
+   ],
+   "tx": [
+    "ok",
+    "**Azithromycin** 1 g once, or doxycycline",
+    "**Pregnancy:** no doxycycline",
+    "**Treat contacts** (reportable)"
+   ]
+  },
+  "ng": {
+   "head": "Gram-negative diplococcus",
+   "pres": [
+    "t",
+    "**Purulent** discharge, dysuria",
+    "**Mild or absent** in 50%"
+   ],
+   "inv": [
+    "w",
+    "**Swab or first-catch urine**",
+    "**Disseminated:** joints, tendons, skin"
+   ],
+   "tx": [
+    "ok",
+    "**Ceftriaxone** 250 mg IM, or oral cefixime",
+    "**Plus azithromycin** 1 g for chlamydia",
+    "**Treat contacts** (reportable)"
+   ]
+  },
+  "pid": {
+   "head": "Polymicrobial infection above the cervix",
+   "pres": [
+    "t",
+    "**Pelvic pain** and fever",
+    "**Cervical motion tenderness**"
+   ],
+   "inv": [
+    "w",
+    "**β-hCG, CBC, cultures**",
+    "**Ultrasound:** tubo-ovarian abscess?",
+    "**Unsure:** laparoscopy"
+   ],
+   "tx": [
+    "ok",
+    "**Oral:** ceftriaxone IM plus doxycycline",
+    "**Admit** if pregnant, teen, severe: IV",
+    "**Abscess** or failure: drain or surgery"
+   ]
+  },
+  "hsv": {
+   "head": "HSV 1 or 2: painful ulcers that recur",
+   "pres": [
+    "t",
+    "**Painful** blisters and ulcers",
+    "Fever, nodes, urinary retention"
+   ],
+   "inv": [
+    "w",
+    "**Unroof** lesion: PCR"
+   ],
+   "tx": [
+    "warn",
+    "**Acyclovir**, famciclovir, valacyclovir",
+    "**No cure:** lifelong recurrence",
+    "**Pregnancy:** risk to the fetus"
+   ]
+  },
+  "tp": {
+   "head": "Spirochete: painless ulcer",
+   "pres": [
+    "t",
+    "**1°:** painless chancre",
+    "**2°:** rash on palms and soles",
+    "**3°:** neurosyphilis, aortitis, gummas"
+   ],
+   "inv": [
+    "w",
+    "**Ulcer:** darkfield microscopy",
+    "**Screen:** VDRL",
+    "**Confirm:** FTA"
+   ],
+   "tx": [
+    "ok",
+    "**Penicillin G** 2.4 million units IM",
+    "**Allergy:** desensitize, still penicillin",
+    "**Treat contacts** (reportable)"
+   ]
+  },
+  "ot": {
+   "head": "HPV warts, hepatitis B, HIV",
+   "pres": [
+    "t",
+    "**Warts:** cauliflower growths",
+    "**Hep B, HIV:** flu-like, jaundice or silent"
+   ],
+   "inv": [
+    "w",
+    "**Warts:** clinical, biopsy if unsure",
+    "**Hep B:** HBsAg = infected",
+    "**HIV:** antigen/antibody test"
+   ],
+   "tx": [
+    "ok",
+    "**Warts:** imiquimod, freezing, excision",
+    "**Hep B:** supportive; HIV: antiretrovirals",
+    "**Vaccines:** HPV and hepatitis B"
+   ]
+  }
+ }
+}

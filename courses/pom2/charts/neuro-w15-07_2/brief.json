@@ -1,0 +1,193 @@
+{
+ "cols": {
+  "lid": {
+   "head": "Lid: stye, chalazion, entropion",
+   "pres": [
+    "t",
+    "**Stye:** tender lump",
+    "**Chalazion:** painless nodule",
+    "**Entropion:** lashes rub the eye"
+   ],
+   "inv": [
+    "w",
+    "**Look at the lid**",
+    "**Entropion:** hazy cornea, defects"
+   ],
+   "tx": [
+    "ok",
+    "**Warm compresses**, massage",
+    "**Entropion:** tears, lid surgery"
+   ]
+  },
+  "vir": {
+   "head": "Viral conjunctivitis",
+   "pres": [
+    "t",
+    "**Watery**, after a cold",
+    "**One eye**, then the other"
+   ],
+   "inv": [
+    "w",
+    "**Follicles**",
+    "**Node** by the ear"
+   ],
+   "tx": [
+    "ok",
+    "**No antibiotics**",
+    "**Contagious** 10-12 days",
+    "**Compresses**, lubricant drops"
+   ]
+  },
+  "bac": {
+   "head": "Bacterial conjunctivitis",
+   "pres": [
+    "t",
+    "**Lids glued** on waking",
+    "**No** itch or photophobia"
+   ],
+   "inv": [
+    "w",
+    "**Clinical** diagnosis"
+   ],
+   "tx": [
+    "ok",
+    "**Fluoroquinolone** drops 7 days"
+   ]
+  },
+  "gon": {
+   "head": "Gonococcal or chlamydial",
+   "pres": [
+    "t",
+    "**Severe pus** in 12-24 h",
+    "**Sexual** history"
+   ],
+   "inv": [
+    "w",
+    "**Refer** to ophthalmology"
+   ],
+   "tx": [
+    "bad",
+    "**Ceftriaxone + azithromycin**",
+    "**Treat partners**"
+   ]
+  },
+  "all": {
+   "head": "Allergic conjunctivitis",
+   "pres": [
+    "t",
+    "**Itch**, both eyes",
+    "**Seasonal**, sneezing"
+   ],
+   "inv": [
+    "w",
+    "**Chemosis**, watery",
+    "**Atopy**"
+   ],
+   "tx": [
+    "ok",
+    "**Avoid allergen**",
+    "**Antihistamine** drops"
+   ]
+  },
+  "sch": {
+   "head": "Subconjunctival hemorrhage",
+   "pres": [
+    "t",
+    "**Painless** red patch",
+    "**Valsalva**, warfarin, hypertension"
+   ],
+   "inv": [
+    "w",
+    "**Solid red** sector",
+    "**Chamber** quiet"
+   ],
+   "tx": [
+    "ok",
+    "**Reassure**"
+   ]
+  },
+  "abr": {
+   "head": "Corneal abrasion",
+   "pres": [
+    "t",
+    "**Sudden sharp pain**",
+    "**Foreign-body** feeling"
+   ],
+   "inv": [
+    "w",
+    "**Fluorescein stains**",
+    "**Cornea clear**, Seidel negative"
+   ],
+   "tx": [
+    "ok",
+    "**Antibiotic drops**",
+    "**Contacts:** fluoroquinolone",
+    "**Never** anesthetic drops"
+   ]
+  },
+  "ker": {
+   "head": "Keratitis: corneal ulcer",
+   "pres": [
+    "t",
+    "**Contact lenses**",
+    "**Worsening pain**, low vision"
+   ],
+   "inv": [
+    "w",
+    "**White infiltrate**, hazy cornea",
+    "**Ciliary flush**"
+   ],
+   "tx": [
+    "bad",
+    "**Urgent referral**",
+    "**Stop lenses**, intensive antibiotics"
+   ]
+  },
+  "uv": {
+   "head": "Anterior uveitis (iritis)",
+   "pres": [
+    "t",
+    "**Photophobia**, pain",
+    "**HLA-B27** diseases, recurrent"
+   ],
+   "inv": [
+    "w",
+    "**Cells and flare**, ciliary flush",
+    "**Pressure** normal or low"
+   ],
+   "tx": [
+    "bad",
+    "**Urgent referral**",
+    "**Steroid drops:** ophthalmologist only"
+   ]
+  },
+  "aac": {
+   "head": "Acute angle closure",
+   "pres": [
+    "t",
+    "**Pain, vomiting**, in the dark",
+    "**Older**, Asian, hyperopic"
+   ],
+   "inv": [
+    "w",
+    "**Rock-hard** eye, hazy cornea",
+    "**Mid-dilated** pupil, shallow chamber"
+   ],
+   "tx": [
+    "bad",
+    "**Urgent referral**",
+    "**Beta-blocker, alpha-agonist** drops",
+    "**Carbonic anhydrase** inhibitor"
+   ]
+  },
+  "oth": {
+   "head": "Orbit, globe and chemical threats",
+   "pres": [
+    "t",
+    "**Orbit:** cellulitis, fracture",
+    "**Globe:** penetrating, scleritis",
+    "**Chemical burn**, zoster"
+   ]
+  }
+ }
+}

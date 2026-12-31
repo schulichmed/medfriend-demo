@@ -1,0 +1,143 @@
+{
+ "cols": {
+  "cn1_2_8": {
+   "head": "Smell, sight, hearing and balance",
+   "carries": [
+    "t",
+    "**Special senses**"
+   ],
+   "test": [
+    "t",
+    "**I:** smell, one nostril",
+    "**II:** acuity, fields, pupils",
+    "**VIII:** hearing, Romberg"
+   ],
+   "lesion": [
+    "w",
+    "**I:** anosmia. **II:** optic neuritis",
+    "**Papilledema:** raised ICP",
+    "**VIII:** hearing loss, vertigo"
+   ]
+  },
+  "cn3": {
+   "head": "Most eye muscles, lid and pupil",
+   "carries": [
+    "t",
+    "**Eye movement, eyelid**",
+    "**Pupil constriction**"
+   ],
+   "test": [
+    "t",
+    "**H test**, light reflex, ptosis"
+   ],
+   "lesion": [
+    "bad",
+    "**Down and out**, ptosis",
+    "**Big pupil:** think PComm aneurysm"
+   ]
+  },
+  "cn4_6": {
+   "head": "One eye muscle each",
+   "carries": [
+    "t",
+    "**IV:** superior oblique",
+    "**VI:** lateral rectus"
+   ],
+   "test": [
+    "t",
+    "**IV:** down and in. **VI:** out"
+   ],
+   "lesion": [
+    "w",
+    "**IV:** trauma, double vision",
+    "**VI:** can't look out",
+    "**VI + papilledema:** raised ICP"
+   ]
+  },
+  "cn5": {
+   "head": "Face sensation and chewing",
+   "carries": [
+    "t",
+    "**V1** forehead and cornea, **V2** mid face",
+    "**V3** lower face and chewing"
+   ],
+   "test": [
+    "t",
+    "Light touch, all 3 divisions",
+    "**Corneal reflex in** (V1)"
+   ],
+   "lesion": [
+    "w",
+    "**Numb face**",
+    "**Weak chewing:** peripheral"
+   ]
+  },
+  "cn7": {
+   "head": "Facial movement",
+   "carries": [
+    "t",
+    "**Face muscles**, stapedius",
+    "Taste front ⅔, tears, saliva"
+   ],
+   "test": [
+    "t",
+    "Brows, eye closure, smile",
+    "**Corneal reflex out**"
+   ],
+   "lesion": [
+    "w",
+    "**UMN:** forehead spared",
+    "**LMN:** whole side, eye won't close"
+   ]
+  },
+  "cn9_10": {
+   "head": "Throat and organs",
+   "carries": [
+    "t",
+    "**IX:** taste back ⅓, parotid",
+    "**X:** palate, larynx, viscera"
+   ],
+   "test": [
+    "t",
+    "**Gag**, palate rise, voice"
+   ],
+   "lesion": [
+    "w",
+    "**Hoarse, slurred speech**",
+    "**Trouble swallowing**"
+   ]
+  },
+  "cn11": {
+   "head": "Neck and shoulder muscles",
+   "carries": [
+    "t",
+    "**Trapezius and SCM**"
+   ],
+   "test": [
+    "t",
+    "**Shrug**, turn head",
+    "SCM turns head **away**"
+   ],
+   "lesion": [
+    "w",
+    "Rarely needed"
+   ]
+  },
+  "cn12": {
+   "head": "Tongue movement",
+   "carries": [
+    "t",
+    "**Tongue** muscles"
+   ],
+   "test": [
+    "t",
+    "Stick it out: **points to weak side**"
+   ],
+   "lesion": [
+    "w",
+    "**Lisp**, trouble moving food",
+    "**Fasciculations:** LMN"
+   ]
+  }
+ }
+}

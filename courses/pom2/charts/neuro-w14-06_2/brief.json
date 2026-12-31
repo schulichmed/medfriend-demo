@@ -1,0 +1,165 @@
+{
+ "cols": {
+  "sah": {
+   "head": "Subarachnoid bleed (aneurysm)",
+   "clue": [
+    "t",
+    "**Thunderclap**, worst ever",
+    "**Stiff neck**, vomiting"
+   ],
+   "inv": [
+    "w",
+    "**Non-contrast CT**",
+    "**CT negative:** LP for xanthochromia"
+   ],
+   "tx": [
+    "bad",
+    "**Secure the aneurysm**",
+    "**Untreated:** re-bleeds"
+   ]
+  },
+  "men": {
+   "head": "Bacterial meningitis",
+   "clue": [
+    "t",
+    "**Fever + stiff neck**, confused",
+    "**Kernig, Brudzinski**"
+   ],
+   "inv": [
+    "w",
+    "**Blood cultures**",
+    "**LP** if safe, image first if ICP"
+   ],
+   "tx": [
+    "bad",
+    "**Ceftriaxone + vancomycin** now",
+    "**± ampicillin:** old, immunocompromised",
+    "**± acyclovir:** HSV",
+    "**Never wait** for imaging or LP"
+   ]
+  },
+  "gca": {
+   "head": "Giant cell arteritis, over 50",
+   "clue": [
+    "t",
+    "**New temporal** headache",
+    "**Jaw claudication**, vision loss"
+   ],
+   "inv": [
+    "w",
+    "**ESR + CRP** (can be normal)",
+    "**Temporal artery** biopsy or ultrasound"
+   ],
+   "tx": [
+    "bad",
+    "**High-dose steroids** today",
+    "**Do not wait** for the biopsy"
+   ]
+  },
+  "tum": {
+   "head": "Brain tumour: raised pressure",
+   "clue": [
+    "t",
+    "**Progressive**, worse on waking",
+    "**Seizure**, personality change, deficit"
+   ],
+   "inv": [
+    "w",
+    "**MRI with contrast**",
+    "**CT body:** primary or secondary?"
+   ],
+   "tx": [
+    "warn",
+    "**Usual remedies** fail"
+   ]
+  },
+  "iih": {
+   "head": "Idiopathic intracranial hypertension",
+   "clue": [
+    "t",
+    "**Obesity**, worse lying flat",
+    "**Pulsatile tinnitus**, vision greys out"
+   ],
+   "inv": [
+    "w",
+    "**MRI + venogram** first",
+    "**LP:** pressure over 250"
+   ],
+   "tx": [
+    "ok",
+    "**Weight loss + acetazolamide**",
+    "**Follow the eyes**"
+   ]
+  },
+  "mig": {
+   "head": "Migraine",
+   "clue": [
+    "t",
+    "**One side, pulsating**, 4-72 h",
+    "**Nausea**, light and sound, aura"
+   ],
+   "inv": [
+    "w",
+    "**5** attacks, **4-72** h",
+    "**2** of 4 features",
+    "**1** of nausea or light + sound"
+   ],
+   "tx": [
+    "ok",
+    "**Acute:** NSAID, triptan, antiemetic",
+    "**No triptan:** vascular disease",
+    "**Prevent:** beta-blocker, amitriptyline"
+   ]
+  },
+  "tth": {
+   "head": "Tension-type",
+   "clue": [
+    "t",
+    "**Both sides, pressing**",
+    "**Not worse** with activity"
+   ],
+   "inv": [
+    "w",
+    "**No** nausea or vomiting",
+    "**At most one:** light or sound"
+   ],
+   "tx": [
+    "ok",
+    "**Acute:** acetaminophen, NSAID",
+    "**Prevent:** amitriptyline"
+   ]
+  },
+  "clu": {
+   "head": "Cluster",
+   "clue": [
+    "t",
+    "**At one eye**, severe, 15-180 min",
+    "**Tearing**, red eye, ptosis",
+    "**Restless**, same time of day"
+   ],
+   "inv": [
+    "w",
+    "**Trigeminal autonomic** cephalalgia",
+    "**Circadian** rhythm (hypothalamus)"
+   ],
+   "tx": [
+    "ok",
+    "**Acute:** 100% oxygen, sumatriptan",
+    "**Prevent:** verapamil first"
+   ]
+  }
+ },
+ "pres": [
+  [
+   "bad",
+   "**Vascular:** bleed, clot, dissection",
+   "**GCA**, raised pressure, tumour",
+   "**Infection**, trauma, medication overuse"
+  ],
+  [
+   "warn",
+   "**Overuse:** triptans 10+ days a month",
+   "**Simple analgesics:** 15+ days, 3+ months"
+  ]
+ ]
+}

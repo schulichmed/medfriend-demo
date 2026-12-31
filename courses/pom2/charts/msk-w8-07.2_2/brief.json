@@ -1,0 +1,42 @@
+{
+ "cols": {
+  "une": {
+   "head": "Cubital tunnel syndrome",
+   "pres": [
+    "t",
+    "**Medial** elbow pain",
+    "**Ring and little** finger tingling",
+    "Leaning or sleeping with elbow bent"
+   ],
+   "inv": [
+    "t",
+    "**Tinel** at the elbow, weak hand muscles",
+    "**Sensory:** ulnar map, not C8",
+    "**EMG/NCS:** irritation or damage?"
+   ],
+   "tx": [
+    "ok",
+    "**Educate:** mild is fully reversible",
+    "No leaning, elbow pad at night",
+    "**Progressive weakness:** earlier surgery"
+   ]
+  },
+  "pro": {
+   "head": "Median nerve trapped in pronator teres",
+   "pres": [
+    "t",
+    "Pain at **top front of forearm**",
+    "**Lateral 3½ fingers** tingle"
+   ],
+   "inv": [
+    "w",
+    "Exclude cubital fossa cut",
+    "Exclude **carpal tunnel**"
+   ],
+   "tx": [
+    "w",
+    "Not covered this year"
+   ]
+  }
+ }
+}

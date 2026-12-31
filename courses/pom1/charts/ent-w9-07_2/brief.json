@@ -1,0 +1,60 @@
+{
+ "cols": {
+  "cr": {
+   "head": "Viral, the commonest cause of stridor",
+   "pres": [
+    "t",
+    "**Barking cough**, hoarse",
+    "**6 months to 3 years**, low fever",
+    "**Inspiratory stridor** (subglottic)"
+   ],
+   "inv": [
+    "w",
+    "**X-ray:** steeple sign"
+   ],
+   "tx": [
+    "ok",
+    "**First:** fluids, cool humid air",
+    "**Worse:** steroids + nebulised epinephrine",
+    "**Rarely:** intubate"
+   ]
+  },
+  "ep": {
+   "head": "Hib: rare now but life-threatening",
+   "pres": [
+    "bad",
+    "**Drooling**, hot-potato voice",
+    "**Tripod position**",
+    "**Acute airway obstruction**"
+   ],
+   "inv": [
+    "bad",
+    "**Do not agitate** the child"
+   ],
+   "tx": [
+    "bad",
+    "**Secure the airway**"
+   ]
+  },
+  "fb": {
+   "head": "Inhaled object, ages 1-3",
+   "pres": [
+    "t",
+    "**Acute:** choking, gagging, coughing",
+    "**Then quiet** for hours to weeks, wheeze",
+    "**Later:** obstruction, infection"
+   ],
+   "inv": [
+    "w",
+    "**Inspiratory + expiratory CXR**",
+    "**Air trapping**, often right bronchus"
+   ],
+   "tx": [
+    "bad",
+    "**Rigid bronchoscopy** if any is positive:",
+    "**History**, exam or X-ray",
+    "**Look for a second** object"
+   ]
+  }
+ }
+}

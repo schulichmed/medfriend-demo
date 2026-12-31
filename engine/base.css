@@ -1,0 +1,410 @@
+:root{
+    --purple:#582c83;
+    --purple-dark:#45226a;
+    --purple-tint:#f1ebf8;
+    --purple-line:#d7cbe6;
+
+    --n0:#ffffff;
+    --n1:#f7f5fb;
+    --n2:#efecf5;
+    --n3:#dcd6e6;
+    --n4:#8a8199;
+    --n5:#625a70;
+    --n6:#453e52;
+    --n7:#241d31;
+
+    /* kept under their old names for the rules that still use them */
+    --orchid:#7a4fb0;
+    --deep-focus:var(--n7);
+    --soft-lavender:var(--n1);
+    --sky:#7deafb;
+    --spring:#b9f876;
+    --vivid:#fcf05e;
+    --tiger:#f0a757;
+
+    --bg:var(--n0);
+    --card-bg:var(--n0);
+    --surface:var(--n1);
+    --text:#2c2638;
+    --heading:var(--n7);
+    --muted:var(--n5);
+    --border:var(--n3);
+    --accent:var(--purple);
+    --accent-soft:var(--purple-tint);
+    --shadow:0 1px 2px rgba(36,29,49,.06),0 8px 24px -14px rgba(46,23,71,.35);
+    --brand:#4f2683;
+    --hero:var(--brand);
+    --band:var(--brand);
+    --on-band:#ffffff;
+    --on-band-soft:#e6dcf2;
+    --radius:8px;
+    --radius-card:12px;
+    --radius-lg:14px;
+    --ease:cubic-bezier(.16,1,.3,1);
+    --sans:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --serif:var(--sans);
+}
+
+@media not print{
+    :root[data-theme="dark"]{
+        --n0:#15111c;
+        --n1:#1d1826;
+        --n2:#262031;
+        --n3:#3a3247;
+        --n4:#7a7089;
+        --n5:#b3aac2;
+        --n6:#d6d0e0;
+        --n7:#faf8fd;
+        --bg:var(--n0);
+        --card-bg:var(--n1);
+        --surface:var(--n2);
+        --text:#ebe7f1;
+        --heading:var(--n7);
+        --muted:var(--n5);
+        --border:var(--n3);
+        --accent:#c7a9ef;
+        --accent-soft:#2e2340;
+        --purple-tint:#2e2340;
+        --purple-line:#4a3a63;
+        --band:#3d1f66;
+        --on-band-soft:#e6dcf2;
+        --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px -12px rgba(0,0,0,.6);
+        color-scheme:dark;
+    }
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    font-size:17px;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--sans);
+    font-size:1rem;
+    line-height:1.6;
+    font-variant-numeric:tabular-nums;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:clip;
+}
+
+::selection{background:var(--purple);color:#ffffff;}
+html{scrollbar-color:var(--n4) var(--n1);}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+/* One focus ring for the whole portal, shown only to the keyboard
+   (:focus-visible), so a mouse click leaves no outline behind. It takes the
+   block's accent where the page has one and the portal's otherwise; in the
+   dark theme that is the lightened ink, since the accent itself is too dark to
+   see on the dark bg. */
+:focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:2px;
+    border-radius:3px;
+}
+
+:root[data-theme="dark"] :focus-visible{outline-color:var(--accent);}
+
+/* Moving between pages fades rather than blinks, in browsers that can do a
+   cross-document view transition (the rest just navigate as before), and not
+   at all for a reader who has asked for less motion. */
+@media (prefers-reduced-motion:no-preference){
+    @view-transition{navigation:auto;}
+    ::view-transition-old(root),
+    ::view-transition-new(root){animation-duration:.22s;}
+}
+
+/* "Skip to content", the first stop for a keyboard: it stays off screen until
+   it has focus, then drops in at the top left. Every page has one, pointing
+   past the nav to the page's own content. */
+.skip{
+    position:absolute;
+    top:8px;
+    left:8px;
+    z-index:100;
+    padding:8px 14px;
+    font-size:.85rem;
+    font-weight:600;
+    color:var(--card-bg);
+    background:var(--text);
+    border-radius:6px;
+    transform:translateY(-200%);
+}
+
+.skip:focus{transform:none;}
+
+/* the skip link's target takes focus only so the next Tab starts from there */
+#content:focus{outline:none;}
+
+/* the one way back up to the hub, on pages that carry no block nav.
+   A plain link, not a bar: the portal is its own place, and the route out
+   of it belongs in the footer of the mind, not the top of the page.
+   Hidden in print with the rest of the chrome, see portal.css. */
+.uplink{
+    display:inline-block;
+    margin-bottom:26px;
+    font-size:.85rem;
+    font-weight:500;
+    color:var(--muted);
+    transition:color .15s;
+}
+
+.uplink:hover{
+    color:var(--text);
+}
+
+/* the uplink and the theme toggle on one line, on the course pages */
+.topline{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:26px;
+}
+
+.topline .uplink{margin-bottom:0;}
+
+/* The theme toggle. One small round button on every page, set like the other
+   quiet controls: a border, no fill, the muted colour until hovered. It shows
+   the moon while the page is light and the sun while it is dark, and it is
+   not shown at all until the head script has set data-theme, because with
+   scripting off it could do nothing. */
+.theme-btn{
+    display:none;
+    align-items:center;
+    justify-content:center;
+    flex:none;
+    width:30px;
+    height:30px;
+    padding:0;
+    color:var(--muted);
+    background:var(--card-bg);
+    border:1px solid var(--border);
+    border-radius:999px;
+    cursor:pointer;
+    transition:color .15s,border-color .15s;
+}
+
+:root[data-theme] .theme-btn{display:inline-flex;}
+.theme-btn:hover{color:var(--text);border-color:var(--muted);}
+
+.theme-btn svg{
+    width:16px;
+    height:16px;
+    fill:none;
+    stroke:currentColor;
+    stroke-width:2;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+
+:root:not([data-theme="dark"]) .theme-btn .sun{display:none;}
+:root[data-theme="dark"] .theme-btn .moon{display:none;}
+
+/* The save-progress button beside the theme toggle, and its panel. */
+.sync-wrap{position:relative;display:inline-flex;flex:none;}
+.blocknav .sync-wrap,.topline .sync-wrap{margin-left:auto;}
+.blocknav .sync-wrap + .theme-btn{margin-left:0;}
+/* the floppy (quiz.js) sits just before the cloud: the push to the right is its job then */
+.blocknav .save-wrap + .sync-wrap,.topline .save-wrap + .sync-wrap{margin-left:0;}
+.save-wrap + .theme-btn{margin-left:0;}
+.save-btn svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;}
+.sync-btn{position:relative;overflow:visible;}
+.sync-btn > *{pointer-events:none;}
+.sync-btn img,.sync-btn .initial{
+    width:100%;height:100%;border-radius:50%;object-fit:cover;
+}
+.sync-btn .initial{
+    display:flex;align-items:center;justify-content:center;
+    font-size:.72rem;font-weight:600;color:#fff;background:var(--brand);
+}
+.sync-btn .dot{
+    position:absolute;right:-2px;bottom:-2px;width:9px;height:9px;border-radius:50%;
+    background:#2e9d5b;border:2px solid var(--bg);
+}
+.sync-btn[data-state="busy"] .dot{background:var(--tiger);}
+.sync-btn[data-state="error"] .dot{background:#c2410c;}
+.sync-pop{
+    position:fixed;z-index:60;
+    width:min(300px,calc(100vw - 32px));
+    padding:16px;
+    font-size:.82rem;line-height:1.45;text-align:left;
+    color:var(--text);background:var(--bg);
+    border:1px solid var(--border);border-radius:14px;
+    box-shadow:var(--shadow);
+}
+.sync-pop[hidden]{display:none;}
+.sync-pop p{margin:0 0 10px;}
+.sync-pop .sync-h{font-family:var(--serif);font-size:1rem;font-weight:600;margin-bottom:6px;}
+.sync-pop .sync-email{margin-top:-6px;color:var(--muted);font-size:.76rem;word-break:break-all;}
+.sync-pop .sync-status{color:var(--muted);}
+.sync-pop .sync-err{color:#c2410c;}
+.sync-pop button{
+    font:inherit;cursor:pointer;color:var(--text);background:var(--card-bg);
+    border:1px solid var(--border);border-radius:999px;padding:6px 14px;
+}
+.sync-pop button:hover:not(:disabled){border-color:var(--muted);}
+.sync-pop button:disabled{opacity:.6;cursor:default;}
+.sync-pop .sync-google{
+    display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
+    padding:9px 14px;font-weight:600;background:#fff;color:#1f1f1f;border-color:#dadce0;
+}
+.sync-pop .sync-google svg{width:18px;height:18px;}
+.sync-pop .sync-row{display:flex;gap:8px;margin-bottom:10px;}
+.sync-pop .sync-wipe,.sync-pop .sync-link{
+    padding:0;border:0;background:none;color:var(--muted);font-size:.74rem;text-decoration:underline;
+}
+.sync-pop .sync-school{margin-top:14px;padding-top:12px;border-top:1px solid var(--border);}
+.sync-pop .sync-sub{font-weight:600;margin-bottom:4px;}
+.sync-pop .sync-school label{display:block;margin:0 0 3px;font-size:.74rem;color:var(--muted);}
+.sync-pop .sync-school input{
+    display:block;width:100%;box-sizing:border-box;margin:0 0 8px;padding:7px 10px;
+    font:inherit;color:var(--text);background:var(--card-bg);
+    border:1px solid var(--border);border-radius:8px;
+}
+.sync-pop .sync-school input:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.sync-pop .sync-ok{color:#2e7d4f;}
+
+/* on the hub, top right of the hero beside the visitor counter; on a block
+   page, the right end of the block nav */
+.hero-corner{
+    position:absolute;
+    top:20px;
+    right:0;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/* The visitor counter, filled by the presence script in tools/portal.py and
+   hidden until it has numbers. Same quiet pill as the toggle beside it. */
+.presence{
+    display:flex;
+    align-items:center;
+    gap:5px;
+    height:22px;
+    padding:0 8px;
+    margin:0;
+    font-size:.62rem;
+    color:var(--muted);
+    background:var(--card-bg);
+    border:1px solid var(--border);
+    border-radius:999px;
+    white-space:nowrap;
+}
+
+.presence[hidden]{display:none;}
+.presence b{color:var(--text);font-weight:600;}
+.presence-live{display:inline-flex;align-items:center;gap:4px;}
+.presence-dot{width:5px;height:5px;border-radius:50%;background:#2e9d5b;box-shadow:0 0 0 2px rgba(46,157,91,.18);}
+
+/* on a phone the title fills the width, so the corner gets its own line */
+@media (max-width:640px){
+    .hero-corner{position:static;justify-content:flex-end;margin-bottom:16px;}
+}
+.blocknav .theme-btn{margin-left:auto;}
+
+/* The Still link (tools/portal.py) leads the corner, before the sign-in
+   button and the toggle, so it takes the push to the right and they sit
+   beside it. It is a link, so it is shown with scripting off too. */
+.still-btn,:root[data-theme] .still-btn{display:inline-flex;}
+.topline .still-btn{margin-left:auto;}
+.blocknav .still-btn ~ .theme-btn,
+.blocknav .still-btn ~ .sync-wrap,
+.topline .still-btn ~ .sync-wrap{margin-left:0;}
+.blocknav a.still-btn{padding:0;border-radius:999px;}
+.blocknav a.still-btn:hover{color:var(--text);}
+.page-hero a.still-btn{text-decoration:none;}
+
+@media print{
+    .theme-btn,.skip,.sync-wrap{display:none !important;}
+}
+
+.page-hero{
+    position:relative;
+    isolation:isolate;
+    margin-bottom:40px;
+    padding:48px 0 52px;
+    color:var(--on-band);
+}
+.page-hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:var(--band);
+    box-shadow:0 0 0 100vmax var(--band);
+    clip-path:inset(0 -100vmax);
+    z-index:-1;
+}
+
+.page-hero.compact{margin-bottom:32px;padding:40px 0 44px;}
+
+.page-hero a{color:#ffffff;text-decoration:underline;text-underline-offset:3px;}
+.page-hero :focus-visible{outline-color:#ffffff;}
+
+/* the controls in the band's corner: white outlines on the band */
+.page-hero .theme-btn,
+.page-hero .presence{
+    color:#ffffff;
+    background:transparent;
+    border-color:rgba(255,255,255,.55);
+}
+.page-hero .theme-btn:hover{border-color:#ffffff;background:rgba(255,255,255,.12);}
+.page-hero .presence b{color:#ffffff;}
+
+@media print{
+    .page-hero{color:var(--text);padding:0;}
+    .page-hero::before{display:none;}
+    .page-hero p{color:var(--muted) !important;}
+}
+
+.page-hero h1{
+    font-family:var(--sans);
+    font-size:clamp(2.4rem,6.4vw,4.4rem);
+    font-weight:800;
+    font-stretch:122%;
+    letter-spacing:-.025em;
+    line-height:.98;
+    margin:0 0 16px;
+    text-wrap:balance;
+}
+
+.page-hero p{
+    max-width:54ch;
+    color:var(--on-band-soft);
+    font-size:clamp(1.05rem,1.8vw,1.25rem);
+    line-height:1.45;
+}
+
+/* the sync panel opens out of the hero's corner but is a card, not the band */
+.page-hero .sync-pop p{max-width:none;color:var(--text);font-size:inherit;line-height:inherit;}
+.page-hero .sync-pop .sync-email,.page-hero .sync-pop .sync-status{color:var(--muted);}
+.page-hero .sync-pop .sync-err{color:#c2410c;}
+
+footer{
+    padding:60px 0 80px;
+    margin-top:80px;
+    border-top:1px solid var(--border);
+    color:var(--muted);
+    font-size:.85rem;
+}
+
+footer a{
+    color:var(--accent);
+    text-decoration:underline;
+    text-underline-offset:2px;
+}
+
+@media (max-width:800px){
+    .page-hero,.page-hero.compact{padding:28px 0 32px;margin-bottom:28px;}
+}

@@ -1,0 +1,135 @@
+{
+ "cols": {
+  "nu": {
+   "head": "No uterus: Müllerian agenesis or AIS",
+   "clue": [
+    "t",
+    "**Hair present:** MRKH",
+    "**Hair absent:** androgen insensitivity"
+   ],
+   "inv": [
+    "t",
+    "**46,XX**, female testosterone: MRKH",
+    "**46,XY**, male testosterone: AIS"
+   ],
+   "tx": [
+    "bad",
+    "**MRKH:** goals for vagina, fertility",
+    "**AIS:** remove gonads (cancer risk)"
+   ]
+  },
+  "pr": {
+   "head": "High prolactin or high TSH",
+   "clue": [
+    "t",
+    "**Galactorrhea**, bitemporal loss",
+    "**Antipsychotics**, cold intolerance"
+   ],
+   "inv": [
+    "w",
+    "**TSH high:** hypothyroid",
+    "**Prolactin high:** drugs? then MRI"
+   ],
+   "tx": [
+    "ok",
+    "**Hypothyroid:** levothyroxine",
+    "**Prolactin:** dopamine agonist",
+    "**Macroadenoma + deficits:** surgery"
+   ]
+  },
+  "ov": {
+   "head": "Ovary failed: high FSH",
+   "clue": [
+    "t",
+    "**Turner:** very short, webbed neck",
+    "**POI:** hot flashes before age 40"
+   ],
+   "inv": [
+    "t",
+    "**Karyotype**",
+    "**45,X:** Turner; **46,XX:** POI, autoimmune"
+   ],
+   "tx": [
+    "bad",
+    "**Y present:** remove streak gonad",
+    "**Estrogen** promptly, + progestin",
+    "**Fertility:** donor egg IVF"
+   ]
+  },
+  "hp": {
+   "head": "Hypothalamus or pituitary: low FSH",
+   "clue": [
+    "t",
+    "**Low BMI**, athlete, stress: functional",
+    "**PPH + failed lactation:** Sheehan",
+    "**Anosmia:** Kallmann"
+   ],
+   "inv": [
+    "t",
+    "**Stressor found:** no MRI needed",
+    "**No stressor:** MRI"
+   ],
+   "tx": [
+    "ok",
+    "**Functional:** restore energy, weight",
+    "**Non-functional:** treat cause, estrogen",
+    "**Fertility:** gonadotropins, GnRH"
+   ]
+  },
+  "an": {
+   "head": "Estrogen present but no ovulation",
+   "clue": [
+    "t",
+    "**Irregular** cycles, hirsutism, acne"
+   ],
+   "inv": [
+    "t",
+    "**Normal androgens:** PMOS",
+    "**17-OHP high:** late-onset CAH",
+    "**High testosterone or DHEAS:** tumour"
+   ],
+   "tx": [
+    "ok",
+    "**Protect endometrium:** pill or progestin",
+    "**Glucose intolerance:** metformin",
+    "**Fertility:** ovulation induction"
+   ]
+  },
+  "of": {
+   "head": "Blood made but cannot get out",
+   "clue": [
+    "t",
+    "**Cyclic pain:** hymen or septum",
+    "**After curettage:** Asherman"
+   ],
+   "inv": [
+    "t",
+    "**Pelvic ultrasound** first",
+    "**Septum:** MRI",
+    "**Asherman:** hysteroscopy"
+   ],
+   "tx": [
+    "ok",
+    "**Obstruction:** surgery",
+    "**Asherman:** hysteroscopic lysis",
+    "**Stenosis:** dilate, exclude cancer"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "bad",
+   "**High FSH:** do a karyotype"
+  ],
+  [
+   "t",
+   "**Low FSH:** stressor? If none, MRI head"
+  ],
+  [
+   "t",
+   "**Normal FSH:** progesterone 10–14 days",
+   "**Bleed:** estrogen present, outflow open",
+   "**No bleed:** low estrogen or a block"
+  ]
+ ]
+}

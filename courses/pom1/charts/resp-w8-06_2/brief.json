@@ -1,0 +1,65 @@
+{
+ "cols": {
+  "ex": {
+   "head": "Acute asthma attack",
+   "dx": [
+    "w",
+    "**SpO2 target** 93–95%",
+    "**Follow PEF** for improvement"
+   ],
+   "tx": [
+    "bad",
+    "**Nebulised SABA + ipratropium**",
+    "**Add** oral steroids",
+    "**Avoid** NSAIDs, beta blockers, sedatives"
+   ]
+  },
+  "na": {
+   "head": "Red flags: think another cause",
+   "dx": [
+    "bad",
+    "**Before 6 months**, or wet daily cough",
+    "**Clubbing, stridor**, poor growth",
+    "**One-sided:** foreign body",
+    "**With feeds:** aspiration"
+   ],
+   "tx": [
+    "w",
+    "**Look for** the real cause",
+    "**E.g.** CF, reflux, vascular ring"
+   ]
+  },
+  "pr": {
+   "head": "Preschool: diagnosed without spirometry",
+   "dx": [
+    "w",
+    "**Wheeze** seen or reported convincingly",
+    "**Reverses:** SABA or 3-month ICS trial",
+    "**No other** diagnosis"
+   ],
+   "tx": [
+    "ok",
+    "**First:** salbutamol, avoid triggers",
+    "**Then:** low, then medium ICS",
+    "**Then:** add montelukast",
+    "**Avoid** LABA under 5"
+   ]
+  },
+  "sc": {
+   "head": "School age: needs objective proof",
+   "dx": [
+    "w",
+    "**FEV1 up ≥ 12%** after bronchodilator",
+    "**Or PEF up ≥ 20%**",
+    "**Or challenge:** methacholine, exercise"
+   ],
+   "tx": [
+    "ok",
+    "**SABA**, then low-dose ICS",
+    "**6-11:** raise ICS, then add LTRA",
+    "**12 and up:** add LABA, then medium ICS",
+    "**Last:** prednisone, anti-IgE"
+   ]
+  }
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "cols": {
+  "mct": {
+   "head": "Dermoid cyst: benign germ cell tumour",
+   "clue": [
+    "t",
+    "**Young**, unilateral mass, pain"
+   ],
+   "inv": [
+    "w",
+    "**Hair, teeth, skin**, cartilage"
+   ],
+   "tx": [
+    "ok",
+    "**Benign**"
+   ]
+  },
+  "gct": {
+   "head": "Malignant germ cell tumours",
+   "clue": [
+    "t",
+    "**Raised serum marker**"
+   ],
+   "inv": [
+    "w",
+    "**α-FP:** yolk sac",
+    "**LDH:** dysgerminoma",
+    "**β-hCG:** choriocarcinoma"
+   ],
+   "tx": [
+    "bad",
+    "**Malignant:** follow the marker"
+   ]
+  },
+  "ben": {
+   "head": "Benign serous or mucinous tumour",
+   "clue": [
+    "t",
+    "**Girth up**, mucinous can be huge"
+   ],
+   "inv": [
+    "w",
+    "**No invasion**"
+   ],
+   "tx": [
+    "ok",
+    "**Benign:** resect"
+   ]
+  },
+  "bdl": {
+   "head": "Atypical but not invasive",
+   "clue": [
+    "t",
+    "**Pain** and ovarian mass"
+   ],
+   "inv": [
+    "w",
+    "**Complex atypia**, no frank invasion"
+   ],
+   "tx": [
+    "warn",
+    "**Excise:** very good prognosis",
+    "**Watch:** implants, recurrence"
+   ]
+  },
+  "ca": {
+   "head": "Invasive, serous commonest",
+   "clue": [
+    "t",
+    "**Advanced** at presentation",
+    "**Post-menopausal**, often bilateral"
+   ],
+   "inv": [
+    "w",
+    "**Stromal invasion**, peritoneal spread"
+   ],
+   "tx": [
+    "bad",
+    "**Surgery first:** uterus, ovaries, omentum",
+    "**Chemo** if advanced"
+   ]
+  },
+  "gra": {
+   "head": "Estrogen-secreting malignant tumour",
+   "clue": [
+    "t",
+    "**Estrogen effects:** vaginal bleeding",
+    "**Endometrial hyperplasia**"
+   ],
+   "inv": [
+    "w",
+    "**Adnexal mass**, check endometrium"
+   ],
+   "tx": [
+    "warn",
+    "**Hysterectomy**, tubes and ovaries",
+    "**Late recurrence**, may rupture"
+   ]
+  },
+  "met": {
+   "head": "Spread to both ovaries",
+   "clue": [
+    "t",
+    "**Bilateral** nodules, ascites"
+   ],
+   "inv": [
+    "w",
+    "**Signet rings:** stomach (Krukenberg)",
+    "**Jelly belly:** appendix"
+   ],
+   "tx": [
+    "bad",
+    "**Mucinous, both sides:** check appendix"
+   ]
+  }
+ },
+ "pres": [
+  [
+   "t",
+   "**Young with a mass:** serum markers",
+   "α-FP, LDH, β-hCG",
+   "**Also** follow them after surgery"
+  ]
+ ]
+}

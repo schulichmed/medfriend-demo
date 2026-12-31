@@ -1,0 +1,106 @@
+{
+ "cols": {
+  "col": {
+   "head": "Unexplained crying in young infants",
+   "pres": [
+    "t",
+    "**Starts and stops < 5 months**",
+    "> 3 h/day, 3 days/week, 3 weeks"
+   ],
+   "look": [
+    "w",
+    "**Pain:** otitis, hair tourniquet, eye",
+    "Fever, failure to thrive"
+   ],
+   "tx": [
+    "ok",
+    "**Reassure**, caregiver respite",
+    "**Probiotics, OTC** do not work"
+   ]
+  },
+  "nig": {
+   "head": "Calls for parent overnight",
+   "pres": [
+    "t",
+    "**Object permanence:** knows you are there"
+   ],
+   "look": [
+    "w",
+    "**Hunger:** rarely after 6 months"
+   ],
+   "tx": [
+    "ok",
+    "Sleep hygiene, limits, minimal stimulation",
+    "**No bottle** after 12 months",
+    "**Not** cry it out"
+   ]
+  },
+  "hb": {
+   "head": "Self-soothing or attention seeking",
+   "pres": [
+    "t",
+    "**Headbanging:** first 2 years",
+    "**Masturbation:** can mimic seizure"
+   ],
+   "look": [
+    "w",
+    "Neurological disease, neglect, abuse"
+   ],
+   "tx": [
+    "ok",
+    "**Time-in**, connect then redirect"
+   ]
+  },
+  "tan": {
+   "head": "Tantrums, peak 18–36 months",
+   "pres": [
+    "t",
+    "**Under 5 minutes**, improves with age"
+   ],
+   "look": [
+    "w",
+    "Hearing or communication problem, ACEs",
+    "**Breath-holding:** iron deficiency"
+   ],
+   "tx": [
+    "ok",
+    "**Parent training:** Triple P"
+   ]
+  },
+  "agg": {
+   "head": "Aggression or not listening",
+   "pres": [
+    "t",
+    "**Under 6:** to get something",
+    "**Over 6:** to retaliate"
+   ],
+   "look": [
+    "w",
+    "Abuse, violent home, communication",
+    "Expectations beyond skills"
+   ],
+   "tx": [
+    "ok",
+    "**High levels:** multimodal",
+    "**Ask:** expectations fair? skill missing?"
+   ]
+  },
+  "sch": {
+   "head": "Refuses or avoids school",
+   "pres": [
+    "t",
+    "**Shy temperament**, separation anxiety"
+   ],
+   "look": [
+    "w",
+    "**Bullying**, trauma",
+    "**Learning or language disorder**"
+   ],
+   "tx": [
+    "ok",
+    "**Return early** with anxiety plan",
+    "Support drop-offs, remove home reinforcers"
+   ]
+  }
+ }
+}

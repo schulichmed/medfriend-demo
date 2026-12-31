@@ -1,0 +1,147 @@
+/* Auscultation trainer. The controls are the block page's own (.tabs, .notefilter, .nf-weeks
+   chips in portal.css); everything below them is scoped to .au and drawn from the portal tokens,
+   so it follows the light and dark themes like the rest of MedFriend. */
+.au{--ink:var(--text);--mute:var(--muted);--card:var(--card-bg);--card2:var(--bg);--line:var(--border);--acc:var(--q-accent);--acc-t:var(--q-accent-text);--ok:var(--q-ok);--bad:var(--q-bad);--sky:var(--q-accent-text)}
+.au *{box-sizing:border-box;min-width:0}
+.au button{font:inherit;color:inherit}
+.au :focus-visible{outline:3px solid var(--acc-t);outline-offset:2px}
+.au .notefilter{margin-bottom:18px}
+.au .notefilter.no-search .nf-search{visibility:hidden}
+@media(max-width:640px){.au .notefilter.no-search .nf-search{display:none}}
+.au #au-app{min-height:300px}
+.au .grp{font-family:var(--serif);font-size:1.25rem;font-weight:600;margin:24px 0 10px}
+.au .grp:first-child{margin-top:4px}
+.au .grp span{font-family:var(--sans,system-ui);font-size:.8rem;font-weight:400;color:var(--mute)}
+.au .none{color:var(--mute)}
+/* sound cards */
+.au .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
+.au .sc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 10px}
+.au .sc-hd{display:flex;align-items:center;gap:12px}
+.au .sc h3{font-family:var(--serif);font-size:1.1rem;font-weight:600;margin:0}
+.au .pb{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;width:44px;height:44px;border-radius:50%;border:0;background:var(--acc);color:var(--on-q-accent,#fff);cursor:pointer}
+.au .pb svg{width:18px;height:18px;fill:currentColor}
+.au .pb .i-pause,.au .pb[aria-pressed=true] .i-play{display:none}
+.au .pb[aria-pressed=true] .i-pause{display:inline}
+.au .pb.big{width:auto;height:52px;padding:0 24px;border-radius:999px;font-weight:600}
+.au .track{height:4px;border-radius:4px;background:var(--line);overflow:hidden;margin:10px 0 0}
+.au .track i{display:block;height:100%;width:0;background:var(--acc)}
+.au .strip{display:block;width:100%;height:auto;margin:8px 0 2px}
+.au .strip text{font:600 9px var(--sans,system-ui);fill:var(--mute);text-anchor:middle}
+.au .strip .ph{font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:8px}
+.au .strip .base{stroke:var(--line);stroke-width:1}
+.au .strip .snd{fill:var(--ink)}
+.au .strip .xtra{fill:var(--q-bad)}
+.au .strip .mur{fill:var(--sky);opacity:.6}
+.au .strip .rub{fill:none;stroke:var(--sky);stroke-width:1.6;stroke-linejoin:round}
+.au .strip .breath{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:3 3}
+.au .strip .tone{fill:none;stroke:var(--sky);stroke-width:2}
+.au .strip .tone.faint{opacity:.45}
+.au .sc-row{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;margin:6px 0 4px}
+.au .sc-row p{margin:0 0 4px;font-size:15.5px;line-height:1.4}
+.au .sc-row p.k{margin:0;font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--mute)}
+.au .chest{width:84px;height:84px}
+.au .chest .body{fill:var(--card2);stroke:var(--mute);stroke-width:1.2}
+.au .chest .organ{fill:color-mix(in srgb,var(--acc) 14%,transparent);stroke:var(--line);stroke-width:1}
+.au .chest .stern{stroke:var(--line);stroke-width:2}
+.au .chest .dot{fill:var(--q-bad);stroke:var(--card);stroke-width:1.5}
+.au .chest text{font:700 8px system-ui;fill:var(--mute)}
+.au details{border-top:1px solid var(--line);margin-top:8px}
+.au summary{cursor:pointer;padding:9px 0 6px;color:var(--sky);font-weight:600;font-size:15px;list-style-position:inside}
+.au details p{font-size:15px;line-height:1.5;margin:0 0 8px;color:var(--ink)}
+.au .src{font-size:13px;color:var(--mute)}
+.au .src a{color:var(--sky)}
+.au .sc.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.au .exam-link{font-size:14px;margin:8px 0 6px;color:var(--mute)}
+.au .exam-link a,.au .basics td a,.au .basics th a{color:var(--sky)}
+.au .facts{margin:8px 0 0;padding:8px 0 0;border-top:1px solid var(--line);font-size:15px;line-height:1.4}
+.au .facts dt{font-weight:700;color:var(--sky)}
+.au .facts dd{margin:0 0 6px}
+/* murmurs, taught in Learn */
+.au .basics{margin-top:28px;scroll-margin-top:calc(var(--bn-h,0px) + 70px)}
+.au .bt{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px;line-height:1.4}
+.au .bt th,.au .bt td{text-align:left;vertical-align:middle;padding:9px 12px;border-top:1px solid var(--line)}
+.au .bt thead th{border-top:0;font-size:13px;color:var(--mute);background:var(--card2)}
+.au .bt tbody th{font-weight:600}
+.au .hr{display:flex;align-items:center;gap:10px}
+.au .t-why tbody th{width:40%}
+.au .t-grade tbody th{width:64px}
+.au .t-area tbody th{width:42%}
+.au .two{display:grid;grid-template-columns:1fr 1.3fr;gap:0 20px;margin-top:8px}
+.au .two .grp{margin-top:16px}
+.au .grade-note{font-size:15px;margin:8px 0 0}
+@media(max-width:820px){.au .two{grid-template-columns:1fr}}
+@media(max-width:720px){
+.au .t-valve,.au .t-valve tbody,.au .t-valve tr,.au .t-valve th,.au .t-valve td{display:block}
+.au .t-valve thead{display:none}
+.au .t-valve tr+tr{border-top:1px solid var(--line)}
+.au .t-valve th,.au .t-valve td{border-top:0;padding:4px 12px}
+.au .t-valve tr{padding:8px 0}
+.au .t-valve td::before{content:attr(data-h) ": ";font-weight:600;color:var(--mute)}}
+/* quiz */
+.au .qhd{display:flex;justify-content:space-between;gap:12px;color:var(--mute);margin-bottom:10px}
+.au .qpos{font-weight:700;color:var(--ink)}
+.au .keys{font-size:14px}
+.au .quiz{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;max-width:860px}
+.au .qplay{max-width:420px}
+.au .qq{font-family:var(--serif);font-size:1.35rem;font-weight:600;margin:16px 0 12px}
+.au .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.au .opts{grid-template-columns:1fr}}
+.au .opt{display:flex;align-items:center;gap:12px;text-align:left;min-height:58px;padding:10px 14px;border-radius:14px;border:2px solid var(--line);background:var(--card2);cursor:pointer;font-weight:600}
+.au .opt:hover:not(:disabled){border-color:var(--acc)}
+.au .opt .n{flex:none;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);font-size:14px;color:var(--mute)}
+.au .opt:disabled{cursor:default}
+.au .opt.ok{border-color:var(--ok);background:var(--q-ok-soft)}
+.au .opt.ok .n{background:var(--ok);border-color:var(--ok);color:var(--on-q-mark)}
+.au .opt.bad{border-color:var(--bad);background:var(--q-bad-soft)}
+.au .opt.bad .n{background:var(--bad);border-color:var(--bad);color:var(--on-q-mark)}
+#qfb:not(:empty){background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:12px;max-width:860px}
+.au .verdict{font-size:18px;margin:0 0 4px}
+.au .verdict.ok{color:var(--ok)}.au .verdict.bad{color:var(--bad)}
+.au .verdict b{color:var(--ink)}
+.au .fbgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:8px 18px;align-items:center}
+@media(max-width:640px){.au .fbgrid{grid-template-columns:1fr}}
+.au .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;border:0;background:var(--acc);color:var(--on-q-accent,#fff);font-weight:600;cursor:pointer;text-decoration:none;margin-top:12px}
+.au .btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.au .btn:disabled{opacity:.45;cursor:default}
+.au .miss{padding-left:20px}.au .miss a{color:var(--sky)}
+/* blood pressure */
+.au .lede{font-size:18px;max-width:70ch;margin:0 0 10px}
+.au .bpdia{display:block;width:100%;max-width:760px;height:auto;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.au .bpdia .art{fill:none;stroke:var(--sky);stroke-width:2}
+.au .bpdia .cuffl{stroke:var(--acc);stroke-width:2.4;stroke-dasharray:7 5}
+.au .bpdia .tap{fill:var(--ink)}
+.au .bpdia .band{fill:var(--acc)}.au .bpdia .b0{opacity:.16}.au .bpdia .b1{opacity:.07}.au .bpdia .b2{opacity:.16}.au .bpdia .b3{opacity:.07}
+.au .bpdia text{font:600 13px var(--sans,system-ui);fill:var(--ink)}
+.au .bpdia .bl{fill:var(--mute);text-anchor:middle;font-size:12px}
+.au .bpdia .k1{fill:var(--acc)}.au .bpdia .k2{fill:var(--sky)}
+.au .phases{display:grid;gap:6px;margin:14px 0;max-width:760px}
+.au .ph{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 14px;margin:0}
+.au .ph summary{color:var(--ink);font-weight:400;display:flex;gap:12px;padding:11px 0}
+.au .ph summary b{min-width:118px;color:var(--sky)}
+.au .tip{color:var(--ink);max-width:70ch}
+.au .bp{display:grid;grid-template-columns:minmax(200px,280px) 1fr;gap:20px 32px;align-items:center}
+@media(max-width:640px){.au .bp{grid-template-columns:1fr}}
+.au .dial{display:block;width:100%;max-width:280px;margin:0 auto}
+.au .dial>circle{fill:var(--card);stroke:var(--line);stroke-width:2}
+.au .dial .tk line{stroke:var(--mute);stroke-width:1.4}
+.au .dial .tk text,.au .dial .unit{font:600 11px system-ui;fill:var(--mute);text-anchor:middle}
+.au .dial .needle{stroke:var(--acc);stroke-width:3;stroke-linecap:round}
+.au .dial .hub{fill:var(--ink)}
+.au .num{text-align:center;margin:6px 0 0;font-family:var(--serif);font-size:1.7rem;font-weight:600}
+.au .num span{font-family:var(--sans,system-ui);font-size:.9rem;color:var(--mute)}
+.au .beat{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--line);vertical-align:middle;margin-left:6px}
+.au .beat.on{background:var(--acc)}
+.au .muted{color:var(--mute)}
+.au .bpbtns{display:flex;flex-wrap:wrap;gap:10px}
+/* footer */
+.au footer{margin-top:28px;padding:18px 0 28px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+.au footer p{margin:0 0 6px}
+.au footer a{color:var(--sky)}
+@media (prefers-reduced-motion:no-preference){.au .track i{transition:width .2s linear}}
+/* cuff speed: the filter bar's underlined sub-tabs */
+.au .speed{display:flex;gap:0;margin:12px 0 4px;border-bottom:1px solid var(--line);max-width:460px}
+.au .speed .chip{flex:1 1 0;justify-content:center;white-space:nowrap;padding:8px 10px;margin-bottom:-1px;font-size:.86rem;font-weight:500;background:none;border:0;border-bottom:2px solid transparent;border-radius:0}
+.au .speed .chip:hover{color:var(--text);border-bottom-color:var(--border)}
+.au .speed .chip[aria-pressed="true"]{color:var(--q-accent-ink);border-bottom-color:currentColor;font-weight:600}
+.au .reset{background:none;border:0;padding:0;color:var(--acc-t);text-decoration:underline;cursor:pointer}
+.au #bp-out{margin-top:12px}

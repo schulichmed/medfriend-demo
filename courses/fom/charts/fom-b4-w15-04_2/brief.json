@@ -1,0 +1,65 @@
+{
+ "style": "tree",
+ "cols": {
+  "mu": {
+   "head": "Thrush, esophagitis, vaginitis",
+   "first": [
+    "ok",
+    "**Thrush:** nystatin swish",
+    "**Vaginal:** clotrimazole or fluconazole once"
+   ],
+   "next": [
+    "warn",
+    "**Severe or esophageal:** fluconazole"
+   ]
+  },
+  "cd": {
+   "head": "Candida in the blood",
+   "first": [
+    "ok",
+    "**First:** an echinocandin"
+   ],
+   "next": [
+    "warn",
+    "**Stable C. albicans:** step down to fluconazole",
+    "**Eye or CNS:** echinocandins do not reach"
+   ]
+  },
+  "as": {
+   "head": "Invasive mould infection",
+   "first": [
+    "ok",
+    "**Voriconazole** IV or oral"
+   ],
+   "next": [
+    "warn",
+    "**Or** liposomal amphotericin B"
+   ]
+  },
+  "cr": {
+   "head": "Cryptococcal disease, 3 phases",
+   "first": [
+    "bad",
+    "**Induce 2 weeks:** amphotericin + flucytosine"
+   ],
+   "next": [
+    "ok",
+    "**Consolidate:** fluconazole 8 weeks",
+    "**Maintain:** lower-dose fluconazole"
+   ]
+  },
+  "en": {
+   "head": "Blasto, cocci and histo",
+   "first": [
+    "ok",
+    "**Mild-moderate:** itraconazole",
+    "**Cocci:** or fluconazole"
+   ],
+   "next": [
+    "warn",
+    "**Severe:** liposomal amphotericin B",
+    "**Then** step down to itraconazole"
+   ]
+  }
+ }
+}

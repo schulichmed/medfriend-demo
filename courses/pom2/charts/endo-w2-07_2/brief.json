@@ -1,0 +1,60 @@
+{
+ "cols": {
+  "om": {
+   "head": "Poor mineralization: low vitamin D",
+   "pres": [
+    "t",
+    "**Painful, weak bones**, fractures",
+    "**Proximal myopathy**, falls"
+   ],
+   "inv": [
+    "t",
+    "**Ca low, PO4 low**, ALP high",
+    "**X-ray:** pseudofractures"
+   ],
+   "tx": [
+    "ok",
+    "**Vitamin D**, dosed by level",
+    "**Treat the cause** (e.g. celiac)"
+   ]
+  },
+  "pg": {
+   "head": "Disordered bone remodelling, localized",
+   "pres": [
+    "t",
+    "**Often silent**, found on ALP or x-ray",
+    "**Bone pain**, warmth, bigger hat size"
+   ],
+   "inv": [
+    "t",
+    "**ALP very high**, Ca and PO4 normal",
+    "**Bone scan:** extent",
+    "**New pain, rising ALP:** osteosarcoma"
+   ],
+   "tx": [
+    "ok",
+    "**Treat if active** at risky site",
+    "**IV zoledronate**",
+    "**Not** teriparatide or denosumab"
+   ]
+  },
+  "oi": {
+   "head": "Type I collagen defect",
+   "pres": [
+    "t",
+    "**Fragility fractures** from birth",
+    "**Blue sclerae**, hearing loss, poor teeth"
+   ],
+   "inv": [
+    "w",
+    "**Panel normal**",
+    "**Monitor:** hearing, lungs, heart, bone"
+   ],
+   "tx": [
+    "ok",
+    "**IV zoledronate** if deformity, vertebral",
+    "**Or** over 3 fractures a year"
+   ]
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "cols": {
+  "car": {
+   "head": "Heart and blood pressure",
+   "norm": [
+    "t",
+    "**BP falls:** lowest 22–24 weeks",
+    "**HR up** about 10, palpitations"
+   ],
+   "flag": [
+    "bad",
+    "**Resting HR > 110**",
+    "**Palpitations:** can be first SVT"
+   ],
+   "tx": [
+    "warn",
+    "**IV fluids carefully:** edema risk"
+   ]
+  },
+  "res": {
+   "head": "Breathing and immunity",
+   "norm": [
+    "t",
+    "**Dyspnea** is common",
+    "**Rate unchanged**, tidal volume up",
+    "**Saturation** stays normal"
+   ],
+   "flag": [
+    "bad",
+    "**Low saturation**",
+    "**Rule out:** PE, pneumonia",
+    "**Flu** is more severe"
+   ],
+   "tx": [
+    "ok",
+    "**Low threshold** to look for PE, DVT",
+    "**D-dimer** alone proves nothing",
+    "**Flu shot** (not nasal) + oseltamivir: safe"
+   ]
+  },
+  "ren": {
+   "head": "Kidneys filter more",
+   "norm": [
+    "t",
+    "**Creatinine falls**",
+    "**Right > left** hydronephrosis, glucosuria"
+   ],
+   "flag": [
+    "bad",
+    "**Creatinine in the 80s** or above",
+    "**uPCR > 30:** think pre-eclampsia"
+   ],
+   "tx": [
+    "warn",
+    "**Glucosuria** does not screen for diabetes"
+   ]
+  },
+  "end": {
+   "head": "Thyroid and sugar",
+   "norm": [
+    "t",
+    "**Total T4 up**, free T4 steady",
+    "**1st trimester:** TSH slightly low"
+   ],
+   "flag": [
+    "bad",
+    "**Graves** vs transient thyrotoxicosis",
+    "**Gestational diabetes**"
+   ],
+   "tx": [
+    "ok",
+    "**Hypothyroid:** 2 extra levothyroxine/week",
+    "**Tighter** sugar targets"
+   ]
+  },
+  "gi": {
+   "head": "Gut slows down",
+   "norm": [
+    "t",
+    "**Reflux, nausea**, constipation",
+    "**ALP up:** placenta, not liver",
+    "**Lipids up**"
+   ],
+   "flag": [
+    "bad",
+    "**Gallstones:** more common"
+   ],
+   "tx": [
+    "warn",
+    "**Do not** measure lipids"
+   ]
+  },
+  "ane": {
+   "head": "Dilutional low hemoglobin",
+   "norm": [
+    "t",
+    "**Anemia:** Hb < 110 (1st), < 105 (2nd, 3rd)",
+    "**Screen:** 1st trimester, 24–28 weeks"
+   ],
+   "flag": [
+    "t",
+    "**Ferritin < 30:** iron deficiency",
+    "**Very low MCV:** hemoglobinopathy screen",
+    "**Macrocytic:** check B12"
+   ],
+   "tx": [
+    "ok",
+    "**Oral iron** with vitamin C",
+    "**IV iron** if oral fails (not 1st trimester)",
+    "**Folic acid** for everyone"
+   ]
+  },
+  "plt": {
+   "head": "Falling platelet count",
+   "norm": [
+    "t",
+    "**Gestational:** late, rarely < 100,000",
+    "**Diagnosis** of exclusion"
+   ],
+   "flag": [
+    "bad",
+    "**< 100,000 or early:** ITP",
+    "**+ Hypertension:** pre-eclampsia, HELLP",
+    "**+ Anemia, renal:** DIC, TTP"
+   ],
+   "tx": [
+    "ok",
+    "**Gestational:** nothing",
+    "**ITP:** prednisone, not dexamethasone",
+    "**IVIG** if late 3rd trimester"
+   ]
+  }
+ }
+}

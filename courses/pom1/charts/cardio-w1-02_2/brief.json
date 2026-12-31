@@ -1,0 +1,113 @@
+{
+ "cols": {
+  "rt": {
+   "head": "How fast: large boxes or 10 s strip",
+   "how": [
+    "w",
+    "**Regular:** 300 ÷ large boxes",
+    "**10 s strip:** beats × 6"
+   ],
+   "norm": [
+    "t",
+    "60–100 /min"
+   ],
+   "abn": [
+    "warn",
+    "**< 60:** sinus bradycardia",
+    "**> 100:** sinus tachycardia"
+   ]
+  },
+  "rh": {
+   "head": "Is every P tied to a QRS?",
+   "how": [
+    "w",
+    "P before each QRS? QRS after each P?",
+    "Early beats, pauses, irregularity"
+   ],
+   "norm": [
+    "t",
+    "**Sinus:** one P, one QRS, regular"
+   ],
+   "abn": [
+    "warn",
+    "**P without QRS:** AV block",
+    "**No P, irregular QRS:** atrial fibrillation"
+   ]
+  },
+  "iv": {
+   "head": "How long conduction takes",
+   "how": [
+    "w",
+    "**Small box:** 40 ms"
+   ],
+   "norm": [
+    "t",
+    "**PR:** 120–200 ms",
+    "**QRS:** 80–120 ms",
+    "**QT:** ≤ 440 men, ≤ 460 women"
+   ],
+   "abn": [
+    "warn",
+    "**PR > 200:** 1st degree AV block",
+    "**QRS > 120:** bundle branch block",
+    "**Long QT:** genes, drugs, lytes, cold"
+   ]
+  },
+  "ax": {
+   "head": "Which way the QRS points",
+   "how": [
+    "w",
+    "**Leads I and aVF:** QRS up or down",
+    "**aVF down:** check lead II"
+   ],
+   "norm": [
+    "t",
+    "**−30° to +90°**",
+    "**aVF down but II up:** still normal"
+   ],
+   "abn": [
+    "warn",
+    "**Left:** I up, aVF and II down",
+    "**Right:** I down, aVF up",
+    "**Extreme right:** both down"
+   ]
+  },
+  "hy": {
+   "head": "Is a chamber enlarged?",
+   "how": [
+    "w",
+    "**Atria:** P waves",
+    "**Ventricles:** QRS height"
+   ],
+   "norm": [
+    "t",
+    "No enlargement"
+   ],
+   "abn": [
+    "warn",
+    "**Right atrium:** tall P in II",
+    "**Left atrium:** notched or biphasic P",
+    "**RVH:** large R in V1–V3",
+    "**LVH:** S V1 + R V6 > 35 mm"
+   ]
+  },
+  "is": {
+   "head": "Ischemia or infarct, and where",
+   "how": [
+    "w",
+    "Q waves, ST segment, T waves"
+   ],
+   "norm": [
+    "t",
+    "ST level with the baseline"
+   ],
+   "abn": [
+    "bad",
+    "**Ischemia:** ST down, T inverted",
+    "**STEMI:** ST up + reciprocal ST down",
+    "**Old infarct:** Q waves",
+    "**Pericarditis:** diffuse ST up, PR down"
+   ]
+  }
+ }
+}

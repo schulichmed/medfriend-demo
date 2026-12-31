@@ -1,0 +1,56 @@
+{
+ "cols": {
+  "ml": {
+   "head": "Coroner's autopsy (forensic)",
+   "who": [
+    "bad",
+    "**Coroner's Act**",
+    "**No family** authorization"
+   ],
+   "do": [
+    "w",
+    "**Coroner** signs death certificate"
+   ]
+  },
+  "hosp": {
+   "head": "Hospital autopsy",
+   "who": [
+    "t",
+    "**Family authorizes**",
+    "**Trustee**, spouse and children first",
+    "**May restrict** it"
+   ],
+   "do": [
+    "ok",
+    "**Diagnosis**, treatment effect",
+    "**Genetic disease:** tell relatives"
+   ]
+  },
+  "cert": {
+   "head": "Death certificate (Form 16)",
+   "who": [
+    "t",
+    "**Part I:** causal chain to underlying",
+    "**Part II:** contributing"
+   ],
+   "do": [
+    "bad",
+    "**Be specific** (organism, cancer type)",
+    "**Never a mechanism** (cardiac arrest)"
+   ],
+   "how": [
+    "w",
+    "**Legal** proof of death",
+    "**Underlying cause** is coded"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "t",
+   "**History**, then external exam",
+   "**Internal:** Y incision, organs weighed",
+   "**Ancillary** tests, then opinion"
+  ]
+ ]
+}

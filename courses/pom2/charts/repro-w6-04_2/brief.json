@@ -1,0 +1,92 @@
+{
+ "cols": {
+  "s1": {
+   "head": "1st stage: onset to full dilatation",
+   "watch": [
+    "w",
+    "**Cervix** every 2–3 h",
+    "**Low risk:** FHR every 15 min"
+   ],
+   "do": [
+    "ok",
+    "**Pain T10–T12:** epidural most common"
+   ],
+   "ifnot": [
+    "warn",
+    "**Active < 1.2 cm/h** (first baby): slow",
+    "**See** abnormal labour chart"
+   ]
+  },
+  "fhr": {
+   "head": "Continuous fetal heart monitoring",
+   "watch": [
+    "w",
+    "**Use:** pre-eclampsia, oxytocin, VBAC",
+    "**Early:** head; **variable:** cord",
+    "**Late:** low placental flow"
+   ],
+   "do": [
+    "w",
+    "**Normal:** continue",
+    "**Atypical:** resuscitate, find cause",
+    "**Abnormal:** resuscitate, deliver"
+   ],
+   "ifnot": [
+    "warn",
+    "**Check:** scalp clip, cord prolapse",
+    "**Left side**, oxytocin off, O₂, fluids",
+    "**Persists:** decide how to deliver"
+   ]
+  },
+  "s2": {
+   "head": "2nd stage: full dilatation to birth",
+   "watch": [
+    "w",
+    "**Station:** 0 = ischial spines",
+    "**Do not push** before 0",
+    "**FHR** every 5 min"
+   ],
+   "do": [
+    "ok",
+    "**Pain S2–S4:** pudendal block"
+   ],
+   "ifnot": [
+    "warn",
+    "**Too long:** abnormal labour chart"
+   ]
+  },
+  "s3": {
+   "head": "3rd stage: delivering the placenta",
+   "watch": [
+    "w",
+    "**Firm globular uterus:** earliest sign",
+    "**Blood gush**, cord lengthens"
+   ],
+   "do": [
+    "ok",
+    "**Every birth:** oxytocin",
+    "**Gentle** cord traction, fundal massage"
+   ],
+   "ifnot": [
+    "warn",
+    "**Tears:** inspect and repair",
+    "**3rd:** sphincter; **4th:** rectal mucosa"
+   ]
+  },
+  "s4": {
+   "head": "4th stage: the first hour",
+   "watch": [
+    "w",
+    "**Vitals:** autotransfusion loads the heart"
+   ],
+   "do": [
+    "ok",
+    "**Baby:** breathing, breastfeeding"
+   ],
+   "ifnot": [
+    "bad",
+    "**Heavy bleeding:** postpartum hemorrhage"
+   ]
+  }
+ }
+}

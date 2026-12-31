@@ -1,0 +1,1091 @@
+[
+ {
+  "qid": "ent-w9-meds2024-q5-5",
+  "num": "5",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>An 80-year-old presents to your clinic with a lateral neck mass. She describes the neck mass as being present for the past 3 months. Before you begin your physical examination, what is the most likely diagnosis for this patient’s presentation?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Lymphatic malformation"
+   },
+   {
+    "letter": "B",
+    "html": "Thyroid goiter"
+   },
+   {
+    "letter": "C",
+    "html": "Malignant neoplasm"
+   },
+   {
+    "letter": "D",
+    "html": "Suppurative lymphadenitis"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><strong></strong> About 80% of lateral head and neck masses are neoplastic (and 80% of neoplasms are malignant). In addition, neoplasms become a more common diagnosis in the elderly. A lymphatic malformation is a congenital defect that is commonly associated with a longer timeline (&gt;7 years) and is usually noticeable shortly after birth. A thyroid goiter would present as a more medial neck mass. Suppurative Lymphadenitis occurs when a lymph node becomes infected and this usually resolves within a few weeks.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 9,
+    "n": "04",
+    "t": "Adult Head & Neck Masses"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Suppurative Lymphadenitis",
+    "ent",
+    "ent-w9-04",
+    9,
+    "suppurative lymphadenitis"
+   ]
+  ]
+ },
+ {
+  "qid": "ent-w9-meds2024-q11-11",
+  "num": "11",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following larynx pathologies most likely involves airway stabilization as an immediate management step?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Unilateral vocal cord paralysis"
+   },
+   {
+    "letter": "B",
+    "html": "Bilateral vocal cord paralysis"
+   },
+   {
+    "letter": "C",
+    "html": "Laryngopharyngeal reflux"
+   },
+   {
+    "letter": "D",
+    "html": "Vocal cord nodules"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong> Bilateral vocal cord paralysis can obstruct the flow air into and out of the lungs, thus an immediate consideration is always airways stabilization. With unilateral vocal cord paralysis airway management is not an immediate concern, and a long-term approach may be taken involving voice therapy and watchful waiting. Laryngopharyngeal reflux and vocal fold nodules are fairly common and do not require airway management as an immediate consideration.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 9,
+    "n": "07",
+    "t": "Pediatric Airway Pathology"
+   }
+  ],
+  "noteTerms": [
+   [
+    "vocal cord paralysis",
+    "ent",
+    "ent-w9-04",
+    9,
+    "Vocal cord paralysis"
+   ],
+   [
+    "watchful waiting",
+    "gu",
+    "gu-w16-04",
+    16,
+    "watchful waiting"
+   ]
+  ]
+ },
+ {
+  "qid": "ent-w9-meds2024-q17-17",
+  "num": "17",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A child presents to your clinic with a midline neck mass. The mother reports the child recently acquired this after recovering from an upper respiratory tract infection. You notice the following on physical examination. Prior to conducting any further investigation, what is the most likely diagnosis?</p><figure><img loading=\"lazy\" src=\"assets/figures/bb17bd7b6633.jpg\" alt=\"Figure from the question bank, page None\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Recurrent pharyngeal infection"
+   },
+   {
+    "letter": "B",
+    "html": "Thyroglossal duct cyst"
+   },
+   {
+    "letter": "C",
+    "html": "Benign tumor"
+   },
+   {
+    "letter": "D",
+    "html": "Vascular malformation"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong> The patient’s symptoms are most in line with the presentation of a thyroglossal duct cyst – the neck mass is in the middle of the neck and occurred after an upper respiratory tract infection. Furthermore, since the thyroglossal duct is connected to the tongue, movement of the tongue can also translate any thyroglossal duct cysts.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 9,
+    "n": "06",
+    "t": "Pediatric Neck Masses"
+   }
+  ]
+ },
+ {
+  "qid": "ent-w9-meds2024-q19-19",
+  "num": "19",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Several months ago, Troy (6 years old) had a laryngitis with severe airflow restriction. He was admitted to a Pediatric ICU as an in-patient where he was intubated and treated with IV antibiotics until his condition resolved. Lately, his teacher noticed that Troy is significantly more fatigued in gym class and uncharacteristically becomes exhausted quickly after exertion. Today on physical examination, Troy demonstrates both stridor and wheeze. Which of the following diagnoses is most likely?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Croup"
+   },
+   {
+    "letter": "B",
+    "html": "Subglottic stenosis"
+   },
+   {
+    "letter": "C",
+    "html": "Subglottic hemangioma"
+   },
+   {
+    "letter": "D",
+    "html": "Foreign body aspiration lodged in the supraglottic area"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong> Presence of biphasic stridor (inspiratory and expiratory) indicates an obstruction of the subglottis. Subglottic stenosis could be congenital, but is often iatrogenic after a previous intubation – this is consistent with Troy’s past medical history. Subglottic hemangioma is a congenital obstruction and would likely have presented in gym class prior to Troy’s intubation. Croup would cause a characteristic “barking cough”, and a foreign body in the supraglottic area would likely cause inspiratory stridor only.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 9,
+    "n": "07",
+    "t": "Pediatric Airway Pathology"
+   }
+  ],
+  "noteTerms": [
+   [
+    "barking cough",
+    "ent",
+    "ent-w9-07",
+    9,
+    "barking cough"
+   ]
+  ]
+ },
+ {
+  "qid": "ent-w9-new-q1-1",
+  "num": "1",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A patient comes in with pain and swelling in their right submandibular gland and it gets worse when eating. Which of the following are possible complications of their condition?</p><ol type=\"I\"><li>Necrosis</li><li>Acute suppurative sialadenitis</li><li>Ductal stricture</li><li>Abscess</li><li>Fistula</li></ol>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "I, II, III"
+   },
+   {
+    "letter": "B",
+    "html": "II, III"
+   },
+   {
+    "letter": "C",
+    "html": "II, III, IV, V"
+   },
+   {
+    "letter": "D",
+    "html": "I, II, V"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><em>From 04 - Adult Head &amp; Neck Masses.</em> Pain and submandibular swelling that worsen with eating are salivary colic from <strong>sialolithiasis</strong>, and the submandibular gland is the most common site. The stone causes stasis, and its complications follow from obstruction and infection: acute suppurative sialadenitis (II), ductal stricture (III), abscess when the sialadenitis progresses (IV), and fistula, the gland draining through the skin (V). Necrosis (I) is not a listed complication.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>04 - Adult Head & Neck Masses</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Now multiple choice",
+    "html": "<p>Reasoned key. The source printed D (I, II, V), but its own explanation, and the sialolithiasis and acute sialadenitis notes, list sialadenitis, ductal stricture, abscess and fistula and never necrosis: that is C (II, III, IV, V).</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 9,
+    "n": "04",
+    "t": "Adult Head & Neck Masses"
+   }
+  ],
+  "sourceKey": [],
+  "noteTerms": [
+   [
+    "submandibular gland",
+    "ent",
+    "ent-w9-04",
+    9,
+    "Submandibular gland"
+   ]
+  ]
+ },
+ {
+  "qid": "ent-w9-new-q7-7",
+  "num": "7",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A patient presents with chest pain and intermittent dysphagia. Their manometry shows this pattern. What is the most likely diagnosis</p><figure><img loading=\"lazy\" src=\"assets/figures/81edfd4ee64f.jpg\" alt=\"Figure from the question bank, page 83\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Achalasia"
+   },
+   {
+    "letter": "B",
+    "html": "Distal esophageal spasm"
+   },
+   {
+    "letter": "C",
+    "html": "Jackhammer esophagus"
+   },
+   {
+    "letter": "D",
+    "html": "Scleroderma esophagus"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong> Upon swallowing of food, there is vertical pressure waves of high amplitude observed in the manometry. This is suggestive of simultaneous premature contractions, which are present in distal esophageal spasms.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 9,
+    "n": "02",
+    "t": "Integrative Upper Respiratory Tract and GI Tract Anatomy"
+   }
+  ]
+ },
+ {
+  "qid": "ent-w9-new-q15-15",
+  "num": "15",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A 6-year-old male presents with a fluctuant anterior/midline neck mass. Which of the following would be on your differential diagnosis based on the location?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Dermoid cyst"
+   },
+   {
+    "letter": "B",
+    "html": "Thyroglossal cyst"
+   },
+   {
+    "letter": "C",
+    "html": "Thymic cyst"
+   },
+   {
+    "letter": "D",
+    "html": "Saccular cyst"
+   },
+   {
+    "letter": "E",
+    "html": "Lymphatic malformation"
+   }
+  ],
+  "correct": [
+   "A",
+   "B",
+   "E"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A, B, E.</strong></p><p><strong></strong> Dermoid cysts, thyroglossal cysts, and lymphatic malformations all present in the anterior/midline neck region.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 9,
+    "n": "06",
+    "t": "Pediatric Neck Masses"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Dermoid cysts",
+    "ent",
+    "ent-w9-04",
+    9,
+    "dermoid cyst"
+   ]
+  ]
+ },
+ {
+  "qid": "ent-w9-new-q21-21",
+  "num": "21",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following correctly describes either Lemierre’s syndrome or rhinocerebral mucormycoses?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Lemierre’s syndrome is due to an angio-invasive aseptate mold"
+   },
+   {
+    "letter": "B",
+    "html": "Rhinocerebral mucormycoses is treated with ceftriaxone and flagyl"
+   },
+   {
+    "letter": "C",
+    "html": "Lemierre’s syndrome may cause fever and rigors, neck pain, and respiratory distress"
+   },
+   {
+    "letter": "D",
+    "html": "Rhinocerebral mucormycoses has a low mortality rate if treated with the amphotericin B and surgical debridement"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><em>From 05 - Infections of the Head and Neck.</em> <strong>Lemierre's syndrome</strong> is an infectious thrombophlebitis of the internal jugular vein, classically caused by the oral anaerobe Fusobacterium necrophorum. A pharyngitis comes first; about a week later the patient develops <strong>fever and rigors</strong>, looks toxic, and has neck pain over the vein. Septic emboli to the lungs cause the respiratory distress.</p><ul><li><strong>A</strong>: an angio-invasive aseptate mould is Mucor, the cause of rhinocerebral mucormycosis.</li><li><strong>B</strong>: ceftriaxone plus metronidazole treats Lemierre's. Mucormycosis needs surgical debridement plus liposomal amphotericin B.</li><li><strong>D</strong>: even with that treatment, mucormycosis has a very high mortality.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>05 - Infections of the Head and Neck</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 9,
+    "n": "05",
+    "t": "Infections of the Head and Neck"
+   }
+  ],
+  "noteTerms": [
+   [
+    "internal jugular",
+    "ent",
+    "ent-w9-01",
+    9,
+    "Internal jugular"
+   ],
+   [
+    "Fusobacterium necrophorum",
+    "ent",
+    "ent-w9-05",
+    9,
+    "Fusobacterium necrophorum"
+   ],
+   [
+    "rhinocerebral mucormycosis",
+    "ent",
+    "ent-w9-05",
+    9,
+    "Rhinocerebral mucormycosis"
+   ]
+  ]
+ },
+ {
+  "qid": "ent-wb-ent0-q8",
+  "num": "8",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Ear, Nose & Throat",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Ear, Nose & Throat chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Lemeirre’s Syndrome is a severe deep neck space infection. Which of the following organisms and anatomical structures are implicated in this syndrome?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Fusobacterium necrophorum (oral anaerobe) invading the internal jugular vein"
+   },
+   {
+    "letter": "B",
+    "html": "Hemophilus influenza B invading the epiglottis"
+   },
+   {
+    "letter": "C",
+    "html": "Group A Streptococcus invading the pharynx"
+   },
+   {
+    "letter": "D",
+    "html": "Oral bacteria leading to a tooth abscess."
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p><p>Lemierre’s Syndrome is characterized by Fusobacterium necrophorum (oral anerobe) invading the internal jugular vein leading to infectious thrombophlebitis. This can lead to septic emboli, and intravascular abscesses and can be deadly.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 9,
+    "n": "05",
+    "t": "Infections of the Head and Neck"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Fusobacterium necrophorum",
+    "ent",
+    "ent-w9-05",
+    9,
+    "Fusobacterium necrophorum"
+   ],
+   [
+    "internal jugular",
+    "ent",
+    "ent-w9-01",
+    9,
+    "Internal jugular"
+   ]
+  ]
+ },
+ {
+  "qid": "ent-wb-ent0-q15",
+  "num": "15",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Ear, Nose & Throat",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Ear, Nose & Throat chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following is correct regarding croup:</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "It is the most common cause of stridor in the pediatric population"
+   },
+   {
+    "letter": "B",
+    "html": "It has viral etiology"
+   },
+   {
+    "letter": "C",
+    "html": "Occurs most often in the spring and fall"
+   },
+   {
+    "letter": "D",
+    "html": "All of the above are correct"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p>These are all characteristics of croup.</p><p><em>From 07 - Pediatric Airway Pathology.</em> All three statements come straight from the lecture:</p><ul><li><strong>A</strong>: croup (laryngotracheobronchitis) is the <strong>most common cause of stridor</strong> in children, and 3-5% of children develop it.</li><li><strong>B</strong>: it is <strong>viral</strong>, usually parainfluenza, RSV or influenza.</li><li><strong>C</strong>: because it is viral, it is most common in <strong>spring and fall</strong>.</li></ul><p>It peaks between 6 months and 3 years, with a barking cough, inspiratory stridor and a steeple sign. Epiglottitis is the bacterial (Hib) alternative, and it is now rare.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>07 - Pediatric Airway Pathology</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 9,
+    "n": "07",
+    "t": "Pediatric Airway Pathology"
+   }
+  ],
+  "noteTerms": [
+   [
+    "barking cough",
+    "ent",
+    "ent-w9-07",
+    9,
+    "barking cough"
+   ],
+   [
+    "steeple sign",
+    "ent",
+    "ent-w9-07",
+    9,
+    "steeple sign"
+   ]
+  ]
+ },
+ {
+  "qid": "ent-wb-ent0-q36",
+  "num": "36",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Ear, Nose & Throat",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Ear, Nose & Throat chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following is true of malignant neck masses?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "They are more commonly found in patients over 40 years old than those under 40"
+   },
+   {
+    "letter": "B",
+    "html": "They are more likely to be found on the lateral neck than benign masses which are typically midline"
+   },
+   {
+    "letter": "C",
+    "html": "They are more likely to grow over the course of weeks-to-months"
+   },
+   {
+    "letter": "D",
+    "html": "All of the above"
+   },
+   {
+    "letter": "E",
+    "html": "None of the above"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p>D) All of the above are true. As with other malignancies, older patients are more likely to be affected (a is true). Lateral masses on the neck should raise suspicion for malignancy as well, as most benign neck masses appear in the midline (b is true). Also, malignant growths progress from ~7weeks to ~7months, unlike infections which typically grow over ~7days and congenital lesions may grow over the course of ~7years (this is the ‘Rule of 7s’).</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Now multiple choice",
+    "html": "<p>The source asked this with options but printed the key only as text in its answer (D), so the bank kept it self-marked. Now scored against that key.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 9,
+    "n": "04",
+    "t": "Adult Head & Neck Masses"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Rule of 7s",
+    "ent",
+    "ent-w9-04",
+    9,
+    "Rule of 7s"
+   ]
+  ],
+  "sourceKey": []
+ },
+ {
+  "qid": "ent-wb-ent0-q41",
+  "num": "41",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Ear, Nose & Throat",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Ear, Nose & Throat chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Most head and neck malignancies:</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Originate from other organs and metastasize to the neck"
+   },
+   {
+    "letter": "B",
+    "html": "Are derived from cells of epithelial origin"
+   },
+   {
+    "letter": "C",
+    "html": "Are derived from the salivary glands"
+   },
+   {
+    "letter": "D",
+    "html": "All of the above are true"
+   },
+   {
+    "letter": "E",
+    "html": "None of the above are true"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p>B) Metastases to the neck are rare, malignancies of the head and neck are typically primary tumors. Most of these malignancies are derived from the lining of the upper aerodigestive tract (NOT the skin, thyroid, salivary glands etc..). Most head and neck tumors are of epithelial origin (i.e. squamous cell carcinoma of the upper aerodigestive tract), and not mesenchymal origin (sarcomas).</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Now multiple choice",
+    "html": "<p>The source asked this with options but printed the key only as text in its answer (B), so the bank kept it self-marked. Now scored against that key.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 9,
+    "n": "04",
+    "t": "Adult Head & Neck Masses"
+   }
+  ],
+  "noteTerms": [
+   [
+    "squamous cell carcinoma",
+    "ent",
+    "ent-w9-04",
+    9,
+    "Squamous cell carcinoma"
+   ]
+  ],
+  "sourceKey": []
+ },
+ {
+  "qid": "reviews-ent-Q11",
+  "num": "11",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Infections of the Head and Neck",
+  "lectureMeta": "Source: Schulich Reviews - ENT (Schulich Reviews 2025), slide 17.",
+  "preamble": null,
+  "stem": "<p>A 35-year-old man with a carious lower molar develops a submandibular and parapharyngeal abscess and is taken for incision and drainage. He has no MRSA risk factors and is not immunocompromised. Which empiric IV regimen is most appropriate?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Vancomycin alone"
+   },
+   {
+    "letter": "B",
+    "html": "Ceftriaxone and metronidazole"
+   },
+   {
+    "letter": "C",
+    "html": "Oral penicillin V"
+   },
+   {
+    "letter": "D",
+    "html": "Cefazolin alone"
+   },
+   {
+    "letter": "E",
+    "html": "Piperacillin-tazobactam and vancomycin"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p>Deep neck space infections are usually polymicrobial <strong>oral flora</strong>, aerobes and anaerobes. Management is <strong>incision and drainage</strong> plus systemic antimicrobials: <strong>ceftriaxone + metronidazole</strong> when there are no MRSA risk factors, adding <strong>vancomycin</strong> if there are; Pseudomonas coverage (e.g. piperacillin-tazobactam) is the broader option. Get a culture to direct therapy. In the lecture's case the regimen was narrowed to ceftriaxone and metronidazole once cultures grew mixed flora.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on empiric therapy for deep neck space infection; checked against \"Neck Infections: Microbiology, Systemic Features & Therapy\" (W9 asynchronous), with the W9 Head & Neck Infections case session and Otolaryngology case 2.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 9,
+    "n": "05",
+    "t": "Infections of the Head and Neck"
+   }
+  ],
+  "noteTerms": [
+   [
+    "and anaerobes",
+    "ent",
+    "ent-w9-05",
+    9,
+    "and anaerobes"
+   ],
+   [
+    "piperacillin-tazobactam",
+    "ent",
+    "ent-w9-05",
+    9,
+    "Piperacillin-tazobactam"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-ent-Q16",
+  "num": "16",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Pediatric Airway Pathology",
+  "lectureMeta": "Source: Schulich Reviews - ENT (Schulich Reviews 2025), slide 20.",
+  "preamble": null,
+  "stem": "<p>A 2-year-old boy choked and gagged while eating peanuts yesterday. He is now comfortable, with mildly decreased breath sounds on the right. Inspiratory and expiratory chest X-rays are read as normal. What is the next step?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Reassure, since the films are normal"
+   },
+   {
+    "letter": "B",
+    "html": "Repeat chest X-ray in two weeks"
+   },
+   {
+    "letter": "C",
+    "html": "Rigid bronchoscopy"
+   },
+   {
+    "letter": "D",
+    "html": "Flexible nasolaryngoscopy in clinic"
+   },
+   {
+    "letter": "E",
+    "html": "Trial of an inhaled bronchodilator"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p>Airway foreign bodies peak at <strong>1-3 years</strong>, boys more than girls, and 70-80% are <strong>vegetable matter</strong>. After the acute choking phase comes an <strong>asymptomatic phase</strong> while reflexes fatigue, which can last hours to weeks, then complications (obstruction, erosion, infection). The lecture's rule of thumb: <strong>perform rigid bronchoscopy if any one of history, physical exam or radiography is positive</strong>. Here the history (and exam) is positive, so normal films do not exclude it. Retrieval is in the OR, and the right mainstem is the commonest site.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on airway foreign body; checked against Pediatric Airway Pathology slides (W9 asynchronous).</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 9,
+    "n": "07",
+    "t": "Pediatric Airway Pathology"
+   }
+  ],
+  "noteTerms": [
+   [
+    "rigid bronchoscopy",
+    "ent",
+    "ent-w9-07",
+    9,
+    "Rigid bronchoscopy"
+   ],
+   [
+    "right mainstem",
+    "ent",
+    "ent-w9-07",
+    9,
+    "right mainstem"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-ent-Q17",
+  "num": "17",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Thyroid Masses",
+  "lectureMeta": "Source: Schulich Reviews - ENT (Schulich Reviews 2025), slide 11.",
+  "preamble": null,
+  "stem": "<p>A 45-year-old woman has a 2 cm thyroid nodule. Her TSH is low. What is the next investigation?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Ultrasound-guided FNA biopsy"
+   },
+   {
+    "letter": "B",
+    "html": "Serum thyroglobulin level"
+   },
+   {
+    "letter": "C",
+    "html": "CT of the neck with contrast"
+   },
+   {
+    "letter": "D",
+    "html": "Needle core biopsy of the nodule"
+   },
+   {
+    "letter": "E",
+    "html": "Radioactive iodine uptake scan"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p>The lecture's pathway starts with <strong>TSH</strong>. A <strong>low TSH</strong> goes to a <strong>radioactive iodine uptake scan</strong>: a <strong>hot</strong> (hyperfunctioning) nodule is benign and needs no cytology, so treatment addresses the hyperthyroidism; a cold nodule needs further assessment. A normal or high TSH goes to ultrasound (TI-RADS) and then FNAB according to risk. Needle core biopsy is not used for thyroid nodules (tumour seeding, hematoma) and thyroglobulin is not recommended in the work-up.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on the hot thyroid nodule; checked against \"Clinical Presentation & Investigation of Thyroid Masses\" (W9 asynchronous), with the thyroid nodule session and the W9 Otolaryngology case 5.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 9,
+    "n": "03",
+    "t": "Thyroid Masses"
+   }
+  ],
+  "noteTerms": [
+   [
+    "low TSH",
+    "ent",
+    "ent-w9-03",
+    9,
+    "Low TSH"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-ent-Q18",
+  "num": "18",
+  "week": 9,
+  "weekLabel": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Anatomy of the Neck",
+  "lectureMeta": "Source: Schulich Reviews - ENT (Schulich Reviews 2025), slide 28.",
+  "preamble": null,
+  "stem": "<p>A 50-year-old woman has a total thyroidectomy. Several weeks later she has a persistently hoarse, breathy voice. Laryngoscopy shows the left vocal cord does not move. Which nerve was most likely injured?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Recurrent laryngeal nerve"
+   },
+   {
+    "letter": "B",
+    "html": "External branch of the superior laryngeal nerve"
+   },
+   {
+    "letter": "C",
+    "html": "Internal branch of the superior laryngeal nerve"
+   },
+   {
+    "letter": "D",
+    "html": "Hypoglossal nerve"
+   },
+   {
+    "letter": "E",
+    "html": "Spinal accessory nerve"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p><p>The <strong>recurrent laryngeal nerve</strong> supplies motor to most of the laryngeal muscles and runs close to the inferior thyroid artery, so thyroidectomy can injure it: <strong>unilateral → hoarseness</strong>, <strong>bilateral → loss of voice / airway obstruction</strong>. The right RLN loops the subclavian artery and the left loops the aortic arch. The external branch of the superior laryngeal nerve supplies cricothyroid (a weak, tired voice with loss of pitch), and the internal branch is sensory to the upper larynx (cough reflex).</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on recurrent laryngeal nerve injury; checked against Neck Anatomy Introduction (P1 Anatomy), and the W9 Otolaryngology session (case 5).</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 9,
+    "n": "01",
+    "t": "Anatomy of the Neck"
+   },
+   {
+    "w": 9,
+    "n": "03",
+    "t": "Thyroid Masses"
+   }
+  ],
+  "noteTerms": [
+   [
+    "RLN",
+    "ent",
+    "ent-w9-03",
+    9,
+    "RLN"
+   ]
+  ]
+ }
+]

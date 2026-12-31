@@ -1,0 +1,116 @@
+{
+ "cols": {
+  "acs": {
+   "head": "Acute AC joint injury",
+   "pres": [
+    "t",
+    "**Blow to shoulder tip**",
+    "Clavicle rides up"
+   ],
+   "inv": [
+    "w",
+    "**X-ray:** type I-V by displacement"
+   ],
+   "tx": [
+    "ok",
+    "**I-III:** sling, ice, early exercise",
+    "**IV-V:** surgery"
+   ]
+  },
+  "aco": {
+   "head": "Wear and tear of the AC joint",
+   "pres": [
+    "t",
+    "**Gradual**, no injury"
+   ],
+   "inv": [
+    "w",
+    "**Gradual** onset points to arthritis"
+   ],
+   "tx": [
+    "ok",
+    "**First:** activity change, analgesics",
+    "Ice, injections",
+    "**Then:** surgery"
+   ]
+  },
+  "oa": {
+   "head": "Wear or post-traumatic shoulder arthritis",
+   "pres": [
+    "t",
+    "**Active and passive** motion lost",
+    "Cuff strength **intact**"
+   ],
+   "inv": [
+    "w",
+    "**X-ray:** asymmetric joint space",
+    "Osteophytes, cysts, sclerosis"
+   ],
+   "tx": [
+    "ok",
+    "**First:** education, drugs, physio",
+    "**Young, catching:** debridement",
+    "**Then:** anatomic replacement"
+   ]
+  },
+  "inf": {
+   "head": "Inflammatory arthritis of the shoulder",
+   "pres": [
+    "w",
+    "**Passive** motion kept, **cuff weak**"
+   ]
+  },
+  "tri": {
+   "head": "Torn loose: unstable in one direction",
+   "pres": [
+    "t",
+    "**Dislocation after injury**",
+    "Anterior far more than posterior"
+   ],
+   "inv": [
+    "w",
+    "**X-ray** before and after reduction"
+   ],
+   "tx": [
+    "ok",
+    "**Reduce**, recheck neurovascular status",
+    "**Young or recurrent:** labral repair"
+   ]
+  },
+  "atr": {
+   "head": "Born loose: unstable many ways",
+   "pres": [
+    "t",
+    "**Both shoulders**, many directions",
+    "Poor motor control"
+   ],
+   "inv": [
+    "w",
+    "**Lax ligaments:** ?connective tissue disease"
+   ],
+   "tx": [
+    "ok",
+    "**Physio** rehab first",
+    "**Surgery uncommon:** capsular shift"
+   ]
+  },
+  "adh": {
+   "head": "Frozen shoulder",
+   "pres": [
+    "t",
+    "**Spontaneous global stiffness**",
+    "**Diabetes** or thyroid disease"
+   ],
+   "inv": [
+    "w",
+    "**X-ray normal**, no trauma"
+   ],
+   "tx": [
+    "ok",
+    "**Education, pain control:** self-limited",
+    "**Steroid injection:** only faster",
+    "**Then:** manipulation or capsulectomy"
+   ]
+  }
+ }
+}

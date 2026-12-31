@@ -1,0 +1,81 @@
+{
+ "cols": {
+  "s1": {
+   "head": "Inflamed tendon, impingement syndrome",
+   "path": [
+    "t",
+    "**Intact**, inflamed"
+   ],
+   "tx": [
+    "ok",
+    "**First:** physiotherapy",
+    "**Then:** subacromial decompression"
+   ]
+  },
+  "s2": {
+   "head": "Partial-thickness cuff tear",
+   "path": [
+    "t",
+    "**Part** of the tendon torn"
+   ],
+   "tx": [
+    "warn",
+    "**Consider** cuff repair"
+   ]
+  },
+  "s3": {
+   "head": "Full-thickness cuff tear",
+   "path": [
+    "t",
+    "Torn **right through**"
+   ],
+   "tx": [
+    "warn",
+    "**Cuff repair**"
+   ]
+  },
+  "ar": {
+   "head": "Arthritis from a massive cuff defect",
+   "path": [
+    "t",
+    "**Humerus migrates up**",
+    "Hits acromion, arthritis results"
+   ],
+   "tx": [
+    "bad",
+    "**Reverse** shoulder replacement"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "ok",
+   "**First, every stage:** nonoperative",
+   "NSAIDs, physio, injections",
+   "**Surgery:** persistent pain or weakness",
+   "Or after an acute injury"
+  ]
+ ],
+ "tiers": [
+  [
+   "t",
+   "**Tendon intact:** impingement"
+  ],
+  [
+   "t",
+   "**Tendon torn:** how deep?"
+  ],
+  [
+   "t",
+   "**Massive defect:** humerus rides up"
+  ]
+ ],
+ "pres": [
+  [
+   "t",
+   "**Active** much less than **passive**",
+   "**Neer, Hawkins**, painful arc",
+   "Test cuff strength"
+  ]
+ ]
+}

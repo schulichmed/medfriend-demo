@@ -1,0 +1,96 @@
+{
+ "cols": {
+  "tr": {
+   "head": "Protein after a trigger",
+   "clue": [
+    "t",
+    "**Fever, exercise**, stress"
+   ],
+   "inv": [
+    "w",
+    "**Repeat** at baseline: gone"
+   ],
+   "tx": [
+    "ok",
+    "**Not significant**"
+   ]
+  },
+  "or": {
+   "head": "Protein only when upright, benign",
+   "clue": [
+    "t",
+    "**Adolescent**, often thin"
+   ],
+   "inv": [
+    "w",
+    "**Split urine:** awake vs asleep"
+   ],
+   "tx": [
+    "ok",
+    "**Resolves** with time"
+   ]
+  },
+  "gp": {
+   "head": "Glomerulus leaks albumin",
+   "clue": [
+    "t",
+    "**Heavy proteinuria**",
+    "**Diabetes**, nephrotic or nephritic"
+   ],
+   "inv": [
+    "w",
+    "**Autoimmune screen**, complement, ANCA",
+    "**Electrophoresis**, hepatitis B and C"
+   ],
+   "tx": [
+    "warn",
+    "**Child nephrotic:** prednisone",
+    "**Adult:** biopsy"
+   ]
+  },
+  "gh": {
+   "head": "Blood from the glomerulus",
+   "clue": [
+    "t",
+    "**Dysmorphic red cells**, 70% or more",
+    "**Red cell casts**"
+   ],
+   "inv": [
+    "w",
+    "**Kidney function**, autoimmune screen",
+    "**Biopsy** if indicated"
+   ],
+   "tx": [
+    "bad",
+    "**Function falling fast (RPGN):** emergency"
+   ]
+  },
+  "sh": {
+   "head": "Blood from the urinary tract, most common",
+   "clue": [
+    "t",
+    "**Normal red cells**, no casts",
+    "**Stones, infection, cancer**, prostate"
+   ],
+   "inv": [
+    "w",
+    "**Ultrasound or CT**",
+    "**Urine cytology**, rectal exam + PSA"
+   ],
+   "tx": [
+    "warn",
+    "**Cystoscopy**, especially if older"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Protein:** transient or persistent?"
+  ],
+  [
+   "t",
+   "**Blood:** red cell shape, casts, protein"
+  ]
+ ]
+}

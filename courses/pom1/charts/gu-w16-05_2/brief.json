@@ -1,0 +1,79 @@
+{
+ "cols": {
+  "tor": {
+   "head": "Twisted testis: surgical emergency",
+   "pres": [
+    "bad",
+    "**Sudden, severe** pain, young",
+    "**Hard, horizontal** testis"
+   ],
+   "inv": [
+    "bad",
+    "**Doppler:** no flow",
+    "**Surgery** within 6-8 hours"
+   ]
+  },
+  "epi": {
+   "head": "Infected epididymis and testis",
+   "pres": [
+    "t",
+    "**Gradual** pain",
+    "**Fever, dysuria**"
+   ],
+   "inv": [
+    "ok",
+    "**Doppler:** flow present",
+    "**Antibiotics**"
+   ]
+  },
+  "hy": {
+   "head": "Fluid sac or hernia",
+   "pres": [
+    "t",
+    "**Smooth** bulge"
+   ],
+   "inv": [
+    "w",
+    "**Get above, lights up:** hydrocele",
+    "**Cannot get above:** hernia"
+   ]
+  },
+  "var": {
+   "head": "Dilated scrotal veins",
+   "pres": [
+    "t",
+    "**Bag of worms**"
+   ],
+   "inv": [
+    "warn",
+    "**Usually left**",
+    "**Right side:** image retroperitoneum"
+   ]
+  },
+  "sp": {
+   "head": "Semen-filled sac on epididymis",
+   "pres": [
+    "t",
+    "**Third testicle** feel, seldom painful"
+   ],
+   "inv": [
+    "w",
+    "**Scrotal ultrasound**"
+   ]
+  },
+  "ca": {
+   "head": "Cancer, ages 13-35, usually curable",
+   "pres": [
+    "t",
+    "**Painless lump**",
+    "**Risk:** undescended testis, prior cancer"
+   ],
+   "inv": [
+    "warn",
+    "**Ultrasound + AFP, beta-hCG, LDH**",
+    "**CT** abdomen and chest to stage",
+    "**Radical orchiectomy**"
+   ]
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "cols": {
+  "dis": {
+   "head": "Tear in the anulus, disc wall still intact",
+   "pres": [
+    "t",
+    "**Axial more than leg** pain",
+    "Worse bending **forward**"
+   ],
+   "inv": [
+    "w",
+    "**Under 6 weeks:** no imaging",
+    "**Over 6 weeks** despite care: X-ray"
+   ],
+   "tx": [
+    "ok",
+    "**Extension** therapy",
+    "NSAIDs or acetaminophen",
+    "**Avoid** codeine and opioids"
+   ]
+  },
+  "her": {
+   "head": "Nucleus out through the anulus, hits a nerve",
+   "pres": [
+    "t",
+    "Younger, lifting, **sudden** pain",
+    "Worse with **cough or sneeze**"
+   ],
+   "inv": [
+    "w",
+    "**Image** only if 4-6 weeks of care fails",
+    "**MRI** best, CT if no MRI"
+   ],
+   "tx": [
+    "ok",
+    "**First:** conservative care",
+    "**Dermatomal leg pain:** manage as a root"
+   ]
+  },
+  "fac": {
+   "head": "Arthritis of the facet joint",
+   "pres": [
+    "t",
+    "Localised, may be one-sided",
+    "Worse with **extension**"
+   ],
+   "inv": [
+    "w",
+    "Imaging may not match symptoms"
+   ],
+   "tx": [
+    "ok",
+    "**First:** flexion therapy, NSAIDs",
+    "**Fails:** steroid or medial branch block",
+    "**Longer relief:** ablation"
+   ]
+  },
+  "mus": {
+   "head": "Muscle strain, spasm or trigger points",
+   "pres": [
+    "t",
+    "**Movement-related:** repetitive or forceful",
+    "**Trigger point:** tender, refers"
+   ],
+   "inv": [
+    "w",
+    "**No test** diagnoses it",
+    "**Image** only if concerned"
+   ],
+   "tx": [
+    "ok",
+    "**Reassure:** excellent prognosis",
+    "Keep moving, ice or heat, short NSAID",
+    "**Physio:** postural support"
+   ]
+  },
+  "wad": {
+   "head": "Neck injury from acceleration-deceleration",
+   "pres": [
+    "t",
+    "**Car crash**, mostly neck muscles",
+    "Most improve"
+   ],
+   "inv": [
+    "w",
+    "**Fracture worry:** X-ray",
+    "**Neuro sign:** MRI",
+    "**Severe, X-ray normal:** CT"
+   ],
+   "tx": [
+    "ok",
+    "**Keep moving, no collar**",
+    "Heat or ice, analgesics, modest physio"
+   ]
+  }
+ }
+}

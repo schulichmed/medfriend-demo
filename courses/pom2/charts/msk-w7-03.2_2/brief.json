@@ -1,0 +1,117 @@
+{
+ "cols": {
+  "rad": {
+   "head": "A nerve root squeezed in the foramen",
+   "pres": [
+    "t",
+    "**Limb more than back**, dermatomal",
+    "**Thumb numb:** C6. **Foot drop:** L5",
+    "**L4/5 disc:** L5. **L5/S1:** S1"
+   ],
+   "inv": [
+    "w",
+    "**No red flags:** no imaging at first",
+    "**Then MRI** if needed, not X-ray"
+   ],
+   "tx": [
+    "ok",
+    "**First:** conservative, most settle",
+    "**Next:** epidural steroid",
+    "**Decompress:** refractory or severe deficit"
+   ]
+  },
+  "lss": {
+   "head": "Lumbar canal narrowing squeezes roots",
+   "pres": [
+    "t",
+    "**Legs more than back:** claudication",
+    "**Eased by flexion:** cart, sitting",
+    "No bowel or bladder change"
+   ],
+   "inv": [
+    "w",
+    "**Mild to moderate:** no imaging",
+    "Or non-urgent MRI"
+   ],
+   "tx": [
+    "ok",
+    "**Flexion** exercise and physio"
+   ]
+  },
+  "ces": {
+   "head": "Severe end of lumbar stenosis",
+   "pres": [
+    "bad",
+    "**Saddle anaesthesia**, weakness",
+    "**Urinary retention**, fecal incontinence"
+   ],
+   "inv": [
+    "bad",
+    "**Urgent MRI**"
+   ],
+   "tx": [
+    "bad",
+    "**Neurosurgical emergency**",
+    "**Decompress** within 48 h"
+   ]
+  },
+  "myl": {
+   "head": "Canal narrowing squeezes the cord",
+   "pres": [
+    "t",
+    "**Clumsy hands**, poor gait and balance",
+    "**Upper** motor neuron signs"
+   ],
+   "inv": [
+    "t",
+    "**MRI**"
+   ],
+   "tx": [
+    "bad",
+    "**Urgent spine consult:** decompression"
+   ]
+  },
+  "inf": {
+   "head": "Inflammatory back pain, such as spondylitis",
+   "pres": [
+    "w",
+    "**Better with movement**, night pain"
+   ]
+  },
+  "frx": {
+   "head": "Broken vertebra or pars",
+   "pres": [
+    "t",
+    "**Old, steroids:** minor or no trauma",
+    "**Young athlete who extends:** pars"
+   ],
+   "inv": [
+    "w",
+    "**Plain X-ray**"
+   ],
+   "tx": [
+    "ok",
+    "**Pain control**, treat osteoporosis",
+    "**Pars fracture** can slip forward"
+   ]
+  },
+  "neo": {
+   "head": "Abscess, discitis, tumour or metastasis",
+   "pres": [
+    "t",
+    "**Infection:** fever, IV drug use",
+    "**Tumour:** severe night pain, weight loss"
+   ],
+   "inv": [
+    "bad",
+    "**MRI**",
+    "**Infection:** add bloods, cultures"
+   ],
+   "tx": [
+    "bad",
+    "**Treat the cause**",
+    "**Compressing mass:** decompress"
+   ]
+  }
+ }
+}

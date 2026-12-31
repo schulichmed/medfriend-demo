@@ -1,0 +1,87 @@
+{
+ "cols": {
+  "in": {
+   "head": "Reactive: infection or injury",
+   "clue": [
+    "t",
+    "**Bacterial infection**, IBD, RA",
+    "**Trauma**, surgery"
+   ],
+   "inv": [
+    "w",
+    "**CBC**, film, CRP"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the cause**"
+   ]
+  },
+  "ir": {
+   "head": "Reactive: iron lack or bleeding",
+   "clue": [
+    "t",
+    "**Microcytic anemia**",
+    "**Bleeding**"
+   ],
+   "inv": [
+    "w",
+    "**Iron studies**"
+   ],
+   "tx": [
+    "ok",
+    "**Give iron** if deficient"
+   ]
+  },
+  "he": {
+   "head": "Reactive: red cell destruction",
+   "clue": [
+    "t",
+    "**Anemia** with hemolysis"
+   ],
+   "inv": [
+    "w",
+    "**Bilirubin**, retics, haptoglobin",
+    "**Direct antibody test**"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the cause**"
+   ]
+  },
+  "et": {
+   "head": "Clonal: platelets mainly",
+   "clue": [
+    "t",
+    "**Erythromelalgia**, ocular migraine",
+    "**Spleen** rarely big"
+   ],
+   "inv": [
+    "w",
+    "**Big** megakaryocytes",
+    "**JAK2, CALR or MPL**"
+   ],
+   "tx": [
+    "ok",
+    "**Treated:** near-normal lifespan"
+   ]
+  },
+  "mf": {
+   "head": "Clonal: marrow fibrosis",
+   "clue": [
+    "t",
+    "**Big spleen**, B symptoms",
+    "**Teardrop** cells"
+   ],
+   "inv": [
+    "w",
+    "**Marrow fibrosis**",
+    "**JAK2, CALR or MPL**"
+   ],
+   "tx": [
+    "ok",
+    "**Symptoms:** ruxolitinib, transfusion",
+    "**Cure:** stem cell transplant"
+   ]
+  }
+ }
+}

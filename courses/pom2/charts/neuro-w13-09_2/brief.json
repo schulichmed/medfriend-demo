@@ -1,0 +1,161 @@
+{
+ "cols": {
+  "brain": {
+   "head": "UMN: hemisphere lesion",
+   "pat": [
+    "t",
+    "**Hemiparesis**, pyramidal",
+    "**Face, arm:** MCA; **leg:** ACA",
+    "**Face = arm = leg:** internal capsule"
+   ],
+   "clue": [
+    "w",
+    "**Cortical signs:** aphasia, neglect",
+    "**Headache, seizures**; no pain"
+   ],
+   "tx": [
+    "w",
+    "**Stroke**, tumour, MS"
+   ]
+  },
+  "stem": {
+   "head": "UMN: brainstem lesion",
+   "pat": [
+    "t",
+    "**Hemiparesis**, pyramidal"
+   ],
+   "clue": [
+    "w",
+    "**Crossed:** face vs body",
+    "**Diplopia, vertigo**, cerebellar signs"
+   ],
+   "tx": [
+    "w",
+    "**Stroke**, MS, tumour"
+   ]
+  },
+  "cord": {
+   "head": "UMN: spinal cord lesion",
+   "pat": [
+    "t",
+    "**Both legs or all four limbs**",
+    "**Below** the lesion"
+   ],
+   "clue": [
+    "w",
+    "**Sensory level**",
+    "**Neck or back pain**, urinary symptoms"
+   ],
+   "tx": [
+    "w",
+    "**Trauma, disc**, tumour",
+    "**Epidural hemorrhage**, MS"
+   ]
+  },
+  "ahc": {
+   "head": "LMN: anterior horn cell",
+   "pat": [
+    "t",
+    "**Segmental** LMN weakness"
+   ],
+   "clue": [
+    "w",
+    "**No sensory loss**, no pain"
+   ],
+   "tx": [
+    "w",
+    "**Polio** and polio-like illness",
+    "**ALS:** has UMN signs too"
+   ]
+  },
+  "root": {
+   "head": "LMN: nerve root",
+   "pat": [
+    "t",
+    "**Myotomal** weakness",
+    "**That reflex** down"
+   ],
+   "clue": [
+    "w",
+    "**Dermatomal** sensory loss",
+    "**Neck or back pain** radiating to limb"
+   ],
+   "tx": [
+    "w",
+    "**Disc** or foraminal stenosis",
+    "**Several roots:** cauda equina, infection",
+    "**Several roots:** leptomeningeal cancer"
+   ]
+  },
+  "plex": {
+   "head": "LMN: plexus",
+   "pat": [
+    "t",
+    "**One limb**",
+    "**Beyond** one nerve or one root"
+   ],
+   "clue": [
+    "w",
+    "**Painful**, usually sensory loss"
+   ],
+   "tx": [
+    "w",
+    "**Trauma** or tumour",
+    "**Inflammatory:** brachial neuritis"
+   ]
+  },
+  "nerve": {
+   "head": "LMN: peripheral nerve",
+   "pat": [
+    "t",
+    "**One nerve:** that nerve's muscles",
+    "**Polyneuropathy:** distal, feet first"
+   ],
+   "clue": [
+    "w",
+    "**Nerve area** or glove and stocking",
+    "**Pain** may or may not occur"
+   ],
+   "tx": [
+    "w",
+    "**Nerve palsies**",
+    "**Guillain-Barré** syndrome"
+   ]
+  },
+  "nmj": {
+   "head": "Neuromuscular junction",
+   "pat": [
+    "t",
+    "**Fluctuating**, descending",
+    "**Eyes first:** ptosis, diplopia"
+   ],
+   "clue": [
+    "w",
+    "**Sensation normal**",
+    "**Reflexes** usually normal, no pain"
+   ],
+   "tx": [
+    "w",
+    "**Myasthenia gravis**"
+   ]
+  },
+  "muscle": {
+   "head": "Muscle disease",
+   "pat": [
+    "t",
+    "**Symmetric proximal** weakness",
+    "**Stairs**, dressing hard"
+   ],
+   "clue": [
+    "w",
+    "**No sensory loss**",
+    "**Reflexes** often normal, no pain"
+   ],
+   "tx": [
+    "w",
+    "**Polymyositis**, dermatomyositis",
+    "**Muscular dystrophies**"
+   ]
+  }
+ }
+}

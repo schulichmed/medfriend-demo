@@ -1,0 +1,116 @@
+{
+ "cols": {
+  "ben": {
+   "head": "No atypia: goitre, cyst, Hashimoto",
+   "clue": [
+    "t",
+    "**Colloid** + sheets of follicular cells",
+    "**Cyst:** clear fluid, gone after aspiration"
+   ],
+   "inv": [
+    "w",
+    "**TR3:** clinical follow-up",
+    "**TR4:** ultrasound watch, maybe repeat FNA",
+    "**TR5:** repeat FNA"
+   ],
+   "tx": [
+    "ok",
+    "**Surgery** only if compressive or growing"
+   ]
+  },
+  "fol": {
+   "head": "Adenoma or follicular carcinoma",
+   "clue": [
+    "t",
+    "**FNA cannot separate** the two",
+    "**Capsule or vessel invasion** = carcinoma"
+   ],
+   "inv": [
+    "w",
+    "**Atypia or non-diagnostic:** repeat FNA"
+   ],
+   "tx": [
+    "ok",
+    "**Hemithyroidectomy**",
+    "**Carcinoma** spreads by blood"
+   ]
+  },
+  "pap": {
+   "head": "Most common cancer, good prognosis",
+   "clue": [
+    "t",
+    "**Grooves, inclusions** on FNA",
+    "**Neck node:** spreads by lymph"
+   ],
+   "inv": [
+    "w",
+    "**Under 2 cm, no nodes:** may watch",
+    "**Grows over 3 mm:** surgery"
+   ],
+   "tx": [
+    "ok",
+    "**Surgery**",
+    "**RAI** by recurrence risk"
+   ]
+  },
+  "med": {
+   "head": "C cell cancer, makes calcitonin",
+   "clue": [
+    "t",
+    "**Amyloid** in nests",
+    "**25% hereditary:** RET, MEN 2"
+   ],
+   "inv": [
+    "bad",
+    "**Before surgery:** rule out pheochromocytoma",
+    "**RET positive:** test family"
+   ],
+   "tx": [
+    "ok",
+    "**Surgery**",
+    "**Follow calcitonin**"
+   ]
+  },
+  "ana": {
+   "head": "Anaplastic cancer or lymphoma, often lethal",
+   "clue": [
+    "bad",
+    "**Older, rapidly growing** mass",
+    "**Airway** narrowing, cannot swallow"
+   ],
+   "inv": [
+    "bad",
+    "**Ultrasound + CT** for spread",
+    "**Core biopsy** + flow cytometry, rush"
+   ],
+   "tx": [
+    "bad",
+    "**Rarely resectable**, no iodine uptake",
+    "**External radiation**",
+    "**BRAF mutation:** targeted therapy"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "ok",
+   "**Benign (II):** 2-7% cancer"
+  ],
+  [
+   "warn",
+   "**Indeterminate (I, III, IV):** 5-34%"
+  ],
+  [
+   "bad",
+   "**Suspicious (V, VI):** surgery"
+  ]
+ ],
+ "pres": [
+  [
+   "t",
+   "**Low TSH:** RAI scan, hot is benign",
+   "**Else:** ultrasound + TI-RADS",
+   "**FNA:** TR5 1 cm, TR4 1.5 cm, TR3 2.5 cm"
+  ]
+ ]
+}

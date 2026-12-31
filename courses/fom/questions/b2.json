@@ -1,0 +1,1183 @@
+[
+ {
+  "qid": "b2-w6-meds2024-q5-5",
+  "num": "5",
+  "week": 6,
+  "weekLabel": "Week 6 - Lumps, Bumps & Neoplasia",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>The pathology report on your patient Alicia indicates a benign breast tumour (fibroadenoma). Which of the following describes the characteristics of this tumour? <strong>Select </strong> <strong>all that apply. </strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Firm and not fixed"
+   },
+   {
+    "letter": "B",
+    "html": "Irregular and painful"
+   },
+   {
+    "letter": "C",
+    "html": "Mobile and circumscribed"
+   },
+   {
+    "letter": "D",
+    "html": "Fixed and soft"
+   },
+   {
+    "letter": "E",
+    "html": "Tender with period"
+   }
+  ],
+  "correct": [
+   "A",
+   "C",
+   "E"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A, C, E.</strong></p><p><strong></strong>Benign breast tumours tend to be firm, mobile, and sometimes tender with the menstrual period. Conversely, breast cancers tend to be hard, immobile, irregular, fixed to tissue and consistently painless. A. FNAP is usually used for lymph nodes.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 6,
+    "n": "04",
+    "t": "Diagnostic Pathway for Breast Mass"
+   }
+  ]
+ },
+ {
+  "qid": "b2-w6-meds2024-q16-16",
+  "num": "16",
+  "week": 6,
+  "weekLabel": "Week 6 - Lumps, Bumps & Neoplasia",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Modifiable Risk factors for cancers include everything except:</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Sexual activity"
+   },
+   {
+    "letter": "B",
+    "html": "Reproductive history"
+   },
+   {
+    "letter": "C",
+    "html": "Obesity"
+   },
+   {
+    "letter": "D",
+    "html": "Tanning beds"
+   },
+   {
+    "letter": "E",
+    "html": "Smoking status"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong>Reproductive history is a non-modifiable risk factor.</p><p><em>From 05 - Cancer From Macro to Molecular.</em> The lecture lists the modifiable (&ldquo;lifestyle&rdquo;) risk factors: smoking, obesity, physical activity, diet, alcohol, injection drug use, <strong>sexual history</strong> (HPV and cervical cancer) and <strong>tanning beds</strong> (melanoma). Non-modifiable factors follow the GGRAPES mnemonic, whose R is <strong>reproductive history</strong> (breastfeeding, menarche, menopause), as spelled out in the chart in 03 - Cancer Genetics.</p><ul><li><strong>A</strong> - sexual activity: modifiable, via HPV exposure.</li><li><strong>C</strong> - obesity: modifiable.</li><li><strong>D</strong> - tanning beds: modifiable, melanoma.</li><li><strong>E</strong> - smoking: the #1 modifiable risk factor.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>05 - Cancer From Macro to Molecular</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 6,
+    "n": "05",
+    "t": "Cancer From Macro to Molecular"
+   }
+  ],
+  "noteTerms": [
+   [
+    "modifiable",
+    "b2",
+    "b2-w6-03",
+    6,
+    "Modifiable"
+   ],
+   [
+    "melanoma",
+    "b2",
+    "b2-w6-03",
+    6,
+    "Melanoma"
+   ]
+  ]
+ },
+ {
+  "qid": "b2-w7-meds2024-q28-28",
+  "num": "28",
+  "week": 7,
+  "weekLabel": "Week 7 - Healthy Aging & Geriatrics",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p><strong>EXTENDED MATCH QUESTION: For all the questions on this page (28-32), what is the </strong></p><p><strong>most probable location of nerve injury? </strong></p>"
+  },
+  "stem": "<p>A patient has blindness in his left field of vision amongst other symptoms.</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Right optic nerve"
+   },
+   {
+    "letter": "B",
+    "html": "Left optic nerve"
+   },
+   {
+    "letter": "C",
+    "html": "Right optic tract"
+   },
+   {
+    "letter": "D",
+    "html": "Left optic tract"
+   },
+   {
+    "letter": "E",
+    "html": "Optic chiasm"
+   },
+   {
+    "letter": "F",
+    "html": "Right frontal lobe"
+   },
+   {
+    "letter": "G",
+    "html": "Left frontal lobe"
+   },
+   {
+    "letter": "H",
+    "html": "Parietal lobe"
+   },
+   {
+    "letter": "I",
+    "html": "Brainstem"
+   },
+   {
+    "letter": "J",
+    "html": "Cervical spinal cord"
+   },
+   {
+    "letter": "K",
+    "html": "Thoracic spinal cord"
+   },
+   {
+    "letter": "L",
+    "html": "Left spinal root"
+   },
+   {
+    "letter": "M",
+    "html": "Right spinal root"
+   },
+   {
+    "letter": "N",
+    "html": "Nerve"
+   },
+   {
+    "letter": "O",
+    "html": "Neuromuscular junction"
+   },
+   {
+    "letter": "P",
+    "html": "Muscle"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><strong></strong>The optic tracts are contralateral to their respective fields of vision. The left optic tract carries information from the right field of vision, and the right optic tract carries information from the left field of vision.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 7,
+    "n": "10",
+    "t": "Introduction to Neurofunction"
+   }
+  ],
+  "noteTerms": [
+   [
+    "right optic tract",
+    "b2",
+    "b2-w7-09",
+    7,
+    "right optic tract"
+   ]
+  ]
+ },
+ {
+  "qid": "b2-w8-meds2024-q6-6",
+  "num": "6",
+  "week": 8,
+  "weekLabel": "Week 8 - Pharmacology & Therapeutics",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Consider the dose response curve below for three different drugs. Which of the following statements is <strong>false</strong>?</p><figure><img loading=\"lazy\" src=\"assets/figures/b95e6b83c6ca.jpg\" alt=\"Figure from the question bank, page 119\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Drug A is more potent than Drug B and C"
+   },
+   {
+    "letter": "B",
+    "html": "Drug C can be Drug B in the presence of a competitive antagonist"
+   },
+   {
+    "letter": "C",
+    "html": "Drug C can be a partial agonist"
+   },
+   {
+    "letter": "D",
+    "html": "Drug A can be Drug B combined with a non-competitive antagonist"
+   }
+  ],
+  "correct": [
+   "C",
+   "D"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answers are C and D.</strong> C: Drug C reaches the full response, so it is not a partial agonist. D: a non-competitive antagonist lowers the maximal response but does not change potency, so it could not turn Drug B into Drug A, which is more potent than B.</p><p><strong></strong> If Drug C is a partial agonist, we would see a reduction in the maximum response (reduced efficacy).</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key corrected",
+    "html": "<p>The source keyed <strong>C</strong>; the bank now scores <strong>C, D</strong>.</p><p>05 - Principles of Clinical Pharmacology: non-competitive antagonists reduce the efficacy of an agonist but do not change its potency. Drug A's half-maximal concentration sits well left of Drug B's, so D is false as well as C.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 8,
+    "n": "03",
+    "t": "Pharmacodynamics"
+   }
+  ],
+  "sourceKey": [
+   "C"
+  ]
+ },
+ {
+  "qid": "b2-w8-meds2024-q14-14",
+  "num": "14",
+  "week": 8,
+  "weekLabel": "Week 8 - Pharmacology & Therapeutics",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written, instructor-approved bank built by the Class of 2024 Academic Directors (December 2020) and re-filed per week by the Meds 2025 volunteers.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which option does not accurately describe an advantage of a route of administration of drugs?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "An advantage of rectal application is that it can be used to administer medicine on an unconscious patient."
+   },
+   {
+    "letter": "B",
+    "html": "An advantage of transdermal application is the prolonged release of medication."
+   },
+   {
+    "letter": "C",
+    "html": "An advantage of sublingual application is its delayed absorption."
+   },
+   {
+    "letter": "D",
+    "html": "An advantage of subcutaneous application is its prolonged effect."
+   },
+   {
+    "letter": "E",
+    "html": "An advantage of intramuscular application is its suitability for oil-based drugs."
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p>Sublingual absorption is fast, not delayed: the drug goes straight into the circulation and to the heart, as with nitroglycerin for angina (05 - Principles of Clinical Pharmacology). The other four are real advantages. The rectal route is useful when a patient is unconscious or vomiting and cannot swallow, and part of the dose bypasses the liver (A). Transdermal gives convenient prolonged release (B). Subcutaneous absorption is slower than intravenous, so its effect lasts longer (D). Intramuscular suits oil-based and depot drugs (E).</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key repaired",
+    "html": "<p>Key unchanged. 05 - Principles of Clinical Pharmacology lists the rectal route as useful when a patient is unconscious or vomiting, so A is an accurate advantage, and gives sublingual as the route that reaches the heart directly, so its absorption is fast, not delayed. The answer now explains each option. Reader report #583.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 8,
+    "n": "04",
+    "t": "Introduction to Pharmacokinetics"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Sublingual",
+    "b2",
+    "b2-w8-05",
+    8,
+    "Sublingual"
+   ],
+   [
+    "Clinical Pharmacology",
+    "b2",
+    "b2-w8-05",
+    8,
+    "Clinical pharmacology"
+   ],
+   [
+    "rectal",
+    "b2",
+    "b2-w8-05",
+    8,
+    "Rectal"
+   ],
+   [
+    "Transdermal",
+    "b2",
+    "b2-w8-05",
+    8,
+    "Transdermal"
+   ]
+  ],
+  "sourceKey": [
+   "C"
+  ]
+ },
+ {
+  "qid": "b2-w5-new-q5-5",
+  "num": "5",
+  "week": 5,
+  "weekLabel": "Week 5 - Body Fluids, Blood Pressure & Screening",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following is NOT a reason for Choosing Wisely?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "There are more than 1 million potentially unnecessary medical tests and treatments each year"
+   },
+   {
+    "letter": "B",
+    "html": "Choosing wisely is a form of rationing medical resources."
+   },
+   {
+    "letter": "C",
+    "html": "Positive predictive value decreases with decreasing pretest probability."
+   },
+   {
+    "letter": "D",
+    "html": "A majority of the cascades of care after incidental findings caused harm to the patient or the physician."
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><em>From 08 - Choosing Wisely Review</em> (and 07 - Introduction to Laboratory Medicine). The lecture defines Choosing Wisely as <strong>appropriate utilization</strong>, balancing <strong>underutilization and overutilization</strong>. Rationing withholds care to save resources, which is underuse: the reverse of what the campaign is for, so B is not a reason for it.</p><ul><li><strong>A</strong> - the volume of unnecessary testing is the problem the campaign exists to address.</li><li><strong>C</strong> - a reason: 07 shows predictive value falls with prevalence, so testing low-probability patients makes a positive result increasingly likely to be false.</li><li><strong>D</strong> - harm is a reason: inappropriate testing leads to unnecessary procedures and treatment, and so to patient harm.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Two of the figures are not in the notes",
+    "html": "<p>The &ldquo;more than 1 million&rdquo; figure (A) and the claim about harm from cascades after incidental findings (D) do not appear in 08 - Choosing Wisely Review, which states only that inappropriate testing causes unnecessary procedures and patient harm. Verify them before relying on them.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>08 - Choosing Wisely Review</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 5,
+    "n": "08",
+    "t": "Choosing Wisely Review"
+   }
+  ],
+  "noteTerms": [
+   [
+    "appropriate utilization",
+    "b2",
+    "b2-w5-08",
+    5,
+    "appropriate utilization"
+   ],
+   [
+    "underutilization and overutilization",
+    "b2",
+    "b2-w5-08",
+    5,
+    "underutilization and overutilization"
+   ]
+  ]
+ },
+ {
+  "qid": "b2-w5-new-q8-8",
+  "num": "8",
+  "week": 5,
+  "weekLabel": "Week 5 - Body Fluids, Blood Pressure & Screening",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following is the fastest response to a drop in blood pressure:</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "RAAS pathway"
+   },
+   {
+    "letter": "B",
+    "html": "Decrease in GFR"
+   },
+   {
+    "letter": "C",
+    "html": "Cardiovascular reflexes"
+   },
+   {
+    "letter": "D",
+    "html": "Release of aldosterone"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><em>From 02 - Introduction to Blood Pressure Regulation.</em> The lecture splits blood pressure control in two: the <strong>autonomic nervous system is the short-term, rapid response</strong>, and hormonal mechanisms are the long-term, slow one. A fall in pressure unloads the high-pressure baroreceptors in the aortic arch and carotid sinus, and the brain responds by raising heart rate and sympathetic tone to the arterioles - raising CO and TPR, and so MAP (MAP = CO x TPR).</p><ul><li><strong>A, D</strong> - the RAAS and aldosterone are hormonal: renin must generate angiotensin II, and aldosterone works by changing Na+ reabsorption and volume - the slow arm.</li><li><strong>B</strong> - a fall in GFR is a consequence of reduced renal perfusion, and any renal volume-conserving effect is slow, not a reflex.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Letter only",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week&rsquo;s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>02 - Introduction to Blood Pressure Regulation</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 5,
+    "n": "02",
+    "t": "Introduction to Blood Pressure Regulation"
+   }
+  ],
+  "noteTerms": [
+   [
+    "autonomic nervous system",
+    "b2",
+    "b2-w5-02",
+    5,
+    "Autonomic nervous system"
+   ],
+   [
+    "hormonal mechanisms",
+    "b2",
+    "b2-w5-02",
+    5,
+    "Hormonal mechanisms"
+   ],
+   [
+    "angiotensin II",
+    "b2",
+    "b2-w5-02",
+    5,
+    "Angiotensin II"
+   ]
+  ]
+ },
+ {
+  "qid": "b2-w5-new-q9-9",
+  "num": "9",
+  "week": 5,
+  "weekLabel": "Week 5 - Body Fluids, Blood Pressure & Screening",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>During dehydration which results in an increase in osmolarity and a decrease in ECF volume, which of the following is TRUE i) Hypothalamus triggers the release of ADH from the posterior pituitary to increase water reabsorption from the kidneys ii) Aldosterone activity will increase due to stimulated release by angiotensin II iii) RAAS will be triggered, leading to activation of angiotensin II iv) Vasoconstriction</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "All of the above"
+   },
+   {
+    "letter": "B",
+    "html": "i,ii, iii"
+   },
+   {
+    "letter": "C",
+    "html": "i,iii,iv"
+   },
+   {
+    "letter": "D",
+    "html": "i,ii, iv"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong> All four happen: hyperosmolality releases ADH (i), low volume activates RAAS (iii), and angiotensin II both raises aldosterone (ii) and causes vasoconstriction (iv).</p><p><em>From 01 - An Introduction to Body Fluids Regulation and 02 - Introduction to Blood Pressure Regulation.</em> Angiotensin II constricts blood vessels and stimulates aldosterone release from the adrenal cortex, and the kidney conserves the remaining fluid by reabsorbing water (ADH, angiotensin II) and sodium (aldosterone). The responses to severe dehydration are ADH release, thirst, RAAS activation and cardiovascular reflexes. Neither lecture says aldosterone is switched off when osmolality is high.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key corrected",
+    "html": "<p>The source keyed <strong>C</strong>; the bank now scores <strong>A</strong>.</p><p>02 - Introduction to Blood Pressure Regulation lists the responses to severe dehydration (raised osmolality, low volume) as ADH release, thirst, RAAS activation and cardiovascular reflexes, and 01 - An Introduction to Body Fluids Regulation and 10 - Approach to Abnormal Test Results show angiotensin II raising aldosterone; neither lecture says aldosterone is suppressed, so ii is true as well. The source's own explanation, which said aldosterone is inhibited, had been left under the corrected key and is now removed. Reader report #403.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 5,
+    "n": "01",
+    "t": "An Introduction to Body Fluids Regulation"
+   }
+  ],
+  "sourceKey": [
+   "C"
+  ],
+  "noteTerms": [
+   [
+    "angiotensin II",
+    "b2",
+    "b2-w5-02",
+    5,
+    "Angiotensin II"
+   ]
+  ]
+ },
+ {
+  "qid": "b2-w6-new-q3-3",
+  "num": "3",
+  "week": 6,
+  "weekLabel": "Week 6 - Lumps, Bumps & Neoplasia",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>What is FALSE about cysts?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "It can be filled with air"
+   },
+   {
+    "letter": "B",
+    "html": "It has rough margins, meaning it is usually harmless"
+   },
+   {
+    "letter": "C",
+    "html": "It can collapse if the fluid in it is removed"
+   },
+   {
+    "letter": "D",
+    "html": "It is well demarcated from surrounding tissues"
+   },
+   {
+    "letter": "E",
+    "html": "It can be single or multiple"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong>Cysts have smooth margins.</p><p><em>From 04 - Diagnostic Pathway for Breast Mass.</em> A cyst is a sac of air, fluid or semi-solid that is well demarcated and well circumscribed with <strong>smooth margins</strong>. Rough or irregular edges are the <strong>malignant</strong> feature in the lecture's benign-vs-malignant table, so B is false twice over: wrong margin, and the wrong inference from it.</p><ul><li><strong>A</strong> - true: the sac can hold air.</li><li><strong>C</strong> - true: it collapses once the fluid is removed (e.g., by fine-needle aspiration).</li><li><strong>D</strong> - true: well demarcated from surrounding tissue.</li><li><strong>E</strong> - true: cysts can be single or multiple, as in fibrocystic change.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>04 - Diagnostic Pathway for Breast Mass</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 6,
+    "n": "04",
+    "t": "Diagnostic Pathway for Breast Mass"
+   }
+  ],
+  "noteTerms": [
+   [
+    "fibrocystic change",
+    "b2",
+    "b2-w6-04",
+    6,
+    "Fibrocystic change"
+   ]
+  ]
+ },
+ {
+  "qid": "b2-w7-new-q7-7",
+  "num": "7",
+  "week": 7,
+  "weekLabel": "Week 7 - Healthy Aging & Geriatrics",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following correctly pairs the professional with one of their activities in working with the interdisciplinary team?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Registered Dietician – ensure patients take their medicine using a dossette"
+   },
+   {
+    "letter": "B",
+    "html": "Pharmacist – adjust medicine based on renal dosing and drug-drug interactions"
+   },
+   {
+    "letter": "C",
+    "html": "Speech and Language Pathologist – teach American Sign Language"
+   },
+   {
+    "letter": "D",
+    "html": "Physiotherapist – assess and manage a wide range of issues, including mobility, cognition and safety"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong> Only the pharmacist is correctly paired with their role. Registered dieticians use dietary history, physical exams and lab results to assess an individual’s nutrition and risk, and work with them to ensure proper nutrition is maintained through various methods. A speech and language pathologist work to optimize hearing and communication techniques with patients. Lastly, Physiotherapists provide education and tools to optimize a patient’s mobility in hospital and in their home setting.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 7,
+    "n": "09",
+    "t": "Interdisciplinary Teams & Community Resources for Older Adults"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Physiotherapists",
+    "b2",
+    "b2-w7-09",
+    7,
+    "Physiotherapist"
+   ]
+  ]
+ },
+ {
+  "qid": "b2-w7-new-q18-18",
+  "num": "18",
+  "week": 7,
+  "weekLabel": "Week 7 - Healthy Aging & Geriatrics",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers (December 2021). The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>The following are associated with healthy aging except:</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Decreased ability to thermo-regulate"
+   },
+   {
+    "letter": "B",
+    "html": "Changes in body water/fat ratio"
+   },
+   {
+    "letter": "C",
+    "html": "Night vision declines"
+   },
+   {
+    "letter": "D",
+    "html": "Brain weight increases"
+   },
+   {
+    "letter": "E",
+    "html": "Maximal heart rate declines"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p><strong></strong> Brain weight DECREASES with age.</p><p><em>From 01 - Healthy Aging vs. Disease.</em> The normal changes of aging include variable loss of cortical and spinal cord neurons with a <strong>decrease</strong> in brain weight and functional reserve, so an increase is not part of healthy aging.</p><ul><li><strong>A</strong> - normal: older adults shiver less, sense cold late, sweat less and vasoconstrict/vasodilate poorly.</li><li><strong>B</strong> - normal: body water/fat ratio shifts, alongside reduced thirst and ADH sensitivity.</li><li><strong>C</strong> - normal: pupils shrink and the lens thickens, lowering acuity and night vision.</li><li><strong>E</strong> - normal: maximal heart rate falls with age, and the ventricles stiffen.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>01 - Healthy Aging vs. Disease</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 7,
+    "n": "01",
+    "t": "Healthy Aging vs. Disease"
+   }
+  ],
+  "noteTerms": [
+   [
+    "ventricles",
+    "b2",
+    "b2-w7-09",
+    7,
+    "Ventricles"
+   ]
+  ]
+ },
+ {
+  "qid": "b2-wb-fom-q90",
+  "num": "90",
+  "week": 5,
+  "weekLabel": "Week 5 - Body Fluids, Blood Pressure & Screening",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Foundations of Medicine",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Foundations of Medicine chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [
+   "cellular physiology",
+   "pathology"
+  ],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p>*Use the options below to answer questions 93-96. Answer choices may be used more than once. Note question 93 requires 2 </p><p>answers * </p>"
+  },
+  "stem": "<p>Heart responds with the repair process with _____.</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Fibrous Scarring"
+   },
+   {
+    "letter": "B",
+    "html": "Hyperplasia"
+   },
+   {
+    "letter": "C",
+    "html": "Hypertrophy"
+   },
+   {
+    "letter": "D",
+    "html": "Regeneration"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p><p>Heart can only repair damage through scarring Explanation for above questions:. Heart can only repair damage through scarring while the majority of tissue could do regeneration repair.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 5,
+    "n": "05",
+    "t": "Cellular Stress & Repair"
+   }
+  ]
+ },
+ {
+  "qid": "b2-wb-fom-q128",
+  "num": "128",
+  "week": 6,
+  "weekLabel": "Week 6 - Lumps, Bumps & Neoplasia",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Foundations of Medicine",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Foundations of Medicine chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [
+   "oncology"
+  ],
+  "preamble": null,
+  "stem": "<p>A 50-year-old woman presents with a breast lump that has been present for several months. She also complains of night sweats which she thinks is related to her recent onset of menopause. On physical examination, you detect a firm, non-tender mass in the upper outer region of the breast. Mammogram shows a mass with irregular borders that measures approximately 3cm in size. Which of the following is the most appropriate next step in management?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Perform a stereotactic-guided aspiration, send for pathology"
+   },
+   {
+    "letter": "B",
+    "html": "Use a large bore (21G) needle to obtain a core biopsy, send for pathology"
+   },
+   {
+    "letter": "C",
+    "html": "Reassure patient that new lumps are normal in menopausal women due to fluctuating hormonal levels"
+   },
+   {
+    "letter": "D",
+    "html": "Refer to surgery and oncology immediately for excision and chemotherapy"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p>Red flags for breast mass are present in this case (firm, non-tender, irregular borders, older age). Night sweats can be associated with menopause, but is also a B-symptom which is characteristic of malignant neoplasm. Thus, aspiration (cyst, abscess) and reassurance are inappropriate, and needle core biopsy (staging) needs to be obtained prior to surgical excision/chemotherapy initiation.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 6,
+    "n": "04",
+    "t": "Diagnostic Pathway for Breast Mass"
+   }
+  ],
+  "noteTerms": [
+   [
+    "malignant neoplasm",
+    "b2",
+    "b2-w6-02",
+    6,
+    "Malignant neoplasm"
+   ],
+   [
+    "initiation",
+    "b2",
+    "b2-w6-03",
+    6,
+    "Initiation"
+   ]
+  ]
+ },
+ {
+  "qid": "b2-wb-fom-q93",
+  "num": "93",
+  "week": 7,
+  "weekLabel": "Week 7 - Healthy Aging & Geriatrics",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Foundations of Medicine",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Foundations of Medicine chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [
+   "family medicine",
+   "geriatrics"
+  ],
+  "preamble": null,
+  "stem": "<p>Mrs. E is a 71 year old woman seeing you in your family clinic. She complains that recently she has noticed that she can’t hear high pitched noises, she finds it harder to read street signs at night, wakes up to pee most nights, and finds that she is constipated more often than she is used to. Which of her symptoms are normal changes due to aging?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "High frequency hearing loss and night-vision loss only"
+   },
+   {
+    "letter": "B",
+    "html": "High frequency hearing loss and nocturia only."
+   },
+   {
+    "letter": "C",
+    "html": "More frequent nocturia and constipation only."
+   },
+   {
+    "letter": "D",
+    "html": "Night vision loss and more frequent nocturia only."
+   },
+   {
+    "letter": "E",
+    "html": "All of her symptoms are normal changes due to ageing."
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p>Normal age-related changes must meet 5 criteria: cumulative over time, progressive in nature, universal, intrinsic, and deleterious. Common changes include: higher risk of orthostatic hypotension, decreased thermoregulation, higher risk of dehydration, nocturia, wrinkles and grey hair, easier to lose ambulation, vision loss (especially night vision), high frequency hearing loss, cardiac diastolic dysfunction, finding food less appealing, constipation, decreased inflammatory response, endocrine changes, and incomplete bladder emptying.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 7,
+    "n": "01",
+    "t": "Healthy Aging vs. Disease"
+   }
+  ],
+  "noteTerms": [
+   [
+    "orthostatic hypotension",
+    "b2",
+    "b2-w7-01",
+    7,
+    "orthostatic hypotension"
+   ],
+   [
+    "diastolic dysfunction",
+    "b2",
+    "b2-w7-01",
+    7,
+    "diastolic dysfunction"
+   ]
+  ]
+ },
+ {
+  "qid": "b2-wb-fom-q108",
+  "num": "108",
+  "week": 8,
+  "weekLabel": "Week 8 - Pharmacology & Therapeutics",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Foundations of Medicine",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Foundations of Medicine chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [
+   "pharmacology"
+  ],
+  "preamble": null,
+  "stem": "<p>Which of the drugs shown in the graph is the most potent?</p><figure><img loading=\"lazy\" src=\"assets/figures/d7afd2ecd4da.png\" alt=\"Figure from the Pre-Clerkship Workbook, page 22\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Drug A"
+   },
+   {
+    "letter": "B",
+    "html": "Drug B"
+   },
+   {
+    "letter": "C",
+    "html": "Drug C"
+   },
+   {
+    "letter": "D",
+    "html": "Drug B &amp; Drug C are both the most potent"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p><p>Potency is the drug concentration (EC50) or drug dosage (ED50) required to produce 50% of the maximal effect/response. A more potent drug requires a lower concentration/dose to achieve 50% of the maximal effect, therefore the most potent drug is Drug A.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Key repaired",
+    "html": "<p>The workbook's dose-response graph sits beside the question rather than below it and was dropped when the workbook was read in; it is back. Drug A reaches half its maximum at the lowest dose, so the key stands. Reader reports #291, #305, #307, #319, #333.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 8,
+    "n": "03",
+    "t": "Pharmacodynamics"
+   }
+  ],
+  "sourceKey": [
+   "A"
+  ]
+ },
+ {
+  "qid": "b2-wb-fom-q131",
+  "num": "131",
+  "week": 8,
+  "weekLabel": "Week 8 - Pharmacology & Therapeutics",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Foundations of Medicine",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Foundations of Medicine chapter. The workbook files by subject rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [
+   "pharmacology"
+  ],
+  "preamble": null,
+  "stem": "<p><strong>Match each prescription abbreviation to its meaning.</strong></p>",
+  "kind": "pairing",
+  "options": [],
+  "correct": [],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The pairings:</strong></p><table><thead><tr><th>Abbreviation</th><th>Meaning</th></tr></thead><tbody><tr><td>PO</td><td>Orally</td></tr><tr><td>BID</td><td>Twice a day</td></tr><tr><td>PRN</td><td>As needed</td></tr><tr><td>AC</td><td>Before meal</td></tr><tr><td>OD</td><td>Right eye</td></tr></tbody></table><p><em>From 05 - Principles of Clinical Pharmacology</em> (its prescription abbreviations table).</p><ul><li><strong>PO - orally</strong>.</li><li><strong>BID - twice a day</strong>; the frequency series is q.d., b.i.d., t.i.d., q.i.d. for once to four times a day.</li><li><strong>PRN - as needed</strong>; 01 - Approach To Prescribing adds that a PRN order still needs a maximum frequency.</li><li><strong>AC - before meals</strong>; p.c. is after meals.</li><li><strong>OD - right eye</strong>, paired with O.S. (left eye) and O.U. (both eyes).</li></ul><p>OD is the trap: it reads like &ldquo;once daily&rdquo;, but the lecture's once-daily abbreviation is q.d.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>05 - Principles of Clinical Pharmacology</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 8,
+    "n": "05",
+    "t": "Principles of Clinical Pharmacology"
+   }
+  ],
+  "pairs": {
+   "leftLabel": "Abbreviation",
+   "rightLabel": "Meaning",
+   "items": [
+    {
+     "left": "PO",
+     "right": "Orally"
+    },
+    {
+     "left": "BID",
+     "right": "Twice a day"
+    },
+    {
+     "left": "PRN",
+     "right": "As needed"
+    },
+    {
+     "left": "AC",
+     "right": "Before meal"
+    },
+    {
+     "left": "OD",
+     "right": "Right eye"
+    }
+   ]
+  },
+  "noteTerms": [
+   [
+    "Clinical Pharmacology",
+    "b2",
+    "b2-w8-05",
+    8,
+    "Clinical pharmacology"
+   ],
+   [
+    "prescription abbreviations",
+    "b2",
+    "b2-w8-05",
+    8,
+    "Prescription abbreviations"
+   ]
+  ]
+ }
+]

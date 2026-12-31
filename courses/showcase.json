@@ -1,0 +1,220 @@
+{
+ "filter": {
+  "course": "pom2",
+  "block": "endo",
+  "week": 2
+ },
+ "features": [
+  {
+   "id": "notes",
+   "tab": "Notes",
+   "count": "{notes} lecture notes",
+   "links": [
+    [
+     "FoM notes",
+     "fom/b1.html#notes"
+    ],
+    [
+     "PoM 1 notes",
+     "pom1/cardio.html#notes"
+    ],
+    [
+     "PoM 2 notes",
+     "pom2/endo.html#notes"
+    ]
+   ],
+   "beats": [
+    {
+     "scene": "chart",
+     "title": "MedCharts",
+     "text": "Follow a diagnostic pathway, or compare it with other diagnoses.",
+     "seconds": 6,
+     "html": "<div class=\"mc\"><div class=\"nd dark rise\" style=\"--d:0.2s\"><b>High glucose</b>Fasting &ge; 7.0 or A1c &ge; 6.5%</div><div class=\"ln\" style=\"--d:0.8s\"></div><div class=\"nd ask rise\" style=\"--d:1.0s\">Heart attack, sepsis or steroids right now?</div><div class=\"ln\" style=\"--d:2.0s\"><span>No</span></div><div class=\"nd ask rise\" style=\"--d:2.2s\">Below the diabetes cut-offs?</div><div class=\"ln\" style=\"--d:3.2s\"><span>Yes</span></div><div class=\"nd win pop\" style=\"--d:3.5s\"><b>Prediabetes</b>Fasting 6.1&ndash;6.9 or A1c 6.0&ndash;6.4%</div></div>"
+    },
+    {
+     "scene": "objectives",
+     "title": "Objectives only",
+     "text": "One switch keeps only the lines you need. Tap an objective to jump to its line.",
+     "seconds": 6.4,
+     "html": "<div class=\"pg rise\" style=\"--d:0s\"><div class=\"sc-sw\"><i></i>Objectives only</div><h4>Approach to New-Onset Type 1 Diabetes</h4><p><span class=\"dim\">The whole diagnosis turns on one question: are symptoms present? If yes, </span><mark>a single abnormal glucose is sufficient</mark><span class=\"dim\">. Do not delay treatment for a confirmatory test.</span></p><div class=\"ob\"><b>Objectives</b><span>1 &middot; New-onset presentation</span><span class=\"ob-on\">2 &middot; Diagnostic criteria</span><span>3 &middot; Optimizing control</span><span>4 &middot; Why control matters</span><svg class=\"cur\" viewBox=\"0 0 20 24\"><path d=\"M2 1.5v17l4.6-4.2 3 7 3.2-1.4-3-6.8 6.3-.5z\" fill=\"#201436\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/></svg></div></div>"
+    },
+    {
+     "scene": "knee3d",
+     "title": "Interactive animations",
+     "text": "Load a 3D knee and see which ligament gives way.",
+     "seconds": 6.0,
+     "html": "<video class=\"fill\" data-src=\"hub/knee\" muted playsinline preload=\"none\" tabindex=\"-1\"></video><div class=\"sc-tag tl rise\" style=\"--d:3.2s\">Unhappy triad</div>"
+    }
+   ]
+  },
+  {
+   "id": "anki",
+   "tab": "Anki",
+   "count": "{cards} Anki cards",
+   "links": [
+    [
+     "FoM Anki",
+     "fom/b1.html#anki"
+    ],
+    [
+     "PoM 2 Anki",
+     "pom2/endo.html#anki"
+    ]
+   ],
+   "beats": [
+    {
+     "scene": "decks",
+     "title": "Sorted by lecture",
+     "text": "Find the cards for any lecture by its block and week.",
+     "seconds": 4.4,
+     "html": "<div class=\"tr\"><div class=\"in0 rise\" style=\"--d:0.2s\">PoM 2</div><div class=\"in1 rise\" style=\"--d:0.42000000000000004s\">Block 1</div><div class=\"in2 rise\" style=\"--d:0.64s\">Week 1</div><div class=\"in3 rise\" style=\"--d:0.8600000000000001s\">01 - Intro to Diabetes</div><div class=\"in3 rise\" style=\"--d:1.08s\">02 - Diagnosis and Management of Type 1 Diabetes</div><div class=\"in3 rise\" style=\"--d:1.3s\">03 - Pharmacology of Insulin</div><div class=\"in3 rise\" style=\"--d:1.52s\">04 - Clinically Useful Endocrine Principles</div></div>"
+    },
+    {
+     "scene": "flip",
+     "title": "The slide is on the back",
+     "text": "Flip a card and see the lecture slide it came from.",
+     "seconds": 5.6,
+     "html": "<div class=\"deck\"><div class=\"cd under\"></div><div class=\"cd next\"><span>insulin analogs <b>[...]</b> and <b>[...]</b> should not be mixed with other insulin preparations</span></div><div class=\"cd top\"><div class=\"face\"><span>insulin <b>[increases/decreases]</b> lipolysis</span></div><div class=\"face back\"><span>insulin <b>decreases</b> lipolysis</span><img class=\"\" src=\"hub/slide-insulin.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></div></div></div>"
+    }
+   ]
+  },
+  {
+   "id": "qbank",
+   "tab": "Question bank",
+   "count": "{questions} practice questions",
+   "links": [
+    [
+     "FoM questions",
+     "fom/qbank.html"
+    ],
+    [
+     "PoM 1 questions",
+     "pom1/qbank.html"
+    ],
+    [
+     "PoM 2 questions",
+     "pom2/qbank.html"
+    ],
+    [
+     "T2C questions",
+     "t2c/qbank.html"
+    ]
+   ],
+   "beats": [
+    {
+     "scene": "filter",
+     "title": "Build your own test",
+     "text": "Narrow it down by block, week, topic or what you got wrong.",
+     "seconds": 7,
+     "html": "<div class=\"bank rise\" style=\"--d:0s\"><div class=\"fl\"><div class=\"f\" style=\"--d:1.0s\"><span>Block</span><b><u></u>{block}</b></div><div class=\"f\" style=\"--d:2.4s\"><span>Week</span><b><u></u>Week {week}</b></div><div class=\"f\" style=\"--d:3.8s\"><span>Show only</span><b><u></u>High yield</b></div><div class=\"left\"><b class=\"n0\">{n0}</b><b class=\"n1\">{n1}</b><b class=\"n2\">{n2}</b><b class=\"n3\">{n3}</b><span>questions</span></div></div>{dots}</div>"
+    },
+    {
+     "scene": "answer",
+     "title": "Explanations",
+     "text": "See why an answer is right, with a link back to the lecture.",
+     "seconds": 5.4,
+     "html": "<div class=\"pg qs rise\" style=\"--d:0s\"><h4>A 16-year-old gymnast has low back pain, worse when she arches. Imaging shows a defect of the pars interarticularis of L5 without slippage. Diagnosis?</h4><div class=\"op\"><i>A</i>Spondylosis</div><div class=\"op\"><i>B</i>Degenerative spondylolisthesis</div><div class=\"op\"><i>C</i>Vertebral compression fracture</div><div class=\"op\"><i>D</i>Facet arthropathy</div><div class=\"op ok\"><i>E</i>Spondylolysis</div><div class=\"why rise\" style=\"--d:2.4s\">A fracture of the pars, from repeated extension.</div></div>"
+    },
+    {
+     "scene": "weak",
+     "title": "Weak spots",
+     "text": "Every lecture, coloured by how you are doing on it.",
+     "seconds": 4.8,
+     "html": "<div class=\"wk\"><h4>Endocrinology, weeks 1 to 3</h4><div><i class=\"c-g\" style=\"--d:0.30s\"></i><i class=\"c-g\" style=\"--d:0.37s\"></i><i class=\"c-r\" style=\"--d:0.44s\"></i><i class=\"c-r\" style=\"--d:0.51s\"></i><i class=\"c-g\" style=\"--d:0.58s\"></i><i class=\"c-g\" style=\"--d:0.65s\"></i><i class=\"c-y\" style=\"--d:0.72s\"></i><i class=\"c-w\" style=\"--d:0.79s\"></i><i class=\"c-r\" style=\"--d:0.86s\"></i><i class=\"c-g\" style=\"--d:0.93s\"></i><i class=\"c-y\" style=\"--d:1.00s\"></i><i class=\"c-w\" style=\"--d:1.07s\"></i><i class=\"c-g\" style=\"--d:1.14s\"></i></div><div><i class=\"c-g\" style=\"--d:0.55s\"></i><i class=\"c-g\" style=\"--d:0.62s\"></i><i class=\"c-g\" style=\"--d:0.69s\"></i><i class=\"c-g\" style=\"--d:0.76s\"></i><i class=\"c-g\" style=\"--d:0.83s\"></i><i class=\"c-g\" style=\"--d:0.90s\"></i><i class=\"c-y\" style=\"--d:0.97s\"></i><i class=\"c-y\" style=\"--d:1.04s\"></i><i class=\"c-w\" style=\"--d:1.11s\"></i><i class=\"c-g\" style=\"--d:1.18s\"></i></div><div><i class=\"c-g\" style=\"--d:0.80s\"></i><i class=\"c-r\" style=\"--d:0.87s\"></i><i class=\"c-w\" style=\"--d:0.94s\"></i><i class=\"c-g\" style=\"--d:1.01s\"></i><i class=\"c-y\" style=\"--d:1.08s\"></i><i class=\"c-g\" style=\"--d:1.15s\"></i><i class=\"c-g\" style=\"--d:1.22s\"></i><i class=\"c-g\" style=\"--d:1.29s\"></i><i class=\"c-g\" style=\"--d:1.36s\"></i><i class=\"c-y\" style=\"--d:1.43s\"></i><i class=\"c-w\" style=\"--d:1.50s\"></i></div><div class=\"redo pop\" style=\"--d:2.6s\">Redo the ones you missed</div></div>"
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "tab": "Clinical Skills",
+   "count": "10 physical exams",
+   "links": [
+    [
+     "Histories",
+     "clinical-skills/history.html"
+    ],
+    [
+     "Physical exams",
+     "clinical-skills/exam.html"
+    ],
+    [
+     "Ultrasound",
+     "clinical-skills/ultrasound.html"
+    ],
+    [
+     "OSCE prep",
+     "clinical-skills/osce.html"
+    ]
+   ],
+   "beats": [
+    {
+     "scene": "heart",
+     "title": "Whole exam frameworks",
+     "text": "What to say, do and look for, in the order you do it.",
+     "seconds": 6.0,
+     "html": "<div class=\"hx\"><div class=\"ro rise r0\" style=\"--d:0.2s\"><b>Inspect</b><span>Hands for clubbing, neck for the JVP, chest for scars</span></div><div class=\"ro rise r1\" style=\"--d:0.8999999999999999s\"><b>Palpate</b><span>Apical impulse, heaves and thrills, then pulses and leg swelling</span></div><div class=\"ro rise r2\" style=\"--d:1.5999999999999999s\"><b>Percuss</b><span>The lung bases, for fluid</span></div><div class=\"ro rise r3\" style=\"--d:2.3s\"><b>Auscultate</b><span>The heart and carotids, with the diaphragm and then the bell</span></div><div class=\"say rise\" style=\"--d:3.1s\"><b>What to say</b>&ldquo;Now I&rsquo;ll listen to your heart with the stethoscope in four places. It may feel cold; please breathe normally.&rdquo;</div></div>"
+    },
+    {
+     "scene": "trend",
+     "title": "Special tests",
+     "text": "Steps and positives, with pictures and videos that open right on the page.",
+     "seconds": 8.6,
+     "html": "<div class=\"tcard rise\" style=\"--d:.1s\"><div class=\"tv\"><video class=\"fill\" data-src=\"hub/abduction\" muted playsinline preload=\"none\" tabindex=\"-1\"></video><img class=\"yt\" src=\"https://i.ytimg.com/vi/RUnmzYdxH44/maxresdefault.jpg\" alt=\"\" loading=\"lazy\" decoding=\"async\" referrerpolicy=\"no-referrer\" onerror=\"this.remove()\"><small class=\"cred c1\" style=\"--d:0.9s\">Still: MSK Medicine</small><small class=\"cred rise\" style=\"--d:4.8s\">Video: Schulich Medicine &amp; Dentistry, Western Libraries, CC BY-NC 4.0</small></div><div class=\"tx\"><h4>Trendelenburg sign</h4><p class=\"for\">Weak gluteus medius</p><span class=\"lb\">Steps</span><ol><li>Stand behind; hands on the iliac crests</li><li>Patient stands on the tested leg, lifts the other foot</li></ol><div class=\"ps\"><span>Positive</span><b>Pelvis drops on the lifted-leg side</b></div><div class=\"lk\"><b class=\"l1\">Picture</b><b class=\"l2\">&#9654; Hip abduction</b><svg class=\"cur\" viewBox=\"0 0 20 24\"><path d=\"M2 1.5v17l4.6-4.2 3 7 3.2-1.4-3-6.8 6.3-.5z\" fill=\"#201436\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/></svg></div></div></div>"
+    }
+   ]
+  },
+  {
+   "id": "look",
+   "tab": "Pattern Recognition",
+   "count": "4 trainers",
+   "links": [
+    [
+     "Imaging",
+     "pom2/xray/"
+    ],
+    [
+     "ECG",
+     "pom2/ecg/"
+    ],
+    [
+     "Auscultation",
+     "pom2/auscultation/"
+    ],
+    [
+     "Daily Dx",
+     "dailydx/"
+    ]
+   ],
+   "beats": [
+    {
+     "scene": "films",
+     "title": "Compare with a normal film",
+     "text": "Each X-ray sits beside a normal one, so you can spot what changed.",
+     "seconds": 5.6,
+     "html": "<img class=\"fill\" src=\"hub/film-normal.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"><div class=\"wipe\"><img class=\"fill\" src=\"hub/film-lobar.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></div><div class=\"edge\"></div><div class=\"sc-tag tl a\">Normal</div><div class=\"sc-tag tl b\">Lobar pneumonia</div><div class=\"ring\"></div><div class=\"sc-tag rise\" style=\"--d:3.5s\">White, fluffy opacity in one lobe</div>"
+    },
+    {
+     "scene": "ecg",
+     "title": "ECG",
+     "text": "Watch the impulse cross the heart as the strip draws.",
+     "seconds": 4.8,
+     "html": "<video class=\"fill\" data-src=\"hub/ecg\" muted playsinline preload=\"none\" tabindex=\"-1\"></video><div class=\"sc-tag tl rise\" style=\"--d:0.5s\">Atrial fibrillation</div>"
+    },
+    {
+     "scene": "murmur",
+     "title": "Auscultation",
+     "text": "Heart and lung sounds, each with its shape and where to listen.",
+     "seconds": 5,
+     "html": "<div class=\"mm\"><h4>Aortic stenosis</h4><svg viewBox=\"0 0 600 220\"><path class=\"base\" d=\"M20 170H580\"/><path class=\"dia\" d=\"M95 170L235 40L375 170Z\"/><path class=\"snd\" d=\"M75 60V170M405 60V170M555 60V170\"/><path class=\"now\" d=\"M20 20V190\"/><text x=\"75\" y=\"205\">S1</text><text x=\"405\" y=\"205\">S2</text><text x=\"555\" y=\"205\">S1</text></svg><p class=\"rise\" style=\"--d:2.4s\">Harsh, diamond-shaped, right 2nd space to the carotids</p></div>"
+    },
+    {
+     "scene": "dx",
+     "title": "Daily Dx",
+     "text": "A new case every day. Get it from as few clues as you can.",
+     "seconds": 5.6,
+     "html": "<div class=\"dx\"><div class=\"rise\" style=\"--d:0.2s\"><i>1</i>A 17-year-old girl presents with a sore throat and fever.</div><div class=\"rise\" style=\"--d:1.3s\"><i>2</i>She has felt unusually exhausted for nearly two weeks.</div><div class=\"rise\" style=\"--d:2.4000000000000004s\"><i>3</i>Enlarged cervical lymph nodes and a palpable spleen tip.</div><div class=\"you pop\" style=\"--d:3.6s\">Your diagnosis?</div></div>"
+    }
+   ]
+  }
+ ]
+}

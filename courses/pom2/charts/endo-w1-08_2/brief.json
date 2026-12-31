@@ -1,0 +1,73 @@
+{
+ "style": "tree",
+ "cols": {
+  "t65": {
+   "head": "Tight target: low risk of lows",
+   "clue": [
+    "w",
+    "**Young**, short duration, no complications",
+    "**No drug** that causes lows"
+   ],
+   "inv": [
+    "w",
+    "**Less** CKD and retinopathy"
+   ],
+   "tx": [
+    "ok",
+    "**Tighten** only while lows stay unlikely"
+   ]
+  },
+  "t70": {
+   "head": "Default for most adults, type 1 or 2",
+   "clue": [
+    "w",
+    "**Most adults**",
+    "No severe lows, not frail"
+   ],
+   "inv": [
+    "w",
+    "**Fewer** microvascular complications",
+    "**Heart benefit** if started early"
+   ],
+   "tx": [
+    "ok",
+    "**Fasting:** 4.0-7.0",
+    "**2 h after meal:** 5.0-10.0",
+    "**Any fall** in A1c still counts"
+   ]
+  },
+  "t85": {
+   "head": "Looser: lows likely or dangerous",
+   "clue": [
+    "w",
+    "**Recurrent lows** or unawareness",
+    "**Frail**, dementia, falls, seizures"
+   ],
+   "inv": [
+    "bad",
+    "**A severe low** can be fatal"
+   ],
+   "tx": [
+    "warn",
+    "**Liberalize** and monitor glucose",
+    "**Never** above 8.5%"
+   ]
+  },
+  "eol": {
+   "head": "Short life expectancy or end of life",
+   "clue": [
+    "w",
+    "**Under about 2 years** to live"
+   ],
+   "inv": [
+    "w",
+    "**No time** to gain benefit"
+   ],
+   "tx": [
+    "ok",
+    "**Avoid** symptoms and any lows",
+    "**End of life:** stop measuring A1c"
+   ]
+  }
+ }
+}

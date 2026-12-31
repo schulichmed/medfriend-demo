@@ -1,0 +1,96 @@
+{
+ "cols": {
+  "oo": {
+   "head": "Ambulatory or home BP: confirms",
+   "look": [
+    "w",
+    "**Daytime or home ≥ 135/85**",
+    "**24-hour ≥ 130/80**"
+   ],
+   "then": [
+    "bad",
+    "**Either high:** hypertension",
+    "**Both below:** white coat, confirm"
+   ]
+  },
+  "of": {
+   "head": "Office readings over more visits",
+   "look": [
+    "w",
+    "**Visit 2:** ≥ 140 or ≥ 90, come back",
+    "**Visit 3:** ≥ 160/100 = hypertension"
+   ],
+   "then": [
+    "w",
+    "**Visits 4–5 ≥ 140/90:** hypertension",
+    "**Below:** recheck yearly"
+   ]
+  },
+  "dr": {
+   "head": "Habits and drugs raise BP",
+   "look": [
+    "t",
+    "**Salt, alcohol, stimulants**",
+    "**NSAIDs, steroids, estrogen**",
+    "Cyclosporine, decongestants"
+   ],
+   "then": [
+    "ok",
+    "**Modifiable:** ask about each one"
+   ]
+  },
+  "os": {
+   "head": "Sleep apnea: commonest secondary cause",
+   "look": [
+    "t",
+    "**Raised** aldosterone, norepinephrine"
+   ],
+   "then": [
+    "warn",
+    "**Mimics pheochromocytoma** on labs"
+   ]
+  },
+  "pa": {
+   "head": "Excess aldosterone",
+   "look": [
+    "t",
+    "**Low K+** on baseline bloods"
+   ],
+   "then": [
+    "warn",
+    "**Normal K+** does not exclude it"
+   ]
+  },
+  "kd": {
+   "head": "Kidney or renal artery disease",
+   "look": [
+    "t",
+    "**Intrinsic:** blood + protein in urine",
+    "**Renovascular:** atherosclerosis"
+   ],
+   "then": [
+    "ok",
+    "**Urinalysis** or albumin:creatinine"
+   ]
+  },
+  "en": {
+   "head": "Rarer endocrine causes",
+   "look": [
+    "t",
+    "**Thyroid, parathyroid:** TSH, Ca2+",
+    "Pheochromocytoma, Cushing, acromegaly"
+   ],
+   "then": [
+    "ok",
+    "**Special tests** only if suspected"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**≥ 180/110:** hypertension now",
+   "**Office < 140/90:** recheck yearly"
+  ]
+ ]
+}

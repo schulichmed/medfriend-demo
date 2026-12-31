@@ -1,0 +1,8 @@
+dist/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+Thumbs.db
+tools/report-worker/.wrangler/
+*.apkg

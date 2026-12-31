@@ -1,0 +1,110 @@
+{
+ "cols": {
+  "tox": {
+   "head": "Intoxication",
+   "pres": [
+    "t",
+    "**Access** to sedatives or ethanol",
+    "**Somnolent**, unsupervised time"
+   ],
+   "inv": [
+    "ok",
+    "**No imaging** if mild and observable"
+   ],
+   "tx": [
+    "warn",
+    "**Poison control**",
+    "**ABCs**, supportive care"
+   ]
+  },
+  "pi": {
+   "head": "Postinfectious cerebellar ataxia",
+   "pres": [
+    "t",
+    "**Virus 1-4 weeks** before",
+    "**Abrupt**, then better over weeks",
+    "**Well, afebrile**, no headache"
+   ],
+   "inv": [
+    "warn",
+    "**Low threshold** to image"
+   ],
+   "tx": [
+    "ok",
+    "**Supportive**",
+    "**Supervise** walking"
+   ]
+  },
+  "tum": {
+   "head": "Brain tumour",
+   "pres": [
+    "t",
+    "**Progressive** over weeks",
+    "**Headache**, worse on waking"
+   ],
+   "inv": [
+    "bad",
+    "**Image**"
+   ],
+   "tx": [
+    "bad",
+    "**Neurosurgery** and oncology",
+    "**Hydrocephalus:** emergency"
+   ]
+  },
+  "str": {
+   "head": "Cerebellar stroke or bleed",
+   "pres": [
+    "t",
+    "**Abrupt** onset",
+    "**Trigger:** neck manipulation, crash"
+   ],
+   "inv": [
+    "bad",
+    "**Image**"
+   ],
+   "tx": [
+    "bad",
+    "**Neurology + ICU**",
+    "**Code Stroke** if applicable"
+   ]
+  },
+  "men": {
+   "head": "Meningitis or encephalitis",
+   "pres": [
+    "t",
+    "**Fever + meningismus**",
+    "**Altered consciousness**, seizures"
+   ],
+   "inv": [
+    "bad",
+    "**Image**, then LP"
+   ],
+   "tx": [
+    "bad",
+    "**Antibiotics**"
+   ]
+  },
+  "fa": {
+   "head": "Friedreich ataxia: recessive",
+   "pres": [
+    "t",
+    "**Slowly progressive** ataxia",
+    "**Dysarthria**"
+   ],
+   "exam": [
+    "w",
+    "**Absent reflexes**",
+    "**Nystagmus**"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "t",
+   "**Dysmetria:** reach for a toy",
+   "**Eyes:** follow a toy",
+   "**Gait:** wide-based, ask if new"
+  ]
+ ]
+}

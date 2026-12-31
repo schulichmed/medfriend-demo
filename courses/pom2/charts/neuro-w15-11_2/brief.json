@@ -1,0 +1,91 @@
+{
+ "cols": {
+  "onc": {
+   "head": "Cancer reaching the nervous system",
+   "pres": [
+    "t",
+    "**Compression** or invasion",
+    "**Paraneoplastic** antibodies",
+    "**Treatment**, checkpoint inhibitor"
+   ],
+   "inv": [
+    "w",
+    "**CK**, AChR antibody",
+    "**EMG**, nerve conduction"
+   ],
+   "tx": [
+    "ok",
+    "**Checkpoint toxicity:** stop drug",
+    "**And/or steroids**, with oncology"
+   ]
+  },
+  "phr": {
+   "head": "Both phrenic nerves: weak diaphragm",
+   "pres": [
+    "t",
+    "**Dyspnea worse lying down**",
+    "**Sleeps** upright"
+   ],
+   "inv": [
+    "w",
+    "**X-ray, fluoroscopy**",
+    "**Lung function** seated vs supine",
+    "**Phrenic** conduction, image neck"
+   ],
+   "tx": [
+    "w",
+    "**Find the cause**"
+   ]
+  },
+  "wer": {
+   "head": "Wernicke: thiamine deficiency",
+   "pres": [
+    "t",
+    "**Ataxia, ophthalmoplegia**, confusion",
+    "**Poor intake**, refeeding"
+   ],
+   "inv": [
+    "w",
+    "**Does not localize** to one place"
+   ],
+   "tx": [
+    "ok",
+    "**Thiamine before glucose**"
+   ]
+  },
+  "nut": {
+   "head": "Other nutrient problems",
+   "pres": [
+    "t",
+    "**B12:** dorsal columns",
+    "**Copper:** myelopathy",
+    "**B6 excess:** sensory neuropathy"
+   ],
+   "inv": [
+    "bad",
+    "**Refeeding:** low phosphate, K, Mg"
+   ],
+   "tx": [
+    "ok",
+    "**Refeed slowly**, check electrolytes"
+   ]
+  },
+  "ce": {
+   "head": "Cardioembolic strokes",
+   "pres": [
+    "t",
+    "**Several territories**, stepwise",
+    "**Endocarditis:** fever, murmur"
+   ],
+   "inv": [
+    "w",
+    "**Blood cultures** x 2",
+    "**Echo**"
+   ],
+   "tx": [
+    "bad",
+    "**No tPA** in endocarditis"
+   ]
+  }
+ }
+}

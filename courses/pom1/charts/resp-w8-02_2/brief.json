@@ -1,0 +1,108 @@
+{
+ "cols": {
+  "op": {
+   "head": "Community pneumonia, treated at home",
+   "pres": [
+    "t",
+    "**Typical:** abrupt, purulent, lobar",
+    "**Atypical:** slow, dry cough, diffuse",
+    "**Elderly:** confusion, falls, no fever"
+   ],
+   "inv": [
+    "w",
+    "**CXR:** confirms it",
+    "**Sputum:** atypicals do not Gram stain"
+   ],
+   "tx": [
+    "ok",
+    "**Healthy 1st:** macrolide, 2nd doxycycline",
+    "**Healthy 3rd:** amoxicillin",
+    "**Comorbid:** fluoroquinolone",
+    "**Or:** β-lactam + macrolide or doxycycline"
+   ]
+  },
+  "ip": {
+   "head": "Community pneumonia needing admission",
+   "pres": [
+    "t",
+    "**Severity score** says admit",
+    "**Ward** if non-severe, ICU if severe"
+   ],
+   "inv": [
+    "w",
+    "**CXR, bloods, ABG**",
+    "**Blood cultures × 2**, sputum, swab",
+    "**Urine antigen:** Legionella, pneumococcus"
+   ],
+   "tx": [
+    "ok",
+    "**Ward:** fluoroquinolone",
+    "**Or:** IV β-lactam + macrolide",
+    "**ICU:** β-lactam + macrolide or quinolone"
+   ]
+  },
+  "ho": {
+   "head": "Starts 48 h after admission or intubation",
+   "pres": [
+    "t",
+    "**Gram-negatives:** E. coli, Klebsiella",
+    "**Pseudomonas, S. aureus**",
+    "**Microaspiration**, low consciousness"
+   ],
+   "inv": [
+    "w",
+    "**CXR + cultures**",
+    "**Prior culture** guides cover"
+   ],
+   "tx": [
+    "bad",
+    "**Pip-tazo + vancomycin**",
+    "**Pseudomonas:** pip-tazo or carbapenem",
+    "**MRSA:** vancomycin or linezolid"
+   ]
+  },
+  "as": {
+   "head": "Aspiration: oral anaerobes",
+   "pres": [
+    "t",
+    "**Dysphagia**, alcohol, drugs",
+    "**Lower lobe** infiltrate or cavity"
+   ],
+   "inv": [
+    "w",
+    "**Cavity:** send fungal and TB cultures"
+   ],
+   "tx": [
+    "ok",
+    "**Pip-tazo or amox-clav**",
+    "**Or:** carbapenem or moxifloxacin",
+    "**Empyema:** drain"
+   ]
+  },
+  "ic": {
+   "head": "Weak immunity: any bug",
+   "pres": [
+    "t",
+    "**HIV, transplant**, chemo, steroids",
+    "**Think** Pneumocystis (PCP)"
+   ],
+   "inv": [
+    "w",
+    "**Bronchoscopy** with lavage",
+    "**Culture:** bacteria, fungi, TB"
+   ],
+   "tx": [
+    "ok",
+    "**Treat** what lavage finds",
+    "**CD4 < 200:** TMP-SMX prophylaxis"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Score:** CURB-65 (most used) or PSI",
+   "**ATS/IDSA:** severe or non-severe"
+  ]
+ ]
+}

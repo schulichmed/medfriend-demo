@@ -1,0 +1,91 @@
+{
+ "cols": {
+  "pio": {
+   "head": "Thin air at altitude",
+   "test": [
+    "t",
+    "**High altitude** history",
+    "**PaCO2 low**, respiratory alkalosis"
+   ],
+   "cause": [
+    "w",
+    "**Low barometric pressure**",
+    "**Can cause** altitude sickness"
+   ]
+  },
+  "hv": {
+   "head": "Not breathing enough",
+   "test": [
+    "t",
+    "**PaCO2 high**, normal A-a gradient"
+   ],
+   "cause": [
+    "w",
+    "**Drive:** opiates, benzodiazepines",
+    "**Pump:** neuromuscular, chest wall, obesity"
+   ]
+  },
+  "vq": {
+   "head": "V/Q mismatch: the commonest",
+   "test": [
+    "t",
+    "**Corrects** with 100% O2",
+    "**Not** a diffusion picture"
+   ],
+   "cause": [
+    "w",
+    "**Low V/Q:** asthma, pneumonia, edema",
+    "**Dead space:** PE, COPD"
+   ]
+  },
+  "df": {
+   "head": "Thickened gas exchange membrane",
+   "test": [
+    "t",
+    "**Low DLCO** + fibrosis on imaging",
+    "**Worse** with exercise or altitude"
+   ],
+   "cause": [
+    "w",
+    "**ILD, fibrosis**",
+    "**Asbestosis, sarcoidosis**"
+   ]
+  },
+  "sh": {
+   "head": "Blood bypasses ventilated lung",
+   "test": [
+    "bad",
+    "**No rise** on 100% O2",
+    "**PaCO2** usually not raised"
+   ],
+   "cause": [
+    "w",
+    "**Lung:** ARDS, AV fistula",
+    "**Heart:** tetralogy of Fallot"
+   ]
+  },
+  "co": {
+   "head": "CO poisoning: low O2 content",
+   "test": [
+    "bad",
+    "**PaO2 and oximetry** look normal"
+   ],
+   "cause": [
+    "w",
+    "**CO binds Hb** 240× more than O2",
+    "**Dissociation curve** shifts left"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Normal gradient:** read the PaCO2"
+  ],
+  [
+   "t",
+   "**Check** DLCO and imaging",
+   "**Then** give 100% O2"
+  ]
+ ]
+}

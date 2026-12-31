@@ -1,0 +1,19 @@
+# The report relay. Deploy from this folder with:  npx wrangler deploy
+# The GitHub token is a secret (npx wrangler secret put GITHUB_TOKEN). Never write it here.
+name = "study-hub-report"
+main = "worker.js"
+compatibility_date = "2025-09-01"
+
+# Five reports a minute from one address. The period may only be 10 or 60.
+[[ratelimits]]
+name = "LIMIT"
+namespace_id = "1001"
+simple = { limit = 5, period = 60 }
+
+[vars]
+# The repository that receives the reports
+REPO = "your-account/your-repo"
+# Every course slug in hub.config.json, separated by commas
+COURSES = "fom,pom1,pom2,t2c"
+# Where your site is served, scheme and host only, separated by commas
+ALLOWED_ORIGINS = "http://localhost:8000"

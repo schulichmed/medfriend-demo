@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Imaging &middot; PoM 2</title>
+<meta name="description" content="Know a normal film cold, spot what is off, and say it in the right words. Each chest condition sits beside a normal film: call normal or abnormal, find the sign, then say the description. Every film is labelled with its source.">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="../../favicon-64.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+
+<meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta name="theme-color" content="#ffffff">
+<script>
+(function(){
+  var root=document.documentElement,KEY="pc-theme",stored=null,mq=null;
+  try{stored=localStorage.getItem(KEY);}catch(e){}
+  if(stored!=="dark"&&stored!=="light")stored=null;
+  if(window.matchMedia)mq=window.matchMedia("(prefers-color-scheme: dark)");
+  function os(){return mq&&mq.matches?"dark":"light";}
+  function apply(t){
+    root.setAttribute("data-theme",t);
+    var m=document.querySelector('meta[name="theme-color"]');
+    if(m)m.setAttribute("content",t==="dark"?"#15111c":"#ffffff");
+    var b=document.getElementById("theme-btn");
+    if(!b)return;
+    b.setAttribute("aria-pressed",t==="dark"?"true":"false");
+    b.setAttribute("aria-label","Switch to "+(t==="dark"?"light":"dark")+" mode");
+    b.title=b.getAttribute("aria-label");
+  }
+  function follow(){if(!stored)apply(os());}
+  apply(stored||os());
+  if(mq&&mq.addEventListener)mq.addEventListener("change",follow);
+  else if(mq&&mq.addListener)mq.addListener(follow);
+  document.addEventListener("DOMContentLoaded",function(){apply(root.getAttribute("data-theme"));});
+  document.addEventListener("click",function(e){
+    var s=e.target&&e.target.closest?e.target.closest(".skip"):null;
+    if(s){
+      var c=document.getElementById("content");
+      if(c){e.preventDefault();c.focus();c.scrollIntoView();}
+      return;
+    }
+    /* Still gets one tab, reused, so a second click brings the music
+       forward rather than restarting it (see STILL_BTN) */
+    var m=e.target&&e.target.closest?e.target.closest(".still-btn,.still-strip"):null;
+    if(m){
+      if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+      var w=null;
+      try{w=window.open("","still-music");}catch(e3){}
+      if(!w)return;
+      e.preventDefault();
+      try{if(w.location.href==="about:blank")w.location.replace(m.href);}catch(e4){}
+      try{w.focus();}catch(e5){}
+      return;
+    }
+    var b=e.target&&e.target.closest?e.target.closest("#theme-btn"):null;
+    if(!b)return;
+    stored=root.getAttribute("data-theme")==="dark"?"light":"dark";
+    try{localStorage.setItem(KEY,stored);}catch(e2){}
+    /* a crossfade between the themes where the browser can draw one and the
+       reader has not asked for less motion; otherwise the switch is instant */
+    var calm=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if(document.startViewTransition&&!calm)document.startViewTransition(function(){apply(stored);});
+    else apply(stored);
+  });
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../base.css?v=7cf8a9b6">
+<link rel="stylesheet" href="../../portal.css?v=b7bf3555">
+<link rel="stylesheet" href="xray.css?v=d07165b5">
+<style>
+:root{--q-accent:#7a3fb0;--q-accent-soft:#efe8f6;--q-accent-ink:#643490;}
+.beta-note{margin:0 0 18px;padding:10px 14px;border:1px solid var(--q-accent);border-radius:12px;background:var(--q-accent-soft);color:var(--text);font-size:.95rem;line-height:1.45}
+.beta-note strong{color:var(--q-accent-ink)}
+[data-theme=dark] .beta-note{background:transparent}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<div class="hub-page">
+
+<nav class="blocknav" aria-label="Blocks">
+<a class="home" href="../../index.html">All courses</a>
+<a href="../endo.html">1 &middot; Endocrinology</a>
+<a href="../repro.html">2 &middot; Reproduction</a>
+<a href="../msk.html">3 &middot; Musculoskeletal</a>
+<a href="../neuro.html">4 &middot; Neurology</a>
+<a href="../psych.html">5 &middot; Psychiatry</a>
+<a href="../qbank.html" class="qbank">Question bank</a>
+<button class="theme-btn" id="theme-btn" type="button" aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</nav>
+
+<header class="q-masthead" id="content" tabindex="-1">
+<div>
+<p class="eyebrow">Schulich PoM 1 and 2 · Respirology · Train your eye</p>
+<h1>Imaging</h1>
+<p class="lead">Know a normal film cold, spot what is off, and say it in the right words. Each chest condition sits beside a normal film: call normal or abnormal, find the sign, then say the description. Every film is labelled with its source.</p>
+</div>
+<div class="scoreboard">
+<div class="score"><b>20</b><span>Conditions</span></div>
+<div class="score"><b>8</b><span>Topics</span></div>
+</div>
+</header>
+
+<main class="wrap">
+<p class="beta-note" role="note"><strong>Beta.</strong> We're still building this one! Thanks for trying it early. Things may shift around as we polish it up. If something looks wrong, email <a href="mailto:__CONTACT__">__CONTACT__</a>.</p>
+<!-- xray:body -->
+<div class="xrnav">
+<div class="tabs">
+<div class="tabset" role="tablist" aria-label="Which system" id="xr-tabs"></div>
+<a class="tab-out" href="https://neuroanatomy.ca/" target="_blank" rel="noopener" title="UBC Neuroanatomy: MRIs, cross-sections, 3D and a stroke model">Neuro <span class="tc">UBC</span></a>
+</div>
+<div class="notefilter" id="xr-filter">
+<div class="chips nf-weeks" id="xr-sub" role="group" aria-label="Show"></div>
+</div>
+</div>
+<div class="xr">
+<div id="app" role="tabpanel"></div>
+<footer><div class="wrap">
+  <p><span class="src mod">Lecture</span> PoM 1 and PoM 2 lecture and chart films; any paper a slide took its picture from is named with it. <span class="src cn">Class notes</span> films from class notes, original source not given. <span class="src rp">Radiopaedia</span> Radiopaedia.org cases, CC BY-NC-SA 3.0, for study. <span class="src mn">MedFriend</span> MedFriend films, original source not given.</p>
+  <details><summary>Radiopaedia case credits</summary><ul id="credits"></ul></details>
+</div></footer>
+<dialog id="dlg"><form method="dialog"><button aria-label="Close">×</button></form><img id="dlgimg" alt=""></dialog>
+<script src="guide.js?v=e136515b"></script>
+<script src="../../animfull.js?v=1eb92b02"></script>
+<script src="views.js?v=a61af3ba"></script>
+<script src="chest.js?v=2b0c5437"></script>
+<script>
+{
+for(const r of window.G)r.sys='msk';
+const G=[...window.CHEST,...window.G];for(const r of G)if(typeof r.normals==='string')r.normals=G.find(x=>x.id===r.normals).normals;
+const $=id=>document.getElementById(id),app=$('app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('mxt-'+k))??d}catch(_){return d}},set(k,v){try{localStorage.setItem('mxt-'+k,JSON.stringify(v))}catch(_){}}};
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const prog=store.get('prog',{});          // counts from before films were tracked one by one; read, no longer written
+const R={};for(const r of G){R[r.id]=r;for(const c of r.conds)c.rid=r.id}
+const allConds=G.flatMap(r=>r.conds.map(c=>({...c,rid:r.id})));
+const condOf=k=>allConds.find(c=>c.k===k);
+const SYS=[['resp','Resp']],sysG=s=>G.filter(r=>r.sys===s),sysConds=s=>allConds.filter(c=>R[c.rid].sys===s);
+const MIX={mix:'msk','mix-resp':'resp'},REV={review:'msk','review-resp':'resp'},revOf=s=>s==='resp'?'review-resp':'review';
+
+const badge=f=>f.s==='cn'?`<span class="src cn">Class notes</span> <span class="n">source not given</span>`:f.s==='mn'?`<span class="src mn">MedFriend</span> <span class="n">source not given</span>`:f.s==='rp'?`<a class="src rp" href="https://radiopaedia.org/cases/${esc(f.slug)}" target="_blank" rel="noopener">Radiopaedia rID ${esc(f.r)}</a>`:`<span class="src mod">Lecture</span>${f.lec?` <span class="n">${esc(f.lec)}</span>`:''}`;
+/* the normal films of the same body part, view and age group as this image (views.js), or none */
+const viewOf={},normals={};
+for(const [t,l] of Object.entries(window.FILM_VIEWS))for(const p of l)viewOf[p]=t;
+{const at={};for(const r of G)for(const f of r.normals)f.i.forEach((x,j)=>at[x[0]]??={f,j});
+ for(const [t,l] of Object.entries(window.NORMAL_VIEWS))normals[t]=l.map(p=>at[p]).filter(Boolean)}
+const normalsFor=x=>normals[viewOf[x[0]]]||[];
+
+const srBox=c=>c&&c.sr&&c.sr.length?`<div class="srbox"><b>★ Schulich Review</b><ul>${c.sr.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`:'';
+const testable=fs=>fs.filter(f=>f.t);
+
+/* ---------- what you got right and wrong, film by film ----------
+   One entry, mxt.v1.films, in the shape sync.js merges (newest lastTs wins for each film), so it follows a
+   signed-in reader between devices: {film: {lastTs, attempts: [{ts, ok, w}]}}. w is what went wrong:
+   n = normal or abnormal, c = the condition, s = a sign. A film needs review from the time it is missed
+   until it is right CLEAR times in a row. The cloud keeps the last 5 attempts, so CLEAR must stay under 5. */
+const LOG='mxt.v1.films',CLEAR=2,KEEP=10;
+const readLog=()=>{try{const x=JSON.parse(localStorage.getItem(LOG));return x&&typeof x==='object'&&!Array.isArray(x)?x:{}}catch(_){return {}}};
+let log=readLog();
+const idOf=(c,f)=>c.k+'|'+f.i[0][0],idN=(f,j)=>'normal|'+f.i[j][0];
+function record(id,ok,w=''){log=readLog();const a=log[id]?.attempts,ts=Date.now();log[id]={lastTs:ts,attempts:[...(Array.isArray(a)?a:[]),{ts,ok,w}].slice(-KEEP)};
+ try{localStorage.setItem(LOG,JSON.stringify(log))}catch(_){}window.PORTAL_SYNC?.touch()}
+/* how many more times in a row to get it right; 0 = nothing to review */
+function toClear(id){const a=log[id]?.attempts;if(!Array.isArray(a))return 0;let n=0;for(let i=a.length-1;i>=0;i--){if(!a[i].ok)return Math.max(0,CLEAR-n);n++}return 0}
+const lastMiss=id=>(log[id]?.attempts||[]).filter(x=>!x.ok).pop();
+const whyText=(w,normal)=>{const l=[...w].map(x=>({n:normal?'called it abnormal':'called it normal',c:'picked the wrong condition',s:'got the signs wrong'})[x]).filter(Boolean);return l.length>1?l.slice(0,-1).join(', ')+' and '+l.at(-1):l[0]||'got it wrong'};
+const condItems=c=>testable(c.films).map(f=>({f,c,rid:c.rid,id:idOf(c,f)}));
+const normItems=s=>{const seen=new Set();return sysG(s).flatMap(r=>testable(r.normals)).flatMap(f=>f.i.map((x,j)=>({f,v:j,normal:true,id:idN(f,j)}))).filter(x=>!seen.has(x.id)&&seen.add(x.id))};
+const dueIn=c=>condItems(c).filter(x=>toClear(x.id));
+/* the films to review in one category, or in the whole tab with its normal films too */
+const due=(s,g)=>g?R[g].conds.flatMap(dueIn):[...sysConds(s).flatMap(dueIn),...normItems(s).filter(x=>toClear(x.id))];
+const rightIn=c=>{const l=condItems(c);return Math.max(Math.min(prog[c.k]||0,l.length),l.filter(x=>log[x.id]?.attempts?.at(-1)?.ok).length)};
+/* ---------- learn, films, quiz ---------- */
+/* The approaches the lectures taught, at the top of each system's page. The chest order is the
+   chest-read rules in chest.js, so the two never drift. Each row: letter, what it is, what to do. */
+const APPROACH={
+ resp:[{h:'Every chest film: DRS ABCDE',go:'chest-read',link:'See it on labelled films',rows:R['chest-read'].rules.map(([b,t])=>[...b.split(' · '),t])},
+  {h:'Found a nodule or mass?',go:'chest-mass',link:'Nodules and masses',num:1,rows:[
+   ['1','Name it','Under 3 cm is a nodule, over 3 cm is a mass. One, or many?'],
+   ['2','Weigh the risk','Patient: age, smoking, emphysema, family history. Nodule: size, spiky edge, upper lobe, density.'],
+   ['3','Low risk','Under 6 mm needs no routine follow-up. Larger: repeat CT, timed by the Fleischner guideline.'],
+   ['4','High risk, or a mass','PET-CT and a biopsy. Aim to diagnose and stage with one procedure.']]}],
+ msk:[{h:'Every limb film: M · B · A · J · S',go:'read',link:'See the full order',rows:[
+   ['M','Maturity','Growth plate open or fused?'],
+   ['B','Bone','Cortex, medulla, density.'],
+   ['A','Alignment','Fracture or dislocation?'],
+   ['J','Joints','Narrowed, inflamed or worn?'],
+   ['S','Soft tissue','Look even when the bones look normal.']]},
+  {h:'Every spine film: A · B · C · S',go:'spine',link:'Spine films',rows:[
+   ['A','Alignment','Always first. Follow the smooth lines.'],
+   ['B','Bones','Each vertebra in turn.'],
+   ['C','Cartilage','Discs and facet joints.'],
+   ['S','Soft tissue','The last look, every time.']]}]};
+const approach=(list,link)=>list.map(a=>`<section class="appr"><div class="apprh"><h2>${esc(a.h)}</h2>${link?`<button type="button" class="more" data-go="#/${a.go}">${esc(a.link)} →</button>`:''}</div><${a.num?'ol':'ul'}>${a.rows.map(([k,b,t])=>`<li><b class="k" aria-hidden="true">${k}</b><span><strong>${esc(b)}</strong>${esc(t)}</span></li>`).join('')}</${a.num?'ol':'ul'}></section>`).join('');
+
+const plateSets=r=>r.plates.map(s=>`<section class="plates"><h3>${esc(s.t)}</h3><div class="plgrid">${s.items.map(p=>`<figure class="plate"><button type="button" data-zoom="${esc(p.i)}" aria-label="Enlarge: ${esc(p.t)}"><img src="${esc(p.i)}" alt="${esc(p.t)}" loading="lazy"></button><figcaption><b>${esc(p.t)}</b><span>${esc(p.p)}</span><span class="n">${esc(p.src)}</span></figcaption></figure>`).join('')}</div></section>`).join('');
+const rules=r=>r.rules.length?`<ul class="grules">${r.rules.map(([b,t])=>`<li><b>${esc(b)}</b> ${esc(t)}</li>`).join('')}</ul>`:'';
+
+/* The categories: one list, in one order, with one set of names, on Learn, Films and Quiz. The first
+   link is the tab's own whole view; the page keeps your category when you change tab. */
+const catsOf=s=>sysG(s).filter(r=>r.conds.length),nameOf=r=>SHORT[r.id]||r.h;
+const catHref={learn:id=>`#/${sys}/learn/${id}`,films:id=>`#/${id}`,quiz:id=>`#/${id}/all/spot`};
+const cats=(v,on)=>{const b=(to,t,sel,n)=>`<button type="button" data-go="${to}"${sel?' aria-current="true"':''}>${esc(t)}${n?` <span class="n">${n}</span>`:''}</button>`;
+ const all={learn:[`#/${sys}/learn`,'Start here'],films:['#/'+sys,'All'],quiz:[sys==='resp'?'#/mix-resp':'#/mix','Everything']}[v];
+ return `<nav class="jumps cats" aria-label="Categories">${b(...all,!on)}${catsOf(sys).map(r=>b(catHref[v](r.id),nameOf(r),r.id===on,v==='films'?r.conds.length:0)).join('')}</nav>`};
+/* Learn: how to read a film first, then each category */
+function learn(topic,tab){
+ const r=R[topic]&&R[topic].conds.length?R[topic]:null;
+ if(!r&&sys==='resp'){const a=R['chest-read'],b=R['chest-beyond'];S={r:{id:'resp'},tab:'learn'};
+  app.innerHTML=`<div class="wrap">${cats('learn')}<div id="l-ap">${approach(APPROACH.resp,0)}</div><section class="grp" id="l-no"><h2>Views and normal anatomy</h2>${plateSets(a)}</section><section class="grp" id="l-ct"><h2>${esc(b.h)}</h2>${rules(b)}${plateSets(b)}</section></div>`;
+  if(topic==='chest-beyond')jump('l-ct',1);return}
+ const x=r||R.read,tabs=[...(x.anims?.length?['watch']:[]),...(x.notes?.length?['notes']:[])];tab=tabs.includes(tab)?tab:tabs[0];S={r:x,ck:'all',tab};
+ app.innerHTML=`<div class="wrap">${cats('learn',r?.id)}${r?`<section class="grp"><h2>${esc(r.h)}</h2>${rules(r)}`:approach(APPROACH.msk,0)+'<section class="grp"><h2>Animations and lecture notes</h2>'}
+ ${r&&!tabs.length?`<h3 class="lookh">What to look for</h3><dl class="look">${r.conds.map(c=>`<div><dt><button type="button" class="more" data-go="#/${r.id}/${c.k}/see">${esc(c.n)} →</button></dt><dd>${c.signs.map(esc).join(' · ')}</dd></div>`).join('')}</dl>`:''}
+ ${tabs.length>1?`<div class="tabs" role="tablist">${tabs.map(t=>`<button class="tab" role="tab" data-go="#/msk/learn/${x.id}/${t}" aria-selected="${t===tab}">${t==='watch'?'Animations':'Lecture notes'}</button>`).join('')}</div>`:''}<div class="panel" id="panel"></div></section></div>`;
+ if(tab)({watch,notes})[tab]();
+}
+/* Films: every condition as a card under its category, or one category alone; one click opens it beside a normal film */
+function films(at){S={r:{id:sys},tab:'films'};const gs=catsOf(sys).filter(r=>!at||r.id===at);
+ const card=(c,r)=>{const f=c.films.find(f=>f.t)||c.films[0],q=testable(c.films).length,d=dueIn(c).length;return `<button class="tile" data-go="#/${r.id}/${c.k}/see"><div class="pic" style="background-image:url('${esc(f.i[0][0])}')"></div><div class="bd"><h3>${esc(c.n)}</h3><span class="sub">${c.sr.length?'<span class="star" title="Schulich Review">★</span> ':''}${c.films.length} film${c.films.length>1?'s':''}${q?` · ${rightIn(c)}/${q} right`:' · study only'}</span>${d?`<span class="rvw">${d} to review</span>`:''}</div></button>`};
+ app.innerHTML=`<div class="wrap">${cats('films',at)}${gs.map(r=>`<section class="grp" id="g-${r.id}"><div class="apprh"><h2>${esc(r.h)}</h2><span class="row">${due(sys,r.id).length?`<button type="button" class="more" data-go="#/${revOf(sys)}/${r.id}">Review ${due(sys,r.id).length} →</button>`:''}<button type="button" class="more" data-go="#/${r.id}/all/spot">Quiz this group →</button></span></div>${rules(r)}<div class="tiles">${r.conds.map(c=>card(c,r)).join('')}</div>${r.id==='wrist'?'<p class="gmore"><a href="../distal-radius-xrays/">More distal radius and scaphoid films →</a></p>':''}</section>`).join('')}</div>`;
+}
+const jump=(id,now)=>{const e=$(id);if(e)scrollTo({top:e.getBoundingClientRect().top+scrollY-(document.querySelector('.blocknav')?.offsetHeight||0)-14,behavior:now?'instant':'smooth'})};
+/* Quiz: everything mixed, or one group */
+/* one tally for each category, shared by its quiz and its review */
+const tallyKey=(on,g)=>on==='oavra'?'sc-oavra':'sc-'+(on in REV?g||(REV[on]==='resp'?'mix-resp':'mix'):on)+'-all';
+const quizChips=(on,g)=>{const rev=on in REV,c=rev?g:R[on]?on:null,n=due(sys,c).length,t=store.get(tallyKey(on,g),{n:0,r:0});
+ return `<div id="qchips">${cats('quiz',rev?g:on in MIX?null:on)}${sys==='msk'?`<div class="conds wrapc" aria-label="Special quizzes">${[['sr','★ Schulich Review'],['oavra','★ OA vs RA']].map(([to,l])=>`<button class="chip" data-go="#/${to}" aria-pressed="${on===to}">${l}</button>`).join('')}</div>`:''}
+ <div class="tally" role="group" aria-label="Your tally"><span class="t ok"><b>${t.r}</b> correct</span><span class="t bad"><b>${t.n-t.r}</b> wrong</span>${rev?`<span class="t rv"><b>${n}</b> left to review</span><button class="btn ghost" data-go="${c?catHref.quiz(c):sys==='resp'?'#/mix-resp':'#/mix'}">← Back to the full quiz</button>`:`<button class="btn" data-go="#/${revOf(sys)}${c?'/'+c:''}">Review what I got wrong (${n})</button>`}</div></div>`};
+const drawChips=()=>{const e=$('qchips');if(e)e.outerHTML=quizChips(S.r.id,S.scope)};
+
+/* Needs review: only the films you missed, in one category or the whole tab. Some normals are mixed in, as in
+   every quiz, or 'abnormal' would always be the answer */
+function review(rid,g){sys=REV[rid];g=R[g]&&R[g].conds.length&&R[g].sys===sys?g:null;
+ S={r:{id:rid,conds:sysConds(sys)},mix:true,ck:'all',tab:'spot',rev:true,scope:g};
+ app.innerHTML=`<div class="wrap"><div class="rhead">${quizChips(rid,g)}</div><div class="panel" id="panel"></div></div>`;spot()}
+function nextReview(){const l=due(sys,S.scope);
+ if(!l.length){Q.cur=null;$('panel').innerHTML=`<div class="box"><h3>Nothing to review${S.scope?' in '+esc(nameOf(R[S.scope])):''}</h3><p>Films you get wrong in a quiz land here. Each one leaves once you get it right ${CLEAR} times in a row.</p><button class="btn" data-go="${S.scope?catHref.quiz(S.scope):sys==='resp'?'#/mix-resp':'#/mix'}">Take a quiz →</button></div>`;return null}
+ const old=x=>Q.last.indexOf(x.f.i[0][0]),fresh=l.filter(x=>old(x)<0||old(x)>4);
+ const ns=l.filter(x=>!x.normal).flatMap(x=>x.f.i.flatMap(normalsFor)).filter(n=>n.f.t&&!Q.last.includes(n.f.i[0][0]));
+ if(ns.length&&Math.random()<.25){const n=pick(ns);return {f:n.f,v:n.j,normal:true}}
+ return fresh.length?pick(fresh):l.sort((a,b)=>old(b)-old(a))[0]}
+
+/* ---------- one condition, or a quiz ---------- */
+let S={};   // region state
+function region(rid,ck,tab){
+ const mix=rid in MIX||rid==='sr';const srC=allConds.filter(c=>c.sr.length);
+ const r=rid in MIX?{id:rid,h:MIX[rid]==='resp'?'Mixed: every chest film':'Mixed: everything',rules:[],conds:sysConds(MIX[rid]),normals:[],anims:[],notes:[]}
+  :rid==='sr'?{id:'sr',h:'Schulich Review first',rules:[],conds:srC,normals:[],anims:[],notes:[]}:R[rid];
+ if(!r){location.replace('#/resp');return}
+ const conds=r.conds;const cur=ck==='all'||!ck?(conds.length>1||mix?'all':conds[0]?.k):ck;
+ if(cur!=='all'&&(mix||tab==='spot')){location.replace(`#/${rid}/all/spot`);return} /* old links to a one-condition quiz */
+ const one=cur==='all'?null:condOf(cur),ix=conds.indexOf(one);tab=one?'see':'spot';
+ S={r,mix,ck:cur,tab};
+ app.innerHTML=`<div class="wrap"><div class="rhead">${one?`<div class="apprh"><button type="button" class="more" data-go="#/${rid}">← ${esc(r.h)}</button><span class="row">${ix>0?`<button type="button" class="more" data-go="#/${rid}/${conds[ix-1].k}/see">‹ ${esc(conds[ix-1].n)}</button>`:''}${ix<conds.length-1?`<button type="button" class="more" data-go="#/${rid}/${conds[ix+1].k}/see">${esc(conds[ix+1].n)} ›</button>`:''}</span></div><h2>${esc(one.n)}</h2>`:quizChips(rid)}</div>
+ <div class="panel" id="panel"></div></div>`;
+ ({see,spot})[tab]();
+}
+
+/* 1 · see it: normal vs abnormal, flip, find the signs */
+let V={};
+function see(){const c=condOf(S.ck);V={c,nl:[],i:0,ni:0,av:0,found:new Set(),ans:false,mk:false};drawSee()}
+function markHTML(mk){if(!mk)return '';if(mk.img)return `<img class="mk" src="${esc(mk.img)}" alt="Marked version">`;if(mk.ring)return `<span class="mk"><i class="ring" style="left:${mk.ring[0]}%;top:${mk.ring[1]}%"></i></span>`;
+ /* each arrow is [x, y, angle its tail leaves at, label]; the tip sits on the finding */
+ const [w,h,arr]=mk.a,L=Math.min(w,h)*.13;
+ const line=(x,y,rot,c,sw)=>{const t=rot*Math.PI/180;return `<line x1="${(x+L*Math.cos(t)).toFixed(1)}" y1="${(y+L*Math.sin(t)).toFixed(1)}" x2="${x}" y2="${y}" stroke="${c}" stroke-width="${sw}" vector-effect="non-scaling-stroke" marker-end="url(#${sw>4?'ab':'ah'})"/>`};
+ const head=(id,c,m)=>`<marker id="${id}" viewBox="0 0 10 10" refX="${id==='ab'?8.2:9.4}" refY="5" markerWidth="${m}" markerHeight="${m}" orient="auto"><path d="M0,0L10,5L0,10z" fill="${c}"/></marker>`;
+ return `<svg class="mk" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><defs>${head('ah','#ffd23f',5)}${head('ab','#000',3.2)}</defs>${arr.map(([x,y,rot])=>line(x,y,rot,'#000',6)+line(x,y,rot,'#ffd23f',3)).join('')}</svg>`}
+function markLegend(mk){if(!mk)return '';const l=mk.a?[...new Set(mk.a[2].map(a=>a[3].trim().replace(/[.,]$/,'')).filter(Boolean))]:[];return `<div class="legendmk">${l.length?'Marked: '+esc(l.join(' · ')):'Marked on the film'}</div>`}
+function filmHTML(f,v,over,marks){const x=f.i[v]||f.i[0];return `<div class="film${over?' hasover':''}" data-zoom="${esc(x[0])}"><span class="fw"><img src="${esc(x[0])}" alt="${esc(f.s==='rp'?f.l:'Lecture film')}">${marks?markHTML(x[2]):''}</span>${over?`<div class="over"><img src="${esc(over.f.i[over.j][0])}" alt="Normal for comparison"></div>`:''}</div>`}
+function viewChips(f,v,who){return f.i.length>1?`<div class="views">${f.i.map((x,j)=>`<button class="chip" data-v="${who}:${j}" aria-pressed="${j===v}">${esc(x[1]||'View '+(j+1))}</button>`).join('')}</div>`:''}
+function drawSee(){const {c}=V,f=c.films[V.i],nl=V.nl=normalsFor(f.i[V.av]||f.i[0]),n=nl[V.ni%(nl.length||1)];
+ $('panel').innerHTML=`${srBox(c)?`<div style="margin-bottom:12px">${srBox(c)}</div>`:''}<div class="duo">
+ ${n?`<div class="pane"><div class="lab"><strong class="ok">Normal</strong>${nl.length>1?`<span class="row"><button class="arrow" data-nstep="-1" aria-label="Previous normal">‹</button><button class="arrow" data-nstep="1" aria-label="Next normal">›</button></span>`:''}</div>${filmHTML(n.f,n.j)}<div class="row">${badge(n.f)}</div></div>`:'<div class="pane nonorm"><div class="lab"><strong>Normal</strong></div><p>No normal film of this same body part and view yet.</p></div>'}
+ <div class="pane"><div class="lab"><strong class="bad">${esc(c.n)}</strong><span class="row"><button class="arrow" data-step="-1" aria-label="Previous example">‹</button><span class="n">${V.i+1} / ${c.films.length}</span><button class="arrow" data-step="1" aria-label="Next example">›</button></span></div>
+ ${filmHTML(f,V.av,n,V.mk)}${viewChips(f,V.av,'a')}<div class="row">${(f.i[V.av]||f.i[0])[2]?`<button class="btn" data-mk>${V.mk?'Hide the marks':'Show where it is'}</button>`:(f.t?'':`<span class="n">${esc(f.why||'lecture drawing on this one')}</span>`)}${n?`<button class="btn ghost hold" data-hold>Hold: flip to normal</button>`:''}${badge(f)}</div>${V.mk?markLegend((f.i[V.av]||f.i[0])[2]):''}</div></div>
+ <div class="duo" style="margin-top:12px"><div class="box"><h3>Find each sign on the film, then tap it</h3><div class="signs">${c.signs.map((s,j)=>`<button class="sign" data-sign="${j}" aria-pressed="${V.found.has(j)}">${esc(s)}</button>`).join('')}</div></div>
+ <div class="box"><h3>Say it</h3><div class="say">${esc(c.say)}</div><div class="row" style="margin-top:10px"><button class="btn ghost" data-ans>${V.ans?'Hide':'Check this film\'s report'}</button>${testable(R[c.rid].conds.flatMap(x=>x.films)).length?`<button class="btn" data-go="#/${c.rid}/all/spot">Quiz ${esc(nameOf(R[c.rid]))} →</button>`:''}</div>${V.ans?`<div class="ans" style="margin-top:10px">${esc(f.f)}</div>`:''}</div></div>`}
+
+/* 2 · spot and say: a film at a time */
+let Q={};
+function spot(){Q={score:store.get(tallyKey(S.r.id,S.scope),{n:0,r:0}),last:[]};nextFilm()}
+function poolConds(){return S.r.conds.filter(c=>testable(c.films).length)}
+function nextFilm(){if(S.rev){const x=nextReview();if(x)start(x);return} const cs=poolConds();if(!cs.length){$('panel').innerHTML='<div class="box">No clean films to test you on here yet: each one has the answer drawn on it, is a scan, or is too subtle to be fair. Use See it instead.</div>';Q.cur=null;return}
+ const pool=testable((S.mix?pick([...new Set(cs.map(c=>c.rid))].map(id=>R[id]).filter(r=>testable(r.normals).length)):S.r)?.normals||[]).map(f=>({f,j:0}));const isN=Math.random()<.3&&pool.length;
+ let item;
+ if(isN){const fresh=pool.filter(n=>!Q.last.includes(n.f.i[0][0]));const n=pick(fresh.length?fresh:pool);item={f:n.f,v:n.j,normal:true}}
+ else{let c,f,tries=0;do{c=pick(cs);f=pick(testable(c.films));tries++}while(Q.last.includes(f.i[0][0])&&tries<20);item={f,c,rid:c.rid}}
+ start(item)}
+function start(item){
+ Q.last=[item.f.i[0][0],...Q.last].slice(0,10);Q.cur=item;Q.stage='na';Q.v=item.v??Math.max(0,item.f.i.findIndex(x=>x[2]));Q.mk=true;Q.signs=null;Q.condPick=null;Q.opts=null;Q.firstRight=true;Q.id=item.normal?idN(item.f,Q.v):idOf(item.c,item.f);Q.miss=toClear(Q.id)?lastMiss(Q.id):null;drawSpot()}
+function signChoices(c){const own=c.signs;if(c.no)return shuffle([...own.map(s=>[s,1]),...shuffle(c.no).slice(0,2).map(s=>[s,0])]);const others=shuffle([...new Set(R[c.rid].conds.filter(x=>x.k!==c.k).flatMap(x=>x.signs))].filter(s=>!own.includes(s))).slice(0,2);return shuffle([...own.map(s=>[s,1]),...others.map(s=>[s,0])])}
+function drawSpot(){const q=Q.cur,f=q.f;const nrm=q.normal?null:normalsFor(f.i[Q.v])[0];
+ let side='';
+ if(Q.stage==='na')side=`<h3 style="font-size:22px">Normal or abnormal?</h3><p class="n" style="margin:4px 0 12px">Run your order before you answer. <span class="kbd">N</span> / <span class="kbd">A</span></p><div class="big2"><button class="btn ok" data-na="n">Normal</button><button class="btn" data-na="a">Abnormal</button></div>`;
+ else{
+  const right=(Q.na==='n')===!!q.normal;
+  side=!q.normal&&Q.stage!=='cond'?`<p class="n" style="margin:0">Normal or abnormal: ${right?'right':'no'}, this is abnormal.</p>`:`<div class="fb ${right?'ok':'bad'}">${right?'Right':'No'}: ${q.normal?'this one is normal':'this is abnormal'}</div>`;
+  if(q.normal){side+=`<div class="ans" style="margin-top:10px">${esc(f.f)}</div><p class="n">Learn this look. Normal is the reference you compare everything against.</p>`;}
+  else{
+   if(Q.stage==='cond'){const opts=Q.opts||(Q.opts=shuffle([q.c.n,...shuffle((R[q.rid].sys==='resp'?sysConds('resp').filter(x=>!q.c.like.includes(x.k)):S.mix?allConds.filter(x=>x.rid===q.rid):S.r.conds).filter(x=>x.k!==q.c.k).map(x=>x.n)).slice(0,3)]).slice(0,4));
+    side+=`<h3 style="margin:14px 0 8px">What is it?</h3><div class="opts">${opts.map(o=>`<button class="opt" data-cond="${esc(o)}">${esc(o)}</button>`).join('')}</div>`}
+   else{
+    side+=Q.condPick===q.c.n?`<div class="fb ok" style="margin-top:8px">Right: ${esc(q.c.n)}</div>`:`<div class="fb bad" style="margin-top:8px">No: it is ${esc(q.c.n)}${Q.condPick?` <span class="n">(you said ${esc(Q.condPick)})</span>`:''}</div>`;
+    Q.signs=Q.signs||{list:signChoices(q.c),tapped:new Set()};
+    side+=`<h3 style="margin:14px 0 8px">Tap every sign you can see</h3><div class="signs">${Q.signs.list.map(([s,ok],j)=>{const t=Q.signs.tapped.has(j);const miss=Q.stage==='say'&&ok&&!t;return `<button class="sign${t&&!ok?' bad':''}${miss?' miss':''}" data-tap="${j}" aria-pressed="${t&&ok?'true':'false'}">${esc(s)}${t?(ok?'':' <span class="n">(not here)</span>'):miss?' <span class="n">(missed)</span>':''}</button>`}).join('')}</div>`;
+    if(Q.stage==='say'){side=`<div class="fb ${Q.firstRight?'ok':'bad'}">${Q.firstRight?'Right: called, named and every sign found':'Not this time: '+esc(Q.why.join(', '))}</div>`+side;side+=`<h3 style="margin:16px 0 8px">Say it out loud, then compare</h3><div class="say">${esc(q.c.say)}</div><div class="ans" style="margin-top:8px"><b>This film:</b> ${esc(f.f)}</div>${srBox(q.c)?`<div style="margin-top:8px">${srBox(q.c)}</div>`:''}`}
+    else side+=`<div class="row" style="margin-top:12px"><button class="btn" data-say>I've said it: check →</button></div>`;
+   }
+  }
+  if(Q.stage==='say'||q.normal){const n=toClear(Q.id);if(Q.miss||n)side+=`<p class="rvline">${Q.miss?`Last miss: you ${esc(whyText(Q.miss.w||'',q.normal))}. `:''}${n?`On your review list until you get it right ${n===1?'once more':n+' times in a row'}.`:'Cleared from your review list.'}</p>`}
+  if(Q.stage==='say'||q.normal)side+=`<div class="row" style="margin-top:14px"><button class="btn" data-next>Next film →</button><span class="kbd">Enter</span></div>`;
+ }
+ $('panel').innerHTML=`<div class="duo" style="margin-top:10px"><div class="pane"><div class="lab"><strong>${Q.stage==='na'?'What do you see?':Q.stage==='cond'?'What is it?':q.normal?'<span class="ok" style="color:var(--ok)">Normal</span>':esc(q.c.n)}</strong>${Q.stage!=='na'?badge(f):''}</div>
+ ${filmHTML(f,Q.v,Q.stage!=='na'&&nrm?nrm:null,Q.stage!=='na'&&Q.mk)}${viewChips(f,Q.v,'q')}${Q.stage!=='na'?`<div class="row">${f.i[Q.v][2]?`<button class="btn ghost" data-mk>${Q.mk?'Hide the marks':'Show the marks'}</button>`:'<span class="n">No marks on this film: check the report</span>'}${nrm?`<button class="btn ghost hold" data-hold>Hold: flip to normal</button>`:q.normal?'':'<span class="n">No matching normal film to flip to yet</span>'}</div>${Q.mk?markLegend(f.i[Q.v][2]):''}`:''}</div>
+ <div class="side">${side}</div></div>`;
+}
+function score(right){Q.score.n++;if(right)Q.score.r++;store.set(tallyKey(S.r.id,S.scope),Q.score)}
+
+/* animations + notes */
+/* the animations, as the lecture notes show theirs: folded rows (.gsec), each loaded when it is opened.
+   One with a src is the notes' own copy, so it is the same animation in both places; the rest are film-reading pages the notes do not carry */
+function watch(){$('panel').innerHTML=`<div class="anims">${S.r.anims.map((a,i)=>`<details class="gsec${a.play?'':' is-page'}"${i?'':' open'}><summary class="gsec-head"><span class="gsec-lab">▶ ${a.play?'Animation':'Interactive'}</span><span class="gsec-t">${esc(a.t)}</span><span class="spacer"></span><button type="button" class="gsec-full" aria-label="Full screen: ${esc(a.t)}">⛶ Full screen</button></summary><div class="gsec-frame" data-src="${a.src?a.src+'?theme=light':`anim/${a.slug}.html${a.part?'?part='+encodeURIComponent(a.part):''}`}" data-title="${esc(a.t)}"></div>${a.oth?`<p class="gnote">${a.oth} image${a.oth>1?'s':''} here: original source not given.</p>`:''}</details>`).join('')}</div>`;
+ $('panel').querySelectorAll('.gsec').forEach(d=>{const go=()=>{if(d.open)loadAnim(d.querySelector('.gsec-frame'))};d.addEventListener('toggle',go);go()})}
+function loadAnim(box){if(box.querySelector('iframe'))return;const f=document.createElement('iframe');f.title=box.dataset.title+' (animation)';f.setAttribute('scrolling','no');f.src=box.dataset.src;
+ f.addEventListener('load',()=>{box.classList.add('is-on');try{const d=f.contentDocument,a=d.querySelector('article.sheet')||d.body;let q=0;const fit=()=>{const h=Math.ceil(a.getBoundingClientRect().bottom+f.contentWindow.scrollY)+4;if(h>40&&Math.abs(h-f.offsetHeight)>1)f.style.height=h+'px'};fit();new ResizeObserver(()=>{cancelAnimationFrame(q);q=requestAnimationFrame(fit)}).observe(a)}catch(_){}});box.append(f)}
+function notes(){$('panel').innerHTML=`<div class="notes">${S.r.notes.map(n=>`<h4>${esc(n.t)} <span class="src mod">Lecture</span></h4><ul>${n.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`).join('')}</div>`}
+
+/* ---------- OA vs RA ---------- */
+const OVR=[['Joint space','Narrowed unevenly (the loaded side)','Narrowed evenly, all the way across'],
+ ['Bone next to the joint','Denser (subchondral sclerosis)','Thinner (periarticular osteopenia)'],
+ ['New bone','Osteophytes at the edges','None'],
+ ['Holes','Subchondral cysts','Marginal erosions (bare areas at the edge)'],
+ ['Hands','DIP and PIP, base of thumb','MCP, PIP, wrist. DIP spared'],
+ ['Pattern','Asymmetric, big weight-bearing joints','Symmetric, both sides, small joints first'],
+ ['Soft tissue','Little swelling','Swelling around the joints; fingers drift ulnar'],
+ ['One line','Wear: bone builds (LOSS)','Inflammation: bone melts (soft and even)']];
+let O={};
+function oavraPool(){const a=R.arthritis.conds;const oa=a.filter(c=>c.k.startsWith('oa')).flatMap(c=>testable(c.films).map(f=>({f,x:'oa',c})));const ra=a.filter(c=>c.k==='ra').flatMap(c=>testable(c.films).map(f=>({f,x:'ra',c})));return {oa,ra}}
+function oavra(){const P=oavraPool();O={P,score:store.get('sc-oavra',{n:0,r:0}),last:[],ci:{oa:0,ra:0},cmk:false};
+ app.innerHTML=`<div class="wrap"><div class="rhead"><h2>OA vs RA</h2>${srBox({sr:['Starred: know the OA vs RA pattern (degenerative vs inflammatory) very well.','Slide 116: DIP hit = OA or psoriatic; DIP spared = rheumatoid.']})}</div>
+ <div class="vs"><div class="hd"></div><div class="hd oa">OA (degenerative)</div><div class="hd ra">RA (inflammatory)</div>${OVR.map(([k,a,b])=>`<div class="k">${esc(k)}</div><div class="oa">${esc(a)}</div><div class="ra">${esc(b)}</div>`).join('')}</div>
+ <h3 style="margin:22px 0 10px">Side by side</h3><div id="ovcmp"></div>
+ <h3 style="margin:22px 0 10px">Quiz: OA or RA?</h3><div id="ovq"></div></div>`;
+ drawCmp();ovNext()}
+function drawCmp(){const P=O.P;const pane=(x,lab,cls)=>{const l=P[x];const it=l[O.ci[x]%l.length];const f=it.f;const v=Math.max(0,f.i.findIndex(z=>z[2]));
+ return `<div class="pane"><div class="lab"><strong style="color:var(--${x}-ink)">${lab}</strong><span class="row"><span class="n">${esc(it.c.n)} · ${O.ci[x]%l.length+1}/${l.length}</span><button class="arrow" data-cstep="${x}" aria-label="Next ${lab} example">›</button></span></div>${filmHTML(f,v,null,O.cmk)}<div class="row">${badge(f)}</div>${O.cmk?markLegend(f.i[v][2]):''}<div class="ans" style="margin-top:8px">${esc(f.f)}</div></div>`};
+ $('ovcmp').innerHTML=`<div class="duo">${pane('oa','OA')}${pane('ra','RA')}</div><div class="row" style="margin-top:10px"><button class="btn ghost" data-cmk>${O.cmk?'Hide the marks':'Show the marks'}</button></div>`}
+function ovNext(){const all=[...O.P.oa,...O.P.ra];const want=Math.random()<.5?'oa':'ra';let l=O.P[want].filter(i=>!O.last.includes(i.f));if(!l.length)l=all;O.cur=pick(l);O.last=[O.cur.f,...O.last].slice(0,6);O.ans=null;O.mk=true;drawOv()}
+function drawOv(){const q=O.cur,f=q.f,v=Math.max(0,f.i.findIndex(z=>z[2]));const done=!!O.ans;
+ const right=done&&O.ans===q.x;
+ $('ovq').innerHTML=`<div class="duo"><div class="pane">${filmHTML(f,v,null,done&&O.mk)}${done?`<div class="row">${f.i[v][2]?`<button class="btn ghost" data-ovmk>${O.mk?'Hide the marks':'Show the marks'}</button>`:''}${badge(f)}</div>${O.mk?markLegend(f.i[v][2]):''}`:''}</div>
+ <div class="box">${done?`<div class="fb ${right?'ok':'bad'}">${right?'Right':'No'}: ${q.x==='oa'?'OA':'RA'} (${esc(q.c.n)})</div><div class="ans" style="margin-top:10px">${esc(f.f)}</div>
+  <p style="margin:10px 0 4px"><b>What gives it away:</b></p><ul style="margin:0;padding-left:18px">${OVR.slice(0,4).map(r=>`<li>${esc(r[0])}: ${esc(r[q.x==='oa'?1:2])}</li>`).join('')}</ul>
+  <div class="row" style="margin-top:12px"><button class="btn" data-ovnext>Next film → <span class="kbd">Enter</span></button></div>`
+ :`<h3 style="font-size:22px">OA or RA?</h3><p class="n" style="margin:4px 0 12px">Check the joint space, the bone beside it, and whether bone is built or lost. <span class="kbd">O</span> / <span class="kbd">R</span></p><div class="big2"><button class="btn oa" data-ov="oa">OA</button><button class="btn ra" data-ov="ra">RA</button></div>`}
+</div></div>`}
+function ovAnswer(x){if(O.ans)return;O.ans=x;O.score.n++;if(x===O.cur.x)O.score.r++;else record(idOf(O.cur.c,O.cur.f),false,'c');store.set('sc-oavra',O.score);drawOv();drawChips()}
+/* a wrong OA or RA call sends the film to review; a right one is too small a test to clear it */
+/* ---------- events ---------- */
+app.addEventListener('click',e=>{const t=e.target;let b;
+ if(b=t.closest('[data-go]')){location.hash=b.dataset.go;return}
+
+ if(b=t.closest('[data-hold]'))return;
+ if(location.hash.startsWith('#/oavra')){
+  if(b=t.closest('[data-ov]')){ovAnswer(b.dataset.ov);return}
+  if(t.closest('[data-ovnext]')){ovNext();return}
+  if(t.closest('[data-ovmk]')){O.mk=!O.mk;drawOv();return}
+  if(t.closest('[data-cmk]')){O.cmk=!O.cmk;drawCmp();return}
+  if(b=t.closest('[data-cstep]')){O.ci[b.dataset.cstep]++;drawCmp();return}
+ }
+ if(b=t.closest('[data-zoom]')){$('dlgimg').src=b.dataset.zoom;try{$('dlg').showModal()}catch(_){$('dlg').setAttribute('open','')}return}
+ if(S.tab==='see'){
+  if(b=t.closest('[data-step]')){const n=V.c.films.length;V.i=(V.i+ +b.dataset.step+n)%n;V.av=0;V.ni=0;V.found.clear();V.ans=false;V.mk=false;drawSee();return}
+  if(t.closest('[data-mk]')){V.mk=!V.mk;drawSee();return}
+  if(b=t.closest('[data-nstep]')){const n=V.nl.length;V.ni=(V.ni+ +b.dataset.nstep+n)%n;drawSee();return}
+  if(b=t.closest('[data-v]')){V.av=+b.dataset.v.split(':')[1];V.ni=0;drawSee();return}
+  if(b=t.closest('[data-sign]')){const j=+b.dataset.sign;V.found.has(j)?V.found.delete(j):V.found.add(j);drawSee();return}
+  if(t.closest('[data-ans]')){V.ans=!V.ans;drawSee();return}
+ }
+ if(S.tab==='spot'){
+  if(b=t.closest('[data-v]')){Q.v=+b.dataset.v.split(':')[1];drawSpot();return}
+  if(b=t.closest('[data-na]'))return answerNA(b.dataset.na);
+  if(b=t.closest('[data-cond]')){Q.condPick=b.dataset.cond;const ok=Q.condPick===Q.cur.c.n;if(!ok)Q.firstRight=false;Q.stage='signs';drawSpot();return}
+  if(b=t.closest('[data-tap]')){const j=+b.dataset.tap;Q.signs.tapped.add(j);if(!Q.signs.list[j][1]&&Q.stage!=='say')Q.firstRight=false;drawSpot();return}
+  if(t.closest('[data-say]')){Q.stage='say';finish();drawSpot();return}
+  if(t.closest('[data-next]')){nextFilm();return}
+  if(t.closest('[data-mk]')){Q.mk=!Q.mk;drawSpot();return}
+ }
+});
+function answerNA(x){if(Q.stage!=='na')return;Q.na=x;const right=(x==='n')===!!Q.cur.normal;if(!right)Q.firstRight=false;
+ if(Q.cur.normal){score(right);record(Q.id,right,right?'':'n');Q.stage='done';drawChips()}else Q.stage='cond';drawSpot()}
+function finish(){const q=Q.cur;const why=[];if((Q.na==='n')!==!!q.normal)why.push('it is abnormal');if(Q.condPick!==q.c.n)why.push('it is '+q.c.n);const L=Q.signs?Q.signs.list:[];const missed=L.filter((x,j)=>x[1]&&!Q.signs.tapped.has(j)).length,extra=L.filter((x,j)=>!x[1]&&Q.signs.tapped.has(j)).length;if(missed)why.push(missed+(missed>1?' signs':' sign')+' missed');if(extra)why.push(extra+(extra>1?' signs':' sign')+' not on this film');if(why.length)Q.firstRight=false;Q.why=why;const ok=Q.firstRight;score(ok);
+ record(Q.id,ok,ok?'':((Q.na==='n'?'n':'')+(Q.condPick!==q.c.n?'c':'')+(missed||extra?'s':'')));drawChips()}
+document.addEventListener('keydown',e=>{if(e.target.closest?.('input,textarea')||$('dlg').open)return;
+ if(location.hash.startsWith('#/oavra')&&O.cur){const k=e.key.toLowerCase();if(!O.ans&&(k==='o'||k==='r')){ovAnswer(k+'a');return}if(O.ans&&k==='enter'&&!e.target.closest('button')){ovNext();return}return}
+ if(S.tab==='spot'&&location.hash.startsWith('#/')&&Q.cur){const k=e.key.toLowerCase();
+  if(Q.stage==='na'&&(k==='n'||k==='a')){answerNA(k);return}
+  if(k==='enter'&&(Q.stage==='say'||(Q.cur.normal&&Q.stage==='done'))&&!e.target.closest('button')){nextFilm();return}}
+ if(S.tab==='see'&&(e.key==='ArrowRight'||e.key==='ArrowLeft')&&!e.target.closest('iframe')){const n=V.c.films.length;V.i=(V.i+(e.key==='ArrowRight'?1:-1)+n)%n;V.av=0;V.ni=0;V.found.clear();V.ans=false;drawSee()}});
+/* hold to flip: mouse, touch, or Space/Enter held on the button */
+const flip=(on,b)=>{const film=b?.closest('.pane')?.querySelector('.film');if(film)film.classList.toggle('flip',on)};
+app.addEventListener('pointerdown',e=>{const b=e.target.closest('[data-hold]');if(b){e.preventDefault();flip(true,b);const up=()=>{flip(false,b);removeEventListener('pointerup',up);removeEventListener('pointercancel',up)};addEventListener('pointerup',up);addEventListener('pointercancel',up)}});
+app.addEventListener('keydown',e=>{const b=e.target.closest?.('[data-hold]');if(b&&(e.key===' '||e.key==='Enter')){e.preventDefault();flip(true,b)}});
+app.addEventListener('keyup',e=>{const b=e.target.closest?.('[data-hold]');if(b)flip(false,b)});
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+
+
+/* ---------- the tabs and the sub-tabs, laid out as on the auscultation page ---------- */
+const SHORT={'chest-read':'Read a film','chest-airspace':'Airspace','chest-pleura':'Pleura','chest-interstitial':'Interstitial','chest-mass':'Masses','chest-airvessel':'Airways, vessels','chest-whiteout':'White-out','chest-beyond':'CT, V/Q, US, MRI',read:'Read a film'};
+let sys='resp',view='films',cat=null;   // the page opens on Films; Learn still comes first in the row
+const sysOf=rid=>rid==='resp'||rid==='msk'?rid:MIX[rid]||REV[rid]||(rid==='sr'||rid==='oavra'?'msk':R[rid]?R[rid].sys:null);
+function nav(){
+ $('xr-tabs').innerHTML=SYS.map(([k,n])=>`<button type="button" role="tab" id="xr-tab-${k}" data-sys="${k}" aria-selected="${sys===k}"${sys===k?'':' tabindex="-1"'} aria-controls="app">${n} <span class="tc">${sysConds(k).length}</span></button>`).join('');
+ const chip=(to,label,n,on)=>`<button type="button" class="chip" data-to="${to}" aria-pressed="${on}">${esc(label)}${n?`<span class="n">${n}</span>`:''}</button>`;
+ const h=v=>cat?catHref[v](cat).slice(2):{learn:sys+'/learn',films:sys,quiz:sys==='resp'?'mix-resp':'mix'}[v];
+ $('xr-sub').innerHTML=chip(h('learn'),'Learn',0,view==='learn')+chip(h('films'),'Films',sysConds(sys).length,view==='films')+chip(h('quiz'),'Quiz',0,view==='quiz');
+ const on=$('xr-sub').querySelector('[aria-pressed=true]'),box=$('xr-sub');if(on&&box.scrollWidth>box.clientWidth)box.scrollLeft=on.offsetLeft-box.offsetLeft-20;
+}
+$('xr-tabs').addEventListener('click',e=>{const b=e.target.closest('[data-sys]');if(b)to('#/'+b.dataset.sys)});
+$('xr-tabs').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();const n=sys==='resp'?'msk':'resp';to('#/'+n);sys=n;nav();$('xr-tab-'+n).focus()});
+$('xr-sub').addEventListener('click',e=>{const b=e.target.closest('[data-to]');if(b)to('#/'+b.dataset.to)});
+function to(h){if(location.hash===h)route();else location.hash=h}
+
+/* ---------- routing ---------- */
+let lastRid=null;function route(){let [,rid,ck,tab]=(location.hash||'#/').split('/');rid=rid||'resp';if(!sysOf(rid))rid='resp';sys=sysOf(rid);
+ const home=rid==='resp'||rid==='msk',teach=R[rid]&&!R[rid].conds.length,grp=R[rid]&&!teach&&!ck;
+ view=home?(ck==='learn'?'learn':'films'):teach?'learn':grp?'films':rid in MIX||rid in REV||rid==='sr'||rid==='oavra'||ck==='all'?'quiz':'films';
+ const c0=home&&ck==='learn'?tab:rid in REV?ck:rid;cat=R[c0]&&R[c0].conds.length?c0:null;
+ nav();
+ if(home&&view==='films')films();else if(home)learn(tab,(location.hash.split('/')[4]));else if(teach)learn(rid);else if(grp)films(rid);
+ else if(rid==='oavra'){S={r:{id:'oavra'},tab:'oavra'};oavra();app.querySelector('.wrap').insertAdjacentHTML('afterbegin',quizChips('oavra'))}
+ else if(rid in REV)review(rid,ck);
+ else region(rid,ck,tab);const at=view+sys+(view==='films'?rid+ck:'')+(cat||'');if(lastRid&&at!==lastRid)scrollTo(0,Math.min(scrollY,document.querySelector('.xrnav').getBoundingClientRect().top+scrollY-(document.querySelector('.blocknav')?.offsetHeight||0)));lastRid=at}
+
+addEventListener('hashchange',route);route();
+/* another device's answers, or another tab's, came in: redraw the counts, never the film being answered */
+const fresh=()=>{log=readLog();if(S.tab==='films')films(cat);else drawChips()};
+addEventListener('portal:synced',e=>{if(e.detail?.prefix==='mxt.v1.')fresh()});
+addEventListener('storage',e=>{if(e.key===LOG)fresh()});
+const seen=new Set();$('credits').innerHTML=G.flatMap(r=>[...r.normals,...r.conds.flatMap(c=>c.films)]).filter(f=>f.s==='rp'&&!seen.has(f.slug)&&seen.add(f.slug)).map(f=>`<li><a href="https://radiopaedia.org/cases/${esc(f.slug)}">${esc(f.l)}</a>: case courtesy of ${esc(f.by||'the contributor')}, Radiopaedia.org, rID ${esc(f.r)}</li>`).join('');
+}
+</script>
+</div>
+<!-- /xray:body -->
+</main>
+<script>
+(function(){var n=document.querySelector(".blocknav");if(!n)return;var r=document.documentElement;
+function s(){var cs=getComputedStyle(n),p=cs.position==="sticky";r.style.setProperty("--bn-h",p?(n.offsetHeight+(parseFloat(cs.top)||0))+"px":"0px");}
+s();if(window.ResizeObserver)new ResizeObserver(s).observe(n);window.addEventListener("resize",s);})();
+</script>
+
+<footer>
+<p><strong>Unofficial and student-run.</strong> For any inquiries, email <a href="mailto:__CONTACT__">__CONTACT__</a>.</p>
+</footer>
+
+</div>
+
+</body>
+</html>

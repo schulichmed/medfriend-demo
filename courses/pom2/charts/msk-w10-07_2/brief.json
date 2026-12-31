@@ -1,0 +1,122 @@
+{
+ "cols": {
+  "bio": {
+   "head": "Drugs and physical treatment",
+   "pres": [
+    "t",
+    "**WHO ladder:** non-opioid first",
+    "**Then** weak, then strong opioid"
+   ],
+   "inv": [
+    "w",
+    "**Adjuvants:** antidepressants",
+    "Anticonvulsants"
+   ],
+   "tx": [
+    "ok",
+    "**Physical:** TENS, heat, cold",
+    "Physiotherapy, nerve blocks"
+   ]
+  },
+  "psy": {
+   "head": "Thoughts, feelings and behaviours",
+   "pres": [
+    "t",
+    "**CBT:** links thoughts to pain"
+   ],
+   "inv": [
+    "w",
+    "**Targets:** mental filter",
+    "Catastrophising, emotional reasoning"
+   ],
+   "tx": [
+    "ok",
+    "**Breathing, mindfulness**",
+    "**Avoid** progressive muscle relaxation"
+   ]
+  },
+  "reh": {
+   "head": "Stay active and return to work",
+   "pres": [
+    "t",
+    "**Pacing**, graded exercise"
+   ],
+   "inv": [
+    "w",
+    "**Fear** leads to avoidance, then disability"
+   ],
+   "tx": [
+    "ok",
+    "**Ergonomics**, work changes"
+   ]
+  },
+  "ssd": {
+   "head": "Excess thoughts about real symptoms",
+   "pres": [
+    "t",
+    "**Excessive** thoughts and behaviours",
+    "Over 6 months"
+   ],
+   "inv": [
+    "w",
+    "**Unconscious** inner gain"
+   ]
+  },
+  "cnv": {
+   "head": "Functional neurological disorder",
+   "pres": [
+    "t",
+    "**Altered motor or sensory** function"
+   ],
+   "inv": [
+    "w",
+    "**Incompatible** with known disease",
+    "Gain unconscious"
+   ]
+  },
+  "fac": {
+   "head": "Faking to take the sick role",
+   "pres": [
+    "t",
+    "Presents self or another as ill",
+    "**No external reward**"
+   ],
+   "inv": [
+    "w",
+    "**Behaviour conscious**",
+    "**Gain unconscious**"
+   ]
+  },
+  "mal": {
+   "head": "Faking for external gain",
+   "pres": [
+    "t",
+    "**Deception:** presents as ill"
+   ],
+   "inv": [
+    "w",
+    "**Behaviour conscious**",
+    "**Gain external**"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "ok",
+   "**One physician**, regular visits",
+   "**Limit** investigations"
+  ],
+  [
+   "warn",
+   "**First check:** inconsistent story or exam",
+   "Symptoms out of proportion",
+   "Collateral information"
+  ]
+ ],
+ "tiers": [
+  [
+   "t",
+   "**External gain?** separates the two"
+  ]
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "cols": {
+  "ci": {
+   "head": "Unstable: stop and treat first",
+   "check": [
+    "t",
+    "**Resting BP > 180/100**",
+    "**Unstable angina or heart failure**",
+    "Arrhythmia, febrile illness"
+   ],
+   "do": [
+    "warn",
+    "**Stabilise**, then review"
+   ],
+   "avoid": [
+    "bad",
+    "**No exercise** until controlled"
+   ]
+  },
+  "risk": {
+   "head": "Grade the cardiac risk",
+   "check": [
+    "t",
+    "**Chest pain**, syncope, palpitations",
+    "Breathless with mild exertion"
+   ],
+   "do": [
+    "ok",
+    "**Low risk:** self-directed",
+    "**High risk:** ECG first",
+    "**Symptoms:** supervised"
+   ],
+   "avoid": [
+    "bad",
+    "**Symptoms during exercise:** stop"
+   ]
+  },
+  "fitt": {
+   "head": "Frequency, intensity, time, type",
+   "check": [
+    "t",
+    "**Talk, not sing:** moderate",
+    "**No conversation:** vigorous"
+   ],
+   "do": [
+    "ok",
+    "**5 × 30 min** a week, moderate aerobic",
+    "**Strength** 2 days a week"
+   ],
+   "avoid": [
+    "warn",
+    "**Adjust** for severe pain",
+    "Or more night pain or swelling"
+   ]
+  },
+  "htn": {
+   "head": "High blood pressure",
+   "check": [
+    "t",
+    "**Over 180/100:** medication first"
+   ],
+   "do": [
+    "ok",
+    "**Long warm-up and cool-down**",
+    "Keep the feet moving"
+   ],
+   "avoid": [
+    "bad",
+    "**Heavy resistance**",
+    "**Isometric or overhead** work"
+   ]
+  },
+  "med": {
+   "head": "Exercising on BP drugs",
+   "check": [
+    "t",
+    "**Not a contraindication**",
+    "**Diuretic:** dehydration risk"
+   ],
+   "do": [
+    "ok",
+    "**ACE inhibitor or ARB**",
+    "**CCB:** longer warm-down"
+   ],
+   "avoid": [
+    "bad",
+    "**Beta-blocker** lowers max heart rate",
+    "Avoid in athletes"
+   ]
+  }
+ },
+ "style": "tree"
+}

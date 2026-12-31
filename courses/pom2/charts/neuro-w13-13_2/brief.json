@@ -1,0 +1,106 @@
+{
+ "cols": {
+  "xr": {
+   "head": "Plain X-ray",
+   "res": [
+    "t",
+    "**Spatial** +++",
+    "**Temporal:** none"
+   ],
+   "pro": [
+    "w",
+    "**Cheap, instant**, everywhere"
+   ],
+   "con": [
+    "w",
+    "**Poor contrast**, no time information"
+   ]
+  },
+  "fl": {
+   "head": "Fluoroscopy: real-time X-ray video",
+   "res": [
+    "t",
+    "**Temporal** +++"
+   ],
+   "pro": [
+    "w",
+    "**Real-time**, digital subtraction"
+   ],
+   "con": [
+    "w",
+    "**Limited** availability",
+    "**Angiography** is invasive"
+   ],
+   "stroke": [
+    "ok",
+    "**Step 3:** catheter angiography",
+    "**Thrombectomy**"
+   ]
+  },
+  "ct": {
+   "head": "CT: cross-sectional X-ray",
+   "res": [
+    "t",
+    "**Spatial** ++, **contrast** ++",
+    "**Dye:** better contrast"
+   ],
+   "pro": [
+    "w",
+    "**Widely available**"
+   ],
+   "con": [
+    "w",
+    "**Radiation**, moderate cost"
+   ],
+   "stroke": [
+    "ok",
+    "**Step 1:** non-contrast CT",
+    "**Step 2:** CTA + CT perfusion"
+   ]
+  },
+  "us": {
+   "head": "Ultrasound: sound echoes",
+   "res": [
+    "t",
+    "**Temporal** +++",
+    "**Spatial** +"
+   ],
+   "pro": [
+    "w",
+    "**No radiation**",
+    "**Cheap**, widely available"
+   ],
+   "con": [
+    "w",
+    "**Least spatial detail**"
+   ]
+  },
+  "mri": {
+   "head": "MRI: protons in a magnet",
+   "res": [
+    "t",
+    "**Contrast** +++"
+   ],
+   "pro": [
+    "w",
+    "**Best contrast** resolution",
+    "**No radiation**"
+   ],
+   "con": [
+    "w",
+    "**Expensive**, limited, long scan"
+   ],
+   "stroke": [
+    "ok",
+    "**Step 4:** DWI afterwards"
+   ],
+   "seq": [
+    "t",
+    "**T1** anatomy; **T2** water white",
+    "**FLAIR:** edema, CSF dark",
+    "**DWI/ADC:** restricted diffusion",
+    "**SWI:** blood products"
+   ]
+  }
+ }
+}

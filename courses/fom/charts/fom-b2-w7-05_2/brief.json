@@ -1,0 +1,74 @@
+{
+ "cols": {
+  "del": {
+   "head": "Acute, fluctuating, attention down",
+   "clue": [
+    "t",
+    "**Hours to days**",
+    "**Consciousness altered**"
+   ],
+   "test": [
+    "bad",
+    "**Not the MoCA:** use delirium screen"
+   ],
+   "tx": [
+    "ok",
+    "**Find and treat** the trigger"
+   ]
+  },
+  "dep": {
+   "head": "Mood change over weeks to months",
+   "clue": [
+    "t",
+    "**Often no sadness:** somatic, irritable",
+    "**Functional decline**, guilty delusions"
+   ],
+   "test": [
+    "w",
+    "**PHQ-2** 3+, **PHQ-9** 10+, or **GDS**",
+    "**With dementia:** Cornell scale"
+   ],
+   "tx": [
+    "warn",
+    "**SSRI** + lifestyle, counselling",
+    "**Ask about suicide:** more lethal with age"
+   ]
+  },
+  "mci": {
+   "head": "Objective decline, still independent",
+   "clue": [
+    "t",
+    "**Months to years**",
+    "**Independence preserved**"
+   ],
+   "test": [
+    "w",
+    "**MoCA** picks it up; MMSE often misses"
+   ],
+   "tx": [
+    "warn",
+    "**No drugs**",
+    "**BP control**, exercise, Mediterranean diet"
+   ]
+  },
+  "dem": {
+   "head": "Decline with daily function lost",
+   "clue": [
+    "t",
+    "**Insidious**, attention normal till late",
+    "**Delusion of theft**"
+   ],
+   "test": [
+    "w",
+    "**CT head** (MRI best) if red flags",
+    "**E.g.** trauma, < 60, fast, focal, gait"
+   ],
+   "tx": [
+    "ok",
+    "**Cholinesterase inhibitor** or NMDA blocker",
+    "**Safety:** driving, wandering, attorney",
+    "**BPSD:** non-drug, SSRI, antipsychotic last"
+   ]
+  }
+ }
+}

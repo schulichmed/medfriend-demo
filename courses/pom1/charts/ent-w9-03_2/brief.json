@@ -1,0 +1,95 @@
+{
+ "cols": {
+  "hot": {
+   "head": "Overactive nodule: not cancer",
+   "when": [
+    "t",
+    "**High uptake** on iodine scan",
+    "**Benign**",
+    "Graves, toxic MNG or adenoma"
+   ],
+   "do": [
+    "ok",
+    "**Treat** the hyperthyroidism",
+    "**No** further nodule workup"
+   ]
+  },
+  "fu": {
+   "head": "Benign: just watch clinically",
+   "when": [
+    "t",
+    "**TR3** + benign cytology (Bethesda II)"
+   ],
+   "do": [
+    "ok",
+    "**Follow** clinically",
+    "**No** repeat scan or FNA unless it changes"
+   ]
+  },
+  "sv": {
+   "head": "Benign but sonographically worrying",
+   "when": [
+    "t",
+    "**TR4** + benign cytology"
+   ],
+   "do": [
+    "ok",
+    "**Repeat ultrasound** for about 5 years",
+    "**± repeat** biopsy"
+   ]
+  },
+  "rb": {
+   "head": "Cytology has not answered it",
+   "when": [
+    "t",
+    "**Bethesda I:** non-diagnostic",
+    "**Bethesda III:** atypia",
+    "**Mismatch:** TR5 but benign"
+   ],
+   "do": [
+    "warn",
+    "**Repeat** ultrasound-guided FNA",
+    "**III:** or molecular test, imaging",
+    "**III:** or hemithyroidectomy"
+   ]
+  },
+  "fn": {
+   "head": "Bethesda IV: FNA cannot tell",
+   "when": [
+    "t",
+    "**Adenoma or carcinoma?** FNA cannot say"
+   ],
+   "do": [
+    "warn",
+    "**Molecular** testing",
+    "**TSH low:** consider radionuclide scan",
+    "**Diagnostic** hemithyroidectomy"
+   ]
+  },
+  "sx": {
+   "head": "Cancer, suspicion or symptoms",
+   "when": [
+    "t",
+    "**TR5** + malignant cytology",
+    "**Bethesda V, VI:** papillary most common",
+    "**Benign** but symptomatic"
+   ],
+   "do": [
+    "bad",
+    "**Total or hemithyroidectomy**",
+    "**After total:** lifelong levothyroxine",
+    "**One** recurrent nerve hurt: hoarse",
+    "**Both** nerves: airway obstruction"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**TR1-2:** no FNA",
+   "**TR3:** FNA ≥ 2.5 cm, follow ≥ 1.5 cm",
+   "**TR4:** FNA ≥ 1.5 cm, follow ≥ 1 cm",
+   "**TR5:** FNA ≥ 1 cm, follow ≥ 0.5 cm"
+  ]
+ ]
+}

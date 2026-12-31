@@ -1,0 +1,143 @@
+{
+ "cols": {
+  "the": {
+   "head": "Early breasts only, normal variant",
+   "clue": [
+    "t",
+    "**Age 6 months to 2 years**",
+    "**No** growth spurt"
+   ],
+   "inv": [
+    "w",
+    "**Bone age** not advanced"
+   ],
+   "tx": [
+    "ok",
+    "**Often regresses** on its own"
+   ]
+  },
+  "pub": {
+   "head": "Early pubic hair only, adrenal",
+   "clue": [
+    "t",
+    "**Age 6-8**, more in girls",
+    "**No** breasts, no growth spurt"
+   ],
+   "inv": [
+    "w",
+    "**Pubic hair** does not mark puberty onset"
+   ],
+   "tx": [
+    "ok",
+    "**Normal final height**",
+    "**Later:** insulin resistance, PCOS"
+   ]
+  },
+  "cpp": {
+   "head": "Brain starts puberty early: LH/FSH high",
+   "clue": [
+    "t",
+    "**Girls:** mostly idiopathic",
+    "**Boys:** look for a CNS cause",
+    "**Boys:** both testes enlarge"
+   ],
+   "inv": [
+    "t",
+    "**Random LH** over 0.3",
+    "**Confirm:** GnRH stimulation",
+    "**MRI** if CNS suspected"
+   ],
+   "tx": [
+    "ok",
+    "**LHRH analogue** every 12 weeks",
+    "**Untreated:** adult height lost"
+   ]
+  },
+  "ppp": {
+   "head": "Sex steroids without the brain: LH/FSH low",
+   "clue": [
+    "t",
+    "**Boy:** virilized but small testes",
+    "**McCune-Albright:** café-au-lait, bone",
+    "**Gonad, adrenal** (CAH) or exogenous"
+   ],
+   "inv": [
+    "t",
+    "**Random LH low**, sex steroids high",
+    "**Low LH** does not exclude CPP"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the source**"
+   ]
+  },
+  "cdgp": {
+   "head": "Late bloomer, most common delay",
+   "clue": [
+    "t",
+    "**Strong family history**",
+    "**Short** but normal growth rate"
+   ],
+   "inv": [
+    "w",
+    "**Bone age delayed**"
+   ],
+   "tx": [
+    "ok",
+    "**Reassure**"
+   ]
+  },
+  "prim": {
+   "head": "Gonad fails: LH/FSH high",
+   "clue": [
+    "t",
+    "**Girl:** Turner (45,X), short, webbed neck",
+    "**Boy:** Klinefelter (47,XXY), tall",
+    "**Acquired:** chemo, radiation, autoimmune"
+   ],
+   "inv": [
+    "t",
+    "**LH + FSH high**, sex steroids low",
+    "**Karyotype**"
+   ],
+   "tx": [
+    "ok",
+    "**Replace sex steroids**",
+    "**Turner:** screen heart, kidney, autoimmune"
+   ]
+  },
+  "sec": {
+   "head": "Brain fails: LH/FSH low",
+   "clue": [
+    "t",
+    "**Kallmann:** no sense of smell",
+    "**CNS** tumour, trauma, radiation",
+    "**Functional:** illness, eating, exercise"
+   ],
+   "inv": [
+    "t",
+    "**LH + FSH low**, sex steroids low",
+    "**MRI** if CNS suspected"
+   ],
+   "tx": [
+    "ok",
+    "**Replace sex steroid**",
+    "**Treat the cause**"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "w",
+   "**One sign, no growth spurt:** normal variant"
+  ],
+  [
+   "t",
+   "**GnRH dependent?** check random LH"
+  ],
+  [
+   "t",
+   "**LH/FSH high or low?** sex steroids low"
+  ]
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "cols": {
+  "as": {
+   "head": "Stiff aortic valve: elderly or bicuspid",
+   "clue": [
+    "t",
+    "**Mid-systolic**, radiates to carotids",
+    "**Later peak** = more severe",
+    "**Late:** angina, syncope, dyspnea"
+   ],
+   "inv": [
+    "t",
+    "**Echo (TTE)**",
+    "**Severe:** area < 1.0 cm²",
+    "or mean gradient > 40 mmHg"
+   ],
+   "tx": [
+    "ok",
+    "**No symptoms:** follow, no drug helps",
+    "**Symptoms or severe:** replace valve"
+   ]
+  },
+  "mr": {
+   "head": "Mitral valve leaks back in systole",
+   "clue": [
+    "t",
+    "**Holosystolic** apex, to the axilla",
+    "S3, normal carotid upstroke",
+    "**Acute:** shock, murmur soft or absent"
+   ],
+   "inv": [
+    "t",
+    "**Echo:** cause, severity, LV function"
+   ],
+   "tx": [
+    "ok",
+    "**Medical:** diuretic, BP and AF control",
+    "**Severe + symptoms or LV failing:** surgery",
+    "**Repair** preferred over replacement"
+   ]
+  },
+  "ar": {
+   "head": "Aortic valve leaks back: leaflet or root",
+   "clue": [
+    "t",
+    "**Early diastolic**, leaning forward",
+    "**Wide pulse pressure**, collapsing pulse",
+    "**Longer** murmur = more severe"
+   ],
+   "inv": [
+    "t",
+    "**Echo:** severity, LV, aortic root size"
+   ],
+   "tx": [
+    "bad",
+    "**Acute:** emergency surgery",
+    "**Symptoms:** surgery",
+    "**No symptoms:** operate if EF < 50% or LV big"
+   ]
+  },
+  "ms": {
+   "head": "Narrow mitral valve, almost always rheumatic",
+   "clue": [
+    "t",
+    "**Opening snap** + diastolic rumble",
+    "Loud S1, apex, left lateral",
+    "**Risk:** AF, stroke, right heart failure"
+   ],
+   "inv": [
+    "t",
+    "**Echo**",
+    "**Severe:** area < 1.0 cm²",
+    "or mean gradient > 10 mmHg"
+   ],
+   "tx": [
+    "ok",
+    "**Medical:** diuretic; AF: anticoagulate",
+    "**Severe + symptoms:** balloon if rheumatic",
+    "**Replace** if calcified, clot or severe MR"
+   ]
+  }
+ }
+}

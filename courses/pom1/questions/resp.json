@@ -1,0 +1,1081 @@
+[
+ {
+  "qid": "resp-w6-meds2024-q24-24",
+  "num": "24",
+  "week": 6,
+  "weekLabel": "Week 6 - Lung Mechanics, Obstructive Disease & the Upper Airway",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A 45-year-old with recently diagnosed chronic pulmonary obstructive disease presents to your respiratory clinic for a serial spirometry test. The spirometry apparatus generates a flow-volume curve, showing a reduction in the FEV1/FVC ratio, a reduction in peak expiratory flow, a standard (average) forced vital capacity, and significant “scooping”. The image on the far left shows a standard flow-volume curve. Which of the following images (A-D) represents the patients?</p><figure><img loading=\"lazy\" src=\"assets/figures/0b45e5d86ab7.jpg\" alt=\"Figure from the question bank, page 17\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Image A"
+   },
+   {
+    "letter": "B",
+    "html": "Image B"
+   },
+   {
+    "letter": "C",
+    "html": "Image C"
+   },
+   {
+    "letter": "D",
+    "html": "Image D"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p><p><strong></strong>Image A satisfies the features described in the question stem. Image D does not show a reduction in the FEV1/FVC or a reduction in peak expiratory flow. Image B- D do not show any scooping - only Image A shows “scooping” where there is a drastic decrease in flow after its peak. The FEV1/FVC ratio is only reduced significantly in image A and image C (FEV1 is reduced but FVC is constant). There is a reduction in peak expiratory flow in images A-C</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Now multiple choice",
+    "html": "<p>The bank printed the figure and the letter but no clickable options. The options are the figure's four curves, keyed to the source's A.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 6,
+    "n": "04",
+    "t": "Pulmonary Function Testing"
+   }
+  ],
+  "sourceKey": []
+ },
+ {
+  "qid": "resp-w6-meds2024-q26-26",
+  "num": "26",
+  "week": 6,
+  "weekLabel": "Week 6 - Lung Mechanics, Obstructive Disease & the Upper Airway",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>A 70-year-old patient with breathing difficulties presents to your clinic and completes a spirometry test. Their results are listed below (the percent in brackets represent the patient’s score relative to the average in that strata): FEV1: 2 (60%), FVC: 2.5 (65%), Total Lung Capacity: 4.5 (65%), DLCO: 8.5 (30%) Which of the following lung pathology classifications best fit the patient’s results?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Hyperinflation"
+   },
+   {
+    "letter": "B",
+    "html": "Restriction of parenchymal origin"
+   },
+   {
+    "letter": "C",
+    "html": "Restriction of non-parenchymal origin"
+   },
+   {
+    "letter": "D",
+    "html": "Isolated diffusion capacity abnormality"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong>The patient’s TLC is significantly reduced at 65% of the expected volume, which suggests a lung volume restriction. To differentiate between a parenchymal origin (lung origin) or non- parenchymal origin, the diffusion capacity must be assessed as this can indicate a problem with gas exchange in the lung. The DLCO (diffusion capacity) is severely diminished which points towards a restriction of parenchymal origin. If the TLC, FEV1, FVC were all normal and only DLCO was reduced this would suggest an isolated diffusion capacity abnormality.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 6,
+    "n": "04",
+    "t": "Pulmonary Function Testing"
+   }
+  ],
+  "noteTerms": [
+   [
+    "diffusion capacity",
+    "resp",
+    "resp-w6-03",
+    6,
+    "Diffusion capacity"
+   ]
+  ]
+ },
+ {
+  "qid": "resp-w7-meds2024-q9-9",
+  "num": "9",
+  "week": 7,
+  "weekLabel": "Week 7 - Gas Exchange, Hypoxia & Interstitial Disease",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p><strong>Use the following case to answer the next TWO questions.</strong></p><p>A 24-year-old patient arrives at the ER with signs of hypoxemia. Their arterial blood gas</p><p>displays PaO2: 45 mmHg [80-100], PaCO2: 80mmHg [38-42], pH: 7.1[7.38-7.42], HCO3-: 26</p><p>[22-26].</p>"
+  },
+  "stem": "<p>Which of the following best explains the patient’s O2 status?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Low FiO2"
+   },
+   {
+    "letter": "B",
+    "html": "Hypoventilation"
+   },
+   {
+    "letter": "C",
+    "html": "Shunt"
+   },
+   {
+    "letter": "D",
+    "html": "V/Q mismatch"
+   },
+   {
+    "letter": "E",
+    "html": "None of the above"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p><strong></strong>The patient’s O2 level is significantly decreased. Their A-a gradient can be calculated by first calculating the PAO2 from the PaCO2 = 150-1.25*(80) = 50. The A-a gradient (50-45) is 5 (normal) which makes a pulmonary shunt and V/Q mismatch unlikely. Low FiO2 is very unlikely and can often be excluded – the concentration of oxygen in the air is 21%. This leaves hypoventilation as the likely cause.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 7,
+    "n": "02",
+    "t": "Gas Exchange and Hypoxia"
+   }
+  ],
+  "noteTerms": [
+   [
+    "A-a gradient",
+    "resp",
+    "resp-w7-02",
+    7,
+    "A-a gradient"
+   ]
+  ]
+ },
+ {
+  "qid": "resp-w7-meds2024-q19-19",
+  "num": "19",
+  "week": 7,
+  "weekLabel": "Week 7 - Gas Exchange, Hypoxia & Interstitial Disease",
+  "retired": false,
+  "family": "meds2024",
+  "source": "meds2024",
+  "sourceLabel": "Meds 2024 bank",
+  "lecture": "Meds 2024 bank",
+  "lectureMeta": "The student-written bank the Class of 2024 Academic Directors built in May 2021 and the Meds 2025 volunteers re-filed week by week. About half the cardiology questions and a handful of the respirology ones were reviewed by faculty; the rest were not.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Taylor (40-year-old woman) and Drake (85-year-old male) both present to their respirologist with complaints of dyspnea. Taylor’s concerns of dyspnea are longstanding and are more limiting while Drake’s concerns are less limiting. Both patient’s spirometry tests display a normal FEV1/FVC ratio, however Taylor’s Total Lung Capacity and Residual Volume is significantly reduced. Taylor and Drake’s CT is shown below. Which of the following is true?</p><figure><img loading=\"lazy\" src=\"assets/figures/faf5623711d7.jpg\" alt=\"Figure from the question bank, page 43\"></figure>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Taylor and Drake both likely have idiopathic pulmonary fibrosis"
+   },
+   {
+    "letter": "B",
+    "html": "Taylor and Drake both likely have sarcoidosis"
+   },
+   {
+    "letter": "C",
+    "html": "Taylor likely has idiopathic pulmonary fibrosis while Drake likely has sarcoidosis"
+   },
+   {
+    "letter": "D",
+    "html": "Taylor likely has sarcoidosis while Drake likely has idiopathic pulmonary fibrosis"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p><strong></strong>Taylor’s symptoms (long standing dyspnea, reduced lung capacity with preserved FEV1/FVC) are indicative of interstitial pulmonary fibrosis. Her CT scan also displays honeycombs in the subpleural regions of the lung. Drake’s lack of symptoms and normal spirometry tests are more in aligning with a diagnosis of sarcoidosis. In addition, on his CT scan, sarcoidosis often appears as a nodular disease in the medial regions of the lung.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 7,
+    "n": "05",
+    "t": "Interstitial Causes of Dyspnea"
+   }
+  ]
+ },
+ {
+  "qid": "resp-w6-new-q13-13",
+  "num": "13",
+  "week": 6,
+  "weekLabel": "Week 6 - Lung Mechanics, Obstructive Disease & the Upper Airway",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Match the muscle of the larynx with its function.</p>",
+  "kind": "pairing",
+  "options": [],
+  "correct": [],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The pairings:</strong></p><table><thead><tr><th>Muscle</th><th>Function</th></tr></thead><tbody><tr><td>Cricothyroid muscle</td><td>Lengthens the vocal cords</td></tr><tr><td>Vocalis muscle</td><td>Shortens the vocal cords</td></tr><tr><td>Posterior cricoarytenoid muscle</td><td>Abducts the vocal cords</td></tr><tr><td>Lateral cricoarytenoid muscle</td><td>Pivot-adducts the vocal cords</td></tr><tr><td>Interarytenoid muscle</td><td>Translational-adducts the vocal cords</td></tr><tr><td>Aryepiglottic muscle</td><td>Pulls epiglottis down</td></tr></tbody></table><p><em>From 05 - Anatomy of the Upper Respiratory System.</em> Each muscle acts on either the cricothyroid joint (pitch) or the cricoarytenoid joint (opening and closing):</p><ul><li><strong>Cricothyroid</strong>: cricothyroid tilts the cricothyroid joint to <strong>lengthen</strong> the cords (&uarr; pitch). It is the only one supplied by the external laryngeal nerve.</li><li><strong>Vocalis</strong>: vocalis/thyroarytenoid <strong>shorten</strong> the cords (&darr; pitch).</li><li><strong>Posterior cricoarytenoid</strong>: posterior cricoarytenoid rotates the vocal processes laterally. It is the <strong>only abductor</strong>.</li><li><strong>Lateral cricoarytenoid</strong>: lateral cricoarytenoid rotates them medially, a <strong>pivot</strong> adduction.</li><li><strong>Interarytenoid</strong>: interarytenoid slides the arytenoids together, a <strong>translational</strong> adduction synergistic with the lateral cricoarytenoid.</li><li><strong>Aryepiglottic</strong>: aryepiglottic pulls the epiglottis down to close the inlet in swallowing.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>05 - Anatomy of the Upper Respiratory System</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 6,
+    "n": "05",
+    "t": "Anatomy of the Upper Respiratory System"
+   }
+  ],
+  "pairs": {
+   "leftLabel": "Muscle",
+   "rightLabel": "Function",
+   "items": [
+    {
+     "left": "Cricothyroid muscle",
+     "right": "Lengthens the vocal cords"
+    },
+    {
+     "left": "Vocalis muscle",
+     "right": "Shortens the vocal cords"
+    },
+    {
+     "left": "Posterior cricoarytenoid muscle",
+     "right": "Abducts the vocal cords"
+    },
+    {
+     "left": "Lateral cricoarytenoid muscle",
+     "right": "Pivot-adducts the vocal cords"
+    },
+    {
+     "left": "Interarytenoid muscle",
+     "right": "Translational-adducts the vocal cords"
+    },
+    {
+     "left": "Aryepiglottic muscle",
+     "right": "Pulls epiglottis down"
+    }
+   ]
+  }
+ },
+ {
+  "qid": "resp-w7-new-q4-4",
+  "num": "4",
+  "week": 7,
+  "weekLabel": "Week 7 - Gas Exchange, Hypoxia & Interstitial Disease",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following are red flags for acute bacterial rhinosinusitis?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Systemic toxicity"
+   },
+   {
+    "letter": "B",
+    "html": "Altered mental status"
+   },
+   {
+    "letter": "C",
+    "html": "Severe headache"
+   },
+   {
+    "letter": "D",
+    "html": "A and C"
+   },
+   {
+    "letter": "E",
+    "html": "All of the above"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p><strong></strong> All of the above are red flags.</p><p><em>From the Rhinology chart in 07 - Radiology (Week 7), which carries the acute rhinosinusitis column that 09 - Acute Rhinosinusitis lacks.</em> The chart lists the referral red flags for ABRS as <strong>systemic toxicity, altered mental status, severe headache, and orbital swelling or reduced visual acuity</strong>. They signal spread beyond the sinus: orbital cellulitis, or intracranial extension such as meningitis, abscess or cavernous sinus thrombosis. Otherwise the default is watchful waiting for 7&ndash;10 days with INCS and saline.</p><ul><li><strong>A, B, C</strong> are each on the list.</li><li><strong>D (A and C)</strong>: leaves out altered mental status.</li><li><strong>E</strong>: the only complete answer.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>09 - Acute Rhinosinusitis and 07 - Radiology</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 6,
+    "n": "09",
+    "t": "Acute Rhinosinusitis"
+   },
+   {
+    "w": 7,
+    "n": "07",
+    "t": "Radiology"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Rhinology",
+    "resp",
+    "resp-w7-07",
+    7,
+    "rhinology"
+   ],
+   [
+    "watchful waiting",
+    "gu",
+    "gu-w16-04",
+    16,
+    "watchful waiting"
+   ]
+  ]
+ },
+ {
+  "qid": "resp-w7-new-q11-11",
+  "num": "11",
+  "week": 7,
+  "weekLabel": "Week 7 - Gas Exchange, Hypoxia & Interstitial Disease",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Which of the following are complications from idiopathic pulmonary fibrosis?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "respiratory failure"
+   },
+   {
+    "letter": "B",
+    "html": "pulmonary hypertension"
+   },
+   {
+    "letter": "C",
+    "html": "Cor pulmonale"
+   },
+   {
+    "letter": "D",
+    "html": "A and B"
+   },
+   {
+    "letter": "E",
+    "html": "A, B and C"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p><strong></strong>all three are potential complications</p><p><em>From the restrictive-disease chart in 06 - Obstructive Lung Disease and 05 - Interstitial Causes of Dyspnea.</em> The prognosis row for IPF reads: rapid progression, mean survival 4&ndash;5 years, <strong>respiratory failure, pulmonary hypertension, cor pulmonale</strong>. All three follow one chain. Fibrosis thickens the barrier and stiffens the lung, and gas exchange fails. Chronic hypoxia constricts the pulmonary arterioles and the scarring destroys the capillary bed, producing pulmonary hypertension. The right ventricle then fails against that pressure, which is cor pulmonale. So E.</p><ul><li><strong>D (A and B)</strong>: leaves out cor pulmonale, the end of the same chain.</li><li><strong>A, B, C alone</strong>: each is true but incomplete.</li></ul>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>06 - Obstructive Lung Disease and 05 - Interstitial Causes of Dyspnea</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 6,
+    "n": "06",
+    "t": "Obstructive Lung Disease"
+   },
+   {
+    "w": 7,
+    "n": "05",
+    "t": "Interstitial Causes of Dyspnea"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Obstructive Lung Disease",
+    "resp",
+    "resp-w6-06",
+    6,
+    "Obstructive lung diseases"
+   ],
+   [
+    "capillary bed",
+    "cardio",
+    "cardio-w1-08",
+    1,
+    "Capillary beds"
+   ]
+  ]
+ },
+ {
+  "qid": "resp-w8-new-q12-12",
+  "num": "12",
+  "week": 8,
+  "weekLabel": "Week 8 - Pneumonia, Tuberculosis & Pulmonary Masses",
+  "retired": false,
+  "family": "new",
+  "source": "new",
+  "sourceLabel": "Meds 2025",
+  "lecture": "Meds 2025",
+  "lectureMeta": "Written fresh by the Meds 2025 volunteers in 2022. The bank states on its own second page that these were not verified by faculty.",
+  "tags": [],
+  "preamble": {
+   "title": "Shared instructions",
+   "html": "<p><strong>Use the following clinical scenario to answer the next TWO questions.</strong></p><p><em>A 58-year-old woman presents with a large lung nodule and significant risk factors for cancer. </em></p><p><em>Upon investigations, the lung nodule was found to be 4cm, and ipsilateral subcarinal lymph node </em></p><p><em>involvement was observed. Further, a malignant pleural effusion was also present. PET/CT </em></p><p><em>showed no further organ involvement. </em></p>"
+  },
+  "stem": "<p>What is the TNM stage of this patient’s cancer?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "T4N0M0"
+   },
+   {
+    "letter": "B",
+    "html": "T2N2M0"
+   },
+   {
+    "letter": "C",
+    "html": "T2N0M1"
+   },
+   {
+    "letter": "D",
+    "html": "T2N2M1"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p><strong></strong>Spread to subcarinal lymph nodes makes it N2, and presence of a malignant effusion (even with no further extra-thoracic metastases) makes it M1</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 8,
+    "n": "04",
+    "t": "Approach to Pulmonary Nodules and Masses"
+   }
+  ]
+ },
+ {
+  "qid": "resp-wb-resp0-q12",
+  "num": "12",
+  "week": 6,
+  "weekLabel": "Week 6 - Lung Mechanics, Obstructive Disease & the Upper Airway",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Respiration & Airways",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Respiration & Airways chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Alveolar surfactant acts to increase:</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Surface tension"
+   },
+   {
+    "letter": "B",
+    "html": "Compliance"
+   },
+   {
+    "letter": "C",
+    "html": "Alveolar fluid"
+   },
+   {
+    "letter": "D",
+    "html": "Work of breathing"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p>Surfactant is a mixture of proteins and lipids manufactured by type 2 alveolar cells to reduce surface tension caused by water molecules in alveoli trying to collapse alveoli. Surfactant forms a monolayer on the alveoli to prevent water molecules from interacting. Reducing surface tension results in less negative pressure required to inflate the alveoli, therefore resulting in increased compliance. By reducing surface tension, the work of breathing is also reduced. A less known but important role of surfactant is also to reduce fluid entering alveoli by reducing the hydrostatic pressure in the tissues (a less negative interstitial space hydrostatic pressure)</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 6,
+    "n": "03",
+    "t": "Lung Physiology - Ventilation"
+   }
+  ],
+  "noteTerms": [
+   [
+    "proteins and lipids",
+    "gu",
+    "gu-w15-06",
+    15,
+    "Protein and lipids"
+   ]
+  ]
+ },
+ {
+  "qid": "resp-wb-resp0-q10",
+  "num": "10",
+  "week": 7,
+  "weekLabel": "Week 7 - Gas Exchange, Hypoxia & Interstitial Disease",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Respiration & Airways",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Respiration & Airways chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>What factors would decrease the diffusion capacity of a gas (ie make it harder to diffuse)?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Decreased thickness of alveolar membrane"
+   },
+   {
+    "letter": "B",
+    "html": "Increased surface area"
+   },
+   {
+    "letter": "C",
+    "html": "Increased thickness of alveolar membrane"
+   },
+   {
+    "letter": "D",
+    "html": "None of the above"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p>The diffusion capacity for any gas is equal to (area)*(diffusion coefficient for gas) ÷(thickness of the membrane). Therefore to decrease the diffusion capacity, increasing thickness or decreasing surface area would decrease the diffusion capacity, making it harder to diffuse a gas across. This is important because diseases that increase the thickness (pulmonary fibrosis, pulmonary edema) or decrease surface area (emphysema) make it harder for carbon dioxide and oxygen to diffuse, which will interfere with gas exchange, decreasing the oxygen content of the blood and increasing the carbon dioxide content of the blood, both situations which will cause problems to a patient.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 7,
+    "n": "02",
+    "t": "Gas Exchange and Hypoxia"
+   }
+  ],
+  "noteTerms": [
+   [
+    "diffusion capacity",
+    "resp",
+    "resp-w6-03",
+    6,
+    "Diffusion capacity"
+   ]
+  ]
+ },
+ {
+  "qid": "resp-wb-resp0-q17",
+  "num": "17",
+  "week": 8,
+  "weekLabel": "Week 8 - Pneumonia, Tuberculosis & Pulmonary Masses",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Respiration & Airways",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Respiration & Airways chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>All of these are hallmarks of atypical pneumonia except:</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Abrupt onset"
+   },
+   {
+    "letter": "B",
+    "html": "Diffuse pulmonary infiltrates"
+   },
+   {
+    "letter": "C",
+    "html": "Prominent extrapulmonary symptoms"
+   },
+   {
+    "letter": "D",
+    "html": "Non-productive cough"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p><p>Atypical pneumonias are generally characterized as having an insidious (gradual) onset. The most common atypicals are mycoplasma pneumonia and chlamydia viruses.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 8,
+    "n": "02",
+    "t": "Pneumonia"
+   }
+  ],
+  "noteTerms": [
+   [
+    "mycoplasma",
+    "resp",
+    "resp-w8-02",
+    8,
+    "Mycoplasma"
+   ]
+  ]
+ },
+ {
+  "qid": "resp-wb-resp0-q35",
+  "num": "35",
+  "week": 8,
+  "weekLabel": "Week 8 - Pneumonia, Tuberculosis & Pulmonary Masses",
+  "retired": false,
+  "family": "workbook",
+  "source": "workbook",
+  "sourceLabel": "Pre-Clerkship Workbook",
+  "lecture": "Respiration & Airways",
+  "lectureMeta": "The Pre-Clerkship Workbook, 2023 edition - the student bank handed down through the Schulich classes of 2015 to 2025. Its Respiration & Airways chapter. The workbook files by organ system rather than by week, so the week here is inferred from the question's own wording against that block's lecture titles; the block it belongs to is the workbook's own.",
+  "tags": [],
+  "preamble": null,
+  "stem": "<p>Alex is a 14 year old male patient of yours with cystic fibrosis. Which of the following are complications that you might worry about Alex developing? (Choose 4 answers)</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Atelectasis"
+   },
+   {
+    "letter": "B",
+    "html": "Excessive long bone growth"
+   },
+   {
+    "letter": "C",
+    "html": "Infection"
+   },
+   {
+    "letter": "D",
+    "html": "Anemia"
+   },
+   {
+    "letter": "E",
+    "html": "Impaired fine motor skills"
+   },
+   {
+    "letter": "F",
+    "html": "Infertility/decreased fertility"
+   },
+   {
+    "letter": "G",
+    "html": "Diabetes Mellitus"
+   }
+  ],
+  "correct": [
+   "A",
+   "C",
+   "F",
+   "G"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A, C, F, G.</strong></p><p>Cystic fibrosis can cause obstruction of pancreatic ducts, leading to inflammation of eventual loss of pancreatic B-cell function. This leads to insulin insufficiency and cystic fibrosis-related diabetes. A.CORRECT Atelectasis (complete or partial collapse of the lung) is seen in cystic fibrosis due to the inherent viscosity and stickiness of the mucus, and its propensity to build up in the lungs. B. INCORRECT CF patients are prone to demineralization, retardation of bone age, and osteoporosis - bones become weaker and do not grow excessively. C. CORRECT The thick, sticky mucous of CF patients means clearing potential infectants is much more difficult. Possibility of infection should always be considered in these patients. D. INCORRECT This is not a concern specifically related to CF. E. INCORRECT This is not a concern specifically related to CF. F. CORRECT Male infertility is a common concern with CF, often due to an absence of the ductus deferens, epididymis, and seminal vesicles. (please note that female infertility/decreased fertility is also a concern due to increased viscosity of cervical mucous)</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 8,
+    "n": "07",
+    "t": "Cystic Fibrosis"
+   }
+  ],
+  "noteTerms": [
+   [
+    "ductus deferens",
+    "gu",
+    "gu-w15-01",
+    15,
+    "ductus deferens"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-resp-Q31",
+  "num": "31",
+  "week": 6,
+  "weekLabel": "Week 6 - Lung Mechanics, Obstructive Disease & the Upper Airway",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Acute Rhinosinusitis",
+  "lectureMeta": "Source: Schulich Reviews - ENT (Schulich Reviews 2025), slides 37-38.",
+  "preamble": null,
+  "stem": "<p>A 28-year-old has had 4 days of nasal congestion, sore throat and a runny nose after a cold went through her office. She is afebrile and well. What is the best management?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Amoxicillin for 7 days"
+   },
+   {
+    "letter": "B",
+    "html": "Azithromycin for 5 days"
+   },
+   {
+    "letter": "C",
+    "html": "CT of the sinuses"
+   },
+   {
+    "letter": "D",
+    "html": "Topical decongestant for 2 weeks"
+   },
+   {
+    "letter": "E",
+    "html": "Saline rinses, symptom care"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong></p><p>Acute bacterial rhinosinusitis needs <strong>2+ major PODS symptoms (including O or D) for 10+ days</strong>, or worsening after initial improvement. At 4 days this is a <strong>viral URTI</strong>, and <strong>most acute rhinosinusitis is viral</strong>. First line is to watch and wait (7-10 days) with symptom care: <strong>saline irrigation</strong> and intranasal steroid. Antibiotics (amoxicillin first) are for symptoms beyond 7 days of that or a systemically unwell patient. Regular decongestant use risks rhinitis medicamentosa, and imaging is not routine.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on acute rhinosinusitis; checked against the Otolaryngology case slides (W9 synchronous).</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 6,
+    "n": "09",
+    "t": "Acute Rhinosinusitis"
+   }
+  ],
+  "noteTerms": [
+   [
+    "10+ days",
+    "resp",
+    "resp-w7-07",
+    7,
+    "10+ days"
+   ],
+   [
+    "saline irrigation",
+    "resp",
+    "resp-w7-07",
+    7,
+    "saline irrigation"
+   ],
+   [
+    "rhinitis medicamentosa",
+    "resp",
+    "resp-w7-07",
+    7,
+    "rhinitis medicamentosa"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-resp-Q32",
+  "num": "32",
+  "week": 6,
+  "weekLabel": "Week 6 - Lung Mechanics, Obstructive Disease & the Upper Airway",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Allergic Rhinitis",
+  "lectureMeta": "Source: Schulich Reviews - ENT (Schulich Reviews 2025), slide 35.",
+  "preamble": null,
+  "stem": "<p>A 47-year-old man has used an over-the-counter xylometazoline (Otrivin) spray every day for several weeks. His congestion is now worse than when he started, despite using it more often. What is the best management?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Stop it; start an intranasal steroid"
+   },
+   {
+    "letter": "B",
+    "html": "Increase the spray to four times daily"
+   },
+   {
+    "letter": "C",
+    "html": "Add an oral decongestant to the spray"
+   },
+   {
+    "letter": "D",
+    "html": "Start a 10-day course of amoxicillin"
+   },
+   {
+    "letter": "E",
+    "html": "Refer for turbinate reduction surgery now"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p><p>This is <strong>rhinitis medicamentosa</strong>: regular topical decongestant use causes <strong>rebound congestion</strong> and tolerance, so symptoms worsen despite more use. Management is to <strong>stop the decongestant and start an intranasal corticosteroid</strong>, which needs consistent daily use and takes days to weeks to work (patients often mistake that for failure). The Resp W8 session: intranasal steroid is first-line and safe long term; do not use a decongestant for more than a few days in a row.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on allergic rhinitis treatment (decongestants and rhinitis medicamentosa); checked against the Otolaryngology case slides (W9 synchronous) and the Resp W8 synchronous session Rhinitis and Sinusitis (her typed notes).</p>"
+   },
+   {
+    "type": "warning",
+    "title": "Decongestant limit differs between sources",
+    "html": "<p>The Resp W8 session notes say no more than 2 days in a row; the case table (and the notes tab) say 3-7 days only. The question does not depend on the exact limit.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 6,
+    "n": "08",
+    "t": "Allergic Rhinitis"
+   }
+  ],
+  "noteTerms": [
+   [
+    "rhinitis medicamentosa",
+    "resp",
+    "resp-w7-07",
+    7,
+    "rhinitis medicamentosa"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-resp-Q34",
+  "num": "34",
+  "week": 8,
+  "weekLabel": "Week 8 - Pneumonia, Tuberculosis & Pulmonary Masses",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "In Class - Epistaxis",
+  "lectureMeta": "Source: Schulich Reviews - ENT (Schulich Reviews 2025), slides 40-41.",
+  "preamble": null,
+  "stem": "<p>A 22-year-old has a nosebleed from the right nostril after a minor bump. He is stable. What is the first step to control the bleeding?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Tilt the head back and pinch the nasal bridge"
+   },
+   {
+    "letter": "B",
+    "html": "Sit forward, press soft nose 10-15 min"
+   },
+   {
+    "letter": "C",
+    "html": "Silver nitrate cautery to both sides of the septum"
+   },
+   {
+    "letter": "D",
+    "html": "Posterior nasal packing with a balloon catheter"
+   },
+   {
+    "letter": "E",
+    "html": "Embolization of the anterior ethmoid artery"
+   }
+  ],
+  "correct": [
+   "B"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is B.</strong></p><p>Most epistaxis is <strong>anterior</strong>, from <strong>Kiesselbach's plexus in Little's area</strong>, and is controlled with pressure. After the ABCs: <strong>sit upright, lean forward</strong>, and apply <strong>firm, continuous pressure for 10-15 minutes</strong> without checking. If that fails, cauterize with silver nitrate <strong>one side at a time</strong> (both sides risks septal perforation), then pack. Posterior packing is for posterior bleeds, and the anterior ethmoid is <strong>never</strong> embolized.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on epistaxis management; checked against the Otolaryngology case slides (W9 synchronous).</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 8,
+    "n": "—",
+    "t": "In Class - Epistaxis"
+   }
+  ],
+  "noteTerms": [
+   [
+    "Kiesselbach's plexus",
+    "resp",
+    "resp-w7-07",
+    7,
+    "Kiesselbach's plexus"
+   ],
+   [
+    "Little's area",
+    "resp",
+    "resp-w7-07",
+    7,
+    "Little's area"
+   ]
+  ]
+ },
+ {
+  "qid": "reviews-resp-Q35",
+  "num": "35",
+  "week": 8,
+  "weekLabel": "Week 8 - Pneumonia, Tuberculosis & Pulmonary Masses",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "In Class - Epistaxis",
+  "lectureMeta": "Source: Schulich Reviews - ENT (Schulich Reviews 2025), slide 40.",
+  "preamble": null,
+  "stem": "<p>A 15-year-old boy has recurrent nosebleeds from the left side and increasing left-sided nasal obstruction. A vascular-looking mass is seen far back in the left nasal cavity. What is the most likely diagnosis?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Nasal polyposis"
+   },
+   {
+    "letter": "B",
+    "html": "Allergic rhinitis"
+   },
+   {
+    "letter": "C",
+    "html": "Juvenile nasal angiofibroma"
+   },
+   {
+    "letter": "D",
+    "html": "Chronic rhinosinusitis"
+   },
+   {
+    "letter": "E",
+    "html": "Hereditary hemorrhagic telangiectasia"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong></p><p>Recurrent epistaxis with <strong>ipsilateral (unilateral) nasal obstruction in an adolescent male</strong> is the picture of a <strong>juvenile nasal angiofibroma</strong>. It is highly vascular, so <strong>do NOT biopsy</strong> it (hemorrhage risk). HHT gives telangiectasias and a family history rather than a unilateral mass; polyps are pale and usually bilateral, with anosmia.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on causes of epistaxis; checked against the Otolaryngology case slides (W9 synchronous).</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 8,
+    "n": "—",
+    "t": "In Class - Epistaxis"
+   }
+  ],
+  "noteTerms": [
+   [
+    "do NOT biopsy",
+    "resp",
+    "resp-w7-07",
+    7,
+    "do NOT biopsy"
+   ]
+  ]
+ }
+]

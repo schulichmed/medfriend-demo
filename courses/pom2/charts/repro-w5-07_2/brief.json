@@ -1,0 +1,190 @@
+{
+ "cols": {
+  "ben": {
+   "head": "Fibroadenoma, cyst, fibrocystic change",
+   "clue": [
+    "t",
+    "**Smooth**, mobile, rubbery",
+    "**Lumpy**, changes with cycle"
+   ],
+   "inv": [
+    "w",
+    "**Premenopausal:** recheck after next period",
+    "**Persists:** image, then sample"
+   ],
+   "tx": [
+    "ok",
+    "**Resolved or benign biopsy:** follow"
+   ]
+  },
+  "fn": {
+   "head": "Benign mimic of cancer",
+   "clue": [
+    "t",
+    "**Firm irregular** mass",
+    "**Trauma** history"
+   ],
+   "inv": [
+    "w",
+    "**Image, then biopsy**"
+   ],
+   "tx": [
+    "ok",
+    "**Biopsy confirms** benign"
+   ]
+  },
+  "ca": {
+   "head": "Cancer that has invaded stroma",
+   "clue": [
+    "t",
+    "**Single, hard, fixed**, irregular",
+    "**Late:** peau d'orange, nipple retraction"
+   ],
+   "inv": [
+    "bad",
+    "**Image, then biopsy** now"
+   ],
+   "tx": [
+    "ok",
+    "**ER/PR+:** tamoxifen or aromatase inhibitor",
+    "**HER2+:** trastuzumab",
+    "**Nodes:** key prognostic factor"
+   ]
+  },
+  "cyc": {
+   "head": "Hormonal pain",
+   "clue": [
+    "t",
+    "**Luteal phase** pain, settles with period"
+   ],
+   "inv": [
+    "w",
+    "**Under 35, normal exam:** no tests"
+   ],
+   "tx": [
+    "ok",
+    "**Stop** an offending pill or HRT",
+    "**Severe over 7 days:** bra, NSAIDs, tamoxifen"
+   ]
+  },
+  "mas": {
+   "head": "Infected breast, mostly lactating",
+   "clue": [
+    "t",
+    "**Hot, tender** breast, fever"
+   ],
+   "inv": [
+    "w",
+    "**Antibiotics fail:** ultrasound for abscess",
+    "**Not settling:** exclude cancer"
+   ],
+   "tx": [
+    "ok",
+    "**Antibiotics**, keep breastfeeding",
+    "**Abscess:** aspirate or drain"
+   ]
+  },
+  "ic": {
+   "head": "Looks like mastitis but is cancer",
+   "clue": [
+    "bad",
+    "**Diffuse red swelling**, peau d'orange"
+   ],
+   "inv": [
+    "bad",
+    "**Mammogram and biopsy**"
+   ],
+   "tx": [
+    "ok",
+    "**Treat as breast cancer**"
+   ]
+  },
+  "gal": {
+   "head": "Physiological milky discharge",
+   "clue": [
+    "t",
+    "**Bilateral, multiple ducts**"
+   ],
+   "inv": [
+    "w",
+    "**Prolactin** causes, drugs, hypothyroid",
+    "Kidney, liver, chest wall"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the cause**"
+   ]
+  },
+  "pap": {
+   "head": "Pathological discharge: papilloma",
+   "clue": [
+    "bad",
+    "**Unilateral, single duct, spontaneous**",
+    "**Bloody** or serous"
+   ],
+   "inv": [
+    "w",
+    "**Check** for Paget disease",
+    "**Ultrasound and mammogram**"
+   ],
+   "tx": [
+    "ok",
+    "**Surgical excision**"
+   ]
+  },
+  "pg": {
+   "head": "Nipple eczema hiding cancer",
+   "clue": [
+    "bad",
+    "**Red, scaly** nipple and areola"
+   ],
+   "inv": [
+    "bad",
+    "**Image, then biopsy**"
+   ],
+   "tx": [
+    "ok",
+    "**Treat** the underlying cancer"
+   ]
+  },
+  "cis": {
+   "head": "Not yet invasive",
+   "clue": [
+    "t",
+    "**DCIS:** calcifications on mammogram",
+    "**LCIS:** incidental on biopsy"
+   ],
+   "inv": [
+    "w",
+    "**DCIS:** precursor",
+    "**LCIS:** risk factor"
+   ],
+   "tx": [
+    "ok",
+    "**DCIS:** excise to clear margins",
+    "**LCIS:** yearly screening"
+   ]
+  }
+ },
+ "pres": [
+  [
+   "t",
+   "**Under 35:** ultrasound; over 35: mammogram",
+   "**Then** needle, core, excision"
+  ],
+  [
+   "t",
+   "**Mass:** lump route",
+   "**No mass:** is pain cyclical?"
+  ],
+  [
+   "t",
+   "**Check** colour, amount and which duct"
+  ],
+  [
+   "t",
+   "**Usual risk 50-74:** every 2 years",
+   "**High risk:** yearly"
+  ]
+ ]
+}

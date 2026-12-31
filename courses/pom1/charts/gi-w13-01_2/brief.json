@@ -1,0 +1,82 @@
+{
+ "cols": {
+  "per": {
+   "head": "Inflamed peritoneum: emergency",
+   "pres": [
+    "bad",
+    "**Constant** severe pain",
+    "**Rebound, guarding**, rigidity",
+    "**Pain on shaking** or percussion"
+   ],
+   "inv": [
+    "w",
+    "**Bloods** incl. lipase, β-hCG",
+    "**X-ray, CT, ultrasound**"
+   ],
+   "tx": [
+    "bad",
+    "**Fluids, NPO, broad antibiotics**",
+    "**Generalised:** operate",
+    "**Focal:** may avoid surgery"
+   ]
+  },
+  "perf": {
+   "head": "Hole in the bowel: free air",
+   "pres": [
+    "t",
+    "**NSAIDs**, peptic ulcer",
+    "**Diverticula**, constipation",
+    "**Weight loss:** cancer"
+   ],
+   "inv": [
+    "w",
+    "**Upright CXR:** air under diaphragm"
+   ],
+   "tx": [
+    "bad",
+    "**Surgery**",
+    "**Duodenum:** Graham patch",
+    "**Severe diverticular:** Hartmann"
+   ]
+  },
+  "isc": {
+   "head": "Blocked blood supply to bowel",
+   "pres": [
+    "bad",
+    "**Sudden** mid-abdominal pain",
+    "**Pain out of proportion** to exam",
+    "**AF or past MI:** embolus"
+   ],
+   "inv": [
+    "w",
+    "**Lactate** raised",
+    "**Acute kidney injury**"
+   ],
+   "tx": [
+    "bad",
+    "**Fluids, NPO, antibiotics**, resect",
+    "**Small bowel:** surgery common",
+    "**Large bowel:** medical usually works"
+   ]
+  },
+  "sys": {
+   "head": "Not surgical: work through the systems",
+   "pres": [
+    "t",
+    "**GI and hepatobiliary** first",
+    "**Vascular, chest**, urinary, gyne",
+    "**Then:** muscle, skin, psychiatric"
+   ],
+   "inv": [
+    "w",
+    "**Bloods:** CBC, lipase, β-hCG, lactate",
+    "**Imaging:** X-ray, ultrasound, CT",
+    "**Chest causes:** ECG + troponin"
+   ],
+   "tx": [
+    "ok",
+    "**Treat** the cause found"
+   ]
+  }
+ }
+}

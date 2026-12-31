@@ -1,0 +1,44 @@
+{
+ "cols": {
+  "mye": {
+   "head": "Myelitis: cord attack",
+   "clue": [
+    "t",
+    "**Sensory change**, weakness below lesion",
+    "**Bladder and bowel** dysfunction"
+   ]
+  },
+  "on": {
+   "head": "Optic neuritis",
+   "clue": [
+    "t",
+    "**Vision loss**",
+    "**Pain** with eye movement"
+   ]
+  },
+  "bs": {
+   "head": "Brainstem or cerebellar attack",
+   "clue": [
+    "t",
+    "**Double vision**, vertigo",
+    "**Ataxia**, dysarthria"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "t",
+   "**MRI** central, **LP** supports (McDonald)",
+   "**Space:** lesions in 2+ typical regions",
+   "**Time:** new lesion, mixed enhancement, or bands",
+   "**Exclude:** NMO, MOGAD, B12, infection"
+  ],
+  [
+   "ok",
+   "**Relapsing-remitting** 85% at onset",
+   "**Disease-modifying:** interferon to ocrelizumab",
+   "**Spasticity:** baclofen; **pain:** gabapentin",
+   "**Fatigue:** amantadine; **walking:** fampridine"
+  ]
+ ]
+}

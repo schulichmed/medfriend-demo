@@ -1,0 +1,81 @@
+{
+ "cols": {
+  "pc": {
+   "head": "Inflamed pericardium: pain",
+   "pres": [
+    "t",
+    "**Sharp pleuritic** pain, better forward",
+    "**Friction rub**, comes and goes"
+   ],
+   "inv": [
+    "t",
+    "**Any 2:** pain, rub, effusion, ECG",
+    "**ECG:** diffuse ST up, PR down"
+   ],
+   "tx": [
+    "ok",
+    "**NSAID** 1–2 weeks + PPI",
+    "**Colchicine** 3 months, no exercise",
+    "**Refractory:** steroid taper, anakinra"
+   ]
+  },
+  "ef": {
+   "head": "Extra fluid around the heart",
+   "pres": [
+    "t",
+    "**Small:** silent, found on imaging",
+    "**Large:** dyspnea, hiccups, dysphagia"
+   ],
+   "inv": [
+    "t",
+    "**Echo:** size, compression?",
+    "**ECG:** low voltage"
+   ],
+   "tx": [
+    "ok",
+    "Treat the cause",
+    "**Drain** if cancer or infection suspected",
+    "**Fluid:** cytology, culture, TB stain"
+   ]
+  },
+  "tp": {
+   "head": "Fluid stops filling: emergency",
+   "pres": [
+    "bad",
+    "**Beck:** low BP, high JVP, muffled sounds",
+    "**Pulsus paradoxus** > 10–12 mmHg"
+   ],
+   "inv": [
+    "t",
+    "**Bedside echo:** chamber compression",
+    "**ECG:** electrical alternans"
+   ],
+   "tx": [
+    "bad",
+    "**Fluids or pressors** to bridge",
+    "**Urgent** pericardiocentesis or window"
+   ]
+  },
+  "cp": {
+   "head": "Stiff, calcified pericardium",
+   "pres": [
+    "t",
+    "**Right HF:** edema, ascites, big liver",
+    "**Kussmaul:** JVP rises on inspiration",
+    "**Pericardial knock**"
+   ],
+   "inv": [
+    "t",
+    "**Echo:** septal bounce, normal systolic",
+    "**CT or MRI:** thick, calcified",
+    "**Cath:** equal pressures, square root"
+   ],
+   "tx": [
+    "ok",
+    "Diuretics, low salt",
+    "**Inflamed on MRI:** anti-inflammatories",
+    "**Pericardiectomy:** earlier is better"
+   ]
+  }
+ }
+}

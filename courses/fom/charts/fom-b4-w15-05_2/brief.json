@@ -1,0 +1,70 @@
+{
+ "cols": {
+  "ph": {
+   "head": "Phagocytes cannot kill",
+   "pres": [
+    "t",
+    "**S. aureus**, Serratia, Aspergillus",
+    "**Abscesses**, granulomas"
+   ],
+   "dx": [
+    "w",
+    "**Chronic granulomatous disease**",
+    "**Test:** dihydrorhodamine 123"
+   ]
+  },
+  "co": {
+   "head": "Missing complement",
+   "pres": [
+    "t",
+    "**Neisseria** + autoimmunity"
+   ],
+   "dx": [
+    "w",
+    "**Early:** autoimmunity",
+    "**C3:** encapsulated bacteria",
+    "**Terminal:** recurrent Neisseria"
+   ]
+  },
+  "tc": {
+   "head": "T cell failure: most severe",
+   "pres": [
+    "bad",
+    "**Opportunists** before 6 months",
+    "**Thrush**, failure to thrive"
+   ],
+   "dx": [
+    "bad",
+    "**SCID**",
+    "**Test:** newborn TREC screen",
+    "**Early marrow transplant**"
+   ]
+  },
+  "bc": {
+   "head": "Antibody failure",
+   "pres": [
+    "t",
+    "**After maternal IgG wanes**",
+    "**Encapsulated** bacteria, Giardia"
+   ],
+   "dx": [
+    "ok",
+    "**IgA deficiency:** usually silent",
+    "**CVID:** IgG replacement"
+   ]
+  },
+  "se": {
+   "head": "Acquired, the commonest",
+   "pres": [
+    "t",
+    "**Drugs**, chemotherapy, biologics",
+    "**HIV**, diabetes, asplenia"
+   ],
+   "dx": [
+    "ok",
+    "**Antibiotics** early for fever",
+    "**Prophylaxis**, check white count"
+   ]
+  }
+ }
+}

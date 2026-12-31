@@ -1,0 +1,78 @@
+{
+ "cols": {
+  "ida": {
+   "head": "Iron is missing: find the source",
+   "clue": [
+    "t",
+    "**Bleeding:** menses, GI, urinary",
+    "**Intake:** celiac, bypass, vegan",
+    "**Pica**, spoon nails"
+   ],
+   "inv": [
+    "w",
+    "**Ferritin low**, RDW high",
+    "**Film:** hypochromic, target cells"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the source**",
+    "**Oral iron** with vitamin C",
+    "**IV iron:** poor absorption, fast loss"
+   ]
+  },
+  "aci": {
+   "head": "Iron stuck in stores (hepcidin)",
+   "clue": [
+    "t",
+    "**Infection**, inflammation or cancer"
+   ],
+   "inv": [
+    "w",
+    "**Ferritin normal or high**",
+    "**Mild:** MCV rarely < 75"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the underlying disease**",
+    "**EPO** if severe"
+   ]
+  },
+  "sid": {
+   "head": "Iron cannot get into heme",
+   "clue": [
+    "t",
+    "**Lead:** old house or paint",
+    "**Alcohol**, B6 lack, TB drugs"
+   ],
+   "inv": [
+    "w",
+    "**Film:** basophilic stippling",
+    "**Marrow:** ringed sideroblasts"
+   ],
+   "tx": [
+    "ok",
+    "**Remove toxin**, chelate lead",
+    "**Pyridoxine (B6)** sometimes helps"
+   ]
+  },
+  "tha": {
+   "head": "Too little globin: alpha or beta genes",
+   "clue": [
+    "t",
+    "**Alpha:** Southeast Asian, African",
+    "**Beta:** Mediterranean"
+   ],
+   "inv": [
+    "w",
+    "**RDW normal**, high RBC count",
+    "**Beta:** HbA2 or HbF high",
+    "**Alpha:** HbA2 normal, gene test"
+   ],
+   "tx": [
+    "ok",
+    "**Transfuse** by severity + chelate iron",
+    "**Genetic counselling**"
+   ]
+  }
+ }
+}

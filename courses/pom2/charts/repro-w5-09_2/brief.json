@@ -1,0 +1,119 @@
+{
+ "cols": {
+  "thr": {
+   "head": "Bleeding, cervix closed, heart present",
+   "pres": [
+    "t",
+    "**Bleeding** with or without cramps",
+    "Nothing passed"
+   ],
+   "inv": [
+    "w",
+    "**Ultrasound:** fetal heart, still viable"
+   ],
+   "tx": [
+    "ok",
+    "**Expectant**",
+    "**Treat** bacterial vaginosis",
+    "**No progesterone**"
+   ]
+  },
+  "opn": {
+   "head": "Cervix open: tissue coming out",
+   "pres": [
+    "t",
+    "**Inevitable:** nothing passed yet",
+    "**Incomplete:** part; complete: all passed"
+   ],
+   "inv": [
+    "w",
+    "**Speculum:** tissue at the os",
+    "**Ultrasound:** retained products"
+   ],
+   "tx": [
+    "ok",
+    "**Remove** tissue at the os",
+    "Then expectant, medical or surgical",
+    "**Septic:** IV antibiotics plus D&C"
+   ]
+  },
+  "mis": {
+   "head": "Non-viable but retained, cervix closed",
+   "pres": [
+    "t",
+    "**No symptoms** or some bleeding",
+    "Nothing passed"
+   ],
+   "inv": [
+    "w",
+    "**CRL over 7 mm**, no heartbeat",
+    "**Sac 25 mm or more**, no embryo",
+    "**Borderline:** rescan"
+   ],
+   "tx": [
+    "ok",
+    "**Her choice:** expectant, medical, surgical"
+   ]
+  },
+  "mol": {
+   "head": "Abnormal trophoblast",
+   "pres": [
+    "t",
+    "**Complete:** large uterus, hyperemesis",
+    "**Partial:** small for dates"
+   ],
+   "inv": [
+    "w",
+    "**β-hCG markedly high** (complete)",
+    "**Complete:** snow storm, no fetus",
+    "**Partial:** cysts with a fetus"
+   ],
+   "tx": [
+    "ok",
+    "**Suction curettage**",
+    "**Serial β-hCG** to baseline",
+    "**Stays high:** chemotherapy"
+   ]
+  },
+  "pul": {
+   "head": "Positive test, no pregnancy seen",
+   "pres": [
+    "t",
+    "**Bleeding** with or without pain",
+    "Viable, failing or ectopic"
+   ],
+   "inv": [
+    "w",
+    "**Repeat β-hCG in 48 h**",
+    "**Sac expected** above about 1500 (TVUS)"
+   ],
+   "tx": [
+    "warn",
+    "**Rises 53% or more:** likely viable, rescan",
+    "**Falls:** follow to under 5",
+    "**High, empty uterus:** ectopic"
+   ]
+  },
+  "ect": {
+   "head": "Outside the uterus, usually the tube",
+   "pres": [
+    "t",
+    "**Pain**, amenorrhea, bleeding",
+    "**Shoulder-tip pain**, unstable if ruptured",
+    "**Risk:** prior ectopic, tubal surgery, IUD"
+   ],
+   "inv": [
+    "w",
+    "**Empty uterus** with β-hCG above zone",
+    "**Adnexal mass**, ring of fire, free fluid"
+   ],
+   "tx": [
+    "bad",
+    "**Unstable:** surgery",
+    "**Stable, unruptured:** methotrexate",
+    "**No methotrexate:** β-hCG over 5000 or heart",
+    "**Small, β-hCG falling under 200:** expectant"
+   ]
+  }
+ }
+}

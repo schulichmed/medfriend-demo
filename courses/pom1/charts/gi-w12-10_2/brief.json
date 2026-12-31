@@ -1,0 +1,142 @@
+{
+ "cols": {
+  "hem": {
+   "head": "Red cells destroyed: unconjugated",
+   "clue": [
+    "t",
+    "**No urine bilirubin**",
+    "**Anemia, high reticulocytes**"
+   ],
+   "inv": [
+    "w",
+    "**Blood film**",
+    "**Coombs:** immune or not"
+   ],
+   "tx": [
+    "warn",
+    "**Coombs +:** Rh or ABO in newborn",
+    "**Coombs −:** spherocytosis, G6PD",
+    "**Coombs −:** thalassemia, sickle, drugs"
+   ]
+  },
+  "gil": {
+   "head": "Inherited: too little conjugating enzyme",
+   "clue": [
+    "t",
+    "**Isolated unconjugated** rise, well"
+   ],
+   "inv": [
+    "w",
+    "**Family history**",
+    "**Liver tests, genetics**"
+   ],
+   "tx": [
+    "ok",
+    "**Gilbert:** mild, some enzyme left",
+    "**Crigler-Najjar:** rare, severe"
+   ]
+  },
+  "neo": {
+   "head": "Newborn: most settle alone",
+   "clue": [
+    "t",
+    "**Physiologic:** after birth",
+    "**BreastFEEDING:** early, days 2-3",
+    "**BreastMILK:** late, days 6-14"
+   ],
+   "inv": [
+    "bad",
+    "**Plot** bilirubin on a nomogram",
+    "**> 340 rising fast:** kernicterus risk"
+   ],
+   "tx": [
+    "ok",
+    "**Phototherapy**",
+    "**Severe:** exchange transfusion",
+    "**> 2 weeks:** think biliary atresia"
+   ]
+  },
+  "dj": {
+   "head": "Inherited: conjugated, excretion fails",
+   "clue": [
+    "t",
+    "**Normal liver enzymes**"
+   ],
+   "inv": [
+    "w",
+    "**Family history, genetics**, histology"
+   ],
+   "tx": [
+    "w",
+    "**Dubin-Johnson:** black liver",
+    "**Dubin-Johnson:** gallbladder not seen",
+    "**Rotor:** normal liver, gallbladder seen"
+   ]
+  },
+  "ihc": {
+   "head": "Liver itself secretes too little bile",
+   "clue": [
+    "t",
+    "**Drugs:** OCP, steroids, warfarin",
+    "**Pregnant:** intense itch, 3rd trimester",
+    "**Child:** Alagille, PFIC"
+   ],
+   "inv": [
+    "w",
+    "**Image ducts** to exclude a block"
+   ],
+   "tx": [
+    "warn",
+    "**Pregnancy:** preterm birth, stillbirth"
+   ]
+  },
+  "obs": {
+   "head": "Bile ducts blocked: ALP and GGT up",
+   "clue": [
+    "t",
+    "**Pain + fever:** stones, cholangitis",
+    "**Painless + weight loss:** pancreas"
+   ],
+   "inv": [
+    "w",
+    "**First:** ultrasound of ducts",
+    "**MRCP:** diagnosis only",
+    "**ERCP:** diagnosis and treatment"
+   ],
+   "tx": [
+    "ok",
+    "**ERCP:** sphincterotomy, stone, stent",
+    "**ERCP fails:** PTC (proximal ducts)"
+   ]
+  },
+  "ba": {
+   "head": "Extrahepatic ducts fail to form",
+   "clue": [
+    "bad",
+    "**Jaundice past 2 weeks**",
+    "**Pale stool**, dark urine, big liver"
+   ],
+   "inv": [
+    "bad",
+    "**Total + direct bilirubin** now",
+    "**Direct > 20%:** refer"
+   ],
+   "tx": [
+    "bad",
+    "**Early Kasai** surgery",
+    "**Later:** liver transplant"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Unconjugated, normal retics**",
+   "**Cause:** slow conjugation"
+  ],
+  [
+   "t",
+   "**Conjugated:** check ALP and GGT"
+  ]
+ ]
+}

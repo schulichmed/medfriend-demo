@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{short}</title>
+<meta name="description" content="{desc}">
+<meta name="robots" content="noindex, nofollow">
+{favicon}
+
+{nocache}
+{theme}
+{fonts}
+<link rel="stylesheet" href="{base_css}">
+<link rel="stylesheet" href="{portal_css}">
+<link rel="stylesheet" href="{hub_css}">
+<style>
+:root{{{accent}}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<div class="hub-page">
+
+<main id="content" tabindex="-1">
+
+<div class="page-hero compact">
+<div class="hero-corner">{toggle}</div>
+<div class="hero-title">
+{mascot}
+<div class="hero-words">
+<h1>{short}.</h1>
+<p>{hero}</p>
+</div>
+</div>
+</div>
+
+<section class="hub-search" id="hub-search" data-index="search.json?v={searchv}" aria-label="Search the whole site">
+<label class="hs-label" for="hs-q">Search everything</label>
+<input type="search" id="hs-q" placeholder="Search notes, questions, charts, skills" autocomplete="off" spellcheck="false" title="Every word must appear. Press / to jump here, Escape to clear.">
+<div class="hs-filters" id="hs-filters" hidden></div>
+<p class="hs-count" id="hs-count" aria-live="polite"></p>
+<ol class="hs-results" id="hs-results"></ol>
+<button class="print-cta hs-more" id="hs-more" type="button" hidden>Show more</button>
+</section>
+<script defer src="{search_js}"></script>
+
+<div class="block-grid hub-grid">
+{cards}
+</div>
+
+{inside}
+<script defer src="{hub_js}"></script>
+
+</main>
+
+{footer}
+
+</div>
+
+</body>
+</html>

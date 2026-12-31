@@ -1,0 +1,108 @@
+{
+ "cols": {
+  "conf": {
+   "head": "Confirm and date the pregnancy",
+   "assess": [
+    "t",
+    "**Missed period**, or lighter spotting"
+   ],
+   "test": [
+    "w",
+    "**hCG** over 25 = pregnant",
+    "**Ultrasound:** yolk sac confirms"
+   ],
+   "act": [
+    "ok",
+    "**Due date:** Naegele, or early ultrasound",
+    "**IVF:** transfer date wins"
+   ]
+  },
+  "first": {
+   "head": "First visit, to 14 weeks",
+   "assess": [
+    "t",
+    "**GTPAL**, medicines, exposures",
+    "**Cramps or spotting**"
+   ],
+   "test": [
+    "w",
+    "**Blood:** CBC, group, rubella, HBV, HIV, syphilis",
+    "**Swabs and urine:** STIs, culture",
+    "**11-14 weeks:** genetic screen"
+   ],
+   "act": [
+    "ok",
+    "**Daily** prenatal vitamin: folic acid, iron"
+   ]
+  },
+  "second": {
+   "head": "14-28 weeks",
+   "assess": [
+    "t",
+    "**Fundus** at umbilicus by 20 weeks",
+    "**Frank red bleeding** or pain: assess"
+   ],
+   "test": [
+    "w",
+    "**Anatomy scan** 18-22 weeks"
+   ],
+   "act": [
+    "ok",
+    "**Tdap** 27-32 weeks, flu in season",
+    "**No live vaccines** until postpartum"
+   ]
+  },
+  "third": {
+   "head": "28 weeks to term",
+   "assess": [
+    "t",
+    "**Labour:** regular, stronger contractions",
+    "**Pain:** abruption, preeclampsia, HELLP"
+   ],
+   "test": [
+    "w",
+    "**Recheck** hemoglobin and ferritin"
+   ],
+   "act": [
+    "ok",
+    "**Anemia:** work up and give iron"
+   ]
+  },
+  "rhneg": {
+   "head": "Rh negative, not yet sensitized",
+   "assess": [
+    "t",
+    "**Fetal cells** can sensitize them"
+   ],
+   "test": [
+    "w",
+    "**Baby Rh type** at birth"
+   ],
+   "act": [
+    "ok",
+    "**RhIG** at 28-30 weeks",
+    "**Again** postpartum if baby Rh positive",
+    "**And** after bleeding or trauma"
+   ]
+  },
+  "ab": {
+   "head": "Antibody present: fetal anemia risk",
+   "assess": [
+    "t",
+    "**Source:** pregnancy, transfusion, drugs",
+    "**Screen** the partner"
+   ],
+   "test": [
+    "w",
+    "**Titre under 1/8:** repeat monthly",
+    "**1/8 or more:** MCA Doppler"
+   ],
+   "act": [
+    "bad",
+    "**Early severe anemia:** fetal transfusion",
+    "**After 34-35 weeks:** deliver",
+    "**Stable:** deliver at 37-38 weeks"
+   ]
+  }
+ }
+}

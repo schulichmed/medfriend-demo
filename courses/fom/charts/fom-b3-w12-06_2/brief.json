@@ -1,0 +1,72 @@
+{
+ "cols": {
+  "mg": {
+   "head": "Small M protein, no damage",
+   "clue": [
+    "t",
+    "**No symptoms**"
+   ],
+   "inv": [
+    "w",
+    "**Plasma cells < 10%**",
+    "**No CRAB**"
+   ],
+   "tx": [
+    "ok",
+    "**Monitor** 1-2 times a year"
+   ]
+  },
+  "sm": {
+   "head": "More plasma cells, no damage",
+   "clue": [
+    "t",
+    "**No symptoms**"
+   ],
+   "inv": [
+    "w",
+    "**Plasma cells 10%+**",
+    "**No CRAB**"
+   ],
+   "tx": [
+    "warn",
+    "**Follow** every 3-6 months"
+   ]
+  },
+  "mm": {
+   "head": "Myeloma with organ damage",
+   "clue": [
+    "t",
+    "**Bone pain**, fractures",
+    "**Anemia**, infections, kidney",
+    "**High calcium:** thirst, confusion"
+   ],
+   "inv": [
+    "w",
+    "**Electrophoresis**, light chains",
+    "**Skeletal survey**",
+    "**Marrow** clonal plasma cells"
+   ],
+   "tx": [
+    "bad",
+    "**Cord compression:** surgery, radiation",
+    "**High calcium:** fluids, bisphosphonate",
+    "**Anti-myeloma** therapy"
+   ]
+  },
+  "pc": {
+   "head": "Myeloma cells in the blood",
+   "clue": [
+    "t",
+    "**Symptomatic** myeloma"
+   ],
+   "inv": [
+    "w",
+    "**Plasma cells in blood**"
+   ],
+   "tx": [
+    "bad",
+    "**Emergency:** combination chemo"
+   ]
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "cols": {
+  "aff": {
+   "head": "Relative who had the cancer",
+   "test": [
+    "t",
+    "**Test first**: finds family mutation"
+   ]
+  },
+  "una": {
+   "head": "Healthy adult relative",
+   "test": [
+    "t",
+    "**Offer** only once mutation is confirmed",
+    "**Their choice** to test and share"
+   ]
+  },
+  "chi": {
+   "head": "A child in the family",
+   "test": [
+    "bad",
+    "**Do not test** for adult-onset disease"
+   ],
+   "tx": [
+    "w",
+    "**Why:** stigma, anxiety",
+    "'Vulnerable child' parenting"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "ok",
+   "**BRCA1/2:** surveil or preventive surgery",
+   "**Woman:** high-risk screen or mastectomy",
+   "**Ovaries out:** 35 (BRCA1), 40 (BRCA2)",
+   "**Man:** breast exam; from 45 DRE + PSA"
+  ]
+ ],
+ "pres": [
+  [
+   "t",
+   "**Refer if all:** cancer history, usable test",
+   "Changes care, **patient wants to know**"
+  ]
+ ]
+}

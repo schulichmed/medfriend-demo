@@ -1,0 +1,135 @@
+{
+ "cols": {
+  "pa": {
+   "head": "PALM: a structural lesion",
+   "clue": [
+    "t",
+    "**Mass or big uterus** on exam",
+    "Polyp, adenomyosis, fibroid, malignancy"
+   ],
+   "inv": [
+    "w",
+    "**Ultrasound**",
+    "**Pap, biopsy**"
+   ],
+   "tx": [
+    "ok",
+    "**Remove** the mass"
+   ]
+  },
+  "co": {
+   "head": "COEIN: no structural lesion",
+   "clue": [
+    "t",
+    "**Anovulation:** PCOS, thyroid, prolactin",
+    "**Bruising:** coagulopathy"
+   ],
+   "inv": [
+    "w",
+    "**CBC, INR, PTT**",
+    "**TSH, prolactin**, sex hormones"
+   ],
+   "tx": [
+    "ok",
+    "**Non-hormonal:** iron, TXA, ibuprofen",
+    "**Hormonal:** OCP, Depo, Mirena"
+   ]
+  },
+  "ad": {
+   "head": "Teens: immature hormone axis",
+   "clue": [
+    "t",
+    "**Von Willebrand** unmasked at menarche",
+    "Eating disorder, pregnancy"
+   ],
+   "inv": [
+    "w",
+    "**β-hCG**"
+   ],
+   "tx": [
+    "ok",
+    "**Mild:** iron, reassurance",
+    "**Moderate:** low-dose OCP",
+    "**Severe:** IV estrogen"
+   ]
+  },
+  "pe": {
+   "head": "Perimenopause: cancer more likely",
+   "clue": [
+    "t",
+    "**Can be severe:** ask about cycles"
+   ],
+   "inv": [
+    "bad",
+    "**Biopsy** the endometrium"
+   ],
+   "tx": [
+    "bad",
+    "**Unstable:** fluids, blood, IV Premarin",
+    "**Then** tamponade or operating room",
+    "**Stable:** hormones or TXA"
+   ]
+  },
+  "at": {
+   "head": "Commonest postmenopausal cause",
+   "clue": [
+    "t",
+    "**Thin, pale, dry** epithelium"
+   ],
+   "inv": [
+    "w",
+    "**Scant** atrophic tissue",
+    "**Diagnosis of exclusion**"
+   ],
+   "tx": [
+    "ok",
+    "**Local estrogen**, or HRT",
+    "**Not bothered:** nothing"
+   ]
+  },
+  "hy": {
+   "head": "Precursor of carcinoma",
+   "clue": [
+    "t",
+    "**Unopposed estrogen:** obesity, PCOS, HRT",
+    "**Tamoxifen**, granulosa tumour"
+   ],
+   "inv": [
+    "w",
+    "**Biopsy:** atypia or not"
+   ],
+   "tx": [
+    "ok",
+    "**No atypia:** progestin, rebiopsy 3 months",
+    "**Atypia:** hysterectomy"
+   ]
+  },
+  "ca": {
+   "head": "Commonest gynecologic cancer",
+   "clue": [
+    "t",
+    "**Type 1:** estrogen-driven, better prognosis",
+    "**Type 2:** serous, older, poorer",
+    "**Lynch:** often the first cancer"
+   ],
+   "inv": [
+    "w",
+    "**Biopsy:** adenocarcinoma",
+    "**Test** mismatch repair"
+   ],
+   "tx": [
+    "bad",
+    "**Hysterectomy**, tubes, ovaries",
+    "**Stage** decides radiation or chemo"
+   ]
+  }
+ },
+ "pres": [
+  [
+   "t",
+   "**Speculum exam**, then vaginal ultrasound",
+   "**Biopsy** if over 5 mm or recurrent bleeding",
+   "**Focal lesion:** hysteroscopy or saline scan"
+  ]
+ ]
+}

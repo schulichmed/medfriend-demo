@@ -1,0 +1,92 @@
+{
+ "cols": {
+  "nv": {
+   "head": "IE on the patient's own valve",
+   "clue": [
+    "t",
+    "**Subacute:** fever, sweats, weight loss",
+    "**New regurgitant** murmur, emboli",
+    "**Acute:** fulminant sepsis"
+   ],
+   "org": [
+    "w",
+    "**Streps** (viridans), S. aureus",
+    "Enterococci, HACEK",
+    "**IV drugs:** S. aureus, tricuspid"
+   ],
+   "inv": [
+    "t",
+    "**TTE** first",
+    "**Negative but suspicious:** TEE"
+   ],
+   "tx": [
+    "ok",
+    "**Vancomycin + cefepime** IV",
+    "4–6 weeks"
+   ]
+  },
+  "pv": {
+   "head": "IE on a prosthetic valve or device",
+   "clue": [
+    "t",
+    "**Fever after valve surgery** = IE",
+    "Murmur or bacteremia may be absent"
+   ],
+   "org": [
+    "w",
+    "**< 60 days:** CoNS, then S. aureus",
+    "**> 60 days:** strep, then S. aureus"
+   ],
+   "inv": [
+    "t",
+    "**Low threshold for TEE**",
+    "**Finds:** abscess, perforation, fistula"
+   ],
+   "tx": [
+    "ok",
+    "**Vancomycin + cefepime** IV",
+    "**At least 6 weeks**"
+   ]
+  },
+  "cn": {
+   "head": "IE with sterile routine cultures",
+   "clue": [
+    "t",
+    "IE picture, **negative cultures**"
+   ],
+   "org": [
+    "w",
+    "**Coxiella** (Q fever), Bartonella",
+    "Brucella, Legionella, T. whipplei",
+    "**Coxiella IgG > 1:800:** major criterion"
+   ],
+   "inv": [
+    "t",
+    "TTE, then TEE"
+   ],
+   "tx": [
+    "ok",
+    "**Vancomycin + ceftriaxone**",
+    "plus gentamicin or doxycycline",
+    "4–6 weeks"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "bad",
+   "**Early surgery:** HF, abscess, block",
+   "**or** persistent or resistant infection",
+   "**Consider:** mobile vegetation > 10 mm",
+   "**Stroke or bleed:** delay at least 4 weeks"
+  ]
+ ],
+ "pres": [
+  [
+   "t",
+   "**Definite:** 2 major, 1 + 3 minor, 5 minor",
+   "**Major:** 2 cultures, echo lesion, Coxiella",
+   "**Minor:** risk, fever, emboli, immune signs"
+  ]
+ ]
+}

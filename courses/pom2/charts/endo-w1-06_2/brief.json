@@ -1,0 +1,134 @@
+{
+ "cols": {
+  "dka": {
+   "head": "No insulin: ketones and acid, type 1",
+   "pres": [
+    "t",
+    "**Hours:** vomiting, abdominal pain",
+    "**Kussmaul** breathing, acetone breath"
+   ],
+   "inv": [
+    "t",
+    "**pH** 7.3 or less, **bicarbonate** under 18",
+    "**Ketones**, anion gap over 12",
+    "**K⁺** normal or low, body store empty"
+   ],
+   "tx": [
+    "bad",
+    "**Saline** first",
+    "**IV insulin**, add dextrose at 12-14",
+    "**Watch potassium**"
+   ]
+  },
+  "hhs": {
+   "head": "Very high glucose, no ketosis, type 2",
+   "pres": [
+    "t",
+    "**Days:** lethargy to obtundation",
+    "**No** vomiting, pain or Kussmaul"
+   ],
+   "inv": [
+    "t",
+    "**Glucose** over 30, **osmolality** over 320",
+    "**pH** over 7.3, ketones none or trace"
+   ],
+   "tx": [
+    "ok",
+    "**Same steps as DKA**, more fluid",
+    "**Older:** watch for heart failure"
+   ]
+  },
+  "hypo": {
+   "head": "Low glucose from tight insulin control",
+   "pres": [
+    "t",
+    "**Early:** shaky, sweaty, hungry",
+    "**Late:** confused, seizures, coma"
+   ],
+   "inv": [
+    "w",
+    "**Cause:** exercise, skipped meal"
+   ],
+   "tx": [
+    "bad",
+    "**Awake:** 15 g fast sugar",
+    "**Severe:** glucagon or IV dextrose"
+   ]
+  },
+  "ret": {
+   "head": "Retinal small vessel damage",
+   "pres": [
+    "t",
+    "**Background:** dots, microaneurysms",
+    "**Proliferative:** new vessels, bleeding"
+   ],
+   "inv": [
+    "w",
+    "**Eye exam** every year"
+   ],
+   "tx": [
+    "bad",
+    "**Early:** control glucose",
+    "**Proliferative or bleed:** urgent laser"
+   ]
+  },
+  "neph": {
+   "head": "Kidney small vessel damage",
+   "pres": [
+    "t",
+    "**Silent:** albumin leaks first"
+   ],
+   "inv": [
+    "w",
+    "**Kidney function** every 3 months"
+   ],
+   "tx": [
+    "ok",
+    "**ACE inhibitor or ARB**, even if BP normal",
+    "**SGLT2 inhibitor**"
+   ]
+  },
+  "neur": {
+   "head": "Nerve damage, longest nerves first",
+   "pres": [
+    "t",
+    "**Numb, burning feet**, glove and stocking",
+    "**Autonomic:** gastroparesis, ED"
+   ],
+   "inv": [
+    "w",
+    "**Foot exam** every visit"
+   ],
+   "tx": [
+    "warn",
+    "**Minor:** chiropodist",
+    "**Major:** specialized foot clinic"
+   ]
+  },
+  "mac": {
+   "head": "Atherosclerosis: heart, brain, legs",
+   "pres": [
+    "t",
+    "**Chest pain**, calf pain on walking",
+    "**Stroke** or TIA"
+   ],
+   "inv": [
+    "w",
+    "**BP** 130/80 or less",
+    "**LDL** under 2.0"
+   ],
+   "tx": [
+    "ok",
+    "**Stop smoking**, exercise",
+    "**Statin:** 40+, long diabetes, or CAD",
+    "**ACE inhibitor or ARB** if high risk"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Acidosis:** DKA. **None:** HHS"
+  ]
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "cols": {
+  "scr": {
+   "head": "Testing men without symptoms",
+   "who": [
+    "t",
+    "**50-69** by choice, 45 if family history",
+    "**Not** 40-50, over 70, under 10 y to live"
+   ],
+   "inv": [
+    "w",
+    "**PSA + rectal exam**, no clear cut-off",
+    "**PSA over 10:** 45-60% have cancer"
+   ],
+   "tx": [
+    "ok",
+    "**PSA under 1:** repeat in 4 years",
+    "**1-3:** repeat in 2 years",
+    "**Over 3:** test often, discuss biopsy"
+   ]
+  },
+  "low": {
+   "head": "Low-risk, slow cancer",
+   "who": [
+    "t",
+    "**Gleason 6 or less**"
+   ],
+   "inv": [
+    "w",
+    "**PSA, rectal exam**, repeat biopsies"
+   ],
+   "tx": [
+    "ok",
+    "**Active surveillance**",
+    "**Treat** if PSA, exam or grade worsens"
+   ]
+  },
+  "loc": {
+   "head": "Confined to the gland: curable",
+   "who": [
+    "t",
+    "**Over 10 years** life expectancy"
+   ],
+   "inv": [
+    "w",
+    "**Surgery or radiation:** similar results"
+   ],
+   "tx": [
+    "ok",
+    "**Radical prostatectomy**",
+    "**Or radiation:** brachy or external",
+    "**Then** a rising PSA = back"
+   ]
+  },
+  "adv": {
+   "head": "Spread beyond the gland",
+   "who": [
+    "t",
+    "**PSA over 50**, felt on exam, scan"
+   ],
+   "inv": [
+    "w",
+    "**Gleason 8-10:** often multimodal"
+   ],
+   "tx": [
+    "warn",
+    "**Androgen deprivation** first",
+    "**Docetaxel**, abiraterone, enzalutamide"
+   ]
+  }
+ }
+}

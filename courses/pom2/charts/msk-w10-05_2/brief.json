@@ -1,0 +1,146 @@
+{
+ "cols": {
+  "all": {
+   "head": "Skin intact: reduce, hold, rehab",
+   "pres": [
+    "t",
+    "**First:** resuscitate, bones bleed"
+   ],
+   "inv": [
+    "w",
+    "**Reduction chosen by:** site, displacement",
+    "Fitness for surgery"
+   ],
+   "tx": [
+    "ok",
+    "**Reduce:** closed or open",
+    "**Hold:** cast, fixator or ORIF",
+    "**Re-X-ray**, then move early"
+   ]
+  },
+  "open": {
+   "head": "Bone communicates through the skin",
+   "pres": [
+    "t",
+    "**Any wound**, even distant, is open"
+   ],
+   "inv": [
+    "w",
+    "**More energy:** contamination, non-union"
+   ],
+   "tx": [
+    "bad",
+    "**Early IV cefazolin + tetanus**",
+    "Splint, debride, stabilise early",
+    "**Close early:** direct or flap"
+   ]
+  },
+  "cs": {
+   "head": "Rising pressure in a closed compartment",
+   "pres": [
+    "bad",
+    "**Pain out of proportion**",
+    "**Pain on passive stretch**",
+    "Pulse loss means it was missed"
+   ],
+   "inv": [
+    "w",
+    "**Clinical** diagnosis",
+    "**Unsure:** diastolic minus compartment < 20",
+    "Or pressure over 30 mmHg"
+   ],
+   "tx": [
+    "bad",
+    "**Urgent ortho**, remove casts",
+    "**Fasciotomy**"
+   ]
+  },
+  "vte": {
+   "head": "Clot after trauma",
+   "pres": [
+    "t",
+    "**Multiple injuries**",
+    "**Leg or pelvic** fracture",
+    "Long surgery or wait"
+   ],
+   "inv": [
+    "w",
+    "Choose prevention by bleeding risk"
+   ],
+   "tx": [
+    "ok",
+    "**Compression**, ASA or LMW heparin",
+    "**IVC filter:** stops emboli, not clot"
+   ]
+  },
+  "nu": {
+   "head": "Healing too slow, or in poor position",
+   "pres": [
+    "t",
+    "**Atrophic:** poor biology",
+    "**Hypertrophic:** unstable",
+    "**Infected**"
+   ],
+   "inv": [
+    "w",
+    "**Malunion:** check every plane"
+   ],
+   "tx": [
+    "ok",
+    "**Non-union:** stabilise, fix biology",
+    "Clear infection",
+    "**Malunion hurting function:** osteotomy"
+   ]
+  },
+  "avn": {
+   "head": "Bone dies from lost blood supply",
+   "pres": [
+    "t",
+    "**Pain:** femoral head, talus, scaphoid"
+   ],
+   "inv": [
+    "w",
+    "**Retrograde** blood supply at risk"
+   ],
+   "tx": [
+    "ok",
+    "**Surgery**"
+   ]
+  },
+  "pta": {
+   "head": "Arthritis after a fracture near a joint",
+   "pres": [
+    "t",
+    "**Worse weight-bearing**, less motion"
+   ],
+   "inv": [
+    "w",
+    "**Ankle** most often",
+    "Uncommon at hip and knee"
+   ],
+   "tx": [
+    "ok",
+    "**Analgesia and physio**",
+    "**Surgery** last"
+   ]
+  },
+  "ho": {
+   "head": "Bone forming in soft tissue",
+   "pres": [
+    "t",
+    "**Stiff** hip, knee or elbow",
+    "**Risk:** head injury, burns"
+   ],
+   "inv": [
+    "w",
+    "**Early:** bone scan",
+    "X-ray and CT are negative early"
+   ],
+   "tx": [
+    "ok",
+    "**Settle inflammation**",
+    "**Excise** once mature"
+   ]
+  }
+ }
+}

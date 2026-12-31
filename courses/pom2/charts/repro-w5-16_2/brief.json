@@ -1,0 +1,73 @@
+{
+ "cols": {
+  "des": {
+   "head": "Phase 1: interest in sex",
+   "ask": [
+    "t",
+    "**Change in desire** or frequency?"
+   ],
+   "norm": [
+    "w",
+    "**Promotes:** dopamine, oxytocin",
+    "**Inhibits:** prolactin, serotonin, GABA"
+   ],
+   "sex": [
+    "t",
+    "**Women:** arousal can trigger desire",
+    "**Both:** turn-ons shaped by culture"
+   ]
+  },
+  "aro": {
+   "head": "Excitement and plateau",
+   "ask": [
+    "t",
+    "**Lubrication** trouble?",
+    "**Erection** trouble?"
+   ],
+   "norm": [
+    "w",
+    "**Vasocongestion:** nitric oxide",
+    "**Up:** muscle tension, HR, BP"
+   ],
+   "sex": [
+    "t",
+    "**Women:** genital may not match felt arousal",
+    "**Men:** erection, testes elevate"
+   ]
+  },
+  "org": {
+   "head": "Orgasm and resolution",
+   "ask": [
+    "t",
+    "**Trouble** reaching orgasm?",
+    "**Men:** premature ejaculation is common"
+   ],
+   "norm": [
+    "w",
+    "**Cerebral:** can persist after cord injury"
+   ],
+   "sex": [
+    "t",
+    "**Women:** no refractory period",
+    "**Men:** refractory period"
+   ]
+  },
+  "oth": {
+   "head": "Pain or illness, not a phase",
+   "ask": [
+    "t",
+    "**Pain** with intercourse?",
+    "**Illness** affecting sex life?"
+   ],
+   "norm": [
+    "w",
+    "**Their answer** guides the information given"
+   ],
+   "sex": [
+    "t",
+    "**Women:** pain, body image, coercion",
+    "**Men:** shame, book a longer visit"
+   ]
+  }
+ }
+}

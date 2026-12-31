@@ -1,0 +1,163 @@
+{
+ "style": "tree",
+ "cols": {
+  "mife": {
+   "head": "First-line pills to end a pregnancy",
+   "cand": [
+    "ok",
+    "**Up to 70 days**",
+    "Can follow up and accepts surgery if it fails"
+   ],
+   "how": [
+    "w",
+    "**Mifepristone** 200 mg oral or buccal",
+    "**Then misoprostol** 800 mcg, 24-48 h later"
+   ],
+   "fu": [
+    "warn",
+    "**Complete:** β-hCG falls 80% by days 7-14",
+    "**Plateau:** repeat misoprostol, then surgery"
+   ],
+   "risk": [
+    "warn",
+    "**Heavy bleeding**, cramps, GI upset",
+    "**Fails** in up to 5%"
+   ]
+  },
+  "mtx": {
+   "head": "Off-label pills, stops the trophoblast",
+   "cand": [
+    "ok",
+    "**Up to 49 days** only",
+    "Slower and less effective than mifepristone"
+   ],
+   "how": [
+    "w",
+    "**Methotrexate** 50 mg/m² IM, day 1",
+    "**Then misoprostol** vaginally, days 5-7"
+   ],
+   "fu": [
+    "warn",
+    "**β-hCG** day 8, then 1 week later",
+    "**Plateau:** surgery"
+   ],
+   "risk": [
+    "bad",
+    "**Teratogenic:** must be completed"
+   ]
+  },
+  "mva": {
+   "head": "Office suction under local anaesthetic",
+   "cand": [
+    "ok",
+    "**Up to 10 weeks**",
+    "Can tolerate local anaesthetic and exam"
+   ],
+   "how": [
+    "w",
+    "**Paracervical block** with 1% lidocaine",
+    "Dilate, then manual vacuum aspirator"
+   ],
+   "fu": [
+    "ok",
+    "**Same day:** see villi or sac",
+    "**Or** ultrasound shows empty uterus"
+   ],
+   "risk": [
+    "bad",
+    "**Not for:** local anaesthetic contraindicated",
+    "**Not for:** hard to examine or non-compliant"
+   ]
+  },
+  "dc": {
+   "head": "Suction curettage under conscious sedation",
+   "cand": [
+    "ok",
+    "**Under 14 weeks**",
+    "Wants sedation, not just a local"
+   ],
+   "how": [
+    "w",
+    "**Ripen cervix:** misoprostol or dilator",
+    "Hegar dilators, then suction curettage"
+   ],
+   "fu": [
+    "ok",
+    "**Complete at the procedure** (99%)",
+    "No follow-up required"
+   ],
+   "risk": [
+    "warn",
+    "**Vasovagal**, perforation, hemorrhage",
+    "**Hematometra:** re-evacuate now",
+    "**Asherman** syndrome (adhesions)"
+   ]
+  },
+  "de": {
+   "head": "Surgical, first choice in 2nd trimester",
+   "cand": [
+    "ok",
+    "**Most 2nd-trimester** abortions",
+    "**Fewer complications** than induction"
+   ],
+   "how": [
+    "w",
+    "**Ripen cervix**, optional feticide",
+    "Evacuate under general anaesthetic"
+   ],
+   "fu": [
+    "ok",
+    "**Complete at the procedure** (99%)",
+    "No follow-up required"
+   ],
+   "risk": [
+    "warn",
+    "**Anaesthetic** risk, perforation",
+    "Hemorrhage, infection, incomplete"
+   ]
+  },
+  "ind": {
+   "head": "Medical labour in the 2nd trimester",
+   "cand": [
+    "ok",
+    "**Genetic terminations**",
+    "The alternative to D&E"
+   ],
+   "how": [
+    "w",
+    "**Feticide:** intracardiac KCl or digoxin",
+    "**Misoprostol** induces labour"
+   ],
+   "fu": [
+    "warn",
+    "**Check** the placenta is complete",
+    "**Retained placenta:** D&C"
+   ],
+   "risk": [
+    "warn",
+    "**Long** procedure",
+    "Hemorrhage, retained placenta"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Medical:** at home, 95-99% success",
+   "Needs follow-up"
+  ],
+  [
+   "t",
+   "**Surgical:** one visit, 99% success",
+   "Follow-up not required"
+  ],
+  [
+   "t",
+   "**Surgical:** general anaesthetic"
+  ],
+  [
+   "t",
+   "**Medical:** a long labour"
+  ]
+ ]
+}

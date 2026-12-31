@@ -1,0 +1,98 @@
+{
+ "cols": {
+  "cel": {
+   "head": "Superficial skin infection",
+   "clue": [
+    "t",
+    "**Dorsal** hand, irregular margins"
+   ],
+   "inv": [
+    "w",
+    "**Clinical:** no pus"
+   ],
+   "tx": [
+    "ok",
+    "**Antibiotics**, rest, elevation"
+   ]
+  },
+  "deep": {
+   "head": "Pus in a closed space of the hand",
+   "clue": [
+    "t",
+    "**Nail:** paronychia. **Pulp:** felon",
+    "**Tendon sheath:** Kanavel's 4 signs",
+    "**Cat:** Pasteurella. **Human:** Eikenella"
+   ],
+   "inv": [
+    "t",
+    "**Gram and culture** of pus"
+   ],
+   "tx": [
+    "bad",
+    "**Incise and drain**",
+    "**Antibiotics**, broad for bites"
+   ]
+  },
+  "oth": {
+   "head": "Unusual joint bug: ask about exposure",
+   "clue": [
+    "t",
+    "**Sex partners:** gonococcus",
+    "**Ticks:** Lyme. **Travel:** TB",
+    "**Many joints:** think endocarditis"
+   ],
+   "inv": [
+    "t",
+    "**Joint Gram and culture**",
+    "**Gonococcus:** NAAT, blood culture",
+    "**Lyme:** serology. **TB:** acid-fast"
+   ],
+   "tx": [
+    "ok",
+    "**Gonococcal:** ceftriaxone",
+    "**Lyme:** IV ceftriaxone",
+    "**TB:** RIPE"
+   ]
+  },
+  "om": {
+   "head": "Bone infection",
+   "clue": [
+    "t",
+    "**Severe back pain**, often afebrile",
+    "People who inject drugs",
+    "**Check** strength, reflexes, anal tone"
+   ],
+   "inv": [
+    "t",
+    "**Blood cultures**, ±biopsy",
+    "**MRI** most sensitive"
+   ],
+   "tx": [
+    "ok",
+    "**IV vancomycin + ceftriaxone**",
+    "**Vertebral:** 6 weeks",
+    "**Cord or epidural abscess:** neurosurgery"
+   ]
+  },
+  "dfi": {
+   "head": "Infected diabetic foot ulcer",
+   "clue": [
+    "t",
+    "A wound is **not always infected**",
+    "**Moderate:** over 2 cm or deeper",
+    "**Severe:** systemic response"
+   ],
+   "inv": [
+    "w",
+    "**Deep specimen**, not surface swab",
+    "**X-ray then MRI** for bone"
+   ],
+   "tx": [
+    "ok",
+    "**Mild:** cefazolin",
+    "**Chronic:** amoxicillin-clavulanate",
+    "**Severe:** pip-tazo ± vancomycin"
+   ]
+  }
+ }
+}

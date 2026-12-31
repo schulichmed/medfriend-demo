@@ -1,0 +1,80 @@
+{
+ "cols": {
+  "ph": {
+   "head": "Sore throat, mostly viral",
+   "pres": [
+    "t",
+    "**Viral:** no exudate, painless nodes",
+    "**Strep A:** exudate, painful nodes",
+    "**Unvaccinated, grey membrane:** diphtheria"
+   ],
+   "tx": [
+    "ok",
+    "**Test** for strep",
+    "**Strep A:** penicillin (prevents rheumatic fever)",
+    "**Recurrent:** tonsillectomy"
+   ]
+  },
+  "pt": {
+   "head": "Pus beside the tonsil",
+   "pres": [
+    "t",
+    "**Uvula pushed** to the other side",
+    "**Large red tonsil** with exudate",
+    "**Trismus, stiff neck:** deep space"
+   ],
+   "tx": [
+    "bad",
+    "**Incision and drainage**",
+    "**Amoxicillin-clavulanate**",
+    "**Recurrent:** tonsillectomy"
+   ]
+  },
+  "dn": {
+   "head": "Spread from teeth, tonsil, gland, ear",
+   "pres": [
+    "t",
+    "**Trismus** + reduced neck movement",
+    "**Fever**, progressive symptoms",
+    "**Protect the airway**"
+   ],
+   "tx": [
+    "bad",
+    "**CT**, then drain ± steroids",
+    "**Ceftriaxone + metronidazole**",
+    "**MRSA risk:** add vancomycin",
+    "**Immunocompromised:** add pip-tazo"
+   ]
+  },
+  "le": {
+   "head": "Infected clot in the internal jugular vein",
+   "pres": [
+    "t",
+    "**Pharyngitis, then 1 week** later rigors",
+    "**Firm neck** along jugular vein",
+    "**Fusobacterium necrophorum**"
+   ],
+   "tx": [
+    "bad",
+    "**CT with contrast**",
+    "**Ceftriaxone + metronidazole**",
+    "**Anticoagulate**, drain abscesses",
+    "**Watch:** septic emboli to lungs"
+   ]
+  },
+  "mu": {
+   "head": "Invasive fungus, very high mortality",
+   "pres": [
+    "t",
+    "**DKA**, immunocompromise, deferoxamine",
+    "**Necrotic palate**",
+    "**Rapid** sinus pain, fever, headache"
+   ],
+   "tx": [
+    "bad",
+    "**Surgical debridement**",
+    "**IV liposomal amphotericin B**"
+   ]
+  }
+ }
+}

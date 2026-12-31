@@ -1,0 +1,83 @@
+{
+ "cols": {
+  "neg": {
+   "head": "No high-risk HPV: very low risk",
+   "first": [
+    "ok",
+    "**Rescreen in 5 years**",
+    "No cytology, no colposcopy"
+   ],
+   "then": [
+    "w",
+    "**In 5 years:** primary HPV test again"
+   ]
+  },
+  "low": {
+   "head": "Other high-risk HPV, normal or low-grade cells",
+   "first": [
+    "w",
+    "**Repeat HPV in 1 year**",
+    "**Under-screened:** consider colposcopy now"
+   ],
+   "then": [
+    "w",
+    "**Negative:** screen in 5 years",
+    "**Any HPV positive:** colposcopy",
+    "**High-grade cytology:** colposcopy"
+   ]
+  },
+  "high": {
+   "head": "Possible precancer on reflex cytology",
+   "first": [
+    "bad",
+    "**Colposcopy** referral",
+    "HSIL, ASC-H, AGC or AIS"
+   ],
+   "then": [
+    "ok",
+    "**Treat** precancer before it becomes cancer"
+   ]
+  },
+  "h16": {
+   "head": "Most oncogenic types",
+   "first": [
+    "bad",
+    "**Colposcopy whatever** the cytology",
+    "**Provider sample:** reflex cytology first",
+    "**Self-collected:** straight to colposcopy"
+   ],
+   "then": [
+    "bad",
+    "**Refer** to colposcopy"
+   ]
+  },
+  "vac": {
+   "head": "Prevention, best at age 11-12",
+   "first": [
+    "ok",
+    "**Gardasil 9**",
+    "**Age 9-20:** 1 dose; 21 and older: 2",
+    "**Immunocompromised:** 3 doses"
+   ],
+   "then": [
+    "warn",
+    "**Still screen** from about 25"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**HPV negative**"
+  ],
+  [
+   "t",
+   "**Other high-risk HPV:** reflex cytology",
+   "**Self-collected:** provider Pap needed"
+  ],
+  [
+   "t",
+   "**HPV 16 or 18 positive**"
+  ]
+ ]
+}

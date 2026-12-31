@@ -1,0 +1,73 @@
+{
+ "cols": {
+  "abr": {
+   "head": "Placenta separates early",
+   "pres": [
+    "t",
+    "**Painful** bleeding, tender rigid uterus",
+    "**Concealed:** pain, no bleed",
+    "**Risks:** hypertension, trauma, cocaine"
+   ],
+   "inv": [
+    "w",
+    "**Diagnosis of exclusion**",
+    "**Trauma or distress:** Kleihauer-Betke"
+   ],
+   "tx": [
+    "warn",
+    "**Can trigger** labour or ruptured membranes",
+    "**Deliver or wait** by gestation"
+   ]
+  },
+  "prv": {
+   "head": "Placenta over or near the internal os",
+   "pres": [
+    "t",
+    "**Painless** bleeding",
+    "**Sentinel bleed** at 26–28 weeks"
+   ],
+   "inv": [
+    "w",
+    "**Ultrasound:** placenta to the os",
+    "**Cervical change** can start severe bleed"
+   ],
+   "tx": [
+    "bad",
+    "**Severe bleed:** transfuse",
+    "**Complete:** cesarean",
+    "**Marginal > 1 cm:** vaginal in select cases"
+   ]
+  },
+  "acc": {
+   "head": "Placenta invades the uterine wall",
+   "pres": [
+    "t",
+    "**Bleeding** the uterus cannot control"
+   ],
+   "inv": [
+    "t",
+    "**Ask:** prior cesarean or uterine surgery"
+   ],
+   "tx": [
+    "bad",
+    "**Hysterectomy** unless very focal"
+   ]
+  },
+  "vas": {
+   "head": "Unprotected fetal vessels over the cervix",
+   "pres": [
+    "t",
+    "**Small bleed**, fetal distress",
+    "**Cord** velamentous, or extra lobe"
+   ],
+   "inv": [
+    "t",
+    "**Apt test:** fetal blood in vaginal bleed"
+   ],
+   "tx": [
+    "warn",
+    "**Fetal status** drives delivery"
+   ]
+  }
+ }
+}

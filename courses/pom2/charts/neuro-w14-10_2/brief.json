@@ -1,0 +1,93 @@
+{
+ "cols": {
+  "edh": {
+   "head": "Epidural: middle meningeal artery",
+   "pres": [
+    "t",
+    "**Lucid interval**, then coma",
+    "**Blown pupil** same side",
+    "**Weakness** opposite side"
+   ],
+   "inv": [
+    "w",
+    "**CT:** lens (convex)"
+   ],
+   "tx": [
+    "ok",
+    "**Early burr hole** decompression",
+    "**Outlook** predictably good"
+   ]
+  },
+  "sdh": {
+   "head": "Acute subdural: bridging veins",
+   "pres": [
+    "t",
+    "**Falling consciousness**",
+    "**Acceleration** injury, e.g. rollover"
+   ],
+   "inv": [
+    "w",
+    "**CT:** crescent (concave)"
+   ],
+   "tx": [
+    "warn",
+    "**Evacuate**",
+    "**Outlook:** depends on brain injury"
+   ]
+  },
+  "sah": {
+   "head": "Subarachnoid: ruptured aneurysm",
+   "pres": [
+    "t",
+    "**Explosive headache** like no other",
+    "**Stiff neck**, vomiting"
+   ],
+   "inv": [
+    "w",
+    "**CT** blood in subarachnoid space",
+    "**LP:** blood in CSF"
+   ],
+   "tx": [
+    "bad",
+    "**Early aneurysm repair**",
+    "**Prevents** the next bleed"
+   ]
+  },
+  "tum": {
+   "head": "Tumour with vasogenic edema",
+   "pres": [
+    "t",
+    "**Weeks** of progressive deficit",
+    "**Then rapid** fall in consciousness"
+   ],
+   "inv": [
+    "w",
+    "**Mass** with edema"
+   ],
+   "tx": [
+    "ok",
+    "**Dexamethasone** for edema",
+    "**Mannitol** shrinks intact brain",
+    "**Resect** once stable"
+   ]
+  },
+  "hyd": {
+   "head": "Hydrocephalus: trapped CSF",
+   "pres": [
+    "t",
+    "**Not rousable**",
+    "**Dysconjugate gaze**"
+   ],
+   "inv": [
+    "w",
+    "**Enlarged ventricles**"
+   ],
+   "tx": [
+    "bad",
+    "**External ventricular drain** now",
+    "**Shunt** long term",
+    "**Treat the cause**"
+   ]
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "cols": {
+  "dim": {
+   "head": "One red reflex dimmer",
+   "pres": [
+    "t",
+    "**One reflex dimmer** or opacity"
+   ],
+   "inv": [
+    "w",
+    "**Refractive error** or opacity",
+    "**Cataract**, keratoconus, bleed"
+   ],
+   "tx": [
+    "warn",
+    "**Timely referral:** amblyopia risk"
+   ]
+  },
+  "bright": {
+   "head": "One red reflex brighter",
+   "pres": [
+    "t",
+    "**One reflex brighter**",
+    "**Pupil** looks larger"
+   ],
+   "inv": [
+    "w",
+    "**Strabismus:** bright eye is turned"
+   ],
+   "tx": [
+    "warn",
+    "**Refer:** amblyopia risk"
+   ]
+  },
+  "white": {
+   "head": "White reflex (leukocoria)",
+   "pres": [
+    "t",
+    "**White** pupillary reflex"
+   ],
+   "inv": [
+    "bad",
+    "**Retinoblastoma** first",
+    "**Then:** cataract, prematurity"
+   ],
+   "tx": [
+    "bad",
+    "**Immediate referral**",
+    "**Ask:** family history, old photos"
+   ]
+  },
+  "con": {
+   "head": "Concomitant: same angle everywhere",
+   "pres": [
+    "t",
+    "**Same angle** in every gaze",
+    "**Childhood** onset"
+   ],
+   "inv": [
+    "w",
+    "**Eso** in, **exo** out",
+    "**Hyper** up, **hypo** down"
+   ],
+   "tx": [
+    "warn",
+    "**Refer:** constant at any age",
+    "**Or** occasional past 3-4 months",
+    "**Patch, glasses**, surgery"
+   ]
+  },
+  "inc": {
+   "head": "Incomitant: nerve or muscle problem",
+   "pres": [
+    "t",
+    "**Angle changes** with gaze"
+   ],
+   "inv": [
+    "w",
+    "**CN 3, 4, 6** palsy",
+    "**Blowout fracture**, thyroid eye"
+   ],
+   "tx": [
+    "warn",
+    "**Refer** to ophthalmology"
+   ]
+  },
+  "amb": {
+   "head": "Amblyopia: low acuity, no disease",
+   "pres": [
+    "t",
+    "**Test each eye**",
+    "**Fusses** when good eye covered"
+   ],
+   "inv": [
+    "w",
+    "**Strabismus**",
+    "**Unequal refraction**",
+    "**Deprivation:** cataract, ptosis"
+   ],
+   "tx": [
+    "bad",
+    "**Immediate referral**",
+    "**Patch the good eye**",
+    "**Fix:** glasses or surgery"
+   ]
+  }
+ }
+}

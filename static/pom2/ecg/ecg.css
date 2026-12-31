@@ -1,0 +1,89 @@
+/* The ECG page. The tiles, categories, tally and reading order are the imaging page's own (xray.css,
+   .xr), loaded before this; here are the animation (.arr) and what only the ECGs need (.ecg). The animation is adapted from ECGpedia's
+   "Arrhythmias: how the impulse travels" (Cardionetworks Foundation, CC BY-NC-SA 3.0). */
+.arr{--arr-ink:var(--text);--arr-mute:var(--muted);--arr-line:var(--border);--arr-chip:var(--surface);
+  margin:0 0 28px;padding:18px 18px 14px;border:1px solid var(--border);border-radius:var(--radius-lg,14px);
+  background:var(--card-bg);color:var(--arr-ink);font:16px/1.45 "Source Sans 3",system-ui,sans-serif}
+.arr *{box-sizing:border-box}
+.arr button{font:inherit}
+.arr .arr-head{margin:0 0 12px}
+.arr .arr-head h2{font:800 clamp(22px,3vw,28px)/1.1 Archivo,system-ui,sans-serif;margin:0}
+.arr .arr-head p{margin:6px 0 0;color:var(--arr-mute);max-width:62ch}
+.arr .arr-choices{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 12px}
+.arr .grp{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.arr .lab{font-size:13px;font-weight:600;color:var(--arr-mute);text-transform:uppercase;letter-spacing:.03em;margin-right:2px}
+.arr .chip{min-height:36px;padding:5px 12px;border:1px solid var(--arr-line);border-radius:999px;background:var(--arr-chip);
+  color:var(--arr-ink);font-size:14.5px;font-weight:600;cursor:pointer}
+.arr .chip:hover{border-color:var(--q-accent)}
+.arr .chip[aria-checked=true]{background:var(--q-accent);border-color:var(--q-accent);color:#fff}
+.arr .chip:focus-visible,.arr .arr-primary:focus-visible,.arr .arr-bigplay:focus-visible,.arr canvas:focus-visible{outline:3px solid var(--q-accent);outline-offset:2px}
+.arr .arr-top{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);grid-template-areas:'heart info' 'strip strip' 'bar bar';column-gap:18px}
+.arr .arr-heartbox{position:relative;grid-area:heart;max-width:400px}
+.arr .arr-svg{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}
+.arr .arr-bigplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:86px;height:86px;border-radius:50%;border:0;
+  background:color-mix(in srgb,var(--q-accent) 90%,transparent);cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+.arr .arr-bigplay::after{content:"";position:absolute;left:33px;top:24px;border-style:solid;border-width:19px 0 19px 30px;border-color:transparent transparent transparent #fff}
+.arr .arr-info{grid-area:info;min-width:0;padding:4px 0 0}
+.arr .arr-extra{grid-area:extra;min-width:0}.arr .arr-extra:empty{display:none}
+.arr .arr-info h3{font:800 20px/1.2 Archivo,system-ui,sans-serif;margin:0 0 4px;color:var(--q-accent-text,var(--q-accent))}
+.arr .arr-info .rate{font-size:14px;color:var(--arr-mute);margin:0 0 10px}
+.arr .arr-info dl{margin:0}
+.arr .arr-info dt{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--arr-mute);margin-top:10px}
+.arr .arr-info dd{margin:2px 0 0}
+.arr .arr-stripbox{grid-area:strip;position:relative;margin-top:10px;height:168px;border-radius:8px;overflow:hidden;border:1px solid var(--arr-line)}
+.arr .arr-stripbox canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:ew-resize}
+.arr .arr-bar{grid-area:bar;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:12px}
+.arr .arr-primary{min-width:112px;height:44px;border:0;border-radius:999px;background:var(--q-accent);color:#fff;font-weight:700;font-size:15.5px;cursor:pointer}
+.arr .arr-hint{color:var(--arr-mute);font-size:14px}
+.arr .arr-foot{font-size:13px;color:var(--arr-mute);margin:12px 0 0}
+.arr .arr-foot a{color:var(--q-accent-text,var(--q-accent))}
+@media (max-width:700px){
+  .arr{padding:14px 12px 12px}
+  .arr .arr-top{grid-template-columns:minmax(0,1fr);grid-template-areas:'heart' 'strip' 'bar' 'info'}
+  .arr .arr-heartbox{max-width:330px;width:100%;margin:0 auto}
+  .arr .arr-info{padding-top:14px}
+  .arr .arr-stripbox{height:150px}
+  .arr .arr-choices{gap:6px 12px}
+}
+/* the sub-tabs, as on the imaging page */
+.ecgnav{margin-bottom:6px}
+.ecgnav .notefilter{display:block}
+@media(min-width:641px){.ecgnav .notefilter .nf-weeks{justify-content:flex-start}.ecgnav .notefilter .nf-weeks .chip{flex:0 0 auto;min-height:36px}}
+.ecg [hidden]{display:none}
+/* the approach: four numbered steps, each a few label and value lines */
+.ecg .ecg-appr{margin:14px 0 26px}
+.ecg .ecg-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ecg .ecg-steps li{background:var(--card);padding:14px 16px}
+.ecg .ecg-steps h3{display:flex;align-items:baseline;gap:9px;font-size:17px;margin:0 0 6px}
+.ecg .ecg-steps h3 b{font:800 24px/1 var(--serif);color:var(--acc-t)}
+.ecg .ecg-steps dl{margin:0}
+.ecg .ecg-steps dl>div{display:grid;grid-template-columns:58px 1fr;gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.35}
+.ecg .ecg-steps dl>div:first-child{border-top:0}
+.ecg .ecg-steps dt{margin:0;font-weight:600;color:var(--acc-t)}
+.ecg .ecg-steps dd{margin:0;color:var(--ink)}
+@media(max-width:900px){.ecg .ecg-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.ecg .ecg-steps{grid-template-columns:1fr}}
+.ecg .ecg-from{margin:8px 0 0;font-size:14px;color:var(--mute)}
+/* the class ECGs: paper is white in either theme */
+.ecg-app .tile .pic{display:block;background-color:#fff;border-bottom:1px solid var(--line)}
+.ecg-app .tile strong{font:600 17px/1.25 var(--serif);color:var(--heading,var(--ink));overflow-wrap:anywhere}
+.ecg-app .n,.ecg-app .box p{margin:0 0 10px}
+.ecg-app .cats .n{margin:0}
+.ecg-app .ecg-q{font:600 19px/1.35 var(--serif);color:var(--ink);margin:4px 0 12px}
+.ecg-app .ecg-card{margin-top:22px}
+.ecg-app .ecg-img{display:block;width:fit-content;max-width:100%;margin:0 auto;padding:0;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:zoom-in;overflow:hidden}
+.ecg-app .ecg-img img{display:block;width:auto;height:auto;max-width:100%;max-height:min(72vh,680px)}
+.ecg-app .ecg-box{margin:14px 0 40px}
+.ecg-app .ans p{margin:0;max-width:75ch}
+.ecg-app .ans .ecg-by{font-size:14px;font-weight:600;color:var(--mute);margin-bottom:4px}
+.ecg-app .ans .ecg-by.read,.ecg-app .ans .ecg-by.check{color:var(--q-warn,#b45309)}
+.ecg-app .ecg-watch{margin:0}
+.ecg-app .ecg-watch .more{background:none;border:0;padding:10px 0;color:var(--acc-t);font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.ecg-app .box .row{margin-top:12px}
+.ecg-app .btn .kbd{color:inherit;border-color:currentColor;opacity:.75}
+@media(hover:none){.ecg-app .btn .kbd{display:none}}
+.ecg-zoom{max-width:96vw;padding:0;border:0;border-radius:10px;background:#fff}
+.ecg-zoom::backdrop{background:rgba(0,0,0,.7)}
+.ecg-zoom img{display:block;max-width:96vw;max-height:90vh}
+.ecg-zoom form{position:absolute;right:6px;top:6px}
+.ecg-zoom button{width:40px;height:40px;border:0;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:22px;cursor:pointer}

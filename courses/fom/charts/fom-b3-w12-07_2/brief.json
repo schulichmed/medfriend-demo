@@ -1,0 +1,80 @@
+{
+ "style": "tree",
+ "cols": {
+  "alk": {
+   "head": "Cyclophosphamide, chlorambucil, platins",
+   "how": [
+    "w",
+    "**Cross-link DNA** strands"
+   ],
+   "watch": [
+    "warn",
+    "**Platins:** ears, kidneys",
+    "**Cyclophosphamide:** bleeding cystitis"
+   ]
+  },
+  "ame": {
+   "head": "Methotrexate, 5-FU, 6-MP, 6-TG",
+   "how": [
+    "w",
+    "**Block** DNA and RNA synthesis"
+   ],
+   "watch": [
+    "warn",
+    "**Myelosuppression**"
+   ]
+  },
+  "top": {
+   "head": "Anthracyclines, bleomycin, etoposide",
+   "how": [
+    "w",
+    "**Block topoisomerase:** DNA stays broken"
+   ],
+   "watch": [
+    "warn",
+    "**Doxorubicin:** heart",
+    "**Bleomycin:** lung fibrosis"
+   ]
+  },
+  "mic": {
+   "head": "Vincristine and taxanes",
+   "how": [
+    "w",
+    "**Vinca:** block microtubule assembly",
+    "**Taxanes:** freeze microtubules"
+   ],
+   "watch": [
+    "warn",
+    "**Vincristine:** neuropathy"
+   ]
+  },
+  "mab": {
+   "head": "Monoclonal antibodies",
+   "how": [
+    "w",
+    "**Rituximab** (CD20), **daratumumab** (CD38)",
+    "**Brentuximab** (CD30): Hodgkin",
+    "**Nivolumab, pembrolizumab:** PD-1 block"
+   ],
+   "watch": [
+    "bad",
+    "**Checkpoint:** immune colitis, pneumonitis",
+    "**Treat** with glucocorticoids"
+   ]
+  },
+  "sm": {
+   "head": "Small molecules aimed at one lesion",
+   "how": [
+    "w",
+    "**Imatinib:** BCR-ABL",
+    "**Ibrutinib:** Bruton kinase",
+    "**Bortezomib, lenalidomide:** myeloma"
+   ],
+   "watch": [
+    "warn",
+    "**Imatinib:** cramps, edema, cytopenias",
+    "**Ibrutinib:** atrial fibrillation, bruising"
+   ]
+  }
+ }
+}

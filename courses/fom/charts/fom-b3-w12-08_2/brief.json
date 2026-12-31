@@ -1,0 +1,66 @@
+{
+ "style": "tree",
+ "cols": {
+  "cure": {
+   "head": "Destroy a localized tumour",
+   "what": [
+    "w",
+    "**Definitive** or adjuvant"
+   ],
+   "do": [
+    "ok",
+    "**External beam**, daily fractions",
+    "**Brachytherapy:** gyne, prostate",
+    "**SABR:** 1-5 high doses"
+   ]
+  },
+  "pal": {
+   "head": "Relieve symptoms",
+   "what": [
+    "bad",
+    "**Cord compression**, SVC syndrome",
+    "**Obstruction** or bleeding"
+   ],
+   "do": [
+    "ok",
+    "**Shrink** the tumour: less pain"
+   ]
+  },
+  "acu": {
+   "head": "During the course",
+   "what": [
+    "warn",
+    "**Fatigue**, skin redness, hair loss",
+    "**Chest:** esophagitis; **pelvis:** diarrhea"
+   ],
+   "do": [
+    "warn",
+    "**Worst** near the end of treatment"
+   ]
+  },
+  "sub": {
+   "head": "Weeks later",
+   "what": [
+    "warn",
+    "**Pneumonitis** at 6-12 weeks",
+    "**Pericarditis**, Lhermitte sign"
+   ],
+   "do": [
+    "ok",
+    "**Pneumonitis:** steroids"
+   ]
+  },
+  "late": {
+   "head": "Months to years later",
+   "what": [
+    "warn",
+    "**Hypothyroidism**, shingles",
+    "**Infertility**, second cancers"
+   ],
+   "do": [
+    "ok",
+    "**Replace** thyroid hormone"
+   ]
+  }
+ }
+}

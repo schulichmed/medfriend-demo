@@ -1,0 +1,25 @@
+{
+  "siteName": "Study Hub",
+  "tagline": "Notes and practice questions for our class, in one place, kept current by the students who use them.",
+  "contact": "you@example.org",
+  "reportUrl": "",
+  "disclaimer": "Unofficial and student-run. Not reviewed by faculty and not medical advice.",
+  "indexed": false,
+  "courses": [
+    {
+      "slug": "demo",
+      "short": "Sample Course",
+      "name": "Sample Course",
+      "accent": "#4f2683",
+      "blocks": [
+        { "slug": "heart", "name": "The Heart", "weeks": "1–2", "blurb": "Sample block: blood flow and the cardiac cycle." },
+        { "slug": "lungs", "name": "The Lungs", "weeks": "3", "blurb": "Sample block: how breathing moves air." }
+      ],
+      "families": [
+        { "key": "classbank", "name": "Class bank", "tip": "Written by students, checked against a lecture" },
+        { "key": "weekly", "name": "Weekly quiz", "tip": "Short quizzes, one per week" },
+        { "key": "offcurriculum", "name": "Off-curriculum", "tip": "No longer taught; kept for practice, not counted" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+ "cols": {
+  "ant": {
+   "head": "Front two thirds of the cord lost",
+   "tract": [
+    "t",
+    "**Corticospinal + spinothalamic** lost",
+    "**Dorsal columns** spared"
+   ],
+   "pres": [
+    "t",
+    "**Paralysis**, pain and temp lost below",
+    "**Vibration, position** spared",
+    "**Autonomic:** low BP, bladder, bowel"
+   ],
+   "cause": [
+    "w",
+    "**Anterior spinal artery** occlusion",
+    "**Aortic** disease or surgery",
+    "**Compression** or stab wound"
+   ]
+  },
+  "post": {
+   "head": "Dorsal columns lost",
+   "tract": [
+    "t",
+    "**Gracilis + cuneatus** lost",
+    "**Motor, pain tracts** spared"
+   ],
+   "pres": [
+    "t",
+    "**Vibration, position** lost",
+    "**Motor** normal"
+   ],
+   "cause": [
+    "w",
+    "**B12** deficiency",
+    "**Syphilis** (tabes dorsalis)",
+    "**Posterior mass** or tumour surgery"
+   ]
+  },
+  "cent": {
+   "head": "Centre of the cord, outward",
+   "tract": [
+    "t",
+    "**Crossing spinothalamic** fibres",
+    "**Medial corticospinal** (arm fibres)",
+    "**Dorsal columns** spared"
+   ],
+   "pres": [
+    "t",
+    "**Hands weaker** than legs",
+    "**Cape-like** pain and temp loss"
+   ],
+   "cause": [
+    "w",
+    "**Hyperextension** trauma in elderly",
+    "**Syrinx** or tumour",
+    "**Multiple sclerosis**"
+   ]
+  },
+  "bs": {
+   "head": "Half the cord (hemisection)",
+   "tract": [
+    "t",
+    "**Corticospinal, dorsal columns:** same side",
+    "**Spinothalamic:** opposite side"
+   ],
+   "pres": [
+    "t",
+    "**Same side:** paralysis, vibration lost",
+    "**Opposite side:** pain and temp lost"
+   ],
+   "cause": [
+    "w",
+    "**Trauma**",
+    "**Process** inside the cord"
+   ]
+  },
+  "ce": {
+   "head": "Roots below the cord: emergency",
+   "tract": [
+    "t",
+    "**Lumbosacral roots:** legs",
+    "**S2-S4:** saddle, bladder, bowel"
+   ],
+   "pres": [
+    "bad",
+    "**Both legs:** pain, LMN weakness",
+    "**Saddle anesthesia**",
+    "**Bladder, bowel** control lost"
+   ],
+   "cause": [
+    "w",
+    "**Below the conus** (cord ends ~L1/L2)"
+   ]
+  },
+  "rad": {
+   "head": "One nerve root",
+   "tract": [
+    "t",
+    "**Dorsal root:** dermatome",
+    "**Ventral root:** myotome, reflex"
+   ],
+   "pres": [
+    "t",
+    "**Radicular pain**, dermatome numbness",
+    "**Myotome weak**, reflex down"
+   ],
+   "cause": [
+    "w",
+    "**Disc herniation**",
+    "**C5-6:** C6 root",
+    "**L5-S1:** S1 root"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "t",
+   "**Vascular:** stroke, AVM; **infection:** abscess",
+   "**Trauma, disc**, radiation; **lupus**, MS",
+   "**B12**, transverse myelitis, ALS",
+   "**Metastases**, achondroplasia, arthritis"
+  ]
+ ]
+}

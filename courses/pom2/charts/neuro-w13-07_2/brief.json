@@ -1,0 +1,131 @@
+{
+ "cols": {
+  "cn3": {
+   "head": "Third nerve: eye down and out",
+   "pres": [
+    "t",
+    "**Eye down and out**",
+    "**Ptosis**"
+   ],
+   "cause": [
+    "bad",
+    "**Blown pupil:** compression (aneurysm)",
+    "**Spared pupil:** microvascular"
+   ]
+  },
+  "cn4": {
+   "head": "Fourth nerve: superior oblique",
+   "pres": [
+    "t",
+    "**Head tilt**",
+    "**Vertical** double vision"
+   ],
+   "cause": [
+    "w",
+    "**Often congenital**"
+   ]
+  },
+  "cn6": {
+   "head": "Sixth nerve: lateral rectus",
+   "pres": [
+    "t",
+    "**Can't abduct:** eye turned in",
+    "**Head turn** to the weak side"
+   ],
+   "cause": [
+    "bad",
+    "**Raised ICP:** look for papilledema"
+   ]
+  },
+  "nys": {
+   "head": "Jerk nystagmus on looking to one side",
+   "pres": [
+    "t",
+    "**Beats toward gaze**",
+    "**Slow drift** back, fast snap out"
+   ],
+   "cause": [
+    "w",
+    "**Cerebellum or brainstem** lesion",
+    "**Drugs:** alcohol, phenytoin, lithium"
+   ]
+  },
+  "para": {
+   "head": "Big pupil is the abnormal one",
+   "pres": [
+    "t",
+    "**Won't constrict**",
+    "**Worse** in bright light"
+   ],
+   "cause": [
+    "bad",
+    "**Compressive third nerve** palsy"
+   ]
+  },
+  "symp": {
+   "head": "Horner: small pupil is the abnormal one",
+   "pres": [
+    "t",
+    "**Won't dilate**, mild ptosis",
+    "**Worse** in the dark"
+   ],
+   "cause": [
+    "bad",
+    "**Rule out** carotid dissection"
+   ]
+  },
+  "rapd": {
+   "head": "Optic nerve defect on swinging light",
+   "pres": [
+    "t",
+    "**Light to bad eye:** both dilate",
+    "**Light to good eye:** both constrict"
+   ],
+   "cause": [
+    "w",
+    "**That optic nerve**",
+    "**Often:** optic neuritis (MS)"
+   ]
+  },
+  "vf_pre": {
+   "head": "Field loss at or before the chiasm",
+   "pres": [
+    "t",
+    "**One eye only:** optic nerve",
+    "**Plus other eye's upper temporal:** back of nerve",
+    "**Bitemporal:** chiasm"
+   ],
+   "cause": [
+    "bad",
+    "**Pituitary macroadenoma** at chiasm"
+   ]
+  },
+  "vf_mid": {
+   "head": "Same-side field loss: behind the chiasm",
+   "pres": [
+    "t",
+    "**Full hemianopia:** optic tract",
+    "**Wedges:** lateral geniculate",
+    "**Superior:** temporal lobe",
+    "**Inferior:** parietal lobe"
+   ]
+  },
+  "vf_occ": {
+   "head": "Same-side field loss: occipital lobe",
+   "pres": [
+    "t",
+    "**Macular sparing** hemianopia",
+    "**Upper bank:** inferior quadrant lost",
+    "**Lower bank:** superior quadrant lost",
+    "**Occipital tip:** central scotoma"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Big pupil:** worse in light",
+   "**Small pupil:** worse in dark"
+  ]
+ ]
+}

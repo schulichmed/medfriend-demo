@@ -1,0 +1,94 @@
+{
+ "cols": {
+  "ast": {
+   "head": "AST higher than ALT",
+   "cause": [
+    "t",
+    "**> 2:1:** alcohol",
+    "**Cirrhosis** of any cause",
+    "**Ischemic or congestive** liver",
+    "**Acute Budd-Chiari**"
+   ],
+   "next": [
+    "w",
+    "**Alcohol history**",
+    "**Abstinence** first"
+   ]
+  },
+  "alt": {
+   "head": "ALT higher than AST",
+   "cause": [
+    "t",
+    "**Fat:** NAFLD",
+    "**Viral, toxic, autoimmune** hepatitis",
+    "**Hemochromatosis, Wilson**, A1AT"
+   ],
+   "next": [
+    "w",
+    "**Obesity, lipids:** NAFLD",
+    "**SE Asia, Africa:** hepatitis B",
+    "**Ask:** new drugs, travel"
+   ]
+  },
+  "sev": {
+   "head": "Over 15× normal: acute injury",
+   "cause": [
+    "bad",
+    "**Acute hepatitis:** viral, toxic, ischemic",
+    "**Wilson**, Budd-Chiari",
+    "**Duct stone**, artery ligation"
+   ],
+   "next": [
+    "bad",
+    "**Check** INR and mental state",
+    "**INR > 1.5 + confusion:** acute liver failure"
+   ]
+  },
+  "non": {
+   "head": "Raised from outside the liver",
+   "cause": [
+    "t",
+    "**Muscle, heart:** rhabdomyolysis, MI",
+    "**Blood:** hemolysis, macro-AST",
+    "**Glands:** thyroid, adrenal"
+   ],
+   "next": [
+    "w",
+    "**Look outside** the liver"
+   ]
+  },
+  "chol": {
+   "head": "ALP with GGT: bile flow problem",
+   "cause": [
+    "t",
+    "**Obstruction:** stone, cancer",
+    "**PSC, PBC**, drugs, sepsis",
+    "**Infiltration:** sarcoid, TB, lymphoma"
+   ],
+   "next": [
+    "w",
+    "**Ultrasound first**"
+   ]
+  },
+  "alp": {
+   "head": "ALP alone: probably not liver",
+   "cause": [
+    "t",
+    "**Bone** disease or childhood growth",
+    "**Pregnancy**",
+    "**CKD**, heart failure, lymphoma"
+   ],
+   "next": [
+    "w",
+    "**Find** the non-liver source"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Mild:** up to 5-10× upper limit",
+   "**Ask:** is AST or ALT higher?"
+  ]
+ ]
+}

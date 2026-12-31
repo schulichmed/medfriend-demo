@@ -1,0 +1,59 @@
+{
+ "cols": {
+  "ex": {
+   "head": "Small, superficial, stable lump",
+   "inv": [
+    "w",
+    "**Excisional biopsy** acceptable",
+    "Not ideal if it proves sarcoma"
+   ],
+   "tx": [
+    "ok",
+    "**Excise**"
+   ]
+  },
+  "ben": {
+   "head": "Benign on biopsy, such as lipoma",
+   "inv": [
+    "w",
+    "**MDM2 negative:** lipoma, not sarcoma"
+   ],
+   "tx": [
+    "ok",
+    "**Observe**"
+   ]
+  },
+  "sar": {
+   "head": "Sarcoma that can be removed",
+   "inv": [
+    "w",
+    "**Stage:** CT chest",
+    "**Tumour board** for every case"
+   ],
+   "tx": [
+    "ok",
+    "**Wide resection**",
+    "±Radiation, mostly before surgery",
+    "±Chemo: select subtypes"
+   ]
+  },
+  "pal": {
+   "head": "Not curable, such as lung metastases",
+   "inv": [
+    "w",
+    "**Medical oncology:** goals, trials"
+   ],
+   "tx": [
+    "ok",
+    "**Palliative care**"
+   ]
+  }
+ },
+ "pres": [
+  [
+   "t",
+   "**Image before biopsy:** MRI",
+   "**Then core biopsy**, not FNA"
+  ]
+ ]
+}

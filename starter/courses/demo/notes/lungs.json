@@ -1,0 +1,47 @@
+{
+  "block": "lungs",
+  "weeks": [
+    {
+      "n": 3,
+      "label": "Week 3 - Breathing",
+      "lectures": [
+        {
+          "id": "lungs-w3-01",
+          "num": "01",
+          "name": "Mechanics of breathing",
+          "hasNote": true,
+          "title": "Mechanics of breathing",
+          "framing": "<p>Sample note. Air moves because the chest changes size.</p>",
+          "keypoints": "",
+          "kpgrid": [
+            [
+              "Inspiration",
+              "Active",
+              "Diaphragm contracts"
+            ],
+            [
+              "Quiet expiration",
+              "Passive",
+              "Lungs recoil"
+            ]
+          ],
+          "blocks": [
+            {
+              "t": "note",
+              "html": "<h5>1. Breathing in</h5>"
+            },
+            {
+              "t": "main",
+              "html": "A bigger chest means lower pressure inside, so air flows in."
+            },
+            {
+              "t": "note",
+              "html": "<ul><li>The diaphragm contracts and flattens.</li><li>Alveolar pressure falls below atmospheric pressure.</li><li>Air flows in until the pressures match.</li></ul>"
+            }
+          ],
+          "flags": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+ "cols": {
+  "thal": {
+   "head": "Thalamus lesion",
+   "clue": [
+    "t",
+    "**Opposite side:** clumsy hand",
+    "**Burning** pain"
+   ],
+   "inv": [
+    "w",
+    "**No neglect** (cortex)",
+    "**No atrophy** (nerve)"
+   ],
+   "tx": [
+    "warn",
+    "**Expect** central pain on recovery"
+   ]
+  },
+  "cord": {
+   "head": "Spinal cord lesion, e.g. MS",
+   "clue": [
+    "t",
+    "**Tingling below** a trunk level",
+    "**Bladder** urgency"
+   ],
+   "inv": [
+    "w",
+    "**Truncal sensory level**",
+    "**Brisk reflexes**, Babinski"
+   ],
+   "tx": [
+    "warn",
+    "**MRI cord**",
+    "**Suspect MS:** brain and cord MRI"
+   ]
+  },
+  "neu": {
+   "head": "Neuronopathy: cell body hit",
+   "clue": [
+    "t",
+    "**Motor:** ALS, polio, West Nile",
+    "**Sensory:** paraneoplastic, Sjögren's",
+    "**Sensory:** B6, cisplatin"
+   ]
+  },
+  "root": {
+   "head": "Nerve root",
+   "clue": [
+    "t",
+    "**Shooting** pain down one leg",
+    "**S1:** little toe and sole"
+   ],
+   "inv": [
+    "w",
+    "**S1:** absent ankle reflex"
+   ],
+   "tx": [
+    "warn",
+    "**Shooting leg pain** is a root",
+    "**Even in** a diabetic"
+   ]
+  },
+  "mono": {
+   "head": "One nerve, e.g. carpal tunnel",
+   "clue": [
+    "t",
+    "**One nerve's** territory",
+    "**Nocturnal**, shaking hands relieves"
+   ],
+   "inv": [
+    "w",
+    "**Exam** can be normal"
+   ],
+   "tx": [
+    "ok",
+    "**Reassure**, no imaging",
+    "**Night** wrist splints"
+   ]
+  },
+  "poly": {
+   "head": "Length-dependent neuropathy (diabetes)",
+   "clue": [
+    "t",
+    "**Distal, symmetric**, over years",
+    "**Burning feet** (stocking-glove)"
+   ],
+   "inv": [
+    "w",
+    "**Axonal** sensorimotor",
+    "**Distal** dying back"
+   ],
+   "tx": [
+    "ok",
+    "**Treat pain:** antidepressant or analgesic"
+   ],
+   "path": [
+    "w",
+    "**Dying back:** distal to proximal",
+    "**Diabetes**, renal failure",
+    "**Vincristine**, cisplatin, lead"
+   ]
+  },
+  "gbs": {
+   "head": "Guillain-Barré: acute demyelinating",
+   "clue": [
+    "t",
+    "**Ascending** over days",
+    "**After infection** (a cold)"
+   ],
+   "inv": [
+    "w",
+    "**Weakness** more than sensory loss",
+    "**Areflexia**",
+    "**EMG:** demyelinating"
+   ],
+   "tx": [
+    "bad",
+    "**IVIG** and a neurologist",
+    "**Watch breathing:** may need intubation"
+   ],
+   "path": [
+    "w",
+    "**Demyelination**",
+    "**Remyelinates** in up to 12 weeks"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "t",
+   "**Neurapraxia:** block, axon intact, recovers",
+   "**Axonotmesis:** axon breaks, sheath kept",
+   "**Neurotmesis:** all cut, needs surgery",
+   "**Regrowth:** 1-2 mm/day"
+  ]
+ ]
+}

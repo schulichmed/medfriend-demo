@@ -1,0 +1,86 @@
+{
+ "cols": {
+  "dy": {
+   "head": "Disordered cells, not yet cancer",
+   "def": [
+    "t",
+    "**Nuclear changes**, disordered maturation",
+    "**Basement membrane intact**"
+   ],
+   "find": [
+    "w",
+    "**Microscope** only"
+   ],
+   "mean": [
+    "warn",
+    "**Can become** cancer over time"
+   ]
+  },
+  "cis": {
+   "head": "High-grade dysplasia, stage Tis",
+   "def": [
+    "t",
+    "**Full** epithelial thickness",
+    "**Basement membrane intact**"
+   ],
+   "find": [
+    "w",
+    "**Microscope:** no invasion"
+   ],
+   "mean": [
+    "bad",
+    "**Highest-risk** precursor",
+    "**Untreated:** most become invasive"
+   ]
+  },
+  "t": {
+   "head": "Invades neighbouring structures",
+   "def": [
+    "t",
+    "**T** = primary tumour",
+    "**T1-T4:** size and extent"
+   ],
+   "find": [
+    "w",
+    "**Exam**, imaging, pathology"
+   ],
+   "mean": [
+    "ok",
+    "**T only, N0 M0:** stage I"
+   ]
+  },
+  "n": {
+   "head": "Spread through lymphatics",
+   "def": [
+    "t",
+    "**N** = lymph nodes",
+    "**N1-N3:** degree of involvement"
+   ],
+   "find": [
+    "w",
+    "**Feel** supraclavicular fossa",
+    "**CT** or node biopsy"
+   ],
+   "mean": [
+    "warn",
+    "**Nodes alone** are not stage IV"
+   ]
+  },
+  "m": {
+   "head": "Spread through blood",
+   "def": [
+    "t",
+    "**M** = distant metastasis",
+    "**M1:** present"
+   ],
+   "find": [
+    "w",
+    "**Colon to lung** nodules, via liver"
+   ],
+   "mean": [
+    "bad",
+    "**Stage IV:** usually incurable"
+   ]
+  }
+ }
+}

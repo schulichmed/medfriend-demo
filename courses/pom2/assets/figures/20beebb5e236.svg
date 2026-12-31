@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1984" height="1486" viewBox="0 0 1984 1486" role="img" aria-labelledby="t"><title id="t">Arthritis sorted by its synovial fluid: non-inflammatory fluid (clear, viscous, under 2000 white cells) is osteoarthritis or trauma; infectious fluid (cloudy, low viscosity, over 75% neutrophils, positive Gram stain and culture) is septic arthritis; inflammatory fluid (cloudy, over 2000 cells, over 50% neutrophils) is then split by crystals (gout, pseudogout), RF and anti-CCP (rheumatoid arthritis), HLA-B27 with negative serology (ankylosing spondylitis, psoriatic and reactive arthritis), or a positive ANA (connective tissue disease)</title><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5a6577"/></marker></defs><rect width="100%" height="100%" rx="14" fill="#f6f7f9"/>
+<rect x="40" y="590" width="186" height="664" rx="16" fill="#faf4ee" stroke="#8a5a2b" stroke-opacity="0.25"/>
+<rect x="256" y="590" width="186" height="334" rx="16" fill="#fdf4ea" stroke="#b5600f" stroke-opacity="0.25"/>
+<rect x="444" y="590" width="186" height="334" rx="16" fill="#fdf4ea" stroke="#b5600f" stroke-opacity="0.25"/>
+<rect x="632" y="590" width="186" height="882" rx="16" fill="#eef7fa" stroke="#1f6f8b" stroke-opacity="0.25"/>
+<rect x="820" y="590" width="186" height="882" rx="16" fill="#f5f1fb" stroke="#6a4aa8" stroke-opacity="0.25"/>
+<rect x="1008" y="590" width="186" height="882" rx="16" fill="#f5f1fb" stroke="#6a4aa8" stroke-opacity="0.25"/>
+<rect x="1196" y="590" width="186" height="882" rx="16" fill="#f5f1fb" stroke="#6a4aa8" stroke-opacity="0.25"/>
+<rect x="1384" y="590" width="186" height="882" rx="16" fill="#fcf0f6" stroke="#a3336b" stroke-opacity="0.25"/>
+<rect x="1572" y="590" width="186" height="664" rx="16" fill="#fcf0f6" stroke="#a3336b" stroke-opacity="0.25"/>
+<rect x="1788" y="590" width="186" height="334" rx="16" fill="#f2f5f8" stroke="#46607a" stroke-opacity="0.25"/>
+<path d="M33 718H29V916H33" fill="none" stroke="#c9d0db" stroke-width="1.5"/>
+<text x="0" y="0" transform="translate(23 817.0) rotate(-90)" text-anchor="middle" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#5a6577">LOOK FOR</text>
+<path d="M33 956H29V1246H33" fill="none" stroke="#c9d0db" stroke-width="1.5"/>
+<text x="0" y="0" transform="translate(23 1101.0) rotate(-90)" text-anchor="middle" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#5a6577">CONFIRM</text>
+<path d="M33 1286H29V1464H33" fill="none" stroke="#c9d0db" stroke-width="1.5"/>
+<text x="0" y="0" transform="translate(23 1375.0) rotate(-90)" text-anchor="middle" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" fill="#5a6577">TREATMENT</text>
+<path d="M1881.0 344.0L1881.0 596.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1881.0 678.0L1881.0 716.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1665.0 518.0L1665.0 596.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1665.0 916.0L1665.0 954.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1665.0 678.0L1665.0 716.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1477.0 518.0L1477.0 596.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1477.0 1246.0L1477.0 1284.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1477.0 916.0L1477.0 954.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1477.0 678.0L1477.0 716.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1289.0 518.0L1289.0 596.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1289.0 1246.0L1289.0 1284.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1289.0 916.0L1289.0 954.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1289.0 678.0L1289.0 716.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1101.0 518.0L1101.0 596.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1101.0 1246.0L1101.0 1284.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1101.0 916.0L1101.0 954.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1101.0 678.0L1101.0 716.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M913.0 518.0L913.0 596.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M913.0 1246.0L913.0 1284.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M913.0 916.0L913.0 954.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M913.0 678.0L913.0 716.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M725.0 518.0L725.0 596.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M725.0 1246.0L725.0 1284.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M725.0 916.0L725.0 954.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M725.0 678.0L725.0 716.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M537.0 518.0L537.0 596.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M537.0 678.0L537.0 716.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M349.0 518.0L349.0 596.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M349.0 678.0L349.0 716.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M133.0 344.0L133.0 596.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M133.0 916.0L133.0 954.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M133.0 678.0L133.0 716.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M913.0 1364.0L913.0 1384.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1665.0 1144.0L1665.0 1164.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1477.0 1099.0L1477.0 1119.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M133.0 816.0L133.0 836.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1571.0 344.0L1571.0 382.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1101.0 344.0L1101.0 382.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M725.0 344.0L725.0 382.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M443.0 344.0L443.0 382.0" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1007.0 88V113H1881.0V138" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1007.0 88V113H1007.0V138" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M1007.0 88V113H133.0V138" fill="none" stroke="#5a6577" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="627.0" y="10.0" width="760.0" height="78.0" rx="10" fill="#18212e" stroke="#18212e" stroke-width="1.5"/>
+<text x="1007.0" y="35.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#f6f7f9" text-anchor="middle">Swollen joints: ASPIRATE · the synovial fluid sorts it</text>
+<text x="1007.0" y="55.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#f6f7f9" text-anchor="middle">normal fluid: clear · transparent · viscosity high · WBC &lt; 200 · PMN &lt; 25%</text>
+<text x="1007.0" y="73.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#f6f7f9" text-anchor="middle">then blood tests for what the fluid and history point to: ESR, CRP · RF, anti-CCP · ANA → ENA, dsDNA, C3, C4</text>
+<rect x="45.0" y="138.0" width="176.0" height="206.0" rx="10" fill="#ffffff" stroke="#c9d0db" stroke-width="1.5"/>
+<line x1="57.5" y1="235.5" x2="81.5" y2="235.5" stroke="#18212e" stroke-width="1.6"/>
+<line x1="57.5" y1="258.0" x2="81.5" y2="258.0" stroke="#18212e" stroke-width="1.6"/>
+<line x1="57.5" y1="280.5" x2="81.5" y2="280.5" stroke="#18212e" stroke-width="1.6"/>
+<line x1="57.5" y1="302.9" x2="81.5" y2="302.9" stroke="#18212e" stroke-width="1.6"/>
+<path d="M60.5 218.6V324.9a9.0 9.0 0 0 0 18.0 0V218.6Z" fill="#f2d36b" fill-opacity="0.35"/>
+<path d="M60.5 193.3V324.9a9.0 9.0 0 0 0 18.0 0V193.3" fill="none" stroke="#7d8796" stroke-width="1.4"/>
+<line x1="58.0" y1="193.3" x2="81.0" y2="193.3" stroke="#7d8796" stroke-width="2" stroke-linecap="round"/>
+<text x="133.0" y="163.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#18212e" text-anchor="middle">NON-INFLAMMATORY</text>
+<text x="133.0" y="183.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#18212e" text-anchor="middle">fluid</text>
+<text x="88.5" y="203.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• yellow,</text>
+<text x="97.5" y="221.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start"><tspan font-weight="700" fill="#2f7d5b">transparent</tspan></text>
+<text x="88.5" y="239.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• viscosity <tspan font-weight="700" fill="#2f7d5b">HIGH</tspan></text>
+<text x="88.5" y="257.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• WBC <tspan font-weight="700" fill="#2f7d5b">&lt; 2000</tspan></text>
+<text x="88.5" y="275.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• PMN <tspan font-weight="700" fill="#2f7d5b">&lt; 25%</tspan></text>
+<text x="88.5" y="293.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• <tspan font-weight="700" fill="#2f7d5b">no</tspan> crystals</text>
+<text x="88.5" y="311.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• Gram <tspan font-weight="700" fill="#2f7d5b">−</tspan>, culture <tspan font-weight="700" fill="#2f7d5b">−</tspan></text>
+<text x="88.5" y="329.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• ESR, CRP <tspan font-weight="700" fill="#2f7d5b">normal</tspan></text>
+<rect x="261.0" y="138.0" width="1492.0" height="206.0" rx="10" fill="#ffffff" stroke="#c9d0db" stroke-width="1.5"/>
+<line x1="929.5" y1="229.1" x2="953.5" y2="229.1" stroke="#18212e" stroke-width="1.6"/>
+<line x1="929.5" y1="248.7" x2="953.5" y2="248.7" stroke="#18212e" stroke-width="1.6"/>
+<line x1="929.5" y1="268.3" x2="953.5" y2="268.3" stroke="#18212e" stroke-width="1.6"/>
+<line x1="929.5" y1="287.9" x2="953.5" y2="287.9" stroke="#18212e" stroke-width="1.6"/>
+<path d="M932.5 214.4V305.9a9.0 9.0 0 0 0 18.0 0V214.4Z" fill="#e6b33a" fill-opacity="0.8"/>
+<path d="M932.5 192.3V305.9a9.0 9.0 0 0 0 18.0 0V192.3" fill="none" stroke="#7d8796" stroke-width="1.4"/>
+<line x1="930.0" y1="192.3" x2="953.0" y2="192.3" stroke="#7d8796" stroke-width="2" stroke-linecap="round"/>
+<text x="1007.0" y="182.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#18212e" text-anchor="middle">INFLAMMATORY fluid</text>
+<text x="960.5" y="202.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• yellow, <tspan font-weight="700" fill="#a45a12">cloudy</tspan></text>
+<text x="960.5" y="220.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• viscosity <tspan font-weight="700" fill="#a45a12">moderate</tspan></text>
+<text x="960.5" y="238.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• WBC <tspan font-weight="700" fill="#a45a12">&gt; 2000</tspan></text>
+<text x="960.5" y="256.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• PMN <tspan font-weight="700" fill="#a45a12">&gt; 50%</tspan></text>
+<text x="960.5" y="274.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• crystals <tspan font-weight="700" fill="#a45a12">possible</tspan></text>
+<text x="960.5" y="292.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• Gram <tspan font-weight="700" fill="#a45a12">−</tspan>, culture <tspan font-weight="700" fill="#a45a12">−</tspan></text>
+<text x="960.5" y="310.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• ESR, CRP <tspan font-weight="700" fill="#a45a12">↑</tspan></text>
+<rect x="1793.0" y="138.0" width="176.0" height="206.0" rx="10" fill="#ffffff" stroke="#c9d0db" stroke-width="1.5"/>
+<line x1="1809.0" y1="225.5" x2="1833.0" y2="225.5" stroke="#18212e" stroke-width="1.6"/>
+<line x1="1809.0" y1="248.0" x2="1833.0" y2="248.0" stroke="#18212e" stroke-width="1.6"/>
+<line x1="1809.0" y1="270.5" x2="1833.0" y2="270.5" stroke="#18212e" stroke-width="1.6"/>
+<line x1="1809.0" y1="292.9" x2="1833.0" y2="292.9" stroke="#18212e" stroke-width="1.6"/>
+<path d="M1812.0 208.6V314.9a9.0 9.0 0 0 0 18.0 0V208.6Z" fill="#b9b84a" fill-opacity="1"/>
+<path d="M1812.0 183.3V314.9a9.0 9.0 0 0 0 18.0 0V183.3" fill="none" stroke="#7d8796" stroke-width="1.4"/>
+<line x1="1809.5" y1="183.3" x2="1832.5" y2="183.3" stroke="#7d8796" stroke-width="2" stroke-linecap="round"/>
+<text x="1881.0" y="173.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#18212e" text-anchor="middle">INFECTIOUS fluid</text>
+<text x="1840.0" y="193.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• <tspan font-weight="700" fill="#b3261e">yellow-green</tspan>,</text>
+<text x="1849.0" y="211.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start"><tspan font-weight="700" fill="#b3261e">cloudy</tspan></text>
+<text x="1840.0" y="229.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• viscosity <tspan font-weight="700" fill="#b3261e">LOW</tspan></text>
+<text x="1840.0" y="247.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• WBC <tspan font-weight="700" fill="#b3261e">&gt; 50 000</tspan></text>
+<text x="1840.0" y="265.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• PMN <tspan font-weight="700" fill="#b3261e">&gt; 75%</tspan></text>
+<text x="1840.0" y="283.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• <tspan font-weight="700" fill="#b3261e">no</tspan> crystals</text>
+<text x="1840.0" y="301.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• Gram <tspan font-weight="700" fill="#b3261e">+</tspan>, culture <tspan font-weight="700" fill="#b3261e">+</tspan></text>
+<text x="1840.0" y="319.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• ESR, CRP <tspan font-weight="700" fill="#b3261e">HIGH</tspan></text>
+<rect x="261.0" y="384.0" width="364.0" height="134.0" rx="10" fill="#ffffff" stroke="#c9d0db" stroke-width="1.5"/>
+<text x="443.0" y="446.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#18212e" text-anchor="middle"><tspan font-weight="700" fill="#b5600f">CRYSTALS</tspan> under polarized light</text>
+<text x="443.0" y="466.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">RF, anti-CCP −</text>
+<rect x="637.0" y="384.0" width="176.0" height="134.0" rx="10" fill="#ffffff" stroke="#c9d0db" stroke-width="1.5"/>
+<text x="725.0" y="409.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#18212e" text-anchor="middle">No crystals · <tspan font-weight="700" fill="#1f6f8b">RF + ·</tspan></text>
+<text x="725.0" y="429.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#18212e" text-anchor="middle">anti-CCP +</text>
+<text x="725.0" y="449.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">anti-CCP 95% specific</text>
+<text x="725.0" y="467.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">ANA may be +</text>
+<text x="725.0" y="485.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">RF + in 5-20% of healthy</text>
+<text x="725.0" y="503.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">people</text>
+<rect x="825.0" y="384.0" width="552.0" height="134.0" rx="10" fill="#ffffff" stroke="#c9d0db" stroke-width="1.5"/>
+<text x="1101.0" y="437.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#18212e" text-anchor="middle">No crystals · RF −, anti-CCP − · <tspan font-weight="700" fill="#6a4aa8">HLA-B27</tspan></text>
+<text x="1101.0" y="457.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">spine · entheses · dactylitis · uveitis</text>
+<text x="1101.0" y="475.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">8% of white people carry it: not a disease</text>
+<rect x="1389.0" y="384.0" width="364.0" height="134.0" rx="10" fill="#ffffff" stroke="#c9d0db" stroke-width="1.5"/>
+<text x="1571.0" y="428.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#18212e" text-anchor="middle">No crystals · <tspan font-weight="700" fill="#a3336b">ANA +</tspan></text>
+<text x="1571.0" y="448.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">order ANA only with CTD features: rash, ulcers, hair</text>
+<text x="1571.0" y="466.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">loss, weakness</text>
+<text x="1571.0" y="484.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">CBC: cytopenias</text>
+<rect x="45.0" y="598.0" width="176.0" height="80.0" rx="10" fill="#8a5a2b" stroke="#8a5a2b" stroke-width="1.5"/>
+<text x="133.0" y="624.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Osteoarthritis</text>
+<text x="133.0" y="644.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#ffffff" text-anchor="middle">DEGENERATIVE, not</text>
+<text x="133.0" y="662.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#ffffff" text-anchor="middle">inflammatory</text>
+<rect x="261.0" y="598.0" width="176.0" height="80.0" rx="10" fill="#b5600f" stroke="#b5600f" stroke-width="1.5"/>
+<text x="349.0" y="633.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Gout</text>
+<text x="349.0" y="653.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#ffffff" text-anchor="middle">big toe · peaks in hours</text>
+<rect x="449.0" y="598.0" width="176.0" height="80.0" rx="10" fill="#b5600f" stroke="#b5600f" stroke-width="1.5"/>
+<text x="537.0" y="633.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Pseudogout</text>
+<text x="537.0" y="653.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#ffffff" text-anchor="middle">older · KNEE</text>
+<rect x="637.0" y="598.0" width="176.0" height="80.0" rx="10" fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.5"/>
+<text x="725.0" y="633.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Rheumatoid arthritis</text>
+<text x="725.0" y="653.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#ffffff" text-anchor="middle">seropositive</text>
+<rect x="825.0" y="598.0" width="176.0" height="80.0" rx="10" fill="#6a4aa8" stroke="#6a4aa8" stroke-width="1.5"/>
+<text x="913.0" y="623.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Ankylosing</text>
+<text x="913.0" y="643.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">spondylitis</text>
+<text x="913.0" y="663.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#ffffff" text-anchor="middle">HLA-B27 in &gt; 90%</text>
+<rect x="1013.0" y="598.0" width="176.0" height="80.0" rx="10" fill="#6a4aa8" stroke="#6a4aa8" stroke-width="1.5"/>
+<text x="1101.0" y="633.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Psoriatic arthritis</text>
+<text x="1101.0" y="653.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#ffffff" text-anchor="middle">RF + in &lt; 10%</text>
+<rect x="1201.0" y="598.0" width="176.0" height="80.0" rx="10" fill="#6a4aa8" stroke="#6a4aa8" stroke-width="1.5"/>
+<text x="1289.0" y="633.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Reactive arthritis</text>
+<text x="1289.0" y="653.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#ffffff" text-anchor="middle">young men</text>
+<rect x="1389.0" y="598.0" width="176.0" height="80.0" rx="10" fill="#a3336b" stroke="#a3336b" stroke-width="1.5"/>
+<text x="1477.0" y="623.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Connective tissue</text>
+<text x="1477.0" y="643.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">disease</text>
+<text x="1477.0" y="663.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#ffffff" text-anchor="middle">NON-erosive · organs</text>
+<rect x="1577.0" y="598.0" width="176.0" height="80.0" rx="10" fill="#a3336b" stroke="#a3336b" stroke-width="1.5"/>
+<text x="1665.0" y="624.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">ENA panel</text>
+<text x="1665.0" y="644.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#ffffff" text-anchor="middle">which antibody, which</text>
+<text x="1665.0" y="662.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#ffffff" text-anchor="middle">disease?</text>
+<rect x="1793.0" y="598.0" width="176.0" height="80.0" rx="10" fill="#46607a" stroke="#46607a" stroke-width="1.5"/>
+<text x="1881.0" y="633.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Septic arthritis</text>
+<text x="1881.0" y="653.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#ffffff" text-anchor="middle">fever · can't bear weight</text>
+<rect x="45.0" y="718.0" width="176.0" height="98.0" rx="10" fill="#f3e6d8" stroke="#8a5a2b" stroke-width="1.5"/>
+<text x="133.0" y="743.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#8a5a2b" text-anchor="middle">Weight-bearing</text>
+<text x="133.0" y="763.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#8a5a2b" text-anchor="middle">joints, spine</text>
+<text x="55.0" y="783.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• DIPs, PIPs, thumb</text>
+<text x="64.0" y="801.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">base, big toe</text>
+<rect x="45.0" y="838.0" width="176.0" height="78.0" rx="10" fill="#ffffff" stroke="#8a5a2b" stroke-width="1.5"/>
+<text x="133.0" y="863.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#8a5a2b" text-anchor="middle">Hands</text>
+<text x="133.0" y="883.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">Heberden's (DIP) and</text>
+<text x="133.0" y="901.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">Bouchard's (PIP) nodes</text>
+<rect x="261.0" y="718.0" width="176.0" height="198.0" rx="10" fill="#ffffff" stroke="#b5600f" stroke-width="1.5"/>
+<text x="349.0" y="811.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#b5600f" text-anchor="middle">→ Acute</text>
+<text x="349.0" y="831.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#b5600f" text-anchor="middle">Monoarthritis</text>
+<rect x="449.0" y="718.0" width="176.0" height="198.0" rx="10" fill="#ffffff" stroke="#b5600f" stroke-width="1.5"/>
+<text x="537.0" y="811.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#b5600f" text-anchor="middle">→ Acute</text>
+<text x="537.0" y="831.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#b5600f" text-anchor="middle">Monoarthritis</text>
+<rect x="637.0" y="718.0" width="176.0" height="198.0" rx="10" fill="#dceef4" stroke="#1f6f8b" stroke-width="1.5"/>
+<text x="725.0" y="784.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#1f6f8b" text-anchor="middle">SYMMETRIC MCP,</text>
+<text x="725.0" y="804.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#1f6f8b" text-anchor="middle">PIP, wrist</text>
+<text x="725.0" y="824.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">DIPs spared · stiff &gt; 60</text>
+<text x="725.0" y="842.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">min</text>
+<text x="725.0" y="860.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">nodules · ulnar deviation</text>
+<rect x="825.0" y="718.0" width="176.0" height="198.0" rx="10" fill="#ebe4f7" stroke="#6a4aa8" stroke-width="1.5"/>
+<text x="913.0" y="766.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#6a4aa8" text-anchor="middle">Inflammatory BACK</text>
+<text x="913.0" y="786.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#6a4aa8" text-anchor="middle">pain</text>
+<text x="835.0" y="806.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• under 40 · stiff &gt; 60 min</text>
+<text x="835.0" y="824.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• night pain, BETTER</text>
+<text x="844.0" y="842.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">with activity</text>
+<text x="835.0" y="860.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• eyes, skin, gut, family</text>
+<text x="844.0" y="878.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">history</text>
+<rect x="1013.0" y="718.0" width="176.0" height="198.0" rx="10" fill="#ebe4f7" stroke="#6a4aa8" stroke-width="1.5"/>
+<text x="1101.0" y="803.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#6a4aa8" text-anchor="middle">ASYMMETRIC · DIPs</text>
+<text x="1101.0" y="823.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">dactylitis · nail pitting ·</text>
+<text x="1101.0" y="841.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">psoriasis</text>
+<rect x="1201.0" y="718.0" width="176.0" height="198.0" rx="10" fill="#ebe4f7" stroke="#6a4aa8" stroke-width="1.5"/>
+<text x="1289.0" y="793.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#6a4aa8" text-anchor="middle">Gut or GU infection</text>
+<text x="1289.0" y="813.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#6a4aa8" text-anchor="middle">1-3 wk ago</text>
+<text x="1289.0" y="833.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">eyes + urethra + large</text>
+<text x="1289.0" y="851.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">leg joints</text>
+<rect x="1389.0" y="718.0" width="176.0" height="198.0" rx="10" fill="#f8e0ec" stroke="#a3336b" stroke-width="1.5"/>
+<text x="1477.0" y="767.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#a3336b" text-anchor="middle">ANA: the SCREEN</text>
+<text x="1399.0" y="787.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• POSITIVE does NOT</text>
+<text x="1408.0" y="805.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">rule it in: 1 in 3 women</text>
+<text x="1399.0" y="823.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• NEGATIVE: CTD less</text>
+<text x="1408.0" y="841.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">likely, no anti-DNA</text>
+<text x="1399.0" y="859.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• titre 1/1280 = strong</text>
+<text x="1399.0" y="877.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• never repeat or follow it</text>
+<rect x="1577.0" y="718.0" width="176.0" height="198.0" rx="10" fill="#f8e0ec" stroke="#a3336b" stroke-width="1.5"/>
+<text x="1665.0" y="767.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#a3336b" text-anchor="middle">Lupus and Sjögren's</text>
+<text x="1587.0" y="787.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• Sm: lupus, fairly</text>
+<text x="1596.0" y="805.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">specific</text>
+<text x="1587.0" y="823.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• Ro: lupus sun rash;</text>
+<text x="1596.0" y="841.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">baby heart block</text>
+<text x="1587.0" y="859.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• Ro + La: Sjögren's</text>
+<text x="1587.0" y="877.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• RNP: mixed CTD, lupus</text>
+<rect x="1793.0" y="718.0" width="176.0" height="198.0" rx="10" fill="#ffffff" stroke="#46607a" stroke-width="1.5"/>
+<text x="1881.0" y="811.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#46607a" text-anchor="middle">→ Acute</text>
+<text x="1881.0" y="831.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#46607a" text-anchor="middle">Monoarthritis</text>
+<rect x="45.0" y="956.0" width="176.0" height="290.0" rx="10" fill="#ffffff" stroke="#8a5a2b" stroke-width="1.5"/>
+<text x="133.0" y="1042.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#8a5a2b" text-anchor="middle">X-ray</text>
+<text x="133.0" y="1062.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">osteophytes,</text>
+<text x="133.0" y="1080.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">subchondral sclerosis</text>
+<text x="133.0" y="1098.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">and cysts,</text>
+<text x="133.0" y="1116.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">ASYMMETRIC narrowing</text>
+<text x="133.0" y="1134.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">erosions only in erosive</text>
+<text x="133.0" y="1152.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">OA · deviation from extra</text>
+<text x="133.0" y="1170.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">bone</text>
+<rect x="637.0" y="956.0" width="176.0" height="290.0" rx="10" fill="#ffffff" stroke="#1f6f8b" stroke-width="1.5"/>
+<text x="725.0" y="1078.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#1f6f8b" text-anchor="middle">X-ray</text>
+<text x="725.0" y="1098.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">periarticular osteopenia ·</text>
+<text x="725.0" y="1116.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">erosions</text>
+<text x="725.0" y="1134.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">normal early</text>
+<rect x="825.0" y="956.0" width="176.0" height="290.0" rx="10" fill="#ebe4f7" stroke="#6a4aa8" stroke-width="1.5"/>
+<text x="913.0" y="1051.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#6a4aa8" text-anchor="middle">Sacroiliac X-ray</text>
+<text x="835.0" y="1071.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• erosions, sclerosis</text>
+<text x="844.0" y="1089.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">(iliac side)</text>
+<text x="835.0" y="1107.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• spine: bony bridging,</text>
+<text x="844.0" y="1125.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">fused facets</text>
+<text x="835.0" y="1143.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• normal → MRI (marrow</text>
+<text x="844.0" y="1161.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">edema)</text>
+<rect x="1013.0" y="956.0" width="176.0" height="290.0" rx="10" fill="#ffffff" stroke="#6a4aa8" stroke-width="1.5"/>
+<text x="1101.0" y="1096.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#6a4aa8" text-anchor="middle">X-ray</text>
+<text x="1101.0" y="1116.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">DIP erosions + periostitis</text>
+<rect x="1201.0" y="956.0" width="176.0" height="290.0" rx="10" fill="#ffffff" stroke="#6a4aa8" stroke-width="1.5"/>
+<text x="1289.0" y="1087.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#6a4aa8" text-anchor="middle">Clinical</text>
+<text x="1289.0" y="1107.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">joint culture STERILE:</text>
+<text x="1289.0" y="1125.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">not an infected joint</text>
+<rect x="1389.0" y="956.0" width="176.0" height="143.0" rx="10" fill="#ffffff" stroke="#a3336b" stroke-width="1.5"/>
+<text x="1477.0" y="1004.9" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#a3336b" text-anchor="middle">Anti-dsDNA</text>
+<text x="1477.0" y="1024.8" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">very SPECIFIC for lupus,</text>
+<text x="1477.0" y="1042.8" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">+ in only ~50%</text>
+<text x="1477.0" y="1060.8" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">tracks renal lupus</text>
+<rect x="1389.0" y="1121.0" width="176.0" height="125.0" rx="10" fill="#ffffff" stroke="#a3336b" stroke-width="1.5"/>
+<text x="1477.0" y="1169.8" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#a3336b" text-anchor="middle">C3, C4: specialists</text>
+<text x="1477.0" y="1189.8" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">LOW = active lupus, esp.</text>
+<text x="1477.0" y="1207.8" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">nephritis</text>
+<rect x="1577.0" y="956.0" width="176.0" height="188.0" rx="10" fill="#ffffff" stroke="#a3336b" stroke-width="1.5"/>
+<text x="1665.0" y="981.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#a3336b" text-anchor="middle">Scleroderma and</text>
+<text x="1665.0" y="1001.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#a3336b" text-anchor="middle">muscle</text>
+<text x="1587.0" y="1021.4" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• Scl-70: scleroderma +</text>
+<text x="1596.0" y="1039.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">lung</text>
+<text x="1587.0" y="1057.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• RNA polymerase III:</text>
+<text x="1596.0" y="1075.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">renal crisis</text>
+<text x="1587.0" y="1093.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• Jo1: polymyositis +</text>
+<text x="1596.0" y="1111.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">lung</text>
+<text x="1587.0" y="1129.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="start">• PM-Scl: overlap</text>
+<rect x="1577.0" y="1166.0" width="176.0" height="80.0" rx="10" fill="#fbe5e3" stroke="#b3261e" stroke-width="1.5"/>
+<text x="1665.0" y="1191.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#b3261e" text-anchor="middle">Never an antibody</text>
+<text x="1665.0" y="1211.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#b3261e" text-anchor="middle">ALONE</text>
+<text x="1665.0" y="1231.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">clinical features too</text>
+<rect x="637.0" y="1286.0" width="176.0" height="178.0" rx="10" fill="#e2f2ea" stroke="#2f7d5b" stroke-width="1.5"/>
+<text x="725.0" y="1370.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#2f7d5b" text-anchor="middle">Methotrexate early</text>
+<text x="725.0" y="1390.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">bridge with prednisone</text>
+<rect x="825.0" y="1286.0" width="176.0" height="78.0" rx="10" fill="#e2f2ea" stroke="#2f7d5b" stroke-width="1.5"/>
+<text x="913.0" y="1311.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#2f7d5b" text-anchor="middle">Physio + NSAIDs</text>
+<text x="913.0" y="1331.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">→ TNF or IL-17 ·</text>
+<text x="913.0" y="1349.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">DMARDs fail in the spine</text>
+<rect x="825.0" y="1386.0" width="176.0" height="78.0" rx="10" fill="#fbe5e3" stroke="#b3261e" stroke-width="1.5"/>
+<text x="913.0" y="1411.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#b3261e" text-anchor="middle">Rigid spine</text>
+<text x="913.0" y="1431.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">fractures with minor</text>
+<text x="913.0" y="1449.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">trauma</text>
+<rect x="1013.0" y="1286.0" width="176.0" height="178.0" rx="10" fill="#e2f2ea" stroke="#2f7d5b" stroke-width="1.5"/>
+<text x="1101.0" y="1361.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#2f7d5b" text-anchor="middle">Methotrexate → TNF</text>
+<text x="1101.0" y="1381.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">AVOID</text>
+<text x="1101.0" y="1399.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">hydroxychloroquine</text>
+<rect x="1201.0" y="1286.0" width="176.0" height="178.0" rx="10" fill="#e2f2ea" stroke="#2f7d5b" stroke-width="1.5"/>
+<text x="1289.0" y="1370.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#2f7d5b" text-anchor="middle">Treat symptoms</text>
+<text x="1289.0" y="1390.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="12.5" font-weight="400" fill="#18212e" text-anchor="middle">chronic in 15-30%</text>
+<rect x="1389.0" y="1286.0" width="176.0" height="178.0" rx="10" fill="#ffffff" stroke="#a3336b" stroke-width="1.5"/>
+<text x="1477.0" y="1379.3" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#a3336b" text-anchor="middle">→ Connective Tissue</text>
+<text x="349.0" y="558.0" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="13" font-weight="700" fill="#5a6577" text-anchor="middle" stroke="#f6f7f9" stroke-width="5" stroke-linejoin="round" paint-order="stroke">NEEDLES</text>
+<text x="537.0" y="558.0" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="13" font-weight="700" fill="#5a6577" text-anchor="middle" stroke="#f6f7f9" stroke-width="5" stroke-linejoin="round" paint-order="stroke">RHOMBOIDS</text>
+<text x="913.0" y="558.0" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="13" font-weight="700" fill="#5a6577" text-anchor="middle" stroke="#f6f7f9" stroke-width="5" stroke-linejoin="round" paint-order="stroke">back pain</text>
+<text x="1101.0" y="558.0" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="13" font-weight="700" fill="#5a6577" text-anchor="middle" stroke="#f6f7f9" stroke-width="5" stroke-linejoin="round" paint-order="stroke">psoriasis</text>
+<text x="1289.0" y="558.0" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="13" font-weight="700" fill="#5a6577" text-anchor="middle" stroke="#f6f7f9" stroke-width="5" stroke-linejoin="round" paint-order="stroke">recent infection</text>
+<text x="1477.0" y="558.0" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="13" font-weight="700" fill="#5a6577" text-anchor="middle" stroke="#f6f7f9" stroke-width="5" stroke-linejoin="round" paint-order="stroke">ANA first</text>
+<text x="1665.0" y="558.0" font-family="Arial, 'Segoe UI Symbol', 'Liberation Sans', Helvetica, sans-serif" font-size="13" font-weight="700" fill="#5a6577" text-anchor="middle" stroke="#f6f7f9" stroke-width="5" stroke-linejoin="round" paint-order="stroke">then ENA</text>
+</svg>

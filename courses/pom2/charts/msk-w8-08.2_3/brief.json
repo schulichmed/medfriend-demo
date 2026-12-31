@@ -1,0 +1,100 @@
+{
+ "cols": {
+  "dr": {
+   "head": "Broken distal radius after a fall",
+   "clue": [
+    "t",
+    "Localised pain after a **fall**"
+   ],
+   "cause": [
+    "w",
+    "**Crooked:** rotation restricted",
+    "**Short:** ulnar impaction",
+    "**Step over 1 mm:** arthritis"
+   ],
+   "inv": [
+    "t",
+    "**X-ray:** crooked? (tilt 12°)",
+    "**Short?** ulnar variance",
+    "**Smooth?** step over 1 mm"
+   ],
+   "tx": [
+    "ok",
+    "**First:** closed reduction, cast",
+    "**Fails:** ORIF or external fixation",
+    "**Tight cast:** split it, elevate"
+   ]
+  },
+  "sc": {
+   "head": "Commonest carpal fracture, young people",
+   "clue": [
+    "t",
+    "**Snuffbox** swelling and tenderness"
+   ],
+   "cause": [
+    "w",
+    "**Retrograde blood flow**",
+    "**Missed:** nonunion, osteonecrosis"
+   ],
+   "inv": [
+    "t",
+    "**X-ray** usually enough",
+    "**Normal but suspected:** cast",
+    "Repeat in 10-14 days, or CT/MRI"
+   ],
+   "tx": [
+    "ok",
+    "**Undisplaced or distal:** cast",
+    "**Displaced or proximal:** surgery"
+   ]
+  },
+  "cts": {
+   "head": "Median nerve trapped at the wrist",
+   "clue": [
+    "t",
+    "**Thumb to half ring finger** tingle",
+    "Often **at night**, ±weak thumb"
+   ],
+   "cause": [
+    "w",
+    "Fracture, ganglion, pregnancy",
+    "Diabetes, amyloid, often idiopathic"
+   ],
+   "inv": [
+    "t",
+    "Rule out **C6** radiculopathy",
+    "**EMG/NCS:** site and severity"
+   ],
+   "tx": [
+    "ok",
+    "**First:** educate, night splint",
+    "**Next:** steroid injection",
+    "**Then:** carpal tunnel release"
+   ]
+  },
+  "uln": {
+   "head": "Ulnar nerve trapped in Guyon's canal",
+   "clue": [
+    "t",
+    "**Little and half ring** finger numb",
+    "Weak intrinsic hand muscles"
+   ],
+   "cause": [
+    "w",
+    "Fracture, ganglion",
+    "**Handlebar** compression"
+   ],
+   "inv": [
+    "t",
+    "Rule out **C8** or elbow lesion",
+    "**EMG/NCS:** which level?"
+   ],
+   "tx": [
+    "ok",
+    "**First:** educate, gloves",
+    "Change the handlebars",
+    "**Then:** Guyon's canal release"
+   ]
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "cols": {
+  "sm": {
+   "head": "Screen smokers for lung cancer",
+   "who": [
+    "t",
+    "**Ask** about smoking at every PHE",
+    "**Lung:** 55-74, 30+ pack-years",
+    "Smoking now or quit < 15 years"
+   ],
+   "test": [
+    "w",
+    "**Low-dose CT** every year"
+   ],
+   "next": [
+    "ok",
+    "**5 A's:** ask, advise, assess",
+    "**Assist** (nicotine), **arrange** follow-up"
+   ]
+  },
+  "li": {
+   "head": "Cholesterol: heart disease and stroke risk",
+   "who": [
+    "t",
+    "**Men:** 40 and over",
+    "**Women:** 50+ or postmenopausal",
+    "**Higher risk:** earlier"
+   ],
+   "test": [
+    "w",
+    "**Non-fasting lipid panel**"
+   ],
+   "next": [
+    "ok",
+    "**Estimate risk:** Framingham",
+    "**Normal:** repeat every 5 years"
+   ]
+  },
+  "dm": {
+   "head": "Type 2 diabetes screen",
+   "who": [
+    "t",
+    "**40 and over:** every 3 years",
+    "**Risk factors:** every 6-12 months"
+   ],
+   "test": [
+    "w",
+    "**Fasting glucose** or **HbA1c**"
+   ],
+   "next": [
+    "warn",
+    "**Normal:** FPG < 5.6, A1c < 5.5%",
+    "**Prediabetes:** 5.6-6.9, 5.5-6.4%",
+    "**Diabetes:** FPG ≥ 7.0, A1c ≥ 6.5%"
+   ]
+  },
+  "cr": {
+   "head": "Colorectal cancer screen",
+   "who": [
+    "t",
+    "**50-74**, average risk"
+   ],
+   "test": [
+    "w",
+    "**FIT** every 2 years",
+    "**Or scope** every 10 years"
+   ],
+   "next": [
+    "bad",
+    "**Not average risk:** polyps, CRC, IBD",
+    "**Symptoms:** bleeding, anemia, bowel change",
+    "**Family:** start 10 years before their age"
+   ]
+  },
+  "br": {
+   "head": "Breast cancer screen",
+   "who": [
+    "t",
+    "**40-74**, average risk"
+   ],
+   "test": [
+    "w",
+    "**Mammogram** every 2 years"
+   ],
+   "next": [
+    "warn",
+    "**High risk:** 30-69, every year",
+    "**Mammogram** ± MRI ± ultrasound",
+    "**E.g.** BRCA1/2, family, chest radiation"
+   ]
+  },
+  "cx": {
+   "head": "Cervical cancer screen",
+   "who": [
+    "t",
+    "**25+**, cervix, ever sexually active"
+   ],
+   "test": [
+    "w",
+    "**HPV test** every 5 years"
+   ],
+   "next": [
+    "warn",
+    "**Immunocompromised:** every 3 years",
+    "**Positive:** cervical screening pathway"
+   ]
+  }
+ },
+ "pres": [
+  [
+   "t",
+   "**Ask** about poverty, alcohol, drugs, mood",
+   "**Sedentary life** is always a risk"
+  ],
+  [
+   "warn",
+   "**Symptoms:** investigate, don't screen",
+   "**High risk:** earlier or more often",
+   "**Prostate:** no routine PSA"
+  ]
+ ]
+}

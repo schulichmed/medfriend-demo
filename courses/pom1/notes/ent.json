@@ -1,0 +1,3215 @@
+{
+ "block": "ent",
+ "weeks": [
+  {
+   "n": 9,
+   "label": "Week 9 - Head & Neck Anatomy, Masses & Infections",
+   "lectures": [
+    {
+     "id": "ent-w9-01",
+     "num": "01",
+     "name": "Anatomy of the Neck",
+     "hasNote": true,
+     "title": "Anatomy of the Neck",
+     "blocks": [
+      {
+       "t": "note",
+       "html": "<h5>Bones of the neck</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Seven vertebrae behind, hyoid and laryngeal cartilages in front."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Axial skeleton</strong>: 7 cervical vertebrae</mark></li><li><mark class=\"lo\"><strong>Visceral skeleton</strong>: hyoid bone plus the laryngeal cartilages (thyroid cartilage, cricoid cartilage, tracheal rings)</mark></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Suprahyoid",
+        "Infrahyoid (strap muscles)"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Overall action</strong></mark>",
+         "<mark class=\"lo\"><strong>Elevate</strong> the hyoid and larynx in swallowing and speech</mark>",
+         "<mark class=\"lo\"><strong>Depress</strong> the hyoid and larynx to re-establish breathing after a swallow</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Muscles</strong></mark>",
+         "<mark class=\"lo\"><strong>Mylohyoid</strong>: forms the floor of the mouth, elevates the hyoid and mouth floor</mark><br><mark class=\"lo\"><strong>Anterior and posterior digastric</strong>: depress the mandible, elevate the hyoid</mark><br><mark class=\"lo\"><strong>Stylohyoid</strong>: retracts the hyoid (tongue retraction), tenses the mouth floor to keep the pharynx open on inspiration</mark>",
+         "<mark class=\"lo\"><strong>Sternohyoid</strong> and <strong>omohyoid</strong> (superficial layer): depress and retract the hyoid and larynx; omohyoid (two bellies on an intermediate tendon) also tenses the carotid sheath to keep IJV pressure low</mark><br><mark class=\"lo\"><strong>Sternothyroid</strong>: depresses the larynx; alone, pulls the thyroid lamina from the hyoid to open the laryngeal inlet in forced inspiration</mark><br><mark class=\"lo\"><strong>Thyrohyoid</strong>: the exception, can depress the hyoid or elevate the thyroid cartilage</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Motor supply</strong></mark>",
+         "",
+         "<mark class=\"lo\"><strong>Ansa cervicalis</strong> (cervical plexus)</mark>"
+        ]
+       ],
+       "lead": "<p><strong>Muscles of the anterior triangle</strong></p>"
+      },
+      {
+       "t": "more",
+       "title": "Posterior triangle: what each muscle does",
+       "blocks": [
+        {
+         "t": "table",
+         "cols": [
+          "Muscle",
+          "Action",
+          "Note"
+         ],
+         "rows": [
+          [
+           "<strong>Trapezius</strong>",
+           "Elevates, retracts and rotates the scapula",
+           "Motor: spinal accessory nerve (CN XI)"
+          ],
+          [
+           "<strong>Sternocleidomastoid</strong>",
+           "Bilateral: flexes the neck forward; unilateral: turns the head to the side",
+           "Motor: CN XI; most neck nerves lie deep to it"
+          ],
+          [
+           "<strong>Anterior scalene</strong>",
+           "Flexes the head",
+           "<strong>Phrenic nerve runs on its anterior surface</strong>"
+          ],
+          [
+           "<strong>Middle and posterior scalene</strong>",
+           "Flex the neck laterally",
+           ""
+          ],
+          [
+           "<strong>Splenius capitis</strong>",
+           "Bilateral: extends the head; unilateral: flexes the head to the same side",
+           ""
+          ],
+          [
+           "<strong>Levator scapulae</strong>",
+           "Rotates the scapula",
+           "Usually superficial to the posterior scalene; CN XI travels alongside it"
+          ]
+         ],
+         "lead": "<p><strong>Muscles of the posterior triangle</strong></p>"
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Arteries of the neck</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Internal carotid feeds the brain. External carotid feeds the face and neck."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Common carotid</strong>: left from the aortic arch, right from the brachiocephalic trunk</mark></li><li><mark class=\"lo\"><strong>Internal carotid</strong>: enters the skull through the carotid canal to supply the brain; <strong>no branches outside the skull</strong></mark></li><li><mark class=\"lo\"><strong>External carotid</strong>: stays outside the skull with <strong>many branches</strong> (\"Some Attendings Like Freaking Out Poor Medical Students\")</mark><ul><li><strong>Superior thyroid</strong>: first (most inferior) branch</li><li><strong>Ascending pharyngeal</strong>: smallest, the only medial branch</li><li><strong>Lingual</strong>: tongue</li><li><strong>Facial</strong>: muscles and skin of the face</li><li><strong>Occipital</strong>: back of the head</li><li><strong>Posterior auricular</strong>: behind the ear</li><li><strong>Maxillary</strong>: major supply to deep face, nose and palate</li><li><strong>Superficial temporal</strong>: terminal branch, the temple pulse</li></ul></li><li><strong>Subclavian</strong> branches in the neck<ul><li><strong>Vertebral</strong>: runs through the transverse foramina of the cervical vertebrae and enters the skull through the foramen magnum; <strong>no branches outside the skull</strong></li><li><strong>Thyrocervical trunk</strong>: many neck branches, including the inferior thyroid artery</li></ul></li></ul><h5>Veins of the neck</h5><ul><li><mark class=\"lo\"><strong>External jugular</strong>: superficial head and neck → subclavian vein</mark></li><li><mark class=\"lo\"><strong>Internal jugular</strong>: brain and skull → brachiocephalic vein</mark></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Thyroid gland"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Location</strong></mark>",
+         "<mark class=\"lo\">Largest endocrine gland; between the thyroid cartilage and the 5th tracheal ring, <strong>C5-T1</strong>; deep to the infrahyoid muscles, wrapping the anterior and lateral trachea and the lateral esophagus</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Arteries</strong></mark>",
+         "<mark class=\"lo\"><strong>Superior thyroid a.</strong> (external carotid)</mark><br><mark class=\"lo\"><strong>Inferior thyroid a.</strong> (subclavian, via the thyrocervical trunk)</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Veins</strong></mark>",
+         "<mark class=\"lo\"><strong>Superior thyroid v.</strong> → internal jugular vein</mark><br><mark class=\"lo\"><strong>Inferior thyroid v.</strong> → brachiocephalic vein</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Fascia</strong></mark>",
+         "<mark class=\"lo\">Enclosed by the pretracheal fascia</mark>"
+        ]
+       ],
+       "lead": "<p><strong>Thyroid gland</strong>: highly vascular</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Nerve",
+        "Course",
+        "Supplies"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Cervical plexus (C1-C4), sensory</strong></mark>",
+         "<mark class=\"lo\">Emerges along the posterior border of SCM</mark>",
+         "Skin of the neck, posterior scalp, shoulders, part of the face"
+        ],
+        [
+         "<strong>Ansa cervicalis</strong> (cervical plexus, motor)",
+         "Loops around the IJV, upper root runs with CN XII; embedded in the carotid sheath, hard to find",
+         "<strong>Infrahyoid muscles</strong>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Phrenic (C3, C4, C5)</strong></mark>",
+         "<mark class=\"lo\"><strong>Anterior surface of the anterior scalene</strong></mark>",
+         "<strong>Diaphragm</strong> (mixed nerve)"
+        ],
+        [
+         "<strong>Brachial plexus (C5-T1)</strong>",
+         "Anterior rami in the lower neck",
+         "Upper limb"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Vagus (CN X)</strong></mark>",
+         "<mark class=\"lo\"><strong>In the carotid sheath</strong>, between the IJV and the internal/common carotid</mark>",
+         "<mark class=\"lo\">Sensory and motor to the larynx and pharynx; parasympathetic to thoracic and gut viscera</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Spinal accessory (CN XI)</strong></mark>",
+         "<mark class=\"lo\">Crosses the posterior triangle alongside levator scapulae</mark>",
+         "Motor to <strong>SCM and trapezius</strong>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Hypoglossal (CN XII)</strong></mark>",
+         "<mark class=\"lo\">Deep to the posterior digastric into the oral cavity</mark>",
+         "Motor to the tongue"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Sympathetic trunk</strong></mark>",
+         "<mark class=\"lo\">Either side of the vertebral column, <strong>deep to the carotid sheath</strong>; superior, middle and inferior cervical ganglia</mark>",
+         "Sympathetic fibres to the head and neck"
+        ]
+       ],
+       "lead": "<p><strong>Nerves of the neck</strong>: spinal nerves C1-C8 are mixed (motor + sensory); most nerves lie deep to SCM</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Layer",
+        "Encloses"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Investing fascia</strong></mark>",
+         "<mark class=\"lo\">The whole neck; splits around <strong>trapezius, SCM, parotid and submandibular glands</strong> (a swollen, infected submandibular gland is painful because it is confined)</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Pretracheal fascia</strong></mark>",
+         "<mark class=\"lo\">Thyroid, trachea, esophagus, infrahyoid muscles</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Prevertebral fascia</strong></mark>",
+         "<mark class=\"lo\">Vertebral column and its surrounding muscles</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Carotid sheath</strong></mark>",
+         "<mark class=\"lo\"><strong>Common carotid artery, internal jugular vein, vagus nerve</strong></mark>"
+        ]
+       ],
+       "lead": "<p><strong>Fascial layers of the neck</strong>: they limit and direct the spread of infection or cancer</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Potential space",
+        "Drains into"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Retropharyngeal space</strong></mark>",
+         "<mark class=\"lo\"><strong>Superior mediastinum</strong></mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Alar \"danger\" space</strong></mark>",
+         "<mark class=\"lo\"><strong>Posterior mediastinum</strong></mark>"
+        ]
+       ],
+       "lead": "<p><strong>Potential spaces</strong>: gaps between the fascial layers that infection can track through</p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Carotid triangle</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Where the carotid splits: vessels, nerves and the pressure sensor."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Boundaries</strong>: superior SCM (posterior), posterior digastric (superior), superior belly of omohyoid (inferior)</mark></li><li><mark class=\"lo\"><strong>Contents</strong>: internal and external carotid arteries, internal jugular vein, sympathetic trunk, vagus, hypoglossal and spinal accessory nerves, ansa cervicalis</mark></li><li><strong>Carotid sinus</strong>: baroreceptors at the carotid bifurcation that sense stretch (baroreceptor reflex); innervated by a branch of the <strong>glossopharyngeal nerve (CN IX)</strong></li></ul><h5>Lymphatics</h5><ul><li>Head lymphatics drain to neck nodes that follow the <strong>internal jugular vein</strong></li><li>They empty at the IJV-subclavian junction: <strong>thoracic duct on the left, right lymphatic duct on the right</strong></li></ul>"
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li>Vagus in carotid sheath → <strong>superior laryngeal n.</strong>: external = <strong>motor to cricothyroid</strong> (injury → weak, tired voice / ↓ pitch); internal = sensory to superior larynx (cough reflex)</li><li><strong>Recurrent laryngeal n.</strong> = motor to most laryngeal muscles → injury = <strong>hoarseness (unilateral)</strong>, loss of voice (bilateral) <a class=\"hy\" data-q=\"reviews-ent-Q18\" href=\"qbank.html#block=ent&amp;q=reviews-ent-Q18\" target=\"_blank\" rel=\"noopener\" title=\"In 3 practice questions. Opens the first of them\" aria-label=\"In 3 practice questions\">★</a></li><li><strong>Right RLN loops the subclavian a.</strong>; <strong>left RLN loops the aortic arch</strong></li></ul>"
+      }
+     ],
+     "framing": "<p>The neck is a <strong>transitional conduit</strong> between the head, thorax and upper limbs. This page walks it layer by layer: bones, the muscles of the posterior and anterior triangles, the arteries and veins, the thyroid and its blood supply, the nerves, and finally the <strong>fascial planes and potential spaces that steer the spread of infection and cancer</strong>.</p>",
+     "keypoints": "<p>The <strong>internal carotid and vertebral arteries give no branches outside the skull</strong>; the external carotid gives eight (Some Attendings Like Freaking Out Poor Medical Students), the <strong>superior thyroid first</strong>. Thyroid: <strong>superior thyroid a. from the external carotid, inferior thyroid a. from the subclavian (thyrocervical trunk)</strong>. <strong>Phrenic nerve C3-C5</strong> runs on the anterior scalene. The <strong>carotid sheath holds the common/internal carotid, IJV and vagus</strong>. <strong>Retropharyngeal space → superior mediastinum; alar \"danger\" space → posterior mediastinum.</strong> Suprahyoids elevate the hyoid, infrahyoids (strap muscles, ansa cervicalis) depress it.</p>",
+     "kpgrid": [
+      [
+       "No branches outside the skull",
+       "Two arteries",
+       [
+        [
+         "Internal carotid",
+         "none"
+        ],
+        [
+         "Vertebral",
+         "none"
+        ]
+       ]
+      ],
+      [
+       "External carotid",
+       "Eight branches",
+       [
+        [
+         "First",
+         "superior thyroid"
+        ],
+        [
+         "Mnemonic",
+         "Some Attendings Like Freaking Out Poor Medical Students"
+        ]
+       ],
+       1
+      ],
+      [
+       "Thyroid arteries",
+       "Two sources",
+       [
+        [
+         "Superior thyroid a.",
+         "external carotid"
+        ],
+        [
+         "Inferior thyroid a.",
+         "subclavian (thyrocervical trunk)"
+        ]
+       ]
+      ],
+      [
+       "Phrenic nerve",
+       "C3-C5",
+       "Runs on the anterior scalene"
+      ],
+      [
+       "Carotid sheath",
+       "Three contents",
+       [
+        [
+         "Artery",
+         "common/internal carotid"
+        ],
+        [
+         "Vein",
+         "IJV"
+        ],
+        [
+         "Nerve",
+         "vagus"
+        ]
+       ]
+      ],
+      [
+       "Neck infection drains to",
+       "Which mediastinum?",
+       [
+        [
+         "Retropharyngeal space",
+         "superior"
+        ],
+        [
+         "Alar \"danger\" space",
+         "posterior"
+        ]
+       ]
+      ],
+      [
+       "Hyoid muscles",
+       "Up or down?",
+       [
+        [
+         "Suprahyoids",
+         "elevate"
+        ],
+        [
+         "Infrahyoids (strap muscles, ansa cervicalis)",
+         "depress"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "ent-w9-02",
+     "num": "02",
+     "name": "Integrative Upper Respiratory Tract and GI Tract Anatomy",
+     "hasNote": true,
+     "title": "Integrative Upper Respiratory Tract and GI Tract Anatomy",
+     "framing": "<p>The <strong>pharynx is the shared passage for air and food</strong>, so this page follows a bolus from front to back: the oral cavity and tongue, the salivary glands, the three parts of the pharynx and their tonsils, the pharyngeal and palatal muscles, then their blood and nerve supply and the esophagus. The organising idea is <strong>which nerve does what</strong>, because the tongue and pharynx are built from several developmental sources, each bringing its own nerve.</p>",
+     "keypoints": "<p>Tongue: <strong>anterior 2/3 general sensation = lingual n. (V3), taste = facial n. (VII, carried by the lingual); posterior 1/3 sensation and taste = CN IX</strong>; <strong>all tongue muscles = CN XII except palatoglossus (CN X)</strong>. Pharynx and palate motor = <strong>CN X, except stylopharyngeus (CN IX) and tensor palati (V3)</strong>. <strong>Tensor palati is the key soft palate muscle.</strong> Sensory: <strong>V2 nasopharynx and palate, IX oropharynx, X larynx</strong>. <strong>Foramen cecum = thyroid remnant.</strong> Parotid (Stensen's) <strong>most likely to have a mass, least likely malignant</strong>; sublingual the reverse. Palatine tonsils sit <strong>between the palatoglossal and palatopharyngeal arches</strong>.</p>",
+     "blocks": [
+      {
+       "t": "note",
+       "html": "<h5>Oral cavity</h5>"
+      },
+      {
+       "t": "main",
+       "html": "The front two thirds of the tongue move. The back third is fixed in the pharynx."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Oral cavity proper</strong>: between the upper and lower dental arcades, anterior to the <strong>palatoglossal arch</strong> (the divider from the pharynx)</mark></li><li><mark class=\"lo\"><strong>Vestibule</strong>: between the teeth and gums and the lips and cheeks</mark></li></ul><h5>Tongue</h5><ul><li><mark class=\"lo\"><strong>Body</strong> (anterior 2/3): mobile, in the oral cavity</mark></li><li><mark class=\"lo\"><strong>Root</strong> (posterior 1/3): fixed, in the pharynx</mark></li><li><mark class=\"lo\"><strong>Terminal sulcus</strong>: V-shaped line dividing body from root, lined by the <strong>circumvallate papillae</strong></mark></li><li><strong>Foramen cecum</strong>: blind pit at the apex of the sulcus, <strong>remnant of thyroid development</strong></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Muscle",
+        "Action"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Genioglossus</strong></mark>",
+         "<mark class=\"lo\">Bulk of the tongue; depresses the centre, creates a furrow, <strong>protrudes</strong> the tongue</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Styloglossus</strong></mark>",
+         "<mark class=\"lo\">From the styloid process; <strong>retracts and elevates</strong> the tongue</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Hyoglossus</strong></mark>",
+         "<mark class=\"lo\">Quadrangular; depresses the sides of the tongue; landmark for the lingual nerve, submandibular duct and CN XII (lateral) and lingual artery (medial)</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Palatoglossus</strong></mark>",
+         "<mark class=\"lo\">Elevates the back of the tongue or pulls down the soft palate, narrowing the isthmus of fauces; <strong>innervated like the pharynx (CN X)</strong></mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Intrinsic muscles</strong> (4 pairs)</mark>",
+         "<mark class=\"lo\">Superior longitudinal (retracts, broadens, raises the tip); inferior longitudinal (retracts, broadens, lowers the tip); vertical (broadens and elongates); transverse (narrows and elongates)</mark>"
+        ],
+        [
+         "<strong>Floor of mouth</strong>",
+         "Mylohyoid (forms the floor, moves the tongue in chewing and speech); geniohyoid (supports the tongue, controls the hyoid)"
+        ]
+       ],
+       "lead": "<p><strong>Muscles of the tongue</strong></p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Nerve",
+        "Territory",
+        "Function"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Lingual n.</strong> (branch of V3)</mark>",
+         "<mark class=\"lo\">Anterior 2/3</mark>",
+         "<mark class=\"lo\"><strong>General sensation</strong>; carries the facial nerve's taste fibres and its parasympathetics to the submandibular ganglion, submandibular and sublingual glands</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Facial n. (CN VII)</strong></mark>",
+         "<mark class=\"lo\">Anterior 2/3</mark>",
+         "<mark class=\"lo\"><strong>Taste</strong> (travelling with the lingual nerve)</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Glossopharyngeal n. (CN IX)</strong></mark>",
+         "<mark class=\"lo\">Posterior 1/3</mark>",
+         "<mark class=\"lo\"><strong>General sensation and taste</strong></mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Hypoglossal n. (CN XII)</strong></mark>",
+         "<mark class=\"lo\">All tongue muscles</mark>",
+         "<mark class=\"lo\"><strong>Motor, except palatoglossus</strong> (CN X)</mark>"
+        ]
+       ],
+       "lead": "<p><strong>Innervation of the tongue</strong>: blood supply is the lingual artery (external carotid), with facial and maxillary arteries supplying the rest of the mouth and teeth</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Gland",
+        "Share of saliva",
+        "Duct and opening",
+        "Masses"
+       ],
+       "rows": [
+        [
+         "<strong>Parotid</strong> (largest)",
+         "~20%",
+         "<strong>Stensen's (parotid) duct</strong>, opens near the upper 2nd molar",
+         "<strong>Most likely to have a mass, least likely malignant</strong>"
+        ],
+        [
+         "<strong>Submandibular</strong>",
+         "~70%",
+         "<strong>Wharton's duct</strong> runs along the floor of the mouth, opens lateral to the frenulum; gland wraps around mylohyoid",
+         ""
+        ],
+        [
+         "<strong>Sublingual</strong>",
+         "~5%",
+         "Several small sublingual ducts; the largest (Bartholin's) joins Wharton's duct",
+         "<strong>Least likely to have a mass, most likely malignant if it does</strong>"
+        ]
+       ],
+       "lead": "<p><strong>Salivary glands</strong>: three pairs that moisten the mucosa and lubricate chewing</p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Relationships in the floor of the mouth</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Nerve and duct run lateral to hyoglossus. The artery runs medial."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li>On the <strong>lateral</strong> side of hyoglossus: the <strong>lingual nerve</strong> and <strong>submandibular duct</strong>; the lingual nerve <strong>loops under and around the duct</strong> as it runs forward</li><li><strong>CN XII</strong> runs parallel to and below the lingual nerve, also lateral to hyoglossus</li><li>The <strong>lingual artery</strong> runs with CN XII but on the <strong>medial</strong> side of hyoglossus</li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Part",
+        "Boundaries",
+        "Contents"
+       ],
+       "rows": [
+        [
+         "<strong>Nasopharynx</strong>",
+         "Behind the nasal cavity; sphenoid above, <strong>soft palate</strong> below",
+         "<strong>Pharyngeal tonsils (adenoids)</strong>: enlarge and block the airway in adenoid hypertrophy<br><strong>Pharyngotympanic (Eustachian) tube</strong>: equalizes middle ear pressure"
+        ],
+        [
+         "<strong>Oropharynx</strong>",
+         "Soft palate above, <strong>epiglottic vallecula</strong> below; palatoglossal arch in front",
+         "<strong>Palatoglossal arch</strong> (isthmus of fauces; palatoglossus)<br><strong>Palatine tonsils</strong> just behind it<br><strong>Palatopharyngeal arch</strong> (palatopharyngeus; closes off the nasopharynx in swallowing)<br><strong>Lingual tonsils</strong> on the root of the tongue"
+        ],
+        [
+         "<strong>Laryngopharynx</strong>",
+         "Vallecula above, esophageal opening at the <strong>cricoid cartilage</strong> below",
+         "<strong>Laryngeal inlet</strong> (epiglottis, quadrate membrane, arytenoids); true and false vocal folds"
+        ]
+       ],
+       "lead": "<p><strong>Pharynx</strong>: attaches to the skull base between the medial pterygoid plates and carotid canal; superior constrictor attaches at the pharyngeal tubercle</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Tonsil",
+        "Location"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Pharyngeal (adenoids)</strong></mark>",
+         "<mark class=\"lo\">Roof of the nasopharynx</mark>"
+        ],
+        [
+         "<strong>Tubal</strong>",
+         "Nasopharynx, around the auditory tube opening"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Palatine</strong></mark>",
+         "<mark class=\"lo\">Oropharynx, <strong>between the palatoglossal and palatopharyngeal arches</strong></mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Lingual</strong></mark>",
+         "<mark class=\"lo\">Root of the tongue</mark>"
+        ]
+       ],
+       "lead": "<p><strong>Waldeyer's ring</strong>: first line of defence against organisms entering through the nose and mouth; prominent in childhood, shrink with age, and common sites of infection</p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Pharyngeal muscles</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Constrictors squeeze food down. Longitudinal muscles lift the larynx and pharynx."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Constrictors</strong> (superior, middle, inferior): 3 paired semicircular muscles stacked like cups; <strong>peristalsis</strong> in swallowing</mark></li><li><mark class=\"lo\"><strong>Longitudinal muscles</strong>: lift the larynx and pharynx in speech and swallowing</mark><ul><li><mark class=\"lo\"><strong>Stylopharyngeus</strong>: enters between the superior and middle constrictors; landmark for the constrictors and the <strong>pharyngeal plexus</strong> (on the middle constrictor); CN IX travels along it</mark></li><li><strong>Salpingopharyngeus</strong>: from near the auditory tube opening, blends into the constrictors</li><li><mark class=\"lo\"><strong>Palatopharyngeus</strong>: within the palatopharyngeal arch</mark></li></ul></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Muscle",
+        "Action",
+        "Nerve"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Tensor palati</strong></mark>",
+         "<mark class=\"lo\">Tenses the soft palate; <strong>most important</strong>, it anchors the other palatal muscles</mark>",
+         "<mark class=\"lo\"><strong>V3 (mandibular)</strong></mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Levator palati</strong></mark>",
+         "<mark class=\"lo\">Elevates the soft palate to seal the nasopharynx in swallowing</mark>",
+         "<mark class=\"lo\">CN X</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Palatopharyngeus</strong></mark>",
+         "<mark class=\"lo\">Depresses the soft palate after swallowing</mark>",
+         "<mark class=\"lo\">CN X</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Palatoglossus</strong></mark>",
+         "<mark class=\"lo\">Depresses the soft palate after swallowing</mark>",
+         "<mark class=\"lo\">CN X</mark>"
+        ],
+        [
+         "<strong>Musculus uvulae</strong>",
+         "Tenses the soft palate",
+         "CN X"
+        ]
+       ],
+       "lead": "<p><strong>Palate</strong>: the hard palate (bone, anterior) and soft palate (muscle, posterior) separate the oral and nasal cavities; without palatal elevation food would come out of the nose</p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Blood supply of the pharynx and palate</h5>"
+      },
+      {
+       "t": "main",
+       "html": "It all comes from the external carotid and drains to the internal jugular."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li>All from <strong>external carotid branches</strong>: <strong>superior thyroid</strong> (laryngopharynx), <strong>ascending pharyngeal</strong> (naso- and oropharynx), <strong>facial</strong> (part of the oropharynx)</li><li><strong>Maxillary a.</strong>: descending palatine → <strong>greater palatine</strong> (posterior hard palate) and <strong>lesser palatine</strong> (soft palate); <strong>sphenopalatine</strong> (a direct maxillary branch) reaches the anterior hard palate through the nose</li><li>Veins (pterygoid plexus, common facial, inferior thyroid, maxillary) all end in the <strong>internal jugular vein</strong></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Sensory",
+        "Motor"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>CN V</strong></mark>",
+         "<strong>V2 (maxillary)</strong>: hard and soft palate, nasopharynx",
+         "<mark class=\"lo\"><strong>V3 (mandibular)</strong>: <strong>tensor palati</strong> only</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>CN IX</strong></mark>",
+         "<strong>Oropharynx</strong> (matches the posterior 1/3 of the tongue)",
+         "<mark class=\"lo\"><strong>Stylopharyngeus</strong> only</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>CN X</strong></mark>",
+         "<strong>Larynx</strong>",
+         "<mark class=\"lo\"><strong>Most muscles of the pharynx and palate</strong></mark>"
+        ]
+       ],
+       "lead": "<p><strong>Pharyngeal plexus</strong> (CN X, CN IX and sympathetics from the superior cervical ganglion; lies on the middle constrictor)</p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Esophagus</h5>"
+      },
+      {
+       "t": "main",
+       "html": "A muscular tube that stretches and pushes food down by peristalsis."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li>Fibromuscular tube from about <strong>C6 to T10</strong>; moves food to the stomach by peristalsis</li></ul>"
+      },
+      {
+       "t": "more",
+       "title": "Esophagus: wall layers",
+       "blocks": [
+        {
+         "t": "list",
+         "html": "<ul><li><strong>Mucosa</strong>: deeply folded <strong>stratified squamous</strong> epithelium, allowing distension</li><li><strong>Submucosa</strong>: loose connective tissue rich in elastin plus seromucous glands for lubrication</li><li><strong>Muscularis</strong>: inner circular and outer longitudinal layers</li></ul>"
+        }
+       ]
+      }
+     ],
+     "kpgrid": [
+      [
+       "Tongue, anterior 2/3",
+       "Two nerves",
+       [
+        [
+         "General sensation",
+         "lingual n. (V3)"
+        ],
+        [
+         "Taste",
+         "facial n. (VII), carried by the lingual"
+        ]
+       ]
+      ],
+      [
+       "Tongue, posterior 1/3",
+       "CN IX",
+       "Sensation and taste"
+      ],
+      [
+       "All tongue muscles",
+       "CN XII",
+       "Except palatoglossus (CN X)"
+      ],
+      [
+       "Pharynx and palate: motor",
+       "CN X",
+       [
+        [
+         "Except stylopharyngeus",
+         "CN IX"
+        ],
+        [
+         "Except tensor palati",
+         "V3"
+        ]
+       ]
+      ],
+      [
+       "Key soft palate muscle",
+       "Tensor palati",
+       ""
+      ],
+      [
+       "Sensory, top to bottom",
+       "V2, IX, X",
+       [
+        [
+         "Nasopharynx and palate",
+         "V2"
+        ],
+        [
+         "Oropharynx",
+         "IX"
+        ],
+        [
+         "Larynx",
+         "X"
+        ]
+       ]
+      ],
+      [
+       "Foramen cecum",
+       "Thyroid remnant",
+       ""
+      ],
+      [
+       "Salivary masses",
+       "Opposite risks",
+       [
+        [
+         "Parotid (Stensen's)",
+         "most likely to have a mass, least likely malignant"
+        ],
+        [
+         "Sublingual",
+         "least likely to have a mass, most likely malignant"
+        ]
+       ],
+       1
+      ],
+      [
+       "Palatine tonsils",
+       "Between two arches",
+       "Palatoglossal and palatopharyngeal"
+      ]
+     ]
+    },
+    {
+     "id": "ent-w9-03",
+     "num": "03",
+     "name": "Thyroid Masses",
+     "hasNote": true,
+     "title": "Thyroid Masses",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/21918effdc11.svg",
+       "alt": "thyroid nodule overview.svg",
+       "w": 1438,
+       "h": 1064,
+       "interactive": "charts/ent-w9-03_2/",
+       "flow": {
+        "take": "TSH first. Low means scan, otherwise ultrasound.",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Thyroid nodule",
+          "q": "Which test first, and who is at risk?",
+          "p": [
+           "**TSH** comes first",
+           "Red flags: **child, male, neck radiation**"
+          ],
+          "m": [
+           [
+            "Benign or malignant: which feel?",
+            [
+             [
+              "Benign",
+              "soft, smooth, small, can be tender"
+             ],
+             [
+              "Malignant",
+              "hard, fixed, solitary, over 4 cm"
+             ],
+             [
+              "On swallowing",
+              "a malignant nodule does not move"
+             ],
+             [
+              "Growth",
+              "rapid suggests malignancy"
+             ],
+             [
+              "Nodes",
+              "suspicious cervical nodes suggest malignancy"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "TSH low?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Radioactive iodine scan",
+            "q": "What do hot and cold mean?",
+            "p": [
+             "Hot: **benign**, treat the hyperthyroidism",
+             "Cold: go on to **ultrasound**"
+            ]
+           }
+          ],
+          "no": "No, or the nodule is cold"
+         },
+         {
+          "k": "do",
+          "t": "Ultrasound (TI-RADS)",
+          "q": "Which features suggest cancer?",
+          "p": [
+           "Worrying: **taller than wide**, microcalcifications",
+           "Also **hypoechoic**, irregular borders"
+          ],
+          "m": [
+           [
+            "Which nodule gets a needle biopsy (FNAB)?",
+            [
+             [
+              "Hypoechoic and solid",
+              "over 1 cm"
+             ],
+             [
+              "Iso- or hyperechoic, or partly cystic",
+              "over 1.5 cm"
+             ],
+             [
+              "Spongiform or complex cystic",
+              "over 2 cm"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "Cytology suspicious or malignant?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Surgery",
+            "q": "What follows a total thyroidectomy?",
+            "p": [
+             "Bethesda **V or VI**: thyroidectomy",
+             "After a total: **levothyroxine for life**"
+            ],
+            "m": [
+             [
+              "Which cancer has which clue?",
+              [
+               [
+                "Papillary",
+                "most common, lymphatic spread"
+               ],
+               [
+                "Follicular",
+                "hematogenous spread"
+               ],
+               [
+                "Medullary",
+                "calcitonin rises (C cells)"
+               ],
+               [
+                "Anaplastic",
+                "compressive symptoms, urgent"
+               ]
+              ]
+             ],
+             [
+              "Voice after surgery: which nerve was hurt?",
+              [
+               [
+                "Hoarse",
+                "one recurrent laryngeal nerve"
+               ],
+               [
+                "Airway obstruction",
+                "both recurrent laryngeal nerves"
+               ],
+               [
+                "Loss of pitch control",
+                "superior laryngeal nerve"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Follicular neoplasm?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Diagnostic hemithyroidectomy",
+            "q": "Why remove it to know?",
+            "p": [
+             "FNA **cannot tell** adenoma from carcinoma",
+             "TSH low: consider a **radionuclide scan**"
+            ]
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Unclear, or does not fit the ultrasound?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Repeat biopsy",
+            "q": "When, and how soon?",
+            "p": [
+             "Repeat if **non-diagnostic** or atypical",
+             "Repeat if ultrasound is high risk but cytology **benign**"
+            ],
+            "m": [
+             [
+              "Which result is repeated, and when?",
+              [
+               [
+                "Bethesda I (non-diagnostic)",
+                "repeat FNAB, ultrasound-guided"
+               ],
+               [
+                "Bethesda III (AUS or FLUS)",
+                "repeat FNAB in 2–3 months"
+               ],
+               [
+                "TR5 but benign cytology",
+                "repeat biopsy: the two disagree"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: cytology is benign"
+         },
+         {
+          "k": "ask",
+          "t": "Moderate risk on ultrasound (TR4)?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Ultrasound surveillance",
+            "q": "For how long?",
+            "p": [
+             "Ultrasound for about **5 years**",
+             "Biopsy again **if needed**"
+            ]
+           }
+          ],
+          "no": "No: low risk (TR3)"
+         },
+         {
+          "k": "end",
+          "t": "Clinical follow-up",
+          "q": "When do you scan again, and when operate?",
+          "p": [
+           "Scan again only if the nodule **changes**",
+           "Benign but **symptomatic**: surgery"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "t": "note",
+       "html": "<h5>Thyroid nodules</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Half of people have one. Very few are cancer."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Incidence = 50%</strong>, females &gt; males; ↑ with age and low iodine intake</li><li><strong>Only 5% are malignant; 99% are asymptomatic</strong></li><li>Think of everything in the area: thyroid, parathyroids, lymph nodes, skin, soft tissue</li></ul><h5>Thyroid axis</h5><p>TRH (hypothalamus) → TSH (anterior pituitary) → T3 + T4 → ↑ metabolic rate, ↑ sympathetic activity, steroid hormone release, erythropoiesis</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Most common",
+        "Life-threatening",
+        "Urgent"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\">Hyperplasia / sporadic enlargement</mark><br><mark class=\"lo\">Cyst</mark><br><mark class=\"lo\">Hashimoto's thyroiditis</mark><br><mark class=\"lo\">Adenoma</mark>",
+         "<mark class=\"lo\">Differentiated carcinoma (papillary, follicular)</mark><br><mark class=\"lo\">Poorly differentiated carcinoma</mark><br><mark class=\"lo\">Medullary carcinoma</mark>",
+         "<mark class=\"lo\"><strong>Anaplastic carcinoma</strong></mark><br><mark class=\"lo\"><strong>Lymphoma</strong></mark>"
+        ]
+       ],
+       "lead": "<p><strong>Differential of a thyroid mass</strong>: inflammatory/infectious (thyroiditis, rare abscess), autoimmune (Graves, Hashimoto's), metabolic (iodine deficiency, toxic multinodular goitre), neoplasm, cyst</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Type",
+        "Subtype",
+        "Features"
+       ],
+       "rows": [
+        [
+         "<strong>Benign</strong>",
+         "",
+         "Toxic/non-toxic multinodular goitre, Hashimoto's thyroiditis, cysts, follicular adenoma"
+        ],
+        [
+         "<strong>Epithelial</strong>",
+         "<strong>Papillary</strong> (most common, &gt; 85% in the lecture)",
+         "Well differentiated, slow growing, localized; <strong>lymphatic spread</strong>; ↑ thyroglobulin"
+        ],
+        [
+         "",
+         "<strong>Follicular</strong> (~15%)",
+         "Well differentiated; <strong>hematogenous spread</strong>; ↑ thyroglobulin"
+        ],
+        [
+         "",
+         "<strong>Medullary</strong> (3-8%)",
+         "From parafollicular <strong>C cells</strong>; <strong>↑ calcitonin</strong>"
+        ],
+        [
+         "",
+         "<mark class=\"lo\"><strong>Anaplastic</strong> (2-3%)</mark>",
+         "<mark class=\"lo\">Undifferentiated; compressive symptoms; urgent</mark>"
+        ],
+        [
+         "<strong>Non-epithelial</strong>",
+         "",
+         "Lymphoma, metastases from other primaries, sarcoma"
+        ]
+       ],
+       "lead": "<p><strong>Thyroid neoplasms</strong></p>"
+      },
+      {
+       "t": "more",
+       "title": "Hypothyroid or hyperthyroid: signs",
+       "blocks": [
+        {
+         "t": "table",
+         "cols": [
+          "",
+          "Hypothyroidism",
+          "Hyperthyroidism"
+         ],
+         "rows": [
+          [
+           "<strong>Labs</strong>",
+           "↑ TSH, ↓ thyroid hormones",
+           "↓ TSH, ↑ thyroid hormones"
+          ],
+          [
+           "<strong>Features</strong>",
+           "Bradycardia, <strong>diastolic</strong> hypertension, cold intolerance, dry skin, coarse hair, brittle nails",
+           "Tachycardia, <strong>systolic</strong> hypertension, heat intolerance, anxiety, insomnia, weight loss"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>History and physical</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Ask about cancer risk, pressure on the neck and hormone symptoms."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\">Ask about three things: <strong>risk of cancer</strong> (family history, speed of growth), <strong>local effects</strong> (feel of the mass, stridor, dysphagia) and <strong>hormonal effects</strong> (thyrotoxicosis)</mark></li><li><mark class=\"lo\"><strong>Risk factors</strong>: <strong>child or younger patient, male, 1st-degree relative</strong>, <strong>neck irradiation</strong> (including total body irradiation for BMT, Chernobyl/Fukushima), Filipino ancestry</mark></li><li><mark class=\"lo\"><strong>Symptoms</strong>: dysphagia, <strong>hoarseness</strong> (vocal cord paralysis), <strong>stridor</strong>, rapid growth, voice change</mark></li><li><mark class=\"lo\"><strong>Signs</strong></mark><ul><li><mark class=\"lo\">Benign: soft, smooth, small, can be tender</mark></li><li><mark class=\"lo\">Malignant: <strong>hard, fixed, solitary</strong>, &gt; 4 cm, does not move with swallowing, grows rapidly, <strong>suspicious cervical nodes</strong></mark></li></ul></li></ul>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Investigation pathway</h5>"
+      },
+      {
+       "t": "main",
+       "html": "TSH first. Low means scan. Normal or high means ultrasound, then needle."
+      },
+      {
+       "t": "list",
+       "html": "<ol><li><mark class=\"lo\"><strong>TSH first</strong> (best screen for function)</mark></li><li><mark class=\"lo\"><strong>Low TSH</strong> → radioactive iodine uptake scan</mark> <a class=\"hy\" data-q=\"reviews-ent-Q17\" href=\"qbank.html#block=ent&amp;q=reviews-ent-Q17\" target=\"_blank\" rel=\"noopener\" title=\"In 2 practice questions. Opens the first of them\" aria-label=\"In 2 practice questions\">★</a><ul><li><mark class=\"lo\"><strong>Hot</strong> (high uptake, hyperfunctioning) = <strong>benign</strong>: no further work-up, treat the hyperthyroidism</mark></li><li><mark class=\"lo\"><strong>Cold</strong> → ultrasound</mark></li></ul></li><li><mark class=\"lo\"><strong>Normal/high TSH or cold nodule</strong> → <strong>ultrasound, scored by ACR TI-RADS</strong> (composition, echogenicity, shape, margin, echogenic foci)</mark><ul><li><mark class=\"lo\"><strong>Malignant features</strong>: <strong>taller than wide, hypoechoic, microcalcifications, irregular borders</strong>, lymphadenopathy</mark></li></ul></li><li><mark class=\"lo\"><strong>Refer for FNAB</strong> if:</mark><ul><li><mark class=\"lo\">Hypoechoic and solid &gt; 1 cm ± suspicious features</mark></li><li><mark class=\"lo\">Iso-/hyperechoic or partially cystic without suspicious features &gt; 1.5 cm</mark></li><li><mark class=\"lo\">Spongiform or complex cystic &gt; 2 cm</mark></li></ul></li><li><mark class=\"lo\"><strong>FNA</strong> is the best biopsy for a thyroid or neck mass; the report gives <strong>adequacy, diagnosis (malignancy risk) and observations</strong>, classed by the <strong>Bethesda system</strong></mark></li></ol>"
+      },
+      {
+       "t": "callout",
+       "kind": "warning",
+       "title": "FNA limit",
+       "html": "<p><strong>Follicular adenoma (benign) and follicular carcinoma cannot be told apart on FNA</strong>. This is why a non-functioning Bethesda IV nodule goes to diagnostic hemithyroidectomy.</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Class",
+        "Category",
+        "Management",
+        "Malignancy"
+       ],
+       "rows": [
+        [
+         "I",
+         "<mark class=\"lo\">Non-diagnostic, unsatisfactory</mark>",
+         "<mark class=\"lo\">Repeat FNAB (ultrasound-guided)</mark>",
+         "Low (1-4%)"
+        ],
+        [
+         "II",
+         "<mark class=\"lo\">Benign</mark>",
+         "<mark class=\"lo\">Repeat ultrasound in 12-24 months</mark>",
+         "Low (0-3%)"
+        ],
+        [
+         "<mark class=\"lo\">III</mark>",
+         "<mark class=\"lo\">AUS (atypia of undetermined significance) or FLUS (follicular lesion of undetermined significance)</mark>",
+         "<mark class=\"lo\">Repeat FNAB in 2-3 months</mark>",
+         "Low/moderate (5-15%)"
+        ],
+        [
+         "IV",
+         "<mark class=\"lo\">Follicular neoplasm or suspicious for follicular neoplasm</mark>",
+         "<mark class=\"lo\">If TSH is low, consider radionuclide scan and molecular testing (non-functioning = diagnostic hemithyroidectomy)</mark>",
+         "Moderate (15-30%)"
+        ],
+        [
+         "V",
+         "<mark class=\"lo\">Suspicious for malignancy</mark>",
+         "<mark class=\"lo\">Thyroidectomy, hemithyroidectomy, subtotal thyroidectomy</mark>",
+         "High (60-75%)"
+        ],
+        [
+         "VI",
+         "<mark class=\"lo\">Malignant: papillary, follicular, medullary, anaplastic, poorly differentiated, metastatic to thyroid, non-Hodgkin lymphoma, SQCCA</mark>",
+         "<mark class=\"lo\">Thyroidectomy, hemithyroidectomy, subtotal thyroidectomy</mark>",
+         "High (97-99%)"
+        ]
+       ],
+       "lead": "<p><strong>Bethesda system</strong>: total thyroidectomy means supplemental thyroid hormone (levothyroxine) for life.</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Ultrasound (TI-RADS) + cytology (Bethesda)",
+        "Plan"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>TR3 + benign cytology</strong> (low risk)</mark>",
+         "<mark class=\"lo\"><strong>Clinical follow-up</strong>; no repeat ultrasound or biopsy unless the nodule changes</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>TR4 + benign cytology</strong> (moderate risk)</mark>",
+         "<mark class=\"lo\"><strong>Ultrasound surveillance</strong> (about 5 years) ± repeat biopsy</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>TR5 + benign cytology</strong>, or insufficient/indeterminate cytology</mark>",
+         "<mark class=\"lo\"><strong>Repeat biopsy</strong> (imaging and cytology disagree)</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>TR5 + malignant cytology</strong>; or benign but <strong>symptomatic</strong></mark>",
+         "<mark class=\"lo\"><strong>Surgery</strong></mark>"
+        ]
+       ],
+       "lead": "<p><strong>Putting TI-RADS and Bethesda together</strong></p>"
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li>Nodules very common, <strong>more common in females</strong>; only <strong>10-15% of palpable nodules malignant</strong> (Roth)</li><li>Work-up: <strong>TSH first</strong> → low TSH → <strong>RAI scan</strong> (hot nodule = benign, treat hyperthyroidism); normal/high → <strong>U/S (TI-RADS)</strong> → FNAB (Bethesda); thyroglobulin not recommended</li><li>Cancer risk: <strong>child, male, 1st-degree FHx, neck radiation</strong>; sx dysphagia, <strong>hoarseness</strong>, stridor, rapid growth; signs <strong>firm/fixed mass</strong>, suspicious LN</li><li><strong>Papillary = most common</strong> thyroid ca (&gt;85%), best prognosis</li><li>Post-thyroidectomy voice: <strong>RLN</strong> injury → unilateral hoarseness, bilateral airway obstruction; <strong>SLN</strong> injury → loss of pitch control <a class=\"hy\" data-q=\"reviews-ent-Q18\" href=\"qbank.html#block=ent&amp;q=reviews-ent-Q18\" target=\"_blank\" rel=\"noopener\" title=\"In 2 practice questions. Opens the first of them\" aria-label=\"In 2 practice questions\">★</a></li></ul>"
+      }
+     ],
+     "framing": "<p>Thyroid nodules are common and rarely malignant, so the job is to find the few that need surgery without over-investigating the rest. The work-up follows one pathway: <strong>TSH decides the first test, ultrasound features (TI-RADS) decide whether to biopsy, and FNA cytology (Bethesda) decides management</strong>. The page covers the hormone basics, the neoplasm types, risk factors, the pathway, and how TI-RADS and Bethesda combine into a plan.</p>",
+     "keypoints": "<p><strong>Nodules in 50%, only 5% malignant</strong>, females &gt; males. <strong>TSH first</strong>: low TSH → <strong>radioactive iodine scan; a hot nodule is benign</strong> (treat hyperthyroidism); normal/high TSH or cold nodule → <strong>ultrasound</strong>. Suspicious US: <strong>taller than wide, hypoechoic, microcalcifications, irregular borders</strong>. <strong>Papillary is most common</strong> (lymphatic spread), follicular spreads hematogenously, <strong>medullary raises calcitonin</strong> (C cells), <strong>anaplastic and lymphoma are urgent</strong>. <strong>FNA cannot tell follicular adenoma from follicular carcinoma.</strong> Red flags: <strong>child, male, FHx, neck radiation; hoarseness, stridor, rapid growth, hard fixed mass</strong>.</p>",
+     "kpgrid": [
+      [
+       "How common are nodules?",
+       "50%",
+       [
+        [
+         "Malignant",
+         "only 5%"
+        ],
+        [
+         "Sex",
+         "females > males"
+        ]
+       ]
+      ],
+      [
+       "First test",
+       "TSH",
+       [
+        [
+         "Low",
+         "radioactive iodine scan"
+        ],
+        [
+         "Normal/high, or a cold nodule",
+         "ultrasound"
+        ]
+       ]
+      ],
+      [
+       "Hot nodule",
+       "Benign",
+       "Treat the hyperthyroidism"
+      ],
+      [
+       "Suspicious ultrasound",
+       "Taller than wide",
+       "Hypoechoic, microcalcifications, irregular borders"
+      ],
+      [
+       "Which cancer does what?",
+       "Four patterns",
+       [
+        [
+         "Papillary",
+         "most common, lymphatic spread"
+        ],
+        [
+         "Follicular",
+         "hematogenous spread"
+        ],
+        [
+         "Medullary",
+         "raises calcitonin (C cells)"
+        ],
+        [
+         "Anaplastic, lymphoma",
+         "urgent"
+        ]
+       ],
+       1
+      ],
+      [
+       "FNA cannot tell",
+       "Adenoma or carcinoma",
+       "In a follicular lesion"
+      ],
+      [
+       "Red flags",
+       "Who, symptoms, mass",
+       [
+        [
+         "Who",
+         "child, male, FHx, neck radiation"
+        ],
+        [
+         "Symptoms",
+         "hoarseness, stridor, rapid growth"
+        ],
+        [
+         "Mass",
+         "hard, fixed"
+        ]
+       ],
+       1
+      ]
+     ]
+    },
+    {
+     "id": "ent-w9-04",
+     "num": "04",
+     "name": "Adult Head & Neck Masses",
+     "hasNote": true,
+     "title": "Adult Head & Neck Masses",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/bc8a00438ea0.svg",
+       "alt": "adult neck mass overview.svg",
+       "w": 1289,
+       "h": 1540,
+       "interactive": "charts/ent-w9-04_2/",
+       "flow": {
+        "take": "Where is it, how long, and how old is the patient?",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Adult neck mass",
+          "q": "What must you not mistake for a mass?",
+          "p": [
+           "Rule out **normal structures** first",
+           "Then ask: midline, lateral or **salivary**?"
+          ],
+          "m": [
+           [
+            "Which normal structure feels like a mass?",
+            [
+             [
+              "Submandibular gland",
+              "most common, prominent in some people"
+             ],
+             [
+              "C2 transverse process",
+              "hard"
+             ],
+             [
+              "Carotid bulb",
+              "at the bifurcation"
+             ],
+             [
+              "Cervical rib",
+              "overgrown transverse process, usually C7"
+             ],
+             [
+              "Also normal",
+              "sternocleidomastoid, hyoid bone"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "Midline?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Thyroid, 90% of the time",
+            "q": "What else can it be?",
+            "p": [
+             "Other 10%: **node, dermoid**, lymphatic malformation",
+             "Dermoid cyst: **excise**, it grows"
+            ]
+           }
+          ],
+          "no": "No: off the midline"
+         },
+         {
+          "k": "ask",
+          "t": "In a salivary gland?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Stone",
+            "q": "Which gland, and what do you do?",
+            "p": [
+             "Usually **submandibular**",
+             "**Massage**, hydration, sour foods"
+            ],
+            "w": "Yes, and worse with meals",
+            "m": [
+             [
+              "Which stone shows on X-ray?",
+              [
+               [
+                "Submandibular",
+                "90% radiopaque"
+               ],
+               [
+                "Parotid",
+                "90% radiolucent"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           },
+           {
+            "k": "go",
+            "t": "Acute sialadenitis",
+            "q": "Which bug, and when do you worry?",
+            "p": [
+             "Usual cause: **S. aureus**",
+             "No better in **3 days**: look for complications"
+            ],
+            "w": "Yes, warm with pus at the duct",
+            "m": [
+             [
+              "Acute sialadenitis: what do you do?",
+              [
+               [
+                "To the gland",
+                "massage, warm compress"
+               ],
+               [
+                "To help flow",
+                "hydration, sialagogues"
+               ],
+               [
+                "Against infection",
+                "antibiotics, IV if needed"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           },
+           {
+            "k": "stop",
+            "t": "Salivary tumour",
+            "q": "What is the red flag, and the treatment?",
+            "p": [
+             "Red flag: **facial nerve weakness**",
+             "**Excise every one**, even if benign"
+            ],
+            "w": "Yes, a painless lump",
+            "m": [
+             [
+              "Which gland has which cancer risk?",
+              [
+               [
+                "Parotid",
+                "25% malignant, but over 80% of tumours"
+               ],
+               [
+                "Submandibular",
+                "50% malignant"
+               ],
+               [
+                "Sublingual and minor",
+                "75% malignant"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: lateral neck"
+         },
+         {
+          "k": "ask",
+          "t": "How long has it been there?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Infection",
+            "q": "Reactive or suppurative?",
+            "p": [
+             "**Reactive**: node responds to infection elsewhere",
+             "**Suppurative**: node itself infected, skin red"
+            ],
+            "w": "About 7 days"
+           },
+           {
+            "k": "go",
+            "t": "Congenital",
+            "q": "Which age, and which example?",
+            "p": [
+             "Typical age: **under 16**",
+             "Example: **second branchial cleft cyst**"
+            ],
+            "w": "About 7 years"
+           }
+          ],
+          "no": "7 weeks to 7 months",
+          "lab": ""
+         },
+         {
+          "k": "do",
+          "t": "Cancer until proven otherwise",
+          "q": "What are you looking for?",
+          "p": [
+           "Suspect cancer **over 40**",
+           "Find the **primary**: nose, mouth, throat, scalp"
+          ],
+          "m": [
+           [
+            "Which test for which job?",
+            [
+             [
+              "First image",
+              "ultrasound"
+             ],
+             [
+              "Cells",
+              "FNAB for cytology"
+             ],
+             [
+              "Extent and nodes",
+              "CT or MRI"
+             ],
+             [
+              "Primary site",
+              "nasal endoscopy, panendoscopy"
+             ],
+             [
+              "Suspected lymphoma",
+              "open neck biopsy"
+             ]
+            ]
+           ],
+           [
+            "HPV-positive or negative cancer?",
+            [
+             [
+              "HPV-positive",
+              "younger non-smoker, good prognosis"
+             ],
+             [
+              "HPV-negative",
+              "older smoker and drinker, poor prognosis"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "Early disease?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "One treatment",
+            "q": "Which ones?",
+            "p": [
+             "Surgery **or** radiation, not both"
+            ]
+           }
+          ],
+          "no": "No: advanced"
+         },
+         {
+          "k": "end",
+          "t": "Combined treatment",
+          "q": "Which pairs?",
+          "p": [
+           "Surgery + **radiation**",
+           "Or **chemotherapy** + radiation"
+          ],
+          "m": [
+           [
+            "Which site gets which treatment?",
+            [
+             [
+              "Oral cavity",
+              "surgery, with or without radiation after"
+             ],
+             [
+              "Oropharynx",
+              "radiation + chemotherapy"
+             ],
+             [
+              "Larynx",
+              "radiation; advanced: surgery + radiation"
+             ],
+             [
+              "Neck nodes",
+              "surgery, with or without radiation"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         }
+        ]
+       }
+      },
+      {
+       "t": "note",
+       "html": "<h5>Normal structures that feel like masses</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Know what is normal before you call it a mass."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Submandibular gland</strong> (most common; prominent in some people)</li><li><strong>C2 transverse process</strong> (hard)</li><li><strong>Carotid bulb</strong> (carotid sinus, at the bifurcation)</li><li>Sternocleidomastoid, hyoid bone</li><li><strong>Cervical rib</strong>: congenital overgrowth of a transverse process (usually C7), 0.5-1% of people</li></ul><h5>Differential (CITTENS)</h5><p><mark class=\"lo\">Congenital, infectious, toxins, trauma, endocrine, neoplasms, systemic. First step: is the mass <strong>midline or lateral</strong>?</mark></p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Midline",
+        "Lateral"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Thyroid (90%)</strong>: goitre, tumour, thyroglossal duct cyst</mark><br><mark class=\"lo\">Other (10%): lymph node, <strong>dermoid cyst</strong> (submental, present at birth, all germ layers, grows so is excised), lymphatic malformation, superficial mass</mark>",
+         "<mark class=\"lo\"><strong>Infection</strong>: <strong>reactive</strong> nodes (react to an infection elsewhere) vs <strong>suppurative lymphadenitis</strong> (the node itself is infected; overlying skin red and inflamed)</mark><br><mark class=\"lo\"><strong>Congenital</strong>: second branchial cleft cyst, thyroglossal duct cyst, lymphatic malformations</mark><br><mark class=\"lo\"><strong>Neoplasms</strong>: cancers</mark><br><mark class=\"lo\">Trauma/toxins: injection drug use in the neck</mark>"
+        ]
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Rules for lateral neck masses</h5>"
+      },
+      {
+       "t": "main",
+       "html": "How long and how old: in an older adult, assume cancer."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Rule of 7s</strong>: 7 days = infection; 7 weeks-7 months = neoplasm; 7 years = congenital</mark></li><li><strong>80% rule</strong>: 80% neoplastic → 80% of those malignant → 80% metastatic (to cervical nodes) → 80% from a head and neck primary (above the clavicles)</li><li><mark class=\"lo\"><strong>Age rule</strong>: &lt; 16 years = congenital; &gt; 40 years = neoplastic</mark> <a class=\"hy\" data-q=\"ent-wb-ent0-q36\" href=\"qbank.html#block=ent&amp;q=ent-wb-ent0-q36\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a></li><li><mark class=\"lo\"><strong>Age + 80% rule</strong>: in an elderly patient, a lateral neck mass is <strong>cancer until proven otherwise</strong></mark> <a class=\"hy\" data-q=\"ent-w9-meds2024-q5-5\" href=\"qbank.html#block=ent&amp;q=ent-w9-meds2024-q5-5\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a></li></ul>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Work-up</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Image, then needle, then hunt for the primary."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Hx</strong>: onset, duration, growth, pain; recent H&amp;N infections; exposures (animals, travel, TB); skin cancer, dental work, smoking/EtOH, radiation, FHx, immunodeficiency, age</mark></li><li><mark class=\"lo\"><strong>PEx</strong>: size, mobility, tenderness, fluctuance, consistency, solitary vs generalized nodes, overlying skin; look for the primary (nasal cavity, nasopharynx, oral cavity, oropharynx, ear canal, scalp, thyroid, salivary glands) and palpate where possible; cervical node exam: <strong>lower lymph node = worse</strong></mark></li><li><strong>Ix</strong><ul><li><mark class=\"lo\">Labs: CBC + diff (↑ WBC suggests infection), <strong>monospot</strong> (EBV), serology by exposure</mark></li><li><mark class=\"lo\"><strong>Ultrasound</strong>: good first image (cystic masses, nodes)</mark></li><li><mark class=\"lo\"><strong>FNAB</strong>: culture and sensitivity if infectious, cytology if neoplastic</mark></li><li><mark class=\"lo\">Nasal endoscopy (ENT referral); CT/MRI (abscess, tumour, vascular lesion, extent, nodes)</mark></li><li><mark class=\"lo\"><strong>Open neck biopsy</strong>: persistent nodes or suspected <strong>lymphoma</strong> with no obvious primary</mark></li><li><mark class=\"lo\"><strong>Panendoscopy</strong> under GA: find the primary site</mark></li></ul></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Major salivary gland",
+        "Drainage",
+        "Share of tumours",
+        "Malignant"
+       ],
+       "rows": [
+        [
+         "<strong>Parotid</strong> (encapsulates late, so <strong>contains lymph nodes</strong>)",
+         "<strong>Stensen's duct</strong>: buccal mucosa opposite the upper 2nd molar",
+         "&gt; 80%",
+         "25%"
+        ],
+        [
+         "<strong>Submandibular</strong> (encapsulates early, no nodes)",
+         "<strong>Wharton's duct</strong>: papilla on either side of the frenulum",
+         "15%",
+         "50%"
+        ],
+        [
+         "<strong>Sublingual</strong> and minor glands",
+         "Small sublingual ducts, the largest joining Wharton's",
+         "&lt; 5%",
+         "75%"
+        ]
+       ],
+       "lead": "<p><strong>Salivary glands</strong>: the smaller the gland, the more likely a tumour is malignant. About 1.5 L of saliva a day (99.5% water), under parasympathetic control; it lubricates, digests, protects (IgA, lysozyme, lactoferrin) and mediates taste.</p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Sialolithiasis (stones)",
+        "Acute sialadenitis (infection)"
+       ],
+       "rows": [
+        [
+         "<strong>Gland</strong>",
+         "<strong>Submandibular</strong> most common",
+         "Any; 25% bilateral"
+        ],
+        [
+         "<strong>Cause</strong>",
+         "↑ salivary viscosity → stagnation → salts precipitate → obstruction",
+         "Salivary stasis and retrograde migration of bacteria (<strong><em>S. aureus</em></strong>, viridans strep, <em>H. influenzae</em>, <em>E. coli</em>) or viruses (HIV, mumps, coxsackie, influenza)<br>Risk: dehydration, post-surgery, radiation/chemo, <strong>Sjögren's</strong>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Presentation</strong></mark>",
+         "<mark class=\"lo\">Pain and swelling, <strong>salivary colic worse with meals</strong></mark>",
+         "<mark class=\"lo\">Pain, swelling, induration, warmth, tenderness, <strong>pus at the duct orifice</strong></mark>"
+        ],
+        [
+         "<strong>Dx</strong>",
+         "<mark class=\"lo\">Palpation, sialography (<strong>submandibular radiopaque, parotid radiolucent</strong>), ultrasound, CT, sialendoscopy (rare)</mark>",
+         "<mark class=\"lo\">Clinical</mark>"
+        ],
+        [
+         "<strong>Complications</strong> <a class=\"hy\" data-q=\"ent-w9-new-q1-1\" href=\"qbank.html#block=ent&amp;q=ent-w9-new-q1-1\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a>",
+         "Fistula, acute suppurative sialadenitis, ductal stricture",
+         "Fistula, abscess, <strong>deep neck space infection</strong>"
+        ],
+        [
+         "<strong>Tx</strong>",
+         "<mark class=\"lo\">Gland massage, bimanual stone expression, hydration, sialagogues (sour foods), antibiotics; surgery for complications</mark>",
+         "<mark class=\"lo\">Gland massage, <strong>warm compress</strong>, hydration, sialagogues, antibiotics (IV if needed); <strong>no better in 3 days → look for complications</strong></mark>"
+        ]
+       ],
+       "lead": "<p><strong>Salivary gland disorders</strong>: also functional problems: hypersecretion (rare), drooling (poor oral-motor coordination), dry mouth (common: drugs such as beta-blockers, chemo, psychotropics; Sjögren's; dehydration; radiation); treat the cause</p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Salivary gland tumours</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Painless lump: remove it, and protect the facial nerve."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Risk factors</strong>: radiation (7-30 year latency); <strong>NOT associated with smoking/EtOH, EXCEPT Warthin's tumour</strong></li><li><mark class=\"lo\">Usually a painless lump; red flags: abnormal growth, <strong>facial nerve weakness</strong> (CN VII runs through the parotid), pain, overlying skin changes, hard fixed mass, neck nodes</mark></li><li><mark class=\"lo\"><strong>Ix</strong>: full Hx and PEx including <strong>skin cancer inspection and facial nerve assessment</strong>; ultrasound, CT, FNAB</mark></li><li><mark class=\"lo\"><strong>Tx</strong>: <strong>every salivary mass is excised</strong> (diagnostic and therapeutic; benign masses keep growing and can transform): complete resection, <strong>preserve the facial nerve</strong>; superficial parotidectomy (lobe above the nerve) or total parotidectomy (above and below); radiation for cancers</mark></li><li><mark class=\"lo\"><strong>Benign neoplastic</strong>: <strong>pleomorphic adenoma</strong> (superficial lobe), <strong>Warthin's tumour</strong> (papillary cystadenoma lymphomatosum, the smoking-linked one), other adenomas</mark></li><li><mark class=\"lo\"><strong>Malignant</strong>: primary (high or low grade), secondary (skin cancer over the parotid invading it), lymphoma</mark></li></ul>"
+      },
+      {
+       "t": "more",
+       "title": "Benign salivary masses that are not tumours",
+       "blocks": [
+        {
+         "t": "list",
+         "html": "<ul><li><strong>Benign non-neoplastic</strong>: branchial cleft cyst, salivary cysts, inflammation (stone, infection)</li></ul>"
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Head and neck cancers</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Most start in the lining of the mouth and throat. HPV changes who gets them."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Squamous cell carcinoma</strong>: mucosal lining of the nose, paranasal sinuses, oral cavity, pharynx, larynx, esophagus, ear; 4 main sites: oral cavity, oropharynx, larynx/laryngopharynx, nasopharynx <a class=\"hy\" data-q=\"ent-wb-ent0-q41\" href=\"qbank.html#block=ent&amp;q=ent-wb-ent0-q41\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a></li><li><mark class=\"lo\"><strong>Risk factors</strong>: smoking/EtOH, <strong>HPV-16</strong> (oropharyngeal; tonsils, base of tongue), <strong>EBV</strong> (nasopharyngeal), sun, previous cancers, radiation, FHx, wood dust/heavy metals (sinonasal), immunosuppression</mark></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "HPV-positive",
+        "HPV-negative"
+       ],
+       "rows": [
+        [
+         "<strong>Patient</strong>",
+         "Younger, healthy, better educated, higher SES, more sexual partners",
+         "Older, poor health and oral hygiene"
+        ],
+        [
+         "<strong>Habits</strong>",
+         "<strong>Non-smoker, non-drinker</strong>",
+         "<strong>Smoker, drinker</strong>"
+        ],
+        [
+         "<strong>Stage</strong>",
+         "Lower T-stage",
+         "Advanced T-stage"
+        ],
+        [
+         "<strong>Prognosis</strong>",
+         "<strong>Good</strong>",
+         "Poor"
+        ]
+       ],
+       "lead": "<p><strong>HPV-positive vs HPV-negative SCC</strong>: HPV-16 causes about 90% of HPV-related H&amp;N SCC</p>"
+      },
+      {
+       "t": "more",
+       "title": "How common are head and neck cancers?",
+       "blocks": [
+        {
+         "t": "list",
+         "html": "<ul><li><strong>Skin cancer is the most common H&amp;N cancer</strong>; non-melanoma skin cancer affects 1 in 6 Canadians; melanoma rising 2% a year</li><li>H&amp;N cancer patients have the <strong>poorest health-related quality of life</strong> of all cancer patients (talking, eating, breathing, appearance)</li><li>Oropharyngeal carcinoma is the fastest-rising cancer in North American non-smokers (+5%/year)</li></ul>"
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Red flags by region</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Three weeks of symptoms needs a look. Early gets one treatment, advanced gets two."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Ear</strong>: persistent otalgia (referred, normal ear exam), unilateral otitis media with effusion, hearing loss, aural fullness, pulsatile tinnitus</li><li><strong>Nose / sinus / nasopharynx</strong>: recurrent epistaxis, <strong>unilateral nasal obstruction</strong>, persistent rhinorrhea or sinusitis</li><li><mark class=\"lo\"><strong>Mouth / pharynx</strong>: sore throat &gt; 3 weeks, odynophagia, dysphagia, trismus, <strong>non-healing ulcers</strong>, halitosis, numbness over teeth, hemoptysis; <strong>leukoplakia (white) and erythroplasia (red) are premalignant</strong></mark></li><li><mark class=\"lo\"><strong>Larynx</strong>: hoarseness and throat pain &gt; 3 weeks, stridor</mark></li><li><strong>Neuro</strong>: look for <strong>asymmetry</strong> (facial weakness, cranial nerve palsy, diplopia), mental status change</li><li><mark class=\"lo\"><strong>Constitutional</strong>: night sweats, fever, weight loss</mark></li></ul><h5>Investigation and treatment</h5><ul><li><mark class=\"lo\"><strong>Ix</strong>: flexible endoscopy, FNAB, tissue biopsy, CT/MRI, CT chest (staging), panendoscopy (primary site)</mark></li><li><mark class=\"lo\"><strong>Early disease</strong>: single modality (surgery or radiation); <strong>advanced</strong>: surgery + radiation, or chemotherapy + radiation</mark></li><li><mark class=\"lo\"><strong>By site</strong>: oral cavity → <strong>surgery</strong> ± post-op radiation; oropharynx → <strong>radiation + chemo</strong>; larynx → radiation (advanced: surgery + radiation); neck nodes → surgery ± radiation</mark></li></ul>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Hoarseness: work-up</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Look at the cords. One paralysed cord is hoarse, two block the airway."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Hx</strong>: age, occupation, voice use/abuse, character of the hoarseness, risk factors (cancer, trauma, surgery), other ENT issues, systemic symptoms (weight loss, fever, sore throat)</li><li><strong>PEx</strong>: look, listen, feel</li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Cause",
+        "Features",
+        "Tx"
+       ],
+       "rows": [
+        [
+         "<strong>Mechanical</strong>",
+         "Nodule, Reinke's edema, muscle tension dysphonia",
+         "Speech therapy, lifestyle modification"
+        ],
+        [
+         "",
+         "Neoplastic or hemorrhagic polyps",
+         "Surgical excision"
+        ],
+        [
+         "<strong>Vocal cord paralysis</strong>",
+         "<strong>Unilateral</strong>: hoarseness; a nerve problem",
+         "Watch and wait, speech therapy, medialization, injection laryngoplasty"
+        ],
+        [
+         " <a class=\"hy\" data-q=\"ent-w9-meds2024-q11-11\" href=\"qbank.html#block=ent&amp;q=ent-w9-meds2024-q11-11\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a>",
+         "<strong>Bilateral</strong>: airway; a brain problem",
+         "<strong>Secure the airway (tracheostomy)</strong>, address patient complaints"
+        ]
+       ],
+       "lead": "<p><strong>Hoarseness</strong>: red flags are persistent (&gt; 2 weeks) or progressive, positive risk factors, associated symptoms (dysphagia, otalgia, stridor)</p>"
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li>Midline mass = <strong>thyroid thing 90%</strong> of the time; other 10%: LN, dermoid cyst, lymphatic malformation</li><li><strong>Rule of 7s</strong>: 7 d infection · 7 wk-7 mo neoplasm · 7 y congenital</li><li><strong>80% rule</strong>: neoplastic → malignant → metastatic → H&amp;N primary; + age rule → <strong>elderly lateral neck mass = cancer until proven otherwise</strong></li><li>Reactive LN (reacts TO infection) vs <strong>suppurative lymphadenitis</strong> (node itself infected)</li><li>Stones: <strong>submandibular most common</strong>; 90% submandibular <strong>radiopaque</strong>, 90% parotid radiolucent; pain + swelling <strong>worse with meals</strong></li><li>Acute sialadenitis: <strong>S. aureus</strong>, 25% bilateral; massage, warm compress, hydration, sialagogues, abx; <strong>no improvement in 3 d → assess for complications</strong></li><li>Salivary tumours &gt;80% parotid; <strong>smaller gland = greater chance of cancer</strong> (parotid 25%, SMG 50%, others 75%); risk = radiation, <strong>not smoking/EtOH except Warthin's</strong></li><li>Salivary tumour red flags: <strong>facial nerve weakness</strong>, pain, skin changes, hard fixed mass, neck nodes</li><li><strong>Every salivary gland mass → surgical excision</strong>, even if benign; cancers → post-op RT</li><li>SCC: <strong>HPV+</strong> younger, healthier, non-smoker → <strong>better prognosis</strong>; HPV− older, smoker/drinker → poor</li><li><strong>Leukoplakia (white) + erythroplasia (red) = premalignant</strong></li><li>Tx by site: oral cavity <strong>surgery</strong> ± post-op RT · oropharynx <strong>RT + chemo</strong> · larynx RT (advanced → surgery + RT) · neck surgery ± RT</li></ul>"
+      }
+     ],
+     "framing": "<p>The key to a neck mass is knowing <strong>what lives in the neck and what can spread to neck nodes</strong>. The page first rules out normal structures, then splits abnormal masses into <strong>midline (mostly thyroid) and lateral (infection, congenital, neoplasm)</strong> and applies the rule of 7s, the age rule and the 80% rule. It then covers the work-up, the salivary glands (stones, infection, tumours), squamous cell carcinoma of the head and neck, and hoarseness.</p>",
+     "keypoints": "<p><strong>Midline mass = thyroid 90%.</strong> <strong>Rule of 7s</strong>: 7 days infection, 7 weeks-7 months neoplasm, 7 years congenital. <strong>80% rule</strong> + age &gt; 40 → <strong>a lateral neck mass in an older adult is cancer until proven otherwise</strong>; <strong>lower nodes = worse</strong>. Stones: <strong>submandibular</strong>, pain <strong>worse with meals</strong>. Sialadenitis: <strong><em>S. aureus</em></strong>; reassess at 3 days. Salivary tumours: <strong>the smaller the gland, the more likely malignant</strong>; <strong>not linked to smoking except Warthin's</strong>; <strong>facial nerve weakness</strong> is the red flag; every mass is excised. SCC: <strong>HPV-16 → oropharynx (tonsil, tongue base), younger non-smokers, better prognosis</strong>; <strong>leukoplakia and erythroplasia are premalignant</strong>. Hoarseness &gt; 2-3 weeks needs a look at the larynx.</p>",
+     "kpgrid": [
+      [
+       "Midline mass",
+       "Thyroid in 90%",
+       ""
+      ],
+      [
+       "Rule of 7s",
+       "How long?",
+       [
+        [
+         "7 days",
+         "infection"
+        ],
+        [
+         "7 weeks-7 months",
+         "neoplasm"
+        ],
+        [
+         "7 years",
+         "congenital"
+        ]
+       ]
+      ],
+      [
+       "Lateral mass, older adult",
+       "Cancer until proven otherwise",
+       "80% rule + age > 40. Lower nodes = worse."
+      ],
+      [
+       "Salivary stones",
+       "Submandibular",
+       "Pain worse with meals"
+      ],
+      [
+       "Sialadenitis",
+       "S. aureus",
+       "Reassess at 3 days"
+      ],
+      [
+       "Salivary tumours",
+       "Smaller gland, more malignant",
+       [
+        [
+         "Smoking",
+         "not linked, except Warthin's"
+        ],
+        [
+         "Red flag",
+         "facial nerve weakness"
+        ],
+        [
+         "Treatment",
+         "every mass is excised"
+        ]
+       ],
+       1
+      ],
+      [
+       "HPV-16 SCC",
+       "Oropharynx",
+       [
+        [
+         "Where",
+         "tonsil, tongue base"
+        ],
+        [
+         "Who",
+         "younger non-smokers"
+        ],
+        [
+         "Prognosis",
+         "better"
+        ]
+       ]
+      ],
+      [
+       "Premalignant patches",
+       "Two kinds",
+       [
+        [
+         "Leukoplakia",
+         "premalignant"
+        ],
+        [
+         "Erythroplasia",
+         "premalignant"
+        ]
+       ]
+      ],
+      [
+       "Hoarseness",
+       "> 2-3 weeks",
+       "Needs a look at the larynx"
+      ]
+     ]
+    },
+    {
+     "id": "ent-w9-05",
+     "num": "05",
+     "name": "Infections of the Head and Neck",
+     "hasNote": true,
+     "title": "Infections of the Head and Neck",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/8c7d9375f148.svg",
+       "alt": "head and neck infections overview.svg",
+       "w": 1386,
+       "h": 1159,
+       "interactive": "charts/ent-w9-05_2/",
+       "flow": {
+        "take": "Airway first. Then ask how far it has spread.",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Throat or neck infection",
+          "q": "What comes before everything else?",
+          "p": [
+           "Think of the **airway** first",
+           "Red flags: **trismus**, fever, stiff neck"
+          ]
+         },
+         {
+          "k": "ask",
+          "t": "Drooling, tripod, hot potato voice?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Epiglottitis",
+            "q": "What do you do, and not do?",
+            "p": [
+             "**Secure the airway**",
+             "**Do not** agitate the patient"
+            ]
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Necrotic palate, or DKA with sinus pain?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Mucormycosis",
+            "q": "What are the two treatments?",
+            "p": [
+             "**Debridement** + IV amphotericin B",
+             "**Risk**: DKA, immunocompromise, steroids, deferoxamine"
+            ]
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Toxic a week after a sore throat?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Lemierre's syndrome",
+            "q": "Which test, and which treatment?",
+            "p": [
+             "**CT with contrast**: infected clot in the IJV",
+             "Ceftriaxone + metronidazole, **anticoagulation**"
+            ],
+            "m": [
+             [
+              "Lemierre's: which fact answers which question?",
+              [
+               [
+                "Bug",
+                "Fusobacterium necrophorum"
+               ],
+               [
+                "On the neck",
+                "hardening along the internal jugular vein"
+               ],
+               [
+                "Complication",
+                "septic emboli to the lungs"
+               ],
+               [
+                "Local abscess",
+                "drain it"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Trismus and less neck movement?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Deep neck infection",
+            "q": "Which test and drugs?",
+            "p": [
+             "**CT**, then incision and drainage",
+             "Give **ceftriaxone + metronidazole**"
+            ],
+            "m": [
+             [
+              "Deep neck infection: which patient gets what added?",
+              [
+               [
+                "MRSA colonized",
+                "vancomycin"
+               ],
+               [
+                "Injects drugs",
+                "vancomycin"
+               ],
+               [
+                "Immunocompromised",
+                "pip-tazo"
+               ],
+               [
+                "Healthcare-associated",
+                "pip-tazo"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No: neck moves freely"
+         },
+         {
+          "k": "ask",
+          "t": "Uvula deviated?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Peritonsillar abscess",
+            "q": "What is the key step?",
+            "p": [
+             "**Incision and drainage**",
+             "Antibiotic: **amox-clav**"
+            ]
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Exudate and painful nodes?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Bacterial, usually group A strep",
+            "q": "Which drug, and why quickly?",
+            "p": [
+             "**Penicillin** promptly",
+             "It prevents **rheumatic fever**"
+            ],
+            "m": [
+             [
+              "Tonsillectomy: how many episodes qualify?",
+              [
+               [
+                "In 1 year",
+                "7"
+               ],
+               [
+                "For 2 years",
+                "5 a year"
+               ],
+               [
+                "For 3 years",
+                "3 a year"
+               ],
+               [
+                "Any number",
+                "sleep apnea, malignancy, peritonsillar abscess"
+               ]
+              ]
+             ],
+             [
+              "Which rarer cause has which clue?",
+              [
+               [
+                "Diphtheria",
+                "grey membrane, myocarditis"
+               ],
+               [
+                "Gonorrhea, chlamydia",
+                "(no clue named in the lecture)"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "end",
+          "t": "Viral pharyngitis",
+          "q": "How do you recognize it, and what do you do?",
+          "p": [
+           "**No exudate**, painless nodes",
+           "**Watch and wait** 48–72 hours"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Source",
+        "Organisms"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Normal skin organisms</strong></mark>",
+         "<mark class=\"lo\"><em>Staphylococcus aureus</em> (MSSA, MRSA), group A streptococcus (cause neck infections, e.g. with injection drug use)</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Normal oral flora</strong></mark>",
+         "<mark class=\"lo\"><em>Streptococcus</em> spp. (<strong>viridans group</strong>); anaerobes <em>Peptostreptococcus</em> (gram +), <em>Fusobacterium</em> (gram −), <em>Parvimonas micra</em> (gram +); occasionally yeast</mark>"
+        ],
+        [
+         "<strong>Otitis externa</strong> (malignant)",
+         "<strong><em>Pseudomonas</em></strong>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Bacterial sinusitis / otitis media</strong></mark>",
+         "<mark class=\"lo\">The \"pneumonia of the face\": <strong><em>S. pneumoniae</em></strong>, <em>H. influenzae</em>, <em>M. catarrhalis</em>, <em>S. aureus</em></mark>"
+        ]
+       ],
+       "lead": "<p><strong>Head and neck infections: usual organisms</strong></p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Choosing antibiotics</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Cover gram-positives and anaerobes. Add more only for a named risk."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\">Cover <strong>gram-positives</strong> (<em>S. aureus</em>, <em>S. pyogenes</em>) <strong>and anaerobes</strong> (<em>Fusobacterium</em>, <em>Parvimonas</em>)</mark></li><li><mark class=\"lo\"><strong>Ceftriaxone + metronidazole (Flagyl)</strong>, or <strong>amoxicillin-clavulanate</strong>, is usually enough</mark> <a class=\"hy\" data-q=\"reviews-ent-Q11\" href=\"qbank.html#block=ent&amp;q=reviews-ent-Q11\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a></li><li><mark class=\"lo\"><strong>Piperacillin-tazobactam</strong> only if at risk of <em>Pseudomonas</em></mark></li></ul>"
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/df2e4dd5c2b4.jpg",
+       "alt": "Map of organisms by gram stain and oxygen requirement",
+       "cap": "Organism map: gram-positives left, gram-negatives right, aerobes above, anaerobes below; mouth anaerobes (Peptostreptococcus) sit left, lower GI anaerobes (B. fragilis) right, and resistance rises toward MRSA and Pseudomonas at the edges."
+      },
+      {
+       "t": "figure",
+       "src": "assets/figures/b52da622b0b1.jpg",
+       "alt": "Antibiotic coverage overlaid on the organism map",
+       "cap": "The same map overlaid with antibiotic coverage: ceftriaxone covers aerobes on both sides but not anaerobes, which is why metronidazole (Flagyl) is added for oral flora; carbapenems are widest and vancomycin covers gram-positives only."
+      },
+      {
+       "t": "more",
+       "title": "Gram-positive and gram-negative trees",
+       "blocks": [
+        {
+         "t": "figure",
+         "src": "assets/figures/21591a684b72.jpg",
+         "alt": "Gram-positive organism classification tree",
+         "cap": "Gram-positive tree: cocci split by catalase (staph vs strep/enterococcus), staph by coagulase (S. aureus positive), and strep by hemolysis (viridans and S. pneumoniae alpha, group A strep beta)."
+        },
+        {
+         "t": "figure",
+         "src": "assets/figures/5fcb1ba8e49d.jpg",
+         "alt": "Gram-negative organism classification tree",
+         "cap": "Gram-negative tree: Moraxella among the aerobic cocci, Fusobacterium among the anaerobic bacilli, H. influenzae as a no-growth bacillus on sheep blood agar, and Pseudomonas on the oxidase-negative, non-lactose-fermenter branch as drawn."
+        }
+       ]
+      },
+      {
+       "t": "note",
+       "html": "<h5>Common neck infections</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Most sore throats are viral. Epiglottitis and diphtheria threaten the airway."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Pharyngitis</strong>: mostly <strong>viral</strong> (rhinovirus, coronaviruses, influenza, parainfluenza, EBV, CMV); bacterial = <strong>group A strep</strong>; also consider gonorrhea and chlamydia</li><li><strong>Periodontal disease / tooth abscess</strong>: overgrowth of normal oral flora</li></ul><h5>No longer common (vaccination)</h5><ul><li><strong>Epiglottitis</strong> (<strong>Hib</strong>): epiglottic swelling → <strong>acute airway obstruction</strong>; an emergency</li><li><strong>Diphtheria</strong> (<em>Corynebacterium diphtheriae</em>): <strong>grey pharyngeal membrane</strong>, respiratory compromise, <strong>myocarditis</strong></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Grade",
+        "Tonsils occupy"
+       ],
+       "rows": [
+        [
+         "0",
+         "Entirely within the tonsillar pillar, or removed"
+        ],
+        [
+         "1",
+         "&lt; 25% of the lateral oropharynx"
+        ],
+        [
+         "2",
+         "26-50%"
+        ],
+        [
+         "3",
+         "51-75%"
+        ],
+        [
+         "4",
+         "&gt; 75%"
+        ]
+       ],
+       "lead": "<p><strong>Tonsillitis: grading tonsil size</strong></p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Tonsillitis: work-up</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Uvula pushed over means abscess. A stiff neck with trismus means deeper."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Hx</strong>: tonsil size, redness, exudate, lymphadenopathy, exposures (previous infections and swabs), vaccinations</li><li><strong>PEx</strong>: trismus, reduced ROM, tonsil grade, size/exudate/cervical nodes</li><li><strong>Red flags</strong>: peritonsillar swelling + <strong>uvula deviation</strong> (<strong>peritonsillar abscess</strong> → incision and drainage); trismus + restricted neck range (<strong>deep neck infection</strong>); progressive symptoms, fever, prior antibiotics; always consider the airway</li><li><strong>Ix</strong>: CBC + diff, serology, tumour markers, TSH; CXR, CT, ultrasound</li><li><strong>Tx</strong>: watch and wait (48-72 h); antibiotics (amoxicillin + clavulanic acid); incision and drainage; tonsillectomy (bacterial)</li></ul><h5>Paradise criteria for tonsillectomy</h5><ul><li><strong>7 episodes in 1 year, 5/year for 2 years, or 3/year for 3 years</strong></li><li>Other indications: obstructive sleep apnea, malignancy, ADD, peritonsillar abscess, tonsil stones, chronic tonsillitis, halitosis</li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Deep neck space infection",
+        "Lemierre's syndrome",
+        "Mucormycosis"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>What</strong></mark>",
+         "<mark class=\"lo\">Infection tracking through the fascial spaces</mark>",
+         "<mark class=\"lo\"><strong>Infectious thrombophlebitis of the internal jugular vein</strong></mark>",
+         "<mark class=\"lo\"><strong>Angio-invasive fungal</strong> infection (rhinocerebral), very high mortality; respiratory or skin presentation</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Cause</strong></mark> <a class=\"hy\" data-q=\"ent-wb-ent0-q8\" href=\"qbank.html#block=ent&amp;q=reviews-ent-Q12\" target=\"_blank\" rel=\"noopener\" title=\"In 2 practice questions. Opens the first of them\" aria-label=\"In 2 practice questions\">★</a>",
+         "<mark class=\"lo\">Spread from a bacterial focus: teeth, tonsils, parotid, deep cervical nodes, middle ear, sinuses (oral flora)</mark>",
+         "<mark class=\"lo\"><strong><em>Fusobacterium necrophorum</em></strong> (oral anaerobe)</mark>",
+         "<mark class=\"lo\">Mucorales fungi; risk: <strong>severe immunocompromise, diabetes (DKA)</strong>, steroids, iron chelator (<strong>deferoxamine</strong>)</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Clues</strong></mark> <a class=\"hy\" data-q=\"ent-w9-new-q21-21\" href=\"qbank.html#block=ent&amp;q=ent-w9-new-q21-21\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a>",
+         "Trismus, ↓ neck ROM, fever",
+         "<mark class=\"lo\"><strong>Pharyngitis, then fever about 1 week later</strong>, chills, rigors, toxic appearance; induration along the IJV</mark>",
+         "<mark class=\"lo\">Rapid-onset fever, sinus pain, headache, nasal discharge; <strong>necrotic palate</strong></mark>"
+        ],
+        [
+         "<strong>Ix</strong>",
+         "CT",
+         "<mark class=\"lo\"><strong>CT with contrast</strong></mark>",
+         ""
+        ],
+        [
+         "<strong>Tx</strong>",
+         "<mark class=\"lo\"><strong>Ceftriaxone + metronidazole</strong>; + <strong>vancomycin</strong> if MRSA risk (colonized, injection drug use); + <strong>pip-tazo</strong> for <em>Pseudomonas</em> risk (immunocompromised, healthcare-associated); incision and drainage</mark>",
+         "<mark class=\"lo\">Ceftriaxone + metronidazole, <strong>anticoagulation</strong>, drain local abscesses</mark>",
+         "<mark class=\"lo\"><strong>IV amphotericin B + surgical debridement</strong></mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Complications</strong></mark>",
+         "Airway compromise; spread to the mediastinum",
+         "<mark class=\"lo\"><strong>Septic emboli to the lungs</strong></mark>",
+         "Death"
+        ]
+       ],
+       "lead": "<p><strong>Rare but dangerous neck infections</strong></p>"
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li>Normal flora: skin <strong>S. aureus, GAS</strong>; mouth <strong>viridans strep + anaerobes</strong> (± yeast)</li><li>Not normal flora: <strong>otitis externa → Pseudomonas</strong>; bacterial sinusitis / OM → <strong>S. pneumoniae</strong>, H. influenzae, M. catarrhalis, S. aureus</li><li>Red flags: <strong>progressive sx, fever, ↓ neck ROM, trismus, prior abx</strong>; always consider the airway</li><li>Tonsillitis: <strong>peritonsillar swelling + uvula deviation → PTA → I&amp;D</strong>; trismus + ↓ neck ROM → deep neck infection</li><li>Tonsillectomy (<strong>Paradise</strong>): <strong>7 in 1 yr, 5/yr × 2 yr, 3/yr × 3 yr</strong>; also OSA, recurrent PTA, suspected malignancy</li><li>Epiglottitis (<strong>H. influenzae B</strong>, now uncommon): hot potato voice, tripod, drooling → <strong>secure airway, don't agitate</strong></li><li>Diphtheria (<strong>C. diphtheriae</strong>): <strong>grey pharyngeal membrane</strong> + toxin myocarditis; unvaccinated</li><li>Deep neck space: <strong>oral flora</strong> → <strong>ceftriaxone + metronidazole</strong>; + <strong>vancomycin</strong> if MRSA colonized / PWID; + <strong>pip-tazo</strong> if immunocompromised / healthcare-associated; I&amp;D ± steroids</li><li><strong>Lemierre's</strong> = IJ septic thrombophlebitis, <strong>Fusobacterium necrophorum</strong>, after pharyngitis; CT with contrast; ceftriaxone + metronidazole; septic emboli</li><li><strong>Rhinocerebral mucormycosis</strong>: <strong>DKA</strong>, immunocompromise, steroids, deferoxamine; rapid fever, sinus pain, headache → <strong>surgical debridement + liposomal amphotericin</strong>; very high mortality</li></ul>"
+      }
+     ],
+     "framing": "<p>The oropharynx, middle ear, sinuses and eye are all connected, so an infection in one can spread to the others. The page is organised around <strong>which organisms live where</strong> (skin, mouth) and which do not belong (otitis externa, sinusitis/otitis media), because that <strong>decides the empiric antibiotic</strong>. It then covers tonsillitis, the common and once-common neck infections, and the rare ones: deep neck space infection, Lemierre's syndrome and mucormycosis.</p>",
+     "keypoints": "<p>Skin flora: <strong><em>S. aureus</em> and group A strep</strong>; oral flora: <strong>viridans strep + anaerobes</strong>. <strong>Otitis externa = <em>Pseudomonas</em></strong>; sinusitis/otitis media = the pneumonia organisms (<strong><em>S. pneumoniae</em></strong>, <em>H. influenzae</em>, <em>M. catarrhalis</em>). Empiric H&amp;N cover: <strong>ceftriaxone + metronidazole</strong> (or amox-clav); <strong>+ vancomycin for MRSA risk, + pip-tazo only for Pseudomonas risk</strong>. <strong>Peritonsillar swelling + uvula deviation = peritonsillar abscess</strong>; trismus + ↓ neck ROM = deep neck infection. <strong>Paradise: 7 in 1 year, 5/yr for 2, 3/yr for 3.</strong> <strong>Lemierre's = <em>Fusobacterium necrophorum</em> IJV thrombophlebitis</strong> about a week after pharyngitis. Mucormycosis: <strong>necrotic palate</strong> in DKA or immunocompromise → <strong>amphotericin B + debridement</strong>.</p>",
+     "kpgrid": [
+      [
+       "Normal flora",
+       "Skin or mouth?",
+       [
+        [
+         "Skin",
+         "S. aureus, group A strep"
+        ],
+        [
+         "Mouth",
+         "viridans strep + anaerobes"
+        ]
+       ]
+      ],
+      [
+       "Otitis externa",
+       "Pseudomonas",
+       ""
+      ],
+      [
+       "Sinusitis, otitis media",
+       "The pneumonia organisms",
+       "S. pneumoniae, H. influenzae, M. catarrhalis"
+      ],
+      [
+       "Empiric head and neck cover",
+       "Ceftriaxone + metronidazole",
+       [
+        [
+         "Or",
+         "amox-clav"
+        ],
+        [
+         "MRSA risk",
+         "+ vancomycin"
+        ],
+        [
+         "Pseudomonas risk only",
+         "+ pip-tazo"
+        ]
+       ],
+       1
+      ],
+      [
+       "Which spread?",
+       "Look and move the neck",
+       [
+        [
+         "Peritonsillar swelling + uvula deviation",
+         "peritonsillar abscess"
+        ],
+        [
+         "Trismus + ↓ neck ROM",
+         "deep neck infection"
+        ]
+       ],
+       1
+      ],
+      [
+       "Paradise criteria",
+       "7, 5, 3",
+       [
+        [
+         "1 year",
+         "7"
+        ],
+        [
+         "2 years",
+         "5/yr"
+        ],
+        [
+         "3 years",
+         "3/yr"
+        ]
+       ]
+      ],
+      [
+       "Lemierre's",
+       "Fusobacterium necrophorum",
+       "IJV thrombophlebitis about a week after pharyngitis"
+      ],
+      [
+       "Mucormycosis",
+       "Necrotic palate",
+       [
+        [
+         "Who",
+         "DKA or immunocompromise"
+        ],
+        [
+         "Treatment",
+         "amphotericin B + debridement"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "ent-w9-06",
+     "num": "06",
+     "name": "Pediatric Neck Masses",
+     "hasNote": true,
+     "title": "Pediatric Neck Masses",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/46ad11a815aa.svg",
+       "alt": "pediatric neck mass overview.svg",
+       "w": 1104,
+       "h": 1264,
+       "interactive": "charts/ent-w9-06_2/",
+       "flow": {
+        "take": "Location names the congenital mass. A big node needs a work-up.",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Child with a neck mass",
+          "q": "What is most likely, and what must you check?",
+          "p": [
+           "Over half are **congenital**",
+           "Check **spleen, axilla, groin** too"
+          ],
+          "m": [
+           [
+            "Which clue in the history points where?",
+            [
+             [
+              "Changes size with eating",
+              "salivary gland"
+             ],
+             [
+              "Slow growth",
+              "benign"
+             ],
+             [
+              "Rapid growth",
+              "infection or malignancy"
+             ],
+             [
+              "B symptoms",
+              "malignancy"
+             ],
+             [
+              "Travel, TB, cat scratch",
+              "infection"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "Midline, rises with the tongue?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Thyroglossal duct cyst",
+            "q": "Which operation, and when not?",
+            "p": [
+             "**Sistrunk**: cyst, tract, middle of the hyoid",
+             "**Not during** an acute infection"
+            ],
+            "m": [
+             [
+              "Which operation has which recurrence?",
+              [
+               [
+                "Cyst removed alone",
+                "20%"
+               ],
+               [
+                "Sistrunk procedure",
+                "under 5%"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Lateral, along the SCM?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Second branchial cleft cyst",
+            "q": "What do you do, and never do?",
+            "p": [
+             "**Excise** the whole sinus and tract",
+             "**Do not drain** first: 20% come back"
+            ],
+            "m": [
+             [
+              "Second branchial cleft cyst: how do you know it?",
+              [
+               [
+                "Side",
+                "usually right; 10% bilateral"
+               ],
+               [
+                "With colds",
+                "swells again and again"
+               ],
+               [
+                "Lower neck",
+                "recurrent discharge"
+               ],
+               [
+                "Age",
+                "80% by age 5"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Soft, in the posterior triangle?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Lymphatic malformation",
+            "q": "Treatment of choice, and the danger?",
+            "p": [
+             "**Surgery** is the treatment of choice",
+             "**Risk**: airway obstruction, dysphagia"
+            ],
+            "m": [
+             [
+              "Lymphatic malformation: which treatment does what?",
+              [
+               [
+                "Complete excision",
+                "10% recurrence"
+               ],
+               [
+                "Incomplete excision",
+                "15–50% recurrence"
+               ],
+               [
+                "Sclerotherapy",
+                "injected irritant scars the lumen"
+               ],
+               [
+                "Aspiration",
+                "relieves symptoms"
+               ],
+               [
+                "Watch and wait",
+                "rarely resolves on its own"
+               ]
+              ]
+             ],
+             [
+              "Lymphatic malformation: which scan for what?",
+              [
+               [
+                "Ultrasound",
+                "superficial lesions"
+               ],
+               [
+                "CT",
+                "extent"
+               ],
+               [
+                "MRI",
+                "best for nature and extent"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Lymph node over 2 cm?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Infection or malignancy",
+            "q": "What does the feel tell you?",
+            "p": [
+             "**Firm**: either one. **Fixed**: malignancy",
+             "**Fluctuant**: cyst or abscess"
+            ],
+            "m": [
+             [
+              "Which test looks for what?",
+              [
+               [
+                "CBC and differential",
+                "(no single target named in the lecture)"
+               ],
+               [
+                "Serology",
+                "cat scratch"
+               ],
+               [
+                "VMA",
+                "tumour marker"
+               ],
+               [
+                "Chest X-ray",
+                "TB, sarcoidosis, malignancy"
+               ],
+               [
+                "Ultrasound",
+                "solid or cystic"
+               ],
+               [
+                "CT with contrast",
+                "cellulitis or abscess"
+               ],
+               [
+                "MRI",
+                "soft tissue detail, often needs sedation"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "end",
+          "t": "None of these",
+          "q": "Which image comes first?",
+          "p": [
+           "Image **simplest first**: X-ray, then ultrasound"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "t": "note",
+       "html": "<h5>Approach to a child's neck mass</h5>"
+      },
+      {
+       "t": "main",
+       "html": "Ask where it is, how fast it grew and how it feels."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><mark class=\"lo\"><strong>Hx</strong>: timing around infections (travel, TB, <strong>cat scratch</strong>); change in size with eating (salivary); growth (slow → benign, rapid → infection or malignancy); <strong>B symptoms</strong> (malignancy); changes with feeding and breathing</mark></li><li><strong>PEx</strong><ul><li>Node disease is rarely limited to the neck: check spleen, axilla, groin</li><li><mark class=\"lo\"><strong>Lymph nodes &gt; 2 cm are not normal</strong></mark></li><li>Note the triangle (anterior vs posterior)</li><li><mark class=\"lo\">Consistency: <strong>firm</strong> → infection or malignancy; <strong>fluctuant</strong> → cyst or abscess; <strong>fixed</strong> → malignancy</mark></li></ul></li><li><mark class=\"lo\"><strong>Labs</strong>: CBC + diff, cat-scratch serology, tumour markers (VMA)</mark></li><li><mark class=\"lo\"><strong>Imaging, simplest first</strong>: <strong>CXR</strong> (TB, sarcoidosis, malignancy) → <strong>ultrasound</strong> (solid vs cystic; limited for deep lesions) → <strong>CT with contrast</strong> (cellulitis vs abscess, relation to surrounding structures) → <strong>MRI</strong> (best soft tissue detail, often needs sedation)</mark></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "",
+        "Thyroglossal duct cyst",
+        "Second branchial cleft cyst",
+        "Lymphatic malformation"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Position</strong></mark>",
+         "<mark class=\"lo\"><strong>Midline</strong>: infrahyoid 65%, suprahyoid 20%, at the hyoid 15%</mark>",
+         "<mark class=\"lo\"><strong>Lateral</strong>, along SCM; if unilateral usually right; 10% bilateral</mark>",
+         "<mark class=\"lo\">Soft mass in the <strong>posterior triangle</strong>; H&amp;N is the most common site</mark>"
+        ],
+        [
+         "<strong>Frequency</strong>",
+         "16% of pediatric neck masses; <strong>70% of congenital cysts</strong>; the most common congenital neck mass",
+         "17% of masses; <strong>&gt; 90% of branchial cleft anomalies</strong>; M = F",
+         "M = F"
+        ],
+        [
+         "<strong>Embryology</strong>",
+         "Thyroid starts at the <strong>foramen cecum</strong> and descends into the neck (done by week 7); cells left on the tract form the cyst",
+         "The 2nd arch overgrows the 3rd and 4th to fuse with the epicardial ridge in the lower neck; incomplete fusion leaves cysts and sinuses (1st cleft forms the external auditory meatus)",
+         "Vascular malformation of lymphatics (malformations can also be arterial or venous)"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Presentation</strong></mark> <a class=\"hy\" data-q=\"ent-w9-meds2024-q17-17\" href=\"qbank.html#block=ent&amp;q=reviews-ent-Q13\" target=\"_blank\" rel=\"noopener\" title=\"In 5 practice questions. Opens the first of them\" aria-label=\"In 5 practice questions\">★</a>",
+         "<mark class=\"lo\">Around ages 3-5; <strong>elevates on tongue protrusion</strong>; enlarges or becomes infected after a URTI</mark>",
+         "<mark class=\"lo\"><strong>80% by age 5</strong>; recurrent swelling with URTIs; <strong>recurrent discharge in the lower neck</strong></mark>",
+         "<mark class=\"lo\"><strong>Present at birth (60%), 90% by age 2</strong>; grows with the child; may change size; compressive symptoms (dysphagia, airway obstruction); prone to infection or trauma; fluctuant, lobulated, attached to skin but <strong>fixed to deep tissues</strong></mark>"
+        ],
+        [
+         "<strong>Ix</strong>",
+         "<mark class=\"lo\">Ultrasound</mark>",
+         "<mark class=\"lo\">Clinical, imaging</mark>",
+         "<mark class=\"lo\"><strong>Ultrasound</strong> (superficial), <strong>CT</strong> (extent), <strong>MRI</strong> (multiplanar, best for nature and extent)</mark><br>Macrocystic: spaces &gt; 2 mL; microcystic: &lt; 2 mL<br>DDx: hemangioma, solid tumour, ranula, other vascular malformation"
+        ],
+        [
+         "<strong>Tx</strong>",
+         "Cystectomy alone: 20% recurrence<br><mark class=\"lo\"><strong>Sistrunk procedure</strong> (&lt; 5%): cyst, thyroglossal tract, <strong>middle of the hyoid</strong> and base of tongue up to the foramen cecum; <strong>not during acute infection</strong></mark>",
+         "<mark class=\"lo\"><strong>Complete excision of sinus and tract</strong>: 3% recurrence</mark><br><strong>20% if previously drained or partially excised</strong>",
+         "<mark class=\"lo\"><strong>Surgery is the treatment of choice</strong>: complete excision 10% recurrence vs incomplete 15-50%</mark><br>Sclerotherapy (injected irritant scars the lumen); aspiration for symptoms; watch and wait (rarely resolves on its own)"
+        ]
+       ],
+       "lead": "<p><strong>Congenital neck masses</strong> (&gt; 50% of pediatric neck masses): present from birth, though they may not show until later</p>"
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li><strong>LN &gt;2 cm → not typical</strong> in children</li><li>Labs: CBC + diff, <strong>cat-scratch serology</strong>, tumour markers (VMA)</li><li><strong>TGDC</strong>: 70% of congenital cysts, midline, <strong>elevates on tongue protrusion</strong>, enlarges/infected after URI</li><li>TGDC Tx: <strong>Sistrunk</strong> = cyst + central hyoid + tract up to foramen cecum; <strong>not during acute infection</strong></li><li><strong>2nd branchial cleft</strong> = &gt;90% of BC anomalies; lateral, usually right if unilateral; recurrent swelling with URI, discharge in lower neck</li><li>BC Tx: <strong>complete excision of sinus + tract</strong>; prior drainage/partial excision → recurrence 3% → 20% (<strong>don't drain</strong>)</li><li>Lymphatic malformation: <strong>present at birth, grows with child</strong>; <strong>surgery = Tx of choice</strong></li></ul>"
+      }
+     ],
+     "framing": "<p>An adult neck mass is cancer until proven otherwise, but in children <strong>most neck masses are congenital</strong> (over 50%), then inflammatory, then neoplastic. The page covers the history, exam and imaging ladder for a child, then compares the three congenital lesions by <strong>where they sit (midline vs lateral), when they appear, and how surgery prevents recurrence</strong>.</p>",
+     "keypoints": "<p><strong>Thyroglossal duct cyst = midline, most common congenital neck mass (70% of congenital cysts), elevates on tongue protrusion</strong>, enlarges after a URTI; <strong>Sistrunk</strong> (cyst + tract + middle of hyoid) cuts recurrence from 20% to &lt; 5%. <strong>Second branchial cleft cyst = lateral (&gt; 90% of cleft anomalies)</strong>, 80% by age 5, swells with URTIs, drains in the lower neck; <strong>complete excision</strong> (3% recurrence) and <strong>do not drain first</strong> (20%). <strong>Lymphatic malformation = posterior triangle, present at birth, grows with the child</strong>; 90% by age 2. <strong>Nodes &gt; 2 cm are abnormal.</strong> Fluctuant = cyst/abscess; fixed = malignancy.</p>",
+     "kpgrid": [
+      [
+       "Thyroglossal duct cyst",
+       "Midline",
+       [
+        [
+         "How common",
+         "most common congenital neck mass (70% of congenital cysts)"
+        ],
+        [
+         "Sign",
+         "elevates on tongue protrusion"
+        ],
+        [
+         "Trigger",
+         "enlarges after a URTI"
+        ]
+       ],
+       1
+      ],
+      [
+       "Sistrunk procedure",
+       "Recurrence 20% to < 5%",
+       "Cyst + tract + middle of hyoid"
+      ],
+      [
+       "Second branchial cleft cyst",
+       "Lateral",
+       [
+        [
+         "How common",
+         "> 90% of cleft anomalies"
+        ],
+        [
+         "Age",
+         "80% by age 5"
+        ],
+        [
+         "Signs",
+         "swells with URTIs, drains in the lower neck"
+        ]
+       ],
+       1
+      ],
+      [
+       "Branchial cleft: treatment",
+       "Do not drain first",
+       [
+        [
+         "Complete excision",
+         "3% recurrence"
+        ],
+        [
+         "Drained first",
+         "20% recurrence"
+        ]
+       ]
+      ],
+      [
+       "Lymphatic malformation",
+       "Posterior triangle",
+       [
+        [
+         "When",
+         "present at birth, 90% by age 2"
+        ],
+        [
+         "Growth",
+         "grows with the child"
+        ]
+       ]
+      ],
+      [
+       "Nodes > 2 cm",
+       "Abnormal",
+       ""
+      ],
+      [
+       "How does it feel?",
+       "Fluctuant or fixed?",
+       [
+        [
+         "Fluctuant",
+         "cyst/abscess"
+        ],
+        [
+         "Fixed",
+         "malignancy"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "ent-w9-07",
+     "num": "07",
+     "name": "Pediatric Airway Pathology",
+     "hasNote": true,
+     "title": "Pediatric Airway Pathology",
+     "blocks": [
+      {
+       "t": "figure",
+       "src": "assets/figures/3325b198f1c2.svg",
+       "alt": "pediatric stridor overview.svg",
+       "w": 922,
+       "h": 1131,
+       "interactive": "charts/ent-w9-07_2/",
+       "flow": {
+        "take": "Choking, drooling or barking?",
+        "rows": [
+         {
+          "k": "start",
+          "t": "Child with noisy breathing",
+          "q": "Why are children at risk?",
+          "p": [
+           "Narrowest at the **cricoid**, which cannot expand",
+           "Ask **when in the breath** it is noisy"
+          ],
+          "m": [
+           [
+            "Which stridor means which level?",
+            [
+             [
+              "Inspiratory",
+              "supraglottic or glottic"
+             ],
+             [
+              "Expiratory",
+              "lower airway"
+             ],
+             [
+              "Biphasic",
+              "subglottic"
+             ]
+            ]
+           ]
+          ],
+          "d": 1
+         },
+         {
+          "k": "ask",
+          "t": "Choking episode, seen or suspected?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Foreign body",
+            "q": "When is bronchoscopy needed?",
+            "p": [
+             "**Rigid bronchoscopy** if any one is positive",
+             "Any one of: **history, exam, X-ray**"
+            ],
+            "m": [
+             [
+              "Foreign body: what happens in each phase?",
+              [
+               [
+                "1. Acute",
+                "choking, gagging, coughing"
+               ],
+               [
+                "2. Asymptomatic",
+                "hours to weeks; reflexes tire"
+               ],
+               [
+                "3. Complication",
+                "obstruction, erosion, infection"
+               ]
+              ]
+             ],
+             [
+              "Which X-ray for which child?",
+              [
+               [
+                "Cooperative",
+                "inspiratory and expiratory: air trapping"
+               ],
+               [
+                "Uncooperative",
+                "lateral decubitus"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Drooling, sitting in a tripod?",
+          "yes": [
+           {
+            "k": "stop",
+            "t": "Epiglottitis",
+            "q": "What do you do, and not do?",
+            "p": [
+             "**Secure the airway**",
+             "**Do not** agitate the child"
+            ]
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Barking cough?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Croup",
+            "q": "Which treatment for which severity?",
+            "p": [
+             "Moderate to severe: **steroids + nebulized epinephrine**",
+             "Mild: **hydration**, cold humidified air"
+            ],
+            "m": [
+             [
+              "Croup: how do you recognize it?",
+              [
+               [
+                "Age",
+                "6 months to 3 years"
+               ],
+               [
+                "Season",
+                "spring and fall"
+               ],
+               [
+                "Virus",
+                "parainfluenza, RSV, influenza"
+               ],
+               [
+                "X-ray",
+                "steeple sign"
+               ],
+               [
+                "Fever",
+                "low-grade"
+               ]
+              ]
+             ]
+            ],
+            "d": 1
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "ask",
+          "t": "Intubated in the past?",
+          "yes": [
+           {
+            "k": "go",
+            "t": "Subglottic stenosis",
+            "q": "Where is the narrowing?",
+            "p": [
+             "Scar **below the vocal cords**",
+             "Subglottic stridor is **biphasic**"
+            ]
+           }
+          ],
+          "no": "No"
+         },
+         {
+          "k": "end",
+          "t": "Less common causes",
+          "q": "Name two.",
+          "p": [
+           "Think of **subglottic hemangioma**",
+           "Think of **vocal cord paralysis**"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Feature",
+        "Child"
+       ],
+       "rows": [
+        [
+         "<mark class=\"lo\"><strong>Tongue</strong></mark>",
+         "<mark class=\"lo\">Larger in proportion to the mouth</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Pharynx</strong></mark>",
+         "<mark class=\"lo\">Smaller</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Epiglottis</strong></mark>",
+         "<mark class=\"lo\">Larger and floppier</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Larynx</strong></mark>",
+         "<mark class=\"lo\">More <strong>anterior and superior</strong> (C4, descending to C6/7 with growth), which protects the airway</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Narrowest point</strong></mark>",
+         "<mark class=\"lo\"><strong>Cricoid cartilage</strong>: a complete ring that cannot expand to accommodate obstruction or ↑ airflow (adults are narrowest at the vocal folds)</mark>"
+        ],
+        [
+         "<mark class=\"lo\"><strong>Trachea</strong></mark>",
+         "<mark class=\"lo\">Narrow and less rigid</mark>"
+        ]
+       ],
+       "lead": "<p><strong>Pediatric vs adult upper airway</strong></p>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Stridor",
+        "Level of obstruction"
+       ],
+       "rows": [
+        [
+         "<strong>Inspiratory</strong>",
+         "<strong>Supraglottic, glottic</strong>"
+        ],
+        [
+         "<strong>Expiratory</strong>",
+         "<strong>Lower airway</strong>"
+        ],
+        [
+         "<strong>Biphasic</strong> <a class=\"hy\" data-q=\"ent-w9-meds2024-q19-19\" href=\"qbank.html#block=ent&amp;q=ent-w9-meds2024-q19-19\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a>",
+         "<strong>Subglottic</strong>"
+        ]
+       ],
+       "lead": "<p><strong>Stridor</strong>: a harsh sound from turbulent airflow through a narrowed airway. Causes: <strong>croup</strong> (most common), <strong>epiglottitis</strong> (less common since Hib vaccination but life-threatening); less likely foreign body, subglottic stenosis, subglottic hemangioma, vocal cord paralysis. Surgical airway: <strong>cricothyrotomy</strong> through the cricothyroid membrane; <strong>tracheostomy</strong> below the cricoid.</p>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Laryngotracheobronchitis (croup): subglottic obstruction</h5>"
+      },
+      {
+       "t": "main",
+       "html": "A virus swells the airway below the cords. Steroids and nebulized epinephrine open it."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>Most common cause of stridor</strong>; 3-5% of children get it <a class=\"hy\" data-q=\"ent-wb-ent0-q15\" href=\"qbank.html#block=ent&amp;q=ent-wb-ent0-q15\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a></li><li><mark class=\"lo\"><strong>Viral</strong>: parainfluenza, RSV, influenza; spring and fall</mark></li><li>Ages <strong>6 months to 3 years</strong></li><li><mark class=\"lo\">Low-grade fever, respiratory distress, inspiratory stridor, hoarseness, <strong>barking cough</strong>, <strong>steeple sign</strong> on X-ray</mark></li><li><mark class=\"lo\"><strong>Tx</strong>: hydration, cold humidification; <strong>steroids, nebulized epinephrine</strong>; intubation (rare)</mark></li></ul><h5>Subglottic stenosis</h5><ul><li>Narrowing below the vocal cords; can follow <strong>endotracheal intubation</strong> when the tissue scars <a class=\"hy\" data-q=\"ent-w9-meds2024-q19-19\" href=\"qbank.html#block=ent&amp;q=ent-w9-meds2024-q19-19\" target=\"_blank\" rel=\"noopener\" title=\"In 1 practice question. Opens it\" aria-label=\"In 1 practice question\">★</a></li></ul>"
+      },
+      {
+       "t": "note",
+       "html": "<h5>Foreign body aspiration</h5>"
+      },
+      {
+       "t": "main",
+       "html": "A choking story is enough to look, even if the child seems well."
+      },
+      {
+       "t": "list",
+       "html": "<ul><li><strong>History is most important</strong>, especially when the event was not witnessed</li><li>Most common at <strong>ages 1-3</strong>; boys &gt; girls</li><li><strong>Vegetable matter</strong> is the most common object (70-80%); if there is one foreign body, check for more</li><li>Lodges anywhere, most often the <strong>right main bronchus</strong> (wider and more vertical)</li><li><mark class=\"lo\"><strong>Ix</strong>: <strong>inspiratory/expiratory CXR</strong> (air trapping behind the obstruction); lateral decubitus films for uncooperative children</mark></li><li><mark class=\"lo\"><strong>Rigid bronchoscopy</strong> if <strong>any one</strong> of: suggestive history, suggestive exam, CXR signs (air trapping)</mark> <a class=\"hy\" data-q=\"reviews-ent-Q16\" href=\"qbank.html#block=ent&amp;q=reviews-ent-Q16\" target=\"_blank\" rel=\"noopener\" title=\"In 3 practice questions. Opens the first of them\" aria-label=\"In 3 practice questions\">★</a></li><li><mark class=\"lo\"><strong>Tx</strong>: retrieval in a controlled setting in the OR (laryngoscopy, bronchoscopy)</mark></li></ul>"
+      },
+      {
+       "t": "table",
+       "cols": [
+        "Phase",
+        "What happens"
+       ],
+       "rows": [
+        [
+         "<strong>1. Acute</strong>",
+         "Choking, gagging, paroxysms of coughing or airway obstruction at the moment of aspiration"
+        ],
+        [
+         "<strong>2. Asymptomatic</strong>",
+         "The object lodges and reflexes fatigue; lasts hours to weeks; sometimes a wheeze."
+        ],
+        [
+         "<strong>3. Complication</strong>",
+         "Obstruction, erosion or infection"
+        ]
+       ],
+       "lead": "<p><strong>Three clinical phases of foreign body aspiration</strong></p>"
+      },
+      {
+       "t": "callout",
+       "kind": "tip",
+       "title": "Schulich Reviews",
+       "html": "<ul><li><mark class=\"lo\">DDx stridor: <strong>croup most common</strong>, epiglottitis; less likely FB, VC paralysis</mark></li><li>Croup: parainfluenza/RSV/influenza, <strong>6 mo-3 y</strong>, subglottic; low fever, inspiratory stridor, <strong>barking \"seal\" cough</strong>, <strong>steeple sign</strong></li><li>Croup Tx: hydration, cold humidification; mod-severe → <strong>nebulized epi + steroids</strong>; intubation rare</li><li><mark class=\"lo\">FB: <strong>1-3 y, boys</strong>, <strong>vegetable matter</strong> 70-80%; 3 phases acute (choking) → asymptomatic → complication</mark></li><li>FB Ix: <strong>inspiratory/expiratory CXR</strong>; most often <strong>right mainstem</strong>; <strong>rigid bronchoscopy</strong> if any 1 of Hx / exam / imaging positive</li></ul>"
+      }
+     ],
+     "framing": "<p>A child's airway is built differently from an adult's, and the differences explain why small amounts of swelling cause distress. The page starts with <strong>pediatric airway anatomy and what the type of stridor says about the level of obstruction</strong>, then covers the causes of pediatric stridor: croup (most common), epiglottitis, subglottic stenosis and foreign body aspiration.</p>",
+     "keypoints": "<p>The pediatric airway is <strong>narrowest at the cricoid</strong> (a complete ring; adults are narrowest at the vocal folds). <strong>Inspiratory stridor = supraglottic/glottic, expiratory = lower airway, biphasic = subglottic.</strong> <strong>Croup = most common cause of stridor</strong>: parainfluenza, <strong>6 months-3 years</strong>, <strong>barking cough, steeple sign</strong>; nebulized epinephrine + steroids. Foreign body: <strong>ages 1-3, boys, vegetable matter (70-80%)</strong>, <strong>right main bronchus</strong>; <strong>history matters most</strong>; inspiratory/expiratory CXR shows air trapping; <strong>rigid bronchoscopy if any one of history, exam or imaging is positive</strong>. Subglottic stenosis follows intubation.</p>",
+     "kpgrid": [
+      [
+       "Narrowest point",
+       "Cricoid in a child",
+       [
+        [
+         "Child",
+         "cricoid, a complete ring"
+        ],
+        [
+         "Adult",
+         "vocal folds"
+        ]
+       ]
+      ],
+      [
+       "Stridor",
+       "Which breath, which level?",
+       [
+        [
+         "Inspiratory",
+         "supraglottic/glottic"
+        ],
+        [
+         "Expiratory",
+         "lower airway"
+        ],
+        [
+         "Biphasic",
+         "subglottic"
+        ]
+       ]
+      ],
+      [
+       "Croup",
+       "Barking cough",
+       [
+        [
+         "How common",
+         "most common cause of stridor"
+        ],
+        [
+         "Cause",
+         "parainfluenza"
+        ],
+        [
+         "Age",
+         "6 months-3 years"
+        ],
+        [
+         "X-ray",
+         "steeple sign"
+        ],
+        [
+         "Treatment",
+         "nebulized epinephrine + steroids"
+        ]
+       ],
+       1
+      ],
+      [
+       "Foreign body: who and what?",
+       "Ages 1-3",
+       [
+        [
+         "Sex",
+         "boys"
+        ],
+        [
+         "Object",
+         "vegetable matter (70-80%)"
+        ],
+        [
+         "Where",
+         "right main bronchus"
+        ]
+       ]
+      ],
+      [
+       "Foreign body: work-up",
+       "History matters most",
+       [
+        [
+         "Inspiratory/expiratory CXR",
+         "air trapping"
+        ],
+        [
+         "Rigid bronchoscopy",
+         "if any one of history, exam or imaging is positive"
+        ]
+       ],
+       1
+      ],
+      [
+       "Subglottic stenosis",
+       "Follows intubation",
+       ""
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "curated": "hand-edited 2026-11-16; do not regenerate blindly from the PDFs"
+}

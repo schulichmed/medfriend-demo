@@ -1,0 +1,117 @@
+{
+ "cols": {
+  "bd": {
+   "head": "Brain death",
+   "awake": [
+    "t",
+    "**Not awake, not aware**",
+    "**Known cause**, no reversible mimic"
+   ],
+   "exam": [
+    "w",
+    "**No brainstem reflexes**",
+    "**Apnea test:** no breathing effort"
+   ],
+   "eeg": [
+    "bad",
+    "**EEG silent**",
+    "**Legally dead**"
+   ]
+  },
+  "coma": {
+   "head": "Coma",
+   "awake": [
+    "t",
+    "**Not awake, not aware**",
+    "**No eye opening** or sleep-wake cycle"
+   ],
+   "exam": [
+    "w",
+    "**Decorticate** flex: above red nucleus",
+    "**Decerebrate** extend: below it",
+    "**Scores:** GCS or FOUR"
+   ],
+   "eeg": [
+    "warn",
+    "**Delta**, burst-suppression",
+    "**Outlook:** variable"
+   ]
+  },
+  "vs": {
+   "head": "Vegetative: unresponsive wakefulness",
+   "awake": [
+    "t",
+    "**Awake, not aware**",
+    "**Sleep-wake** cycles"
+   ],
+   "exam": [
+    "w",
+    "**Reflexive only**",
+    "**No** words or commands"
+   ],
+   "eeg": [
+    "warn",
+    "**Delta, theta** or silence",
+    "**Outlook:** variable"
+   ]
+  },
+  "mcsm": {
+   "head": "Minimally conscious minus",
+   "awake": [
+    "t",
+    "**Awake**, uncommon awareness"
+   ],
+   "exam": [
+    "w",
+    "**No commands**",
+    "**Visual pursuit**, localizes pain"
+   ],
+   "eeg": [
+    "warn",
+    "**Non-specific** slowing",
+    "**Outlook:** variable"
+   ]
+  },
+  "mcsp": {
+   "head": "Minimally conscious plus",
+   "awake": [
+    "t",
+    "**Awake**, intermittent awareness"
+   ],
+   "exam": [
+    "w",
+    "**Follows commands**",
+    "**Intelligible words**, handles objects"
+   ],
+   "eeg": [
+    "ok",
+    "**Emerged:** communicates, uses objects"
+   ]
+  },
+  "lis": {
+   "head": "Locked-in: aware but paralysed",
+   "awake": [
+    "t",
+    "**Awake and fully aware**"
+   ],
+   "exam": [
+    "w",
+    "**Only upward gaze** and eye opening",
+    "**Quadriplegia**, breathing intact"
+   ],
+   "eeg": [
+    "ok",
+    "**EEG** usually normal"
+   ]
+  }
+ },
+ "pres": [
+  [
+   "t",
+   "**Pupil:** II in, III out",
+   "**Corneal:** V in, VII out",
+   "**Calorics:** VIII in, III, IV, VI out",
+   "**Gag:** IX in, X out"
+  ]
+ ]
+}

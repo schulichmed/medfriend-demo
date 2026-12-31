@@ -1,0 +1,96 @@
+{
+ "cols": {
+  "an": {
+   "head": "Sudden, life-threatening reaction",
+   "pres": [
+    "bad",
+    "**Skin** + breathing or low BP",
+    "**2+ systems** after likely allergen",
+    "**Low BP** after known allergen"
+   ],
+   "inv": [
+    "w",
+    "**Clinical** diagnosis, no test"
+   ],
+   "tx": [
+    "bad",
+    "**IM epinephrine** first",
+    "**0.01 mg/kg**, max 0.5 mg",
+    "**Then** O₂, fluids, other drugs"
+   ]
+  },
+  "rh": {
+   "head": "Nasal and eye allergy",
+   "pres": [
+    "t",
+    "**Itchy** nose and eyes, sneezing",
+    "**No itch:** think not allergic"
+   ],
+   "inv": [
+    "w",
+    "**Skin prick** or serum IgE"
+   ],
+   "tx": [
+    "ok",
+    "**Avoid** the allergen",
+    "**Antihistamine** + nasal steroid",
+    "**No decongestant** sprays"
+   ]
+  },
+  "fo": {
+   "head": "Food allergy, mostly children",
+   "pres": [
+    "t",
+    "**Within 1 h:** hives, wheeze, vomiting",
+    "**Intolerance** is not allergy"
+   ],
+   "inv": [
+    "w",
+    "**Skin prick**, IgE",
+    "**Oral food challenge**"
+   ],
+   "tx": [
+    "ok",
+    "**Avoid**, carry epinephrine",
+    "**Prevent:** allergens at 4-6 months",
+    "**No honey** under 1 year"
+   ]
+  },
+  "dr": {
+   "head": "Penicillin label is often wrong",
+   "pres": [
+    "t",
+    "**Immediate:** hives, anaphylaxis",
+    "**Delayed:** cytopenias, blistering"
+   ],
+   "inv": [
+    "w",
+    "**Low risk:** direct oral challenge",
+    "**Immediate:** skin test first"
+   ],
+   "tx": [
+    "bad",
+    "**Never rechallenge** severe blistering",
+    "**True type I:** desensitize if needed"
+   ]
+  },
+  "ve": {
+   "head": "Insect stings",
+   "pres": [
+    "t",
+    "**Large local:** > 10 cm",
+    "**Skin only:** hives (children)",
+    "**Systemic:** airway, low BP"
+   ],
+   "inv": [
+    "w",
+    "**Skin prick** testing"
+   ],
+   "tx": [
+    "ok",
+    "**Avoid** stings",
+    "**Systemic:** EpiPen + immunotherapy"
+   ]
+  }
+ }
+}

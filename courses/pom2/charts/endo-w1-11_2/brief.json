@@ -1,0 +1,83 @@
+{
+ "cols": {
+  "plan": {
+   "head": "Pre-existing diabetes, planning pregnancy",
+   "risk": [
+    "bad",
+    "**Malformations:** neural tube, heart, kidney"
+   ],
+   "inv": [
+    "t",
+    "**A1c** 7% or less (6.5% better)",
+    "**Eyes:** laser retinopathy first"
+   ],
+   "tx": [
+    "ok",
+    "**Folic acid**, conceive when controlled",
+    "**BP:** beta blocker or CCB",
+    "**Avoid** ACE inhibitors and ARBs"
+   ]
+  },
+  "preg": {
+   "head": "Pregnant with type 1 or 2 diabetes",
+   "risk": [
+    "t",
+    "**Mother:** pre-eclampsia, worse eyes",
+    "**Baby:** big or small, low glucose"
+   ],
+   "inv": [
+    "t",
+    "**A1c monthly:** under 6.5%",
+    "**Eyes:** during and after"
+   ],
+   "tx": [
+    "warn",
+    "**1st trimester:** insulin need falls (lows)",
+    "**2nd, 3rd:** need rises",
+    "**After delivery:** drops sharply"
+   ]
+  },
+  "gdm": {
+   "head": "Starts mid-pregnancy: placental resistance",
+   "risk": [
+    "t",
+    "**Big baby:** shoulder dystocia",
+    "**Newborn:** low glucose, jaundice"
+   ],
+   "inv": [
+    "t",
+    "**Home glucose:** fasting + 1 h after meals",
+    "**A1c** not used"
+   ],
+   "tx": [
+    "ok",
+    "**First:** diet + walk after meals",
+    "**Above goal:** insulin",
+    "**Delivery:** stop, 75 g test later"
+   ]
+  },
+  "true": {
+   "head": "Was type 2 all along",
+   "risk": [
+    "t",
+    "**Hint:** unusually high glucose or insulin"
+   ],
+   "inv": [
+    "bad",
+    "**Still high** on 75 g test after delivery"
+   ],
+   "tx": [
+    "ok",
+    "**Treat** as diabetes"
+   ]
+  }
+ },
+ "pres": [
+  [
+   "t",
+   "**50 g, 1 h:** under 7.8 stop, 11.1+ is GDM",
+   "**7.8-11.0:** fasting 75 g test",
+   "**GDM if any:** fasting ≥5.3, 1 h ≥10.6, 2 h ≥9.0"
+  ]
+ ]
+}

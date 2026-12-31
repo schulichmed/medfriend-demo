@@ -1,0 +1,110 @@
+{
+ "cols": {
+  "wat": {
+   "head": "Acute watery: enterotoxin, small bowel",
+   "pres": [
+    "t",
+    "**Watery**, high volume, no fever",
+    "**Vomiting within hours:** food toxin",
+    "**Rice-water** and travel: cholera"
+   ],
+   "inv": [
+    "w",
+    "**Stool culture**, ova and parasites"
+   ],
+   "tx": [
+    "ok",
+    "**Oral rehydration**",
+    "**Antimotility OK** if no fever"
+   ]
+  },
+  "inf": {
+   "head": "Acute dysentery: invades the colon",
+   "pres": [
+    "bad",
+    "**Blood + fever** + cramps",
+    "**Poultry:** Campylobacter",
+    "**Or:** Shigella, Salmonella, O157:H7"
+   ],
+   "inv": [
+    "w",
+    "**Stool culture**, ova and parasites",
+    "**Febrile:** blood cultures"
+   ],
+   "tx": [
+    "bad",
+    "**No antimotility** agents",
+    "**Ciprofloxacin:** Shigella, typhoid",
+    "**Amoeba:** metronidazole + paromomycin",
+    "**O157:H7:** no antibiotics (HUS)"
+   ]
+  },
+  "cd": {
+   "head": "C. difficile: after antibiotics",
+   "pres": [
+    "t",
+    "**Antibiotics**, hospital, PPI",
+    "**Watery or bloody** stool",
+    "**Can reach** toxic megacolon"
+   ],
+   "inv": [
+    "w",
+    "**Stool test:** GDH immunoassay"
+   ],
+   "tx": [
+    "bad",
+    "**Oral vancomycin**",
+    "**No antimotility** agents"
+   ]
+  },
+  "cel": {
+   "head": "Immune reaction to gluten",
+   "pres": [
+    "t",
+    "**Loose non-bloody** stool, distension",
+    "**Iron deficiency**",
+    "**Child:** poor growth"
+   ],
+   "inv": [
+    "w",
+    "**Screen:** IgA tTG + total IgA",
+    "**Confirm:** duodenal biopsy, flat villi"
+   ],
+   "tx": [
+    "ok",
+    "**Gluten-free for life**",
+    "**Avoid** barley, rye, oats, wheat"
+   ]
+  },
+  "mal": {
+   "head": "Small bowel fails to absorb",
+   "pres": [
+    "t",
+    "**Steatorrhea**, oil droplets",
+    "**Flatulence**, weight loss"
+   ],
+   "inv": [
+    "w",
+    "**Pancreas:** pancreatitis, CF",
+    "**Bile salts:** liver, bacterial overgrowth",
+    "**Mucosa:** lactase, Crohn, surgery",
+    "**Infection:** Whipple"
+   ],
+   "tx": [
+    "warn",
+    "**Low vitamin K:** bleeding",
+    "**Low iron, B12, folate:** anemia",
+    "**Low Ca, D:** bone loss, tetany",
+    "**Low protein:** edema"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Gap** = 290 − 2(Na + K)",
+   "**> 50 osmotic:** malabsorption, laxatives",
+   "**< 50 secretory:** NET, villous adenoma"
+  ]
+ ]
+}

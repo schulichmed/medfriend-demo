@@ -1,0 +1,149 @@
+[
+  {
+    "qid": "lungs-w3-q1",
+    "num": "1",
+    "week": 3,
+    "weekLabel": "Week 3 - Breathing",
+    "retired": false,
+    "family": "classbank",
+    "source": "classbank",
+    "sourceLabel": "Class bank",
+    "lecture": "01 - Mechanics of breathing",
+    "lectureMeta": "",
+    "tags": [
+      "Physiology"
+    ],
+    "preamble": null,
+    "stem": "<p>Which muscle does most of the work of quiet inspiration?</p>",
+    "kind": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "html": "Diaphragm"
+      },
+      {
+        "letter": "B",
+        "html": "Rectus abdominis"
+      },
+      {
+        "letter": "C",
+        "html": "Trapezius"
+      },
+      {
+        "letter": "D",
+        "html": "Internal intercostals"
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "multi": false,
+    "free": false,
+    "unscorable": false,
+    "keyed": true,
+    "answerTitle": "Answer",
+    "answer": "<p><strong>The correct answer is A.</strong> The diaphragm contracts and flattens, which enlarges the chest and draws air in.</p>",
+    "flags": [],
+    "review": [
+      {
+        "w": 3,
+        "n": "01",
+        "t": "Mechanics of breathing"
+      }
+    ]
+  },
+  {
+    "qid": "lungs-w3-q2",
+    "num": "2",
+    "week": 3,
+    "weekLabel": "Week 3 - Breathing",
+    "retired": false,
+    "family": "classbank",
+    "source": "classbank",
+    "sourceLabel": "Class bank",
+    "lecture": "01 - Mechanics of breathing",
+    "lectureMeta": "",
+    "tags": [
+      "Physiology"
+    ],
+    "preamble": null,
+    "stem": "<p>What happens to pressure in the alveoli at the start of inspiration?</p>",
+    "kind": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "html": "It rises above atmospheric pressure"
+      },
+      {
+        "letter": "B",
+        "html": "It falls below atmospheric pressure"
+      },
+      {
+        "letter": "C",
+        "html": "It does not change"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "multi": false,
+    "free": false,
+    "unscorable": false,
+    "keyed": true,
+    "answerTitle": "Answer",
+    "answer": "<p><strong>The correct answer is B.</strong> The chest expands, alveolar pressure falls below atmospheric pressure, and air flows in.</p>",
+    "flags": [],
+    "review": [
+      {
+        "w": 3,
+        "n": "01",
+        "t": "Mechanics of breathing"
+      }
+    ]
+  },
+  {
+    "qid": "lungs-w3-q3",
+    "num": "3",
+    "week": 3,
+    "weekLabel": "Week 3 - Breathing",
+    "retired": false,
+    "family": "weekly",
+    "source": "weekly",
+    "sourceLabel": "Weekly quiz",
+    "lecture": "01 - Mechanics of breathing",
+    "lectureMeta": "",
+    "tags": [
+      "Physiology"
+    ],
+    "preamble": null,
+    "stem": "<p>Quiet expiration at rest is mainly:</p>",
+    "kind": "mcq",
+    "options": [
+      {
+        "letter": "A",
+        "html": "Active, using the abdominal muscles"
+      },
+      {
+        "letter": "B",
+        "html": "Passive, using elastic recoil"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "multi": false,
+    "free": false,
+    "unscorable": false,
+    "keyed": true,
+    "answerTitle": "Answer",
+    "answer": "<p><strong>The correct answer is B.</strong> The diaphragm relaxes and the stretched lungs recoil. Forced expiration is the active one.</p>",
+    "flags": [],
+    "review": [
+      {
+        "w": 3,
+        "n": "01",
+        "t": "Mechanics of breathing"
+      }
+    ]
+  }
+]

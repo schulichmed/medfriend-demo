@@ -1,0 +1,62 @@
+{
+ "cols": {
+  "gca": {
+   "head": "Large vessel disease over 50",
+   "pres": [
+    "t",
+    "**New temporal headache**, scalp tender",
+    "**Jaw claudication**",
+    "**Vision loss:** can be permanent"
+   ],
+   "tx": [
+    "bad",
+    "**Prednisone today**, never wait",
+    "**Vision loss or stroke:** emergency",
+    "**Add** bone and stomach protection"
+   ]
+  },
+  "anca": {
+   "head": "Small vessel: GPA, MPA, EGPA",
+   "pres": [
+    "t",
+    "**Sinonasal, lung, kidney**",
+    "Lung hemorrhage, saddle nose",
+    "Mononeuritis multiplex"
+   ],
+   "tx": [
+    "bad",
+    "**Unstable, lung bleed, renal failure:** admit",
+    "**Active urine:** urgent nephrology",
+    "**Otherwise:** urgent rheumatology"
+   ]
+  },
+  "lcv": {
+   "head": "Small vessel disease of the skin",
+   "pres": [
+    "t",
+    "**Painful non-blanching purpura**",
+    "Mostly legs"
+   ],
+   "tx": [
+    "ok",
+    "**Mild:** topical steroid",
+    "**Then:** NSAID or colchicine",
+    "**Severe, no infection:** prednisone"
+   ]
+  },
+  "sec": {
+   "head": "Vasculitis from another cause",
+   "pres": [
+    "t",
+    "**Infection:** hepatitis B or C, HIV",
+    "**Drugs:** antibiotics, cocaine",
+    "**Cancer** or connective tissue disease"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the cause**",
+    "**Steroids** can worsen infection"
+   ]
+  }
+ }
+}

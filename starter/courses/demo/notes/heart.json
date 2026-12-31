@@ -1,0 +1,149 @@
+{
+  "block": "heart",
+  "weeks": [
+    {
+      "n": 1,
+      "label": "Week 1 - Blood flow",
+      "lectures": [
+        {
+          "id": "heart-w1-01",
+          "num": "01",
+          "name": "Path of blood through the heart",
+          "hasNote": true,
+          "title": "Path of blood through the heart",
+          "framing": "<p>Sample note. Blood passes through the heart twice on each trip: once for the lungs, once for the body.</p>",
+          "keypoints": "",
+          "kpgrid": [
+            [
+              "Right side",
+              "Pumps to the lungs",
+              "Low oxygen"
+            ],
+            [
+              "Left side",
+              "Pumps to the body",
+              "High oxygen"
+            ]
+          ],
+          "blocks": [
+            {
+              "t": "note",
+              "html": "<h5>1. The route</h5>"
+            },
+            {
+              "t": "main",
+              "html": "Right heart, lungs, left heart, body."
+            },
+            {
+              "t": "table",
+              "lead": "<p>Each chamber and where it sends blood</p>",
+              "cols": [
+                "Chamber",
+                "Sends blood to"
+              ],
+              "rows": [
+                [
+                  "Right atrium",
+                  "Right ventricle"
+                ],
+                [
+                  "Right ventricle",
+                  "Pulmonary artery"
+                ],
+                [
+                  "Left atrium",
+                  "Left ventricle"
+                ],
+                [
+                  "Left ventricle",
+                  "Aorta"
+                ]
+              ]
+            },
+            {
+              "t": "callout",
+              "kind": "tip",
+              "title": "Remember it",
+              "html": "<p>Arteries carry blood <strong>away</strong> from the heart, whatever its oxygen level.</p>"
+            },
+            {
+              "t": "more",
+              "title": "the pulmonary veins",
+              "blocks": [
+                {
+                  "t": "note",
+                  "html": "<p>The pulmonary veins are the veins that carry oxygenated blood. They drain into the left atrium.</p>"
+                }
+              ]
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "heart-w1-02",
+          "num": "02",
+          "name": "A lecture nobody has written up yet",
+          "hasNote": false
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "label": "Week 2 - The heartbeat",
+      "lectures": [
+        {
+          "id": "heart-w2-01",
+          "num": "01",
+          "name": "The cardiac cycle",
+          "hasNote": true,
+          "title": "The cardiac cycle",
+          "framing": "<p>Sample note. One heartbeat is a filling phase, then an ejecting phase.</p>",
+          "keypoints": "",
+          "kpgrid": [
+            [
+              "Diastole",
+              "Ventricles fill",
+              ""
+            ],
+            [
+              "Systole",
+              "Ventricles eject",
+              ""
+            ]
+          ],
+          "blocks": [
+            {
+              "t": "note",
+              "html": "<h5>1. The two sounds</h5>"
+            },
+            {
+              "t": "main",
+              "html": "Each sound is a pair of valves closing."
+            },
+            {
+              "t": "table",
+              "cols": [
+                "Sound",
+                "Valves",
+                "When"
+              ],
+              "rows": [
+                [
+                  "First",
+                  "Mitral and tricuspid",
+                  "Systole begins"
+                ],
+                [
+                  "Second",
+                  "Aortic and pulmonary",
+                  "Diastole begins"
+                ]
+              ]
+            }
+          ],
+          "flags": []
+        }
+      ]
+    }
+  ]
+}

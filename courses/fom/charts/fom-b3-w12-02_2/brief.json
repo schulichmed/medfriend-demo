@@ -1,0 +1,93 @@
+{
+ "cols": {
+  "be": {
+   "head": "Benign or self-limited",
+   "clue": [
+    "t",
+    "**Tender**, infection nearby",
+    "**Younger** patient"
+   ],
+   "inv": [
+    "w",
+    "**No testing** needed"
+   ],
+   "tx": [
+    "ok",
+    "**Treat or reassure**",
+    "**Follow** persistent nodes"
+   ]
+  },
+  "ai": {
+   "head": "Autoimmune or serious infection",
+   "clue": [
+    "t",
+    "**Rash**, joint pain, ulcers",
+    "**Exposures:** cat, tick, travel, sex, drugs"
+   ],
+   "inv": [
+    "w",
+    "**Serology:** HIV, hepatitis"
+   ],
+   "tx": [
+    "ok",
+    "**Positive:** treat",
+    "**Negative:** work up as unexplained"
+   ]
+  },
+  "ma": {
+   "head": "Suggests cancer",
+   "clue": [
+    "bad",
+    "**Supraclavicular**",
+    "**Fixed, matted**, non-tender",
+    "**2 cm+** and growing",
+    "**B symptoms**"
+   ],
+   "inv": [
+    "w",
+    "**CBC**, LDH, calcium",
+    "**Ultrasound** or CT",
+    "**Excisional biopsy**"
+   ],
+   "tx": [
+    "bad",
+    "**Treat** confirmed cancer"
+   ]
+  },
+  "ge": {
+   "head": "Unexplained, more than one region",
+   "clue": [
+    "t",
+    "**Leukemia**, lymphoma",
+    "**Sarcoid**, lupus, HIV, EBV, TB"
+   ],
+   "inv": [
+    "w",
+    "**CBC**, syphilis, TB, HIV, HBV, ANA"
+   ],
+   "tx": [
+    "ok",
+    "**Positive:** treat",
+    "**Negative:** biopsy worst node"
+   ]
+  },
+  "re": {
+   "head": "Unexplained, one region",
+   "clue": [
+    "t",
+    "**Neck:** EBV, head and neck cancer",
+    "**Armpit:** breast, melanoma",
+    "**Groin:** STI, leg infection"
+   ],
+   "inv": [
+    "w",
+    "**Observe** one month"
+   ],
+   "tx": [
+    "warn",
+    "**Resolves:** follow up",
+    "**Persists:** biopsy"
+   ]
+  }
+ }
+}

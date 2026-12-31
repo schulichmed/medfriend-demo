@@ -1,0 +1,74 @@
+{
+ "cols": {
+  "red": {
+   "head": "Warning signs: think something else",
+   "clue": [
+    "bad",
+    "**Warm joint:** infection, crystals",
+    "Tumour, fracture, osteonecrosis",
+    "**Widespread pain:** not OA"
+   ],
+   "tx": [
+    "w",
+    "**Work up** that cause",
+    "**MRI or bone scan** only if in doubt"
+   ]
+  },
+  "oa": {
+   "head": "Joint failure, a clinical diagnosis",
+   "clue": [
+    "t",
+    "**Worse with activity**",
+    "**Morning stiffness** under 30 min",
+    "**Heberden's, Bouchard's** nodes"
+   ],
+   "tx": [
+    "t",
+    "**X-ray stages:** Kellgren-Lawrence",
+    "**Grade 1-2** early, **3-4** late"
+   ]
+  },
+  "bio": {
+   "head": "Every stage: active therapy",
+   "clue": [
+    "ok",
+    "**Exercise physio** 3 months or more",
+    "**150 min** activity a week",
+    "**Lose 5%** of body weight"
+   ],
+   "tx": [
+    "w",
+    "**Aids:** cane, insoles, brace",
+    "**Avoid passive:** ultrasound, TENS, laser"
+   ]
+  },
+  "med": {
+   "head": "Medicines treat symptoms only",
+   "clue": [
+    "ok",
+    "**Topical NSAID** first",
+    "**Oral NSAID** if kidneys allow",
+    "**Refractory:** steroid shot, duloxetine"
+   ],
+   "tx": [
+    "warn",
+    "**Weak:** acetaminophen, glucosamine",
+    "**Unproven:** hyaluronic acid, PRP",
+    "**Avoid:** opioids (tramadol at most)"
+   ]
+  },
+  "surg": {
+   "head": "Surgery for end stage only",
+   "clue": [
+    "ok",
+    "**Joint replacement:** bone on bone",
+    "Refer to orthopedics"
+   ],
+   "tx": [
+    "bad",
+    "**No knee arthroscopy**"
+   ]
+  }
+ },
+ "style": "tree"
+}

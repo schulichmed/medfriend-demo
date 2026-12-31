@@ -1,0 +1,77 @@
+{
+ "cols": {
+  "prod": {
+   "head": "Milk is not made",
+   "clue": [
+    "t",
+    "**Retained placenta**, Sheehan",
+    "**Breast surgery**, PCOS, prolactinoma",
+    "**Drugs:** estrogen, decongestants"
+   ],
+   "tx": [
+    "ok",
+    "**Pump**, supplement, drugs",
+    "**Formula** if baby not thriving"
+   ]
+  },
+  "extr": {
+   "head": "Milk is not removed, so less is made",
+   "clue": [
+    "t",
+    "**Poor latch**, infrequent feeds",
+    "**Baby:** preterm, cleft, weak suck"
+   ],
+   "tx": [
+    "ok",
+    "**Fix latch**, feed on cues",
+    "**Sleepy baby:** hand-express every 2–3 h"
+   ]
+  },
+  "pain": {
+   "head": "Sore nipple or breast",
+   "clue": [
+    "t",
+    "**Cracks** (latch), thrush, engorgement",
+    "**Red hot breast ± fever:** mastitis"
+   ],
+   "tx": [
+    "ok",
+    "**Fix latch**, treat candida",
+    "**Mastitis:** keep nursing + cloxacillin",
+    "**Abscess:** drain"
+   ]
+  },
+  "contra": {
+   "head": "Do not breastfeed, or chooses not to",
+   "clue": [
+    "bad",
+    "**Parent:** active TB, psychosis, cancer drugs",
+    "**Breast** herpes; HIV (developed countries)",
+    "**Baby:** galactosemia, PKU with high levels"
+   ],
+   "tx": [
+    "ok",
+    "**Stop milk:** cabergoline once"
+   ]
+  },
+  "wean": {
+   "head": "Stopping, on the parent's timing",
+   "clue": [
+    "bad",
+    "**Not abruptly:** low mood, mastitis risk"
+   ],
+   "tx": [
+    "ok",
+    "**Drop feeds** slowly",
+    "**Comfort:** bra, ice, analgesics"
+   ]
+  }
+ },
+ "pres": [
+  [
+   "t",
+   "**Low intake:** few wet diapers, weight loss",
+   "**Then** watch a feed: check latch"
+  ]
+ ]
+}

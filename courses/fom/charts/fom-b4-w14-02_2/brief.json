@@ -1,0 +1,92 @@
+{
+ "style": "tree",
+ "cols": {
+  "s1": {
+   "head": "Skin infection, no MRSA risk",
+   "bugs": [
+    "w",
+    "**S. pyogenes**, S. aureus"
+   ],
+   "pick": [
+    "ok",
+    "**Oral:** cephalexin, cloxacillin, clindamycin",
+    "**IV:** cefazolin or cloxacillin"
+   ],
+   "avoid": [
+    "bad",
+    "**Plain penicillin** misses S. aureus"
+   ]
+  },
+  "s2": {
+   "head": "Skin infection with MRSA risk",
+   "bugs": [
+    "w",
+    "**S. pyogenes** + **MRSA**"
+   ],
+   "pick": [
+    "ok",
+    "**Oral:** TMP-SMX, doxycycline, clindamycin",
+    "**IV:** vancomycin, daptomycin, linezolid"
+   ],
+   "avoid": [
+    "warn",
+    "**Beta-lactams** fail",
+    "**Vancomycin:** nephrotoxic"
+   ]
+  },
+  "ut": {
+   "head": "Urinary infection, mostly Gram-negative",
+   "bugs": [
+    "w",
+    "**E. coli**, Klebsiella, Proteus",
+    "**Enterococcus**, S. saprophyticus"
+   ],
+   "pick": [
+    "ok",
+    "**Amoxicillin** (not for Klebsiella), TMP-SMX",
+    "**Nitrofurantoin**"
+   ],
+   "avoid": [
+    "bad",
+    "**Cipro** only if nothing else",
+    "**Tendon**, aorta, C. difficile, delirium",
+    "**Moxifloxacin:** not in urine"
+   ]
+  },
+  "ia": {
+   "head": "Mixed gut flora",
+   "bugs": [
+    "w",
+    "**Gram-negatives + anaerobes**",
+    "**Enterococcus**, Candida"
+   ],
+   "pick": [
+    "ok",
+    "**Ceftriaxone + metronidazole**",
+    "**Broader:** pip-tazo; carbapenem if severe"
+   ],
+   "avoid": [
+    "bad",
+    "**Metronidazole alone**",
+    "**Aminoglycosides:** kidney, ear toxic"
+   ]
+  },
+  "cp": {
+   "head": "Community-acquired pneumonia",
+   "bugs": [
+    "w",
+    "**S. pneumoniae**, H. influenzae",
+    "**Atypicals:** Mycoplasma, Legionella"
+   ],
+   "pick": [
+    "ok",
+    "**Admitted:** ceftriaxone + azithromycin",
+    "**Proven pneumococcus:** penicillin"
+   ],
+   "avoid": [
+    "warn",
+    "**Quinolones** only if no other option"
+   ]
+  }
+ }
+}

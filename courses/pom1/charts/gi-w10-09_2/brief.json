@@ -1,0 +1,63 @@
+{
+ "cols": {
+  "ty": {
+   "head": "Classic reflux: a clinical diagnosis",
+   "pres": [
+    "t",
+    "**Heartburn or regurgitation**",
+    "**Worse** lying down or bending",
+    "**Chest pain:** ECG first"
+   ],
+   "inv": [
+    "w",
+    "**No alarm features:** no test needed",
+    "**PPI trial:** response supports it"
+   ],
+   "tx": [
+    "ok",
+    "**Lifestyle:** head of bed up, weight loss",
+    "**PPI or H2 blocker**",
+    "**Selected:** Nissen fundoplication"
+   ]
+  },
+  "al": {
+   "head": "Alarm features or Barrett risk",
+   "pres": [
+    "bad",
+    "**Bleeding, anemia**, weight loss",
+    "**Dysphagia**, persistent vomiting",
+    "**New dyspepsia** at 60 or older",
+    "**Barrett risk:** long GERD, male, obesity"
+   ],
+   "inv": [
+    "bad",
+    "**Endoscopy**"
+   ],
+   "tx": [
+    "ok",
+    "**Still GERD:** treat as typical",
+    "**Cancer:** see the GI malignancies lecture"
+   ]
+  },
+  "rf": {
+   "head": "PPI has not worked",
+   "pres": [
+    "t",
+    "**No response** to standard-dose PPI",
+    "**Timing, adherence**, fast CYP2C19",
+    "**Or:** bile reflux, functional heartburn"
+   ],
+   "inv": [
+    "w",
+    "**First:** check timing and adherence",
+    "**Then:** endoscopy",
+    "**Best:** 24 h pH monitoring"
+   ],
+   "tx": [
+    "warn",
+    "**pH normal:** not GERD, stop escalating",
+    "**Before surgery:** manometry"
+   ]
+  }
+ }
+}

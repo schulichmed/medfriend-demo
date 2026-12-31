@@ -1,0 +1,84 @@
+{
+ "cols": {
+  "wa": {
+   "head": "IgG antibody at body temperature",
+   "clue": [
+    "t",
+    "**Big spleen**, jaundice",
+    "**CLL**, lymphoma, lupus, drugs"
+   ],
+   "inv": [
+    "w",
+    "**DAT:** IgG",
+    "**Spherocytes**"
+   ],
+   "tx": [
+    "ok",
+    "**Steroids** + folate",
+    "**Then** splenectomy, immunosuppressants"
+   ]
+  },
+  "co": {
+   "head": "IgM antibody in the cold",
+   "clue": [
+    "t",
+    "**After Mycoplasma** or mono",
+    "**Lymphoproliferative** disease"
+   ],
+   "inv": [
+    "w",
+    "**DAT:** C3",
+    "**Agglutination**"
+   ],
+   "tx": [
+    "bad",
+    "**Avoid cold**, treat cause",
+    "**Steroids, splenectomy do not work**"
+   ]
+  },
+  "g6": {
+   "head": "X-linked enzyme defect",
+   "clue": [
+    "t",
+    "**Jaundice after a trigger**",
+    "**Fava beans**, sulfas, antimalarials"
+   ],
+   "inv": [
+    "w",
+    "**Bite** and blister cells",
+    "**Heinz bodies**"
+   ],
+   "tx": [
+    "ok",
+    "**Avoid triggers** + folate",
+    "**Splenectomy** if severe"
+   ]
+  },
+  "hs": {
+   "head": "Dominant membrane defect",
+   "clue": [
+    "t",
+    "**Big spleen**, jaundice",
+    "**Pigment gallstones**"
+   ],
+   "inv": [
+    "w",
+    "**Spherocytes**, DAT negative",
+    "**Flow cytometry** for band 3"
+   ],
+   "tx": [
+    "ok",
+    "**Folate**, vaccinate, oral penicillin",
+    "**Splenectomy** if severe"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "warn",
+   "**Schistocytes:** valve, DIC, TTP, HUS",
+   "**Microspherocytes:** clostridia, burns",
+   "**Parasites:** malaria"
+  ]
+ ]
+}

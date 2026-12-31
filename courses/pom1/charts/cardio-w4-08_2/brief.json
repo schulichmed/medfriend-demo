@@ -1,0 +1,105 @@
+{
+ "cols": {
+  "inn": {
+   "head": "Innocent murmur: normal heart",
+   "hx": [
+    "t",
+    "**No** cardiac symptoms",
+    "Louder with fever or infection"
+   ],
+   "ex": [
+    "w",
+    "**Soft, musical**, grade 1–3, no thrill",
+    "**Mid-systolic**, louder supine"
+   ],
+   "next": [
+    "ok",
+    "**Normal exam and tests:** reassure"
+   ]
+  },
+  "pat": {
+   "head": "Murmur from heart disease",
+   "hx": [
+    "t",
+    "**Symptoms** or family history"
+   ],
+   "ex": [
+    "w",
+    "**Harsh**, holosystolic or diastolic",
+    "Grade up to 6, extra sounds"
+   ],
+   "next": [
+    "bad",
+    "**Work up** as congenital heart disease"
+   ]
+  },
+  "msk": {
+   "head": "Benign chest pain: costochondritis",
+   "hx": [
+    "t",
+    "**Random**, even at rest",
+    "Worse breathing or moving"
+   ],
+   "ex": [
+    "w",
+    "**Reproducible** discrete sharp spot",
+    "Normal heart exam"
+   ],
+   "next": [
+    "ok",
+    "**Think:** chest wall, asthma, reflux, anxiety"
+   ]
+  },
+  "car": {
+   "head": "Cardiac chest pain: rare",
+   "hx": [
+    "t",
+    "**Only with exercise**, eased by rest"
+   ],
+   "ex": [
+    "w",
+    "**Not reproducible**, vague, crushing"
+   ],
+   "next": [
+    "bad",
+    "**Syncope** most worrying",
+    "Myocarditis, cardiomyopathy, coronaries"
+   ]
+  },
+  "sin": {
+   "head": "Sinus tachycardia",
+   "hx": [
+    "t",
+    "**Slow** onset and offset",
+    "**At rest:** under 150–180 bpm"
+   ],
+   "ex": [
+    "w",
+    "**Resting ECG** normal",
+    "**Monitor:** sinus rhythm"
+   ],
+   "next": [
+    "ok",
+    "**Cause:** exercise, anxiety",
+    "Dehydration, hyperthyroid"
+   ]
+  },
+  "svt": {
+   "head": "Supraventricular tachycardia",
+   "hx": [
+    "t",
+    "**Abrupt** onset and offset",
+    "**> 200 bpm**, symptoms follow"
+   ],
+   "ex": [
+    "w",
+    "**Resting ECG:** may show WPW",
+    "**Capture:** Holter or event monitor"
+   ],
+   "next": [
+    "bad",
+    "**SVT caught:** treat as tachycardia"
+   ]
+  }
+ }
+}

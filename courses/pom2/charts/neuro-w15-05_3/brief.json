@@ -1,0 +1,74 @@
+{
+ "cols": {
+  "sfs": {
+   "head": "Simple febrile seizure",
+   "pres": [
+    "t",
+    "**Generalized**, under 15 min",
+    "**Once** in 24 h"
+   ],
+   "inv": [
+    "w",
+    "**Often none** if back to baseline"
+   ],
+   "tx": [
+    "ok",
+    "**Discharge and reassure**",
+    "**Recurrence** 30-40%"
+   ]
+  },
+  "cfs": {
+   "head": "Complex febrile seizure",
+   "pres": [
+    "t",
+    "**Focal** or over 15 min",
+    "**Recurs** within 24 h"
+   ],
+   "inv": [
+    "w",
+    "**Observe or admit**"
+   ],
+   "tx": [
+    "warn",
+    "**Consider neurology** referral",
+    "**Counsel:** can become epilepsy"
+   ]
+  },
+  "cse": {
+   "head": "Status epilepticus: not stopping",
+   "pres": [
+    "bad",
+    "**Still seizing at 5 min**",
+    "**Or** no recovery between seizures"
+   ],
+   "inv": [
+    "w",
+    "**Glucose, gas**, electrolytes, drug levels",
+    "**Infection** tests, CSF if stable",
+    "**CT** if focal, injury or raised pressure",
+    "**EEG**; MRI once stable"
+   ],
+   "tx": [
+    "ok",
+    "**1st:** lorazepam or midazolam",
+    "**2nd:** levetiracetam IV",
+    "**Under 30 days:** phenobarbital",
+    "**Refractory:** ICU, ketamine"
+   ],
+   "cause": [
+    "w",
+    "**Infection**, anoxia, trauma",
+    "**Low glucose, sodium, calcium**",
+    "**Missed drug** or overdose",
+    "**Newborn:** metabolic, bleed, HIE"
+   ],
+   "fix": [
+    "ok",
+    "**Low glucose:** D10 5 mL/kg",
+    "**Low sodium:** 3% saline",
+    "**Meningitis:** antibiotics",
+    "**Bleed:** emergency neurosurgery"
+   ]
+  }
+ }
+}

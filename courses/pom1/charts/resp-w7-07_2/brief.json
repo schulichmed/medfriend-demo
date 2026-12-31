@@ -1,0 +1,90 @@
+{
+ "cols": {
+  "air": {
+   "head": "Alveoli filled with pus or fluid",
+   "film": [
+    "t",
+    "**Fluffy opacity + air bronchograms**",
+    "**One lobe:** pneumonia"
+   ],
+   "next": [
+    "w",
+    "**See** the pneumonia chart"
+   ]
+  },
+  "ed": {
+   "head": "Fluid from a failing circulation",
+   "film": [
+    "t",
+    "**Kerley B lines**, cuffing",
+    "**Cardiomegaly**, effusions",
+    "**Vessels** redistributed, enlarged"
+   ],
+   "next": [
+    "w",
+    "**Severe:** can look like pneumonia"
+   ]
+  },
+  "ef": {
+   "head": "Fluid in the pleural space",
+   "film": [
+    "t",
+    "**Blunted costophrenic angle**",
+    "**Meniscus** up the side",
+    "**Confirm:** decubitus film or ultrasound"
+   ],
+   "next": [
+    "bad",
+    "**Whole side white:** midline pushed away"
+   ]
+  },
+  "col": {
+   "head": "Lung collapsed, volume lost",
+   "film": [
+    "t",
+    "**Volume loss**",
+    "**Sail sign:** left lower lobe"
+   ],
+   "next": [
+    "bad",
+    "**Whole side white:** midline pulled toward"
+   ]
+  },
+  "ptx": {
+   "head": "Air in the pleural space",
+   "film": [
+    "t",
+    "**No lung markings**",
+    "**Small collapsed lung** edge"
+   ],
+   "next": [
+    "bad",
+    "**Trachea deviated:** tension, act now"
+   ]
+  },
+  "ild": {
+   "head": "Interstitium scarred or inflamed",
+   "film": [
+    "t",
+    "**Reticular lines and nets**",
+    "**± small nodules**"
+   ],
+   "next": [
+    "w",
+    "**CT** makes the diagnosis"
+   ]
+  },
+  "nod": {
+   "head": "Space-occupying spot",
+   "film": [
+    "t",
+    "**One large mass:** primary tumour",
+    "**Many cannonballs:** metastases"
+   ],
+   "next": [
+    "w",
+    "**CT** to stage it"
+   ]
+  }
+ }
+}

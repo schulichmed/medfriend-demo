@@ -1,0 +1,85 @@
+{
+ "cols": {
+  "bac": {
+   "head": "Bacterial meningitis: emergency",
+   "clue": [
+    "t",
+    "**Very sick**, fever, stiff neck",
+    "**Rash:** meningococcus",
+    "**No language** disturbance"
+   ],
+   "csf": [
+    "w",
+    "**Cloudy, neutrophils**",
+    "**Protein** high, **glucose** low",
+    "**Gram stain** positive"
+   ],
+   "tx": [
+    "ok",
+    "**Ceftriaxone + vancomycin**",
+    "**+ ampicillin:** over 50, immunocompromised",
+    "**+ acyclovir** (herpes)",
+    "**Dexamethasone** with first dose"
+   ],
+   "comp": [
+    "bad",
+    "**Sepsis**, seizures, hydrocephalus",
+    "**Stroke**, abscess, cranial nerves"
+   ]
+  },
+  "asep": {
+   "head": "Viral (aseptic) meningitis",
+   "clue": [
+    "t",
+    "**Not very sick**",
+    "**Mild** neck signs, normal neuro exam"
+   ],
+   "csf": [
+    "w",
+    "**Clear, lymphocytes**",
+    "**Glucose** normal",
+    "**Gram stain** negative"
+   ],
+   "tx": [
+    "ok",
+    "**Rehydrate**",
+    "**Often** self-limiting"
+   ]
+  },
+  "hsv": {
+   "head": "HSV encephalitis: mesial temporal",
+   "clue": [
+    "t",
+    "**Language trouble**, confusion",
+    "**Focal seizures**, memory loss",
+    "**Usually no** stiff neck"
+   ],
+   "csf": [
+    "w",
+    "**Lymphocytes, red cells**",
+    "**Confirm:** HSV PCR",
+    "**MRI, EEG:** temporal lobes"
+   ],
+   "tx": [
+    "ok",
+    "**IV acyclovir** 10 mg/kg q8h",
+    "**Start empirically**"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**Normal:** clear, 0-5 lymphocytes",
+   "**Glucose CSF:serum** over 0.6"
+  ]
+ ],
+ "pres": [
+  [
+   "bad",
+   "**Blood culture**, then treat at once",
+   "**CT first** only if focal or low consciousness",
+   "**Then LP** and adjust"
+  ]
+ ]
+}

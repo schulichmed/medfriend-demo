@@ -1,0 +1,77 @@
+{
+ "cols": {
+  "app": {
+   "head": "Blocked appendix: right side",
+   "pres": [
+    "t",
+    "**Umbilicus to right lower quadrant**",
+    "**McBurney, Rovsing** signs",
+    "**Young**, after a cold"
+   ],
+   "inv": [
+    "w",
+    "**Ask:** pregnancy, Crohn",
+    "**CBC, CRP**",
+    "**Ultrasound**"
+   ],
+   "tx": [
+    "ok",
+    "**Antibiotics + surgery**, usually",
+    "**No surgery and > 40:** colonoscopy"
+   ]
+  },
+  "unc": {
+   "head": "Inflamed diverticula, no abscess",
+   "pres": [
+    "t",
+    "**Left lower quadrant** pain + fever"
+   ],
+   "inv": [
+    "w",
+    "**CT** to check for complications",
+    "**CBC**, rectal exam"
+   ],
+   "tx": [
+    "ok",
+    "**Outpatient** antibiotics or NSAIDs",
+    "**Colonoscopy later**, not in attack",
+    "**Usually no surgery**"
+   ]
+  },
+  "com": {
+   "head": "Diverticulitis with abscess or perforation",
+   "pres": [
+    "bad",
+    "**Abscess** or perforation",
+    "**Shock**"
+   ],
+   "inv": [
+    "w",
+    "**CT:** abscess size"
+   ],
+   "tx": [
+    "bad",
+    "**Abscess < 5 cm:** IV antibiotics",
+    "**Abscess > 5 cm:** drain",
+    "**Perforation or shock:** surgery"
+   ]
+  },
+  "bld": {
+   "head": "After attacks: bleed or narrowing",
+   "pres": [
+    "bad",
+    "**Bleeding:** massive and painless",
+    "**Not during** an attack",
+    "**Stricture:** large bowel obstruction"
+   ],
+   "inv": [
+    "w",
+    "**Bleeding:** work up as GI bleed"
+   ],
+   "tx": [
+    "w",
+    "**Stricture:** manage as obstruction"
+   ]
+  }
+ }
+}

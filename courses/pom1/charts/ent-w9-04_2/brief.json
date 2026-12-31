@@ -1,0 +1,109 @@
+{
+ "cols": {
+  "mid": {
+   "head": "Midline: thyroid 90% of the time",
+   "pres": [
+    "t",
+    "**Thyroid:** goitre, tumour, duct cyst",
+    "**Dermoid:** submental, from birth",
+    "**Or:** node, lymphatic malformation"
+   ],
+   "inv": [
+    "w",
+    "**Thyroid:** TSH first"
+   ],
+   "tx": [
+    "warn",
+    "**Dermoid:** remove, it keeps growing"
+   ]
+  },
+  "ln": {
+   "head": "Node reacting or itself infected",
+   "pres": [
+    "t",
+    "**Reactive:** responds to nearby infection",
+    "**Suppurative:** red, inflamed skin",
+    "**Ask:** recent infection, pets, travel, TB"
+   ],
+   "inv": [
+    "w",
+    "**First:** CBC, monospot, serology",
+    "**Imaging:** ultrasound",
+    "**Then:** FNA with culture"
+   ],
+   "tx": [
+    "warn",
+    "**Persists:** open biopsy (lymphoma?)"
+   ]
+  },
+  "ca": {
+   "head": "Older adult: cancer until proven otherwise",
+   "pres": [
+    "t",
+    "**Smoking, alcohol, HPV-16**, radiation",
+    "**> 3 weeks:** hoarse, sore throat, ulcer",
+    "**Ear pain** with a normal ear"
+   ],
+   "inv": [
+    "w",
+    "**Find primary:** examine, nasal endoscopy",
+    "**Ultrasound FNA**, CT or MRI, CT chest",
+    "**Panendoscopy** under anesthetic"
+   ],
+   "tx": [
+    "warn",
+    "**Early:** surgery or radiation alone",
+    "**Advanced:** combined therapy",
+    "**Oropharynx:** chemoradiation"
+   ]
+  },
+  "st": {
+   "head": "Duct stone or gland infection",
+   "pres": [
+    "t",
+    "**Stone:** pain, swelling with meals",
+    "**Infection:** tender, warm, pus at duct",
+    "**Infection:** S. aureus, dehydration"
+   ],
+   "inv": [
+    "w",
+    "**Clinical:** palpate gland and duct",
+    "**Submandibular stones:** mostly radiopaque"
+   ],
+   "tx": [
+    "ok",
+    "**First:** massage, sour foods, fluids",
+    "**Infection:** warm compress, antibiotics",
+    "**No better in 3 days:** look for abscess"
+   ]
+  },
+  "tu": {
+   "head": "Smaller gland = more likely cancer",
+   "pres": [
+    "t",
+    "**Painless lump**, usually parotid",
+    "**Malignant:** facial nerve weakness",
+    "**Malignant:** pain, fixed mass, neck nodes"
+   ],
+   "inv": [
+    "w",
+    "**Check** skin and facial nerve",
+    "**Ultrasound, CT, FNA**"
+   ],
+   "tx": [
+    "warn",
+    "**Excise every** salivary mass",
+    "**Parotidectomy:** spare the facial nerve",
+    "**Cancer:** add radiation"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**7 days:** infection",
+   "**7 weeks to 7 months:** neoplasm",
+   "**7 years:** congenital"
+  ]
+ ]
+}

@@ -1,0 +1,1248 @@
+[
+ {
+  "qid": "workbook-repro-Q19",
+  "num": "19",
+  "week": 4,
+  "weekLabel": "Week 4 - Gynecology: Contraception, STIs, Pelvic Pain & Menopause",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-repro",
+  "sourceLabel": "Workbook · Reproduction",
+  "lecture": "Contraception",
+  "lectureMeta": "Workbook Q11-Q13, Q16-Q21, Q63. Tests [[04 - Contraception]].",
+  "preamble": null,
+  "stem": "<p><strong>Which of the following is an absolute contraindication to the combined oral contraceptive pill?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Adenomyosis"
+   },
+   {
+    "letter": "B",
+    "html": "Ovarian cysts"
+   },
+   {
+    "letter": "C",
+    "html": "Undiagnosed vaginal bleeding"
+   },
+   {
+    "letter": "D",
+    "html": "Controlled hypertension"
+   },
+   {
+    "letter": "E",
+    "html": "Irregular menstrual cycles"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> <strong>Undiagnosed vaginal bleeding is an absolute contraindication</strong> to the <span class=\"wl\">combined OCP</span> — you must not mask a bleed you have not explained.</p>\n<p>Several distractors are actually <strong>indications</strong>: COCP is used in women not desiring fertility with <span class=\"wl\">endometriosis</span>, <strong><span class=\"wl\">adenomyosis</span> (A)</strong>, <span class=\"wl\">PCOS</span>, <span class=\"wl\">dysmenorrhea</span>, <strong>irregular menstruation (E)</strong>, and acne/hirsutism. One <strong>benefit</strong> of COCP is the <strong>reduction of ovarian cysts (B)</strong>. And note the qualifier on D: <strong>uncontrolled</strong> hypertension is an absolute contraindication, <strong>controlled</strong> hypertension is not.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 4,
+    "n": "03",
+    "t": "Contraception"
+   }
+  ],
+  "noteTerms": [
+   [
+    "absolute contraindication",
+    "msk",
+    "msk-w10-10",
+    10,
+    "Absolute contraindications"
+   ],
+   [
+    "OCP",
+    "repro",
+    "repro-w4-15",
+    4,
+    "OCP"
+   ],
+   [
+    "endometriosis",
+    "repro",
+    "repro-w4-10",
+    4,
+    ""
+   ],
+   [
+    "dysmenorrhea",
+    "repro",
+    "repro-w4-03",
+    4,
+    "dysmenorrhea"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "reviews-repro-Q11",
+  "num": "11",
+  "week": 4,
+  "weekLabel": "Week 4 - Gynecology: Contraception, STIs, Pelvic Pain & Menopause",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Contraception",
+  "lectureMeta": "Source: Schulich Reviews - Gynecology! (+ some other stuff) (Helen and Eva, Class of 2024), slide 10.",
+  "preamble": null,
+  "stem": "<p>Which of the following is a contraindication to inserting an IUD?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Current mucopurulent cervicitis"
+   },
+   {
+    "letter": "B",
+    "html": "Nulliparity"
+   },
+   {
+    "letter": "C",
+    "html": "PID treated with antibiotics 3 years ago"
+   },
+   {
+    "letter": "D",
+    "html": "Well-controlled HIV"
+   },
+   {
+    "letter": "E",
+    "html": "Age 17"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong> The absolute list is short: pregnancy, <strong>current PID or cervicitis</strong>, immediately after a septic abortion, a <strong>distorted uterine cavity</strong>, unexplained bleeding, malignant trophoblastic disease, pelvic TB (and PR+ breast cancer for the hormonal IUD). Smoking, age, nulliparity, HIV and a <strong>past</strong> PID are distractors, not contraindications.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on IUD contraindications; checked against Contraception Options.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 4,
+    "n": "03",
+    "t": "Contraception"
+   }
+  ],
+  "noteTerms": [
+   [
+    "distorted uterine cavity",
+    "repro",
+    "repro-w4-03",
+    4,
+    "distorted uterine cavity"
+   ],
+   [
+    "IUD",
+    "repro",
+    "repro-w4-09",
+    4,
+    "IUDs"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "workbook-repro-Q34",
+  "num": "34",
+  "week": 4,
+  "weekLabel": "Week 4 - Gynecology: Contraception, STIs, Pelvic Pain & Menopause",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-repro",
+  "sourceLabel": "Workbook · Reproduction",
+  "lecture": "Approach to Pathology of AUB & Pelvic Pain",
+  "lectureMeta": "Workbook Q15, Q34-Q38, Q138. Tests [[11 - Clinical Approach to Acute Pelvic Pain]], [[12 - Clinical Approach to Chronic Pelvic Pain]], [[13 - Endometriosis]], [[15 - Miscarriage & Ectopic Pregnancy]].",
+  "preamble": null,
+  "stem": "<p><strong>A 50 y/o female patient presents with pelvic pain. Which of the following would NOT be consistent with a diagnosis of adenomyosis:</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Patient is nulliparous"
+   },
+   {
+    "letter": "B",
+    "html": "Patient has tender, symmetrically enlarged, \"boggy\" uterus"
+   },
+   {
+    "letter": "C",
+    "html": "Associated with abnormal bleeding"
+   },
+   {
+    "letter": "D",
+    "html": "Patient is perimenopausal."
+   },
+   {
+    "letter": "E",
+    "html": "Uterine biopsy identifies no significant abnormalities."
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong> <span class=\"wl\">Adenomyosis</span> is proliferation of endometrial tissue (stroma and/or glands) <strong>within the myometrium</strong>, with smooth muscle hypertrophy leading to uterine enlargement. The ectopic tissue traps blood, which irritates the myometrium.</p>\n<p>It is <strong>uncommon in nulligravids</strong>, because it is the <strong>contraction of the uterus post-delivery</strong> that commonly drives the endometrial entrapment. The rest all fit: a tender, enlarged, <strong>\"boggy\" uterus (B)</strong>; often asymptomatic but can associate with pelvic pain and <strong>abnormal bleeding (C)</strong>; usually presents in the <strong>pre- or peri-menopausal</strong> period <strong>(D)</strong>; and imaging may help but <strong>biopsy does not penetrate deep enough to be diagnostic (E)</strong>.</p>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "Stem/key mismatch",
+    "html": "<p>The stem says <strong>nulliparous</strong> (never delivered); the key's explanation says <strong>nulligravid</strong> (never pregnant). They are not synonyms, though the answer is unaffected.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 4,
+    "n": "13",
+    "t": "Approach to Pathology of AUB & Pelvic Pain"
+   }
+  ],
+  "refiled": {
+   "from": {
+    "block": "repro",
+    "week": 4,
+    "lecture": "Pelvic pain, endometriosis & PID"
+   },
+   "on": "2026-10-06"
+  },
+  "noteTerms": [
+   [
+    "Adenomyosis",
+    "repro",
+    "repro-w4-13",
+    4,
+    "Adenomyosis"
+   ],
+   [
+    "smooth muscle hypertrophy",
+    "repro",
+    "repro-w4-13",
+    4,
+    "smooth muscle hypertrophy"
+   ],
+   [
+    "uncommon in nulligravids",
+    "repro",
+    "repro-w4-13",
+    4,
+    "uncommon in nulligravids"
+   ],
+   [
+    "boggy",
+    "repro",
+    "repro-w4-12",
+    4,
+    "Boggy"
+   ]
+  ]
+ },
+ {
+  "qid": "hippo-repro-Q31",
+  "num": "31",
+  "week": 4,
+  "weekLabel": "Week 4 - Gynecology: Contraception, STIs, Pelvic Pain & Menopause",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Approach to Pathology of AUB & Pelvic Pain",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Which of the following is the most common benign neoplasm in females?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Endometrial polyp"
+   },
+   {
+    "letter": "B",
+    "html": "Adenomyosis"
+   },
+   {
+    "letter": "C",
+    "html": "Leiomyoma"
+   },
+   {
+    "letter": "D",
+    "html": "Endometrial hyperplasia"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> </p><p><strong>Leiomyomas are the most common neoplasm in females</strong> &mdash; clinically apparent in about 25% of reproductive-age women &mdash; and the most common cause of abnormal uterine bleeding. They are benign smooth-muscle tumours, and the lecture is emphatic that they are <strong>not</strong> pre-malignant and not a precursor to malignancy.</p><p><strong>The distractors are each a different kind of thing, which is what the question is really testing.</strong> An endometrial polyp (A) is a focal overgrowth and is common, but not on leiomyoma's scale. Adenomyosis (B) is endometrial glands within the myometrium &mdash; a process, not a neoplasm. Endometrial hyperplasia (D) is proliferation that <em>is</em> on the pathway to carcinoma, which makes it the conceptual opposite of a fibroid rather than a competitor for the same title.</p>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week’s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>13 - Approach to Pathology of AUB & Pelvic Pain</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 4,
+    "n": "13",
+    "t": "Approach to Pathology of AUB & Pelvic Pain"
+   }
+  ],
+  "refiled": {
+   "from": {
+    "block": "repro",
+    "week": 5,
+    "lecture": "Pregnancy: Fertility, Genetics, Antenatal Care & Hypertension"
+   },
+   "on": "2026-10-06"
+  },
+  "noteTerms": [
+   [
+    "endometrial polyp",
+    "repro",
+    "repro-w4-13",
+    4,
+    "Endometrial polyp"
+   ]
+  ]
+ },
+ {
+  "qid": "workbook-repro-Q54",
+  "num": "54",
+  "week": 4,
+  "weekLabel": "Week 4 - Gynecology: Contraception, STIs, Pelvic Pain & Menopause",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-repro",
+  "sourceLabel": "Workbook · Reproduction",
+  "lecture": "Fertilization & Infertility",
+  "lectureMeta": "Workbook Q54, Q79, Q133. Tests [[01 - Fertilization & Infertility]].",
+  "preamble": null,
+  "stem": "<p><strong>What initial investigations should be started for a man with fertility issues? Choose all that apply:</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "LH and FSH"
+   },
+   {
+    "letter": "B",
+    "html": "Karyotype"
+   },
+   {
+    "letter": "C",
+    "html": "Semen Analysis"
+   },
+   {
+    "letter": "D",
+    "html": "Testosterone"
+   },
+   {
+    "letter": "E",
+    "html": "Testicular biopsy"
+   }
+  ],
+  "correct": [
+   "A",
+   "C",
+   "D"
+  ],
+  "multi": true,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answers are A, C and D.</strong> LH/FSH, semen analysis and testosterone form the <strong>initial</strong> work-up.</p>\n<p>The other two are <strong>second-line, and conditional on those results</strong>:</p>\n<ul><li><strong>Karyotype (B)</strong> — done based on the results of FSH, LH and testosterone (specifically <strong>low testosterone with high LH and FSH</strong>).</li><li><strong>Testicular biopsy (E)</strong> — appropriate for <strong>azoospermic men with palpable vasa deferentia and normal FSH</strong>.</li></ul>",
+  "flags": [],
+  "review": [
+   {
+    "w": 4,
+    "n": "02",
+    "t": "Fertilization & Infertility"
+   }
+  ],
+  "refiled": {
+   "from": {
+    "block": "repro",
+    "week": 5,
+    "lecture": "Fertilization & infertility"
+   },
+   "on": "2026-10-06"
+  },
+  "noteTerms": [
+   [
+    "semen analysis",
+    "repro",
+    "repro-w4-02",
+    4,
+    "Semen analysis"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "workbook-repro-Q39",
+  "num": "39",
+  "week": 6,
+  "weekLabel": "Week 4 - Gynecology: Contraception, STIs, Pelvic Pain & Menopause",
+  "retired": false,
+  "family": "workbook",
+  "source": "wb-repro",
+  "sourceLabel": "Workbook · Reproduction",
+  "lecture": "Amenorrhea",
+  "lectureMeta": "Workbook Q39-Q40. Tests [[In-Class - Amenorrhea]].",
+  "preamble": null,
+  "stem": "<p><strong>Which of the following would be classified as primary amenorrhea?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "16 y/o female has not had a period in 4 months."
+   },
+   {
+    "letter": "B",
+    "html": "18 y/o female athlete has not had a period in 12 months."
+   },
+   {
+    "letter": "C",
+    "html": "12 y/o female has never had a period."
+   },
+   {
+    "letter": "D",
+    "html": "18 y/o female has never had a period"
+   },
+   {
+    "letter": "E",
+    "html": "18 y/o female with obesity, hirsutism, and severe acne has irregular periods, and has not had one in 4 months."
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong> <strong><span class=\"wl\">primary amenorrhea</span></strong> is generally defined as <strong>absence of periods by age 16</strong>; <strong><span class=\"wl\">secondary amenorrhea</span></strong> is absence of <strong>3 or more consecutive periods</strong> at some point <strong>after</strong> the first period. Girls with secondary amenorrhea generally have secondary sexual characteristics.</p>\n<p>Working through the distractors: <strong>A</strong> (possibly pregnant), <strong>B</strong> (possibly exercise-related), <strong>E</strong> (possibly PCOS-related) are all <strong>secondary</strong> amenorrhea; <strong>C is not old enough</strong> to be considered to have amenorrhea at all. <strong>D</strong> still requires you to rule out pregnancy, but is <strong>primary</strong> amenorrhea because she has <strong>never</strong> had a period.</p>",
+  "flags": [],
+  "review": [
+   {
+    "w": 6,
+    "n": "",
+    "t": "In-Class - Amenorrhea"
+   }
+  ],
+  "noteTerms": [
+   [
+    "primary amenorrhea",
+    "repro",
+    "repro-w4-02",
+    4,
+    "Primary amenorrhea"
+   ],
+   [
+    "secondary amenorrhea",
+    "repro",
+    "repro-w5-02",
+    5,
+    "secondary amenorrhea"
+   ]
+  ]
+ },
+ {
+  "qid": "new-repro-Q138",
+  "num": "138",
+  "week": 6,
+  "weekLabel": "Week 4 - Gynecology: Contraception, STIs, Pelvic Pain & Menopause",
+  "retired": false,
+  "family": "extracases",
+  "source": "dssg",
+  "sourceLabel": "DSSG case",
+  "lecture": "In-Class - Amenorrhea",
+  "lectureMeta": "Q111-Q139, stems verbatim from `gyne_dssg_2025_student.docx`, read, added 2026-09-28. The handout carries no key, so every answer is reasoned from the block's notes: [[In-Class - Amenorrhea]].",
+  "preamble": {
+   "type": "info",
+   "title": "The case",
+   "html": "<p>Darlene is an 18 year old woman who is completing a victory lap at one of the local high schools.  She attends clinic with her mother, who is concerned because she is not menstruating.  With her mother present, it is difficult to get a history from Darlene.</p>"
+  },
+  "stem": "<p><strong>What laboratory investigations would you perform on Darlene if she presented withsecondary amenorrhea?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "A karyotype first, then an MRI of the pituitary before any hormone levels"
+   },
+   {
+    "letter": "B",
+    "html": "FSH and LH alone, since a normal result excludes every other endocrine cause"
+   },
+   {
+    "letter": "C",
+    "html": "Estradiol and progesterone alone, repeated on day 21 of two cycles in a row"
+   },
+   {
+    "letter": "D",
+    "html": "Beta-hCG first, then FSH, LH, prolactin, TSH and free T4, and androgens"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": false,
+  "answerTitle": "Reasoned answer",
+  "answer": "<p><strong>D.</strong> <em>Reasoned from <span class=\"wl\">In-Class - Amenorrhea</span>.</em></p><ul><li>⭐ The note's order: <em>\"beta hCG before anything else · serum FSH / serum LH · serum prolactin · serum TSH and free T4 · androgens · pelvic ultrasound · karyotype when FSH is high · MRI is not first line\"</em>. The androgens are <em>\"Testosterone, DHEA-S, 17-OHP\"</em>.</li><li><strong>A</strong> gets the order backwards. A karyotype comes <em>\"when FSH is high\"</em>, and <em>\"MRI is not first line\"</em>.</li><li><strong>B</strong>: FSH sorts the causes rather than excluding them. A high FSH means an ovarian cause, a low FSH means a central one, and <em>\"a normal FSH with normal prolactin and TSH points at anovulation, which is where PCOS lives\"</em>. You need prolactin and TSH to reach that conclusion.</li><li><strong>C</strong> isn't in the workup.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "Source typo, copied not corrected",
+    "html": "<p><em>\"withsecondary\"</em> is run together in the session notes.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 6,
+    "n": "",
+    "t": "In-Class - Amenorrhea"
+   }
+  ],
+  "refiled": {
+   "from": {
+    "block": "repro",
+    "week": 5,
+    "lecture": "DSSG - Gynaecology Clinical"
+   },
+   "on": "2026-10-06"
+  },
+  "noteTerms": [
+   [
+    "In-Class - Amenorrhea",
+    "repro",
+    "repro-w6-in-class-amenorrhea",
+    6,
+    ""
+   ],
+   [
+    "TSH and free T4",
+    "endo",
+    "endo-w3-02",
+    3,
+    "TSH AND free T4"
+   ]
+  ]
+ },
+ {
+  "qid": "hippo-repro-Q40",
+  "num": "40",
+  "week": 5,
+  "weekLabel": "Week 5 - Pregnancy: Fertility, Genetics, Antenatal Care & Hypertension",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Post-menopausal Woman Presenting with Bleeding",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Post Menopausal Bleeding is any bleeding in post-menopausal woman after absense of menstrual flow for:</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "3 consecutive months"
+   },
+   {
+    "letter": "B",
+    "html": "2 years"
+   },
+   {
+    "letter": "C",
+    "html": "5 months"
+   },
+   {
+    "letter": "D",
+    "html": "12 months"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong> </p><p><strong>The lecture's definition is exact:</strong> post-menopausal bleeding is any bleeding in a post-menopausal woman after the absence of menstrual flow for <strong>12 months</strong>. It occurs in about 11% of post-menopausal women.</p><p>The threshold is doing real work rather than being a number to memorise. Twelve months is also what defines menopause itself, so the definition is saying that bleeding counts as post-menopausal once you are confident menopause has actually happened. Shorter intervals (A, C) fall inside perimenopause, where an irregular cycle is expected rather than alarming, and two years (B) would delay investigation of a symptom whose whole point is that it needs endometrial carcinoma excluded.</p>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "No explanation in the HippoNotes QBank",
+    "html": "<p>The bank gives the letter with no written rationale. Reason it out from the week’s material rather than taking the letter on faith.</p>"
+   },
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>05 - Post-menopausal Woman Presenting with Bleeding</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 5,
+    "n": "05",
+    "t": "Post-menopausal Woman Presenting with Bleeding"
+   }
+  ],
+  "refiled": {
+   "from": {
+    "block": "repro",
+    "week": 5,
+    "lecture": "Pregnancy: Fertility, Genetics, Antenatal Care & Hypertension"
+   },
+   "on": "2026-10-06"
+  },
+  "noteTerms": [
+   [
+    "post-menopausal bleeding",
+    "repro",
+    "repro-w4-05",
+    4,
+    "post-menopausal bleeding"
+   ],
+   [
+    "post-menopausal",
+    "repro",
+    "repro-w5-04",
+    5,
+    "post-menopausal"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "hippo-repro-Q34",
+  "num": "34",
+  "week": 5,
+  "weekLabel": "Week 5 - Pregnancy: Fertility, Genetics, Antenatal Care & Hypertension",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Approach to and Pathology of a Pelvic Mass",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Match the correct marker substance for each pathology.</strong></p>",
+  "kind": "pairing",
+  "options": [],
+  "correct": [],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The pairings:</strong></p><table><thead><tr><th>Pathology</th><th>Marker</th></tr></thead><tbody><tr><td>Dysgerminoma</td><td>LDH</td></tr><tr><td>Yolk sac tumor</td><td>a-FP</td></tr><tr><td>Choriocarcinoma</td><td>b-hCG</td></tr></tbody></table><p><strong>Each germ cell tumour is named by the tissue it is trying to be, and the marker follows from that.</strong> The lecture's marker table sets out three strong associations:</p><ul><li><strong>Dysgerminoma &rarr; LDH.</strong> The ovarian counterpart of the seminoma; LDH is its marker.</li><li><strong>Yolk sac tumour &rarr; alpha-fetoprotein.</strong> AFP is what a yolk sac makes, so a tumour differentiating towards yolk sac makes it too. Most common in toddlers, and Schiller-Duval bodies on histology are pathognomonic.</li><li><strong>Choriocarcinoma &rarr; beta-hCG.</strong> It arises from placental tissue, and beta-hCG is the placental hormone.</li></ul><p>Worth holding onto: immature teratoma and embryonal carcinoma each raise <em>two</em> of the three weakly, which is why the table marks the three above as the strong, discriminating associations rather than the only ones.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Explanation reasoned, not transcribed",
+    "html": "<p>The source gave the letter and no reasoning. This explanation is reasoned from <em>04 - Approach to and Pathology of a Pelvic Mass</em>, not transcribed from an answer key. Check it against the lecture before relying on it.</p>"
+   }
+  ],
+  "tags": [],
+  "review": [
+   {
+    "w": 5,
+    "n": "04",
+    "t": "Approach to and Pathology of a Pelvic Mass"
+   }
+  ],
+  "pairs": {
+   "leftLabel": "Pathology",
+   "rightLabel": "Marker",
+   "items": [
+    {
+     "left": "Dysgerminoma",
+     "right": "LDH"
+    },
+    {
+     "left": "Yolk sac tumor",
+     "right": "a-FP"
+    },
+    {
+     "left": "Choriocarcinoma",
+     "right": "b-hCG"
+    }
+   ]
+  },
+  "refiled": {
+   "from": {
+    "block": "repro",
+    "week": 5,
+    "lecture": "Pregnancy: Fertility, Genetics, Antenatal Care & Hypertension"
+   },
+   "on": "2026-10-06"
+  },
+  "noteTerms": [
+   [
+    "Dysgerminoma",
+    "repro",
+    "repro-w5-04",
+    5,
+    "Dysgerminoma"
+   ],
+   [
+    "LDH",
+    "repro",
+    "repro-w5-04",
+    5,
+    "LDH"
+   ],
+   [
+    "Yolk sac tumour",
+    "repro",
+    "repro-w5-04",
+    5,
+    "Yolk sac tumour"
+   ],
+   [
+    "Schiller-Duval bodies",
+    "repro",
+    "repro-w5-04",
+    5,
+    "Schiller-Duval bodies"
+   ],
+   [
+    "immature teratoma",
+    "repro",
+    "repro-w5-04",
+    5,
+    "Immature teratoma"
+   ],
+   [
+    "embryonal carcinoma",
+    "repro",
+    "repro-w5-04",
+    5,
+    "Embryonal carcinoma"
+   ]
+  ]
+ },
+ {
+  "qid": "new-repro-Q39",
+  "num": "39",
+  "week": 5,
+  "weekLabel": "Week 5 - Pregnancy: Fertility, Genetics, Antenatal Care & Hypertension",
+  "retired": false,
+  "family": "extracases",
+  "source": "dssg",
+  "sourceLabel": "DSSG case",
+  "lecture": "Approach to and Pathology of a Pelvic Mass",
+  "lectureMeta": "Q23-Q46, stems verbatim from `p2_repro_dssg_-_student_2026.docx`, read. Keyed from the session's worked answers.",
+  "preamble": {
+   "type": "info",
+   "title": "The case",
+   "html": "<p>At surgery, there are bilateral tubo-ovarian masses with surface involvement, omental nodules and 1 L of ascites.</p>"
+  },
+  "stem": "<p><strong>What is the most likely diagnosis based on the findings?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "High-grade serous carcinoma of the ovary"
+   },
+   {
+    "letter": "B",
+    "html": "Metastatic gastric adenocarcinoma to both ovaries"
+   },
+   {
+    "letter": "C",
+    "html": "Bilateral mucinous cystadenoma of the ovaries"
+   },
+   {
+    "letter": "D",
+    "html": "Endometrioid carcinoma arising in an endometrioma"
+   }
+  ],
+  "correct": [
+   "A"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is A.</strong></p>\n<p>⭐ <strong>High-grade serous carcinoma is the most common ovarian cancer</strong>, and every operative finding fits it:</p>\n<p>&gt;</p>\n<p>&gt; - <strong>Bilateral masses</strong></p>\n<p>&gt; - <strong>Surface involvement</strong></p>\n<p>&gt; - <strong>Ascites</strong></p>\n<p>&gt; - <strong>Omental metastases</strong></p>\n<p>&gt;</p>\n<p>&gt; <strong>B</strong> is the one that must stay in mind - bilateral ovarian masses are a classic metastatic site - but nothing in her story points at a gastric primary, and the surface and omental pattern is primary peritoneal spread. <strong>C</strong> is benign and would not produce omental nodules. <strong>D</strong> usually arises on a background of endometriosis, which she does not have.</p>\n<p>&gt;</p>\n<p>&gt; <strong>Principle:</strong> bilateral, surface-involving, omental and ascitic is high-grade serous until the pathology says otherwise.</p>",
+  "review": [
+   {
+    "w": 5,
+    "n": "04",
+    "t": "Approach to and Pathology of a Pelvic Mass"
+   }
+  ],
+  "refiled": {
+   "from": {
+    "block": "repro",
+    "week": 4,
+    "lecture": "DSSG - Gynecological Oncology"
+   },
+   "on": "2026-10-06"
+  },
+  "flags": null,
+  "noteTerms": [
+   [
+    "serous carcinoma",
+    "repro",
+    "repro-w5-04",
+    5,
+    "Serous carcinoma"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "reviews-repro-Q28",
+  "num": "28",
+  "week": 5,
+  "weekLabel": "Week 5 - Pregnancy: Fertility, Genetics, Antenatal Care & Hypertension",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Hypertension in Pregnancy",
+  "lectureMeta": "Source: Schulich Reviews - Gynecology! (+ some other stuff) (Helen and Eva, Class of 2024), slide 32.",
+  "preamble": null,
+  "stem": "<p>A woman at 24 weeks with chronic hypertension needs oral antihypertensive treatment. Which drug is appropriate?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Ramipril"
+   },
+   {
+    "letter": "B",
+    "html": "Losartan"
+   },
+   {
+    "letter": "C",
+    "html": "Labetalol"
+   },
+   {
+    "letter": "D",
+    "html": "Hydrochlorothiazide"
+   },
+   {
+    "letter": "E",
+    "html": "Furosemide"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> Oral options are <strong>labetalol, nifedipine XL or methyldopa</strong>. <strong>ACE inhibitors and ARBs are contraindicated</strong> because they are toxic to the fetal kidneys (oligohydramnios, renal failure), and diuretics shrink intravascular volume in a state built for fluid retention. The review slide lists diuretics and ACEi/ARB under management; the lecture contraindicates them.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on antihypertensives in pregnancy; checked against Hypertensive Disorders in Pregnancy.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 5,
+    "n": "12",
+    "t": "Hypertension in Pregnancy"
+   }
+  ],
+  "noteTerms": [
+   [
+    "labetalol",
+    "repro",
+    "repro-w5-12",
+    5,
+    "Labetalol"
+   ],
+   [
+    "methyldopa",
+    "repro",
+    "repro-w5-12",
+    5,
+    "Methyldopa"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "new-repro-Q134",
+  "num": "134",
+  "week": 5,
+  "weekLabel": "Week 5 - Pregnancy: Fertility, Genetics, Antenatal Care & Hypertension",
+  "retired": false,
+  "family": "extracases",
+  "source": "dssg",
+  "sourceLabel": "DSSG case",
+  "lecture": "Gynaecology Clinical",
+  "lectureMeta": "Q111-Q139, stems verbatim from `gyne_dssg_2025_student.docx`, read, added 2026-09-28. The handout carries no key, so every answer is reasoned from the block's notes: [[05 - Post-menopausal Woman Presenting with Bleeding]].",
+  "preamble": {
+   "type": "info",
+   "title": "The case",
+   "html": "<p>Grace is a 60 year old woman who lives on her own since her husband died after a heart attack 3 years ago.  She sees her 2 children who live in town regularly.  She presents with some recent vaginal bleeding.  She is healthy, but smokes.  Her menopause was at the age of 52 and she has never taken hormone replacement therapy.</p>"
+  },
+  "stem": "<p><strong>If the sample returned as “atypical endometrial hyperplasia”, how would youcounsel Grace?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "It is benign, so cyclic progestin and a repeat biopsy in a year are all she needs"
+   },
+   {
+    "letter": "B",
+    "html": "It is already a cancer, so she needs chemotherapy before any surgery is planned"
+   },
+   {
+    "letter": "C",
+    "html": "It comes from atrophy, so vaginal estrogen will reverse it within a few months"
+   },
+   {
+    "letter": "D",
+    "html": "Premalignant, often with a concurrent cancer, so a hysterectomy with BSO"
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": false,
+  "answerTitle": "Reasoned answer",
+  "answer": "<p><strong>D.</strong> <em>Reasoned from <span class=\"wl\">05 - Post-menopausal Woman Presenting with Bleeding</span>.</em></p><ul><li>⭐ <em>\"High risk of concurrent or subsequent cancer; referral to a gynecologist; she may need a hysterectomy.\"</em> The number: <em>\"30-40% of patients with complex atypical hyperplasia on biopsy have concurrent adenocarcinoma identified when the hysterectomy is performed.\"</em> The malignancy risk is <em>\"8%\"</em> for simple atypical and <em>\"29%\"</em> for complex atypical hyperplasia.</li><li><strong>Management</strong>: <em>\"hysterectomy with bilateral salpingo-oophorectomy\"</em>, <em>\"abdominally, laparoscopically or vaginally\"</em>, with <em>\"high-dose progesterone only if surgery is contraindicated\"</em>. In short, <em>\"without atypia, management is medical; with atypia, management is surgical.\"</em></li><li><strong>A</strong> is the management for hyperplasia <strong>without</strong> atypia. <strong>B</strong> calls it cancer when it is premalignant. <strong>C</strong> treats the wrong condition, and estrogen is what causes hyperplasia.</li></ul>",
+  "flags": [
+   {
+    "type": "warning",
+    "title": "Source typo, copied not corrected",
+    "html": "<p><em>\"youcounsel\"</em> is run together in the session notes.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 5,
+    "n": "05",
+    "t": "Post-menopausal Woman Presenting with Bleeding"
+   }
+  ],
+  "noteTerms": [
+   [
+    "05 - Post-menopausal Woman Presenting with Bleeding",
+    "repro",
+    "repro-w5-05",
+    5,
+    ""
+   ],
+   [
+    "atypical hyperplasia",
+    "repro",
+    "repro-w5-05",
+    5,
+    "Atypical hyperplasia"
+   ],
+   [
+    "with atypia",
+    "repro",
+    "repro-w5-05",
+    5,
+    "with atypia"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "reviews-repro-Q35",
+  "num": "35",
+  "week": 6,
+  "weekLabel": "Week 6 - Labour, Delivery, the Puerperium & the Newborn",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Abnormal Labour",
+  "lectureMeta": "Source: Schulich Reviews - Gynecology! (+ some other stuff) (Helen and Eva, Class of 2024), slide 40.",
+  "preamble": null,
+  "stem": "<p>Fifteen minutes after a vaginal birth following a 20-hour labour on oxytocin, a woman is bleeding heavily. The fundus is soft and boggy above the umbilicus. What is the most likely cause and first step?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Retained placental tissue; manual removal and D&C"
+   },
+   {
+    "letter": "B",
+    "html": "Cervical laceration; suture"
+   },
+   {
+    "letter": "C",
+    "html": "Coagulopathy; fresh frozen plasma"
+   },
+   {
+    "letter": "D",
+    "html": "Uterine inversion; replace the fundus"
+   },
+   {
+    "letter": "E",
+    "html": "Uterine atony; fundal massage and uterotonics"
+   }
+  ],
+  "correct": [
+   "E"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is E.</strong> <strong>Tone (uterine atony) is the primary cause of PPH</strong>, and prolonged labour and prolonged oxytocin are risk factors for it. A <strong>soft, boggy uterus</strong> calls for <strong>bimanual exam, fundal massage and uterotonics</strong> (oxytocin first line), then TXA. A firm uterus would send you looking for trauma. The 4 T's are tone, tissue, trauma and thrombin.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on atonic PPH; checked against Abnormal Labour: Postpartum Hemorrhage.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 6,
+    "n": "05",
+    "t": "Abnormal Labour"
+   }
+  ],
+  "noteTerms": [
+   [
+    "uterine atony",
+    "repro",
+    "repro-w5-02",
+    5,
+    "uterine atony"
+   ],
+   [
+    "TXA",
+    "repro",
+    "repro-w4-15",
+    4,
+    "TXA"
+   ],
+   [
+    "thrombin",
+    "repro",
+    "repro-w6-05",
+    6,
+    "Thrombin"
+   ]
+  ],
+  "hy": 2
+ },
+ {
+  "qid": "hippo-repro-Q88",
+  "num": "88",
+  "week": 6,
+  "weekLabel": "Week 6 - Labour, Delivery, the Puerperium & the Newborn",
+  "retired": false,
+  "family": "hipponotes",
+  "source": "hippo",
+  "sourceLabel": "HippoNotes",
+  "lecture": "Antepartum Hemorrhage & Abnormal Placentation",
+  "lectureMeta": "HippoNotes (Meds 2025 Academic Resources Team, May 2023) - the question bank at the back of the block's HippoNotes document. The source groups its questions by week only, with no per-lecture attribution, so the week is as fine as the provenance goes.",
+  "preamble": null,
+  "stem": "<p><strong>Which of the following options correctly describes placental abruption, placental previa, placental accreta, or vasa previa (choose 1)?</strong></p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Vasa previa involves placental invasion into the myometrium, resulting in a need for hysterectomy"
+   },
+   {
+    "letter": "B",
+    "html": "Placental abruption can reliably be diagnosed using the Apt test paired with ultrasound."
+   },
+   {
+    "letter": "C",
+    "html": "Preterm prelabour rupture of membranes will result in the leaking of clear fluid and a positive Kleihaur-Betke test."
+   },
+   {
+    "letter": "D",
+    "html": "The treatment for placental accreta is almost always hysterectomy."
+   }
+  ],
+  "correct": [
+   "D"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is D.</strong></p><p>D is correct. A is incorrect -- it describes placental accreta instead of vasa previa (vasa previa = a condition in which fetal blood vessels cross or run near the internal opening of the uterus). B is incorrect -- placental abruption is actually a diagnosis of exclusion. Ultrasound can be used but we learned in the lecture it isn’t always reliable because the collection of blood may have already drained from the uterus. C is incorrect – preterm prelabour rupture of membranes will indeed result in leakage of clear amniotic fluid. However, Kleihaur-Betke test shows when fetal blood entered maternal circulation! PPROM wouldn’t have a positive Kleihaur-Betke test. D is correct – placental accreta will compromise the uterine myometrium so requires hysterectomy. It doesn’t “always” result in hysterectomy because sometimes invasion is local.</p>",
+  "flags": [],
+  "tags": [],
+  "review": [
+   {
+    "w": 6,
+    "n": "01",
+    "t": "Antepartum Hemorrhage & Abnormal Placentation"
+   }
+  ],
+  "refiled": {
+   "from": {
+    "block": "repro",
+    "week": 6,
+    "lecture": "Labour, Delivery, the Puerperium & the Newborn"
+   },
+   "on": "2026-10-06"
+  },
+  "noteTerms": [
+   [
+    "placental abruption",
+    "repro",
+    "repro-w6-01",
+    6,
+    "placental abruption"
+   ],
+   [
+    "diagnosis of exclusion",
+    "repro",
+    "repro-w6-01",
+    6,
+    "diagnosis of exclusion"
+   ],
+   [
+    "Kleihaur-Betke",
+    "repro",
+    "repro-w6-01",
+    6,
+    "Kleihaur-Betke"
+   ],
+   [
+    "PPROM",
+    "repro",
+    "repro-w6-03",
+    6,
+    "PPROM"
+   ]
+  ],
+  "hy": 1
+ },
+ {
+  "qid": "reviews-repro-Q33",
+  "num": "33",
+  "week": 6,
+  "weekLabel": "Week 6 - Labour, Delivery, the Puerperium & the Newborn",
+  "retired": false,
+  "family": "reviews",
+  "source": "sr-written",
+  "sourceLabel": "Written from review slides",
+  "lecture": "Antepartum Hemorrhage & Abnormal Placentation",
+  "lectureMeta": "Source: Schulich Reviews - Gynecology! (+ some other stuff) (Helen and Eva, Class of 2024), slide 38.",
+  "preamble": null,
+  "stem": "<p>At 37 weeks, a woman's membranes rupture with a small amount of bleeding, followed at once by fetal bradycardia. She is hemodynamically stable. An earlier scan showed a velamentous cord insertion. Whose blood is it, and what is the diagnosis?</p>",
+  "kind": "mcq",
+  "options": [
+   {
+    "letter": "A",
+    "html": "Maternal; placental abruption"
+   },
+   {
+    "letter": "B",
+    "html": "Maternal; placenta previa"
+   },
+   {
+    "letter": "C",
+    "html": "Fetal; vasa previa"
+   },
+   {
+    "letter": "D",
+    "html": "Maternal; uterine rupture"
+   },
+   {
+    "letter": "E",
+    "html": "Fetal; placenta accreta"
+   }
+  ],
+  "correct": [
+   "C"
+  ],
+  "multi": false,
+  "free": false,
+  "unscorable": false,
+  "keyed": true,
+  "answerTitle": "Answer",
+  "answer": "<p><strong>The correct answer is C.</strong> <strong>A small bleed with fetal distress out of keeping with the volume is fetal blood: vasa previa</strong>. Unprotected umbilical vessels cross the cervix (type 1 is a velamentous cord insertion). A small volume is a large share of the fetal blood volume. The Apt test shows fetal blood in the vaginal bleed.</p>",
+  "flags": [
+   {
+    "type": "note",
+    "title": "Written from the review",
+    "html": "<p>Built from the Schulich Reviews high-yield slide on vasa previa; checked against Antepartum Hemorrhage.</p>"
+   }
+  ],
+  "review": [
+   {
+    "w": 6,
+    "n": "01",
+    "t": "Antepartum Hemorrhage & Abnormal Placentation"
+   }
+  ],
+  "noteTerms": [
+   [
+    "velamentous cord insertion",
+    "repro",
+    "repro-w6-01",
+    6,
+    "velamentous cord insertion"
+   ],
+   [
+    "Apt test",
+    "repro",
+    "repro-w6-01",
+    6,
+    "Apt test"
+   ]
+  ],
+  "hy": 1
+ }
+]

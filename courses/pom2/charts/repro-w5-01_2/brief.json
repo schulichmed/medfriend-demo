@@ -1,0 +1,67 @@
+{
+ "style": "tree",
+ "cols": {
+  "vh": {
+   "head": "Through the vagina, no abdominal incision",
+   "suits": [
+    "ok",
+    "**First choice** if anatomy allows",
+    "**Least** invasive"
+   ],
+   "lim": [
+    "warn",
+    "**Scarring or adnexa:** use LAVH",
+    "**Large uterus**, narrow pelvis, no descent"
+   ]
+  },
+  "lavh": {
+   "head": "Laparoscope assists, uterus out vaginally",
+   "suits": [
+    "ok",
+    "**Assess** pelvis and scarring",
+    "**Remove** tubes and ovaries"
+   ],
+   "lim": [
+    "warn",
+    "**Large uterus**, narrow pelvis, no descent"
+   ]
+  },
+  "tlh": {
+   "head": "Fully laparoscopic",
+   "suits": [
+    "ok",
+    "**Replaces** an open abdominal route"
+   ],
+   "lim": [
+    "warn",
+    "**Large uterus**",
+    "**Suturing:** more skill and time"
+   ]
+  },
+  "rob": {
+   "head": "Laparoscopy with robotic instruments",
+   "suits": [
+    "ok",
+    "**Morbid obesity:** excellent option",
+    "**Large uterus:** more manageable"
+   ],
+   "lim": [
+    "warn",
+    "**Suturing:** more skill and time"
+   ]
+  },
+  "abd": {
+   "head": "Open surgery, last resort",
+   "suits": [
+    "w",
+    "**Very large uterus**, complex cancer",
+    "**Or** another route hits a complication"
+   ],
+   "lim": [
+    "bad",
+    "**2-3 day** hospital stay",
+    "**Not** minimally invasive"
+   ]
+  }
+ }
+}

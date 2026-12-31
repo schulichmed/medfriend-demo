@@ -1,0 +1,105 @@
+{
+ "cols": {
+  "hy": {
+   "head": "Cannot shed heat, set point normal",
+   "pres": [
+    "t",
+    "**Heat stroke**, exercise",
+    "**Anesthesia drugs** (atropine)"
+   ],
+   "inv": [
+    "w",
+    "**Above 41 °C**",
+    "**No response** to antipyretics"
+   ],
+   "tx": [
+    "bad",
+    "**Antipyretics do not work**"
+   ]
+  },
+  "un": {
+   "head": "Fever that may be sepsis",
+   "pres": [
+    "bad",
+    "**Confusion**, dizziness",
+    "**Recent chemotherapy**"
+   ],
+   "inv": [
+    "w",
+    "**Full septic work-up:** cultures, CBC, CXR",
+    "**Lactate** high"
+   ],
+   "tx": [
+    "bad",
+    "**Resuscitate** (ABC)",
+    "**Empiric antibiotics**, don't wait"
+   ]
+  },
+  "fo": {
+   "head": "Fever with a source",
+   "pres": [
+    "t",
+    "**Name the site**, then syndrome, then bug"
+   ],
+   "inv": [
+    "w",
+    "**2 sets** of blood cultures",
+    "**Targeted** tests at the site",
+    "**Positive urine culture** is not always UTI"
+   ],
+   "tx": [
+    "ok",
+    "**Antibiotics** for bacteria only",
+    "**Drain** an abscess",
+    "**Can't move joint:** septic arthritis"
+   ]
+  },
+  "ra": {
+   "head": "Fever with rash or alarm sign",
+   "pres": [
+    "bad",
+    "**Meningococcus**, RMSF, nec fasciitis",
+    "**Toxic shock**, endocarditis"
+   ],
+   "inv": [
+    "w",
+    "**Palms + soles:** Coxsackie, RMSF, syphilis",
+    "**Kawasaki:** 5 days, strawberry tongue",
+    "**Non-infection:** drugs, lymphoma, lupus"
+   ],
+   "tx": [
+    "bad",
+    "**Kawasaki:** coronary aneurysm risk"
+   ]
+  },
+  "nf": {
+   "head": "No cause after a first work-up",
+   "pres": [
+    "t",
+    "**101 °F+** on several occasions",
+    "**1-2 weeks:** abdominal abscess",
+    "**Over 2 weeks:** TB, HIV, cancer, lupus"
+   ],
+   "inv": [
+    "w",
+    "**Bloods + imaging**",
+    "**Autoantibodies**, clot, thyroid, drugs"
+   ],
+   "tx": [
+    "ok",
+    "**Treat the cause**",
+    "**Comfort:** acetaminophen, NSAIDs"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "bad",
+   "**2+ points:** high risk"
+  ],
+  [
+   "t",
+   "**Stable:** head-to-toe exam, infected part last"
+  ]
+ ]
+}

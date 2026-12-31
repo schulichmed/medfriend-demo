@@ -1,0 +1,62 @@
+/* Daily Dx. The controls are the block page's own (.tabs, .notefilter, .nf-weeks chips in
+   portal.css); the board below them is scoped to .dx and drawn from the portal tokens, so it
+   follows the light and dark themes like the rest of the site. */
+.dx{--ink:var(--text);--mute:var(--muted);--card:var(--card-bg);--line:var(--border);--acc:var(--q-accent);--acc-t:var(--q-accent-text);--ok:var(--q-ok);--bad:var(--q-bad)}
+.dx *{box-sizing:border-box}
+.dx-card *{min-width:0}
+.dx button,.dx input{font:inherit;color:inherit}
+.dx :focus-visible{outline:3px solid var(--acc-t);outline-offset:2px}
+.dx .notefilter{display:flex;margin-bottom:18px}
+.dx .notefilter.no-search .nf-search{display:none}
+.dx #dx-board{max-width:760px;min-height:320px}
+.dx-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px 20px}
+.dx-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.dx-tag{font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.dx-pips{display:flex;gap:5px}
+.dx-pips i{width:22px;height:8px;border-radius:4px;background:var(--line)}
+.dx-pips i.on{background:var(--mute)}
+.dx-pips i.hit{background:var(--acc)}
+.dx-clues{list-style:none;margin:0;padding:0;counter-reset:c}
+.dx-clues li{counter-increment:c;display:grid;grid-template-columns:2rem 8.5rem 1fr;gap:10px;align-items:baseline;padding:10px 0;border-top:1px solid var(--line);animation:dx-in .25s ease-out}
+.dx-clues li:first-child{border-top:0}
+.dx-clues li::before{content:counter(c);font-weight:700;color:var(--acc-t)}
+.dx-clues .k{font-size:.78rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}
+.dx-clues .t{font-size:16.5px;line-height:1.45}
+.dx-clues li.late{opacity:.6}
+@media(max-width:560px){.dx-clues li{grid-template-columns:1.6rem 1fr}.dx-clues .k{grid-column:2}.dx-clues .t{grid-column:2}}
+@keyframes dx-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.dx-clues li{animation:none}}
+.dx-guesses{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0}
+.dx-guesses li{font-size:.9rem;padding:3px 10px;border-radius:999px;border:1px solid var(--line)}
+.dx-guesses li.no{color:var(--bad);text-decoration:line-through}
+.dx-guesses li.ok{color:var(--ok);border-color:var(--ok);font-weight:600}
+.dx-form{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.dx-field{position:relative;flex:1 1 260px;display:flex}
+.dx-form input{flex:1 1 auto;width:100%;min-height:46px;padding:0 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg)}
+.dx-form input:focus{border-color:var(--acc)}
+.dx-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:999px;border:0;background:var(--acc);color:var(--on-q-accent,#fff);font-weight:600;cursor:pointer}
+.dx-btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.dx-result{margin-top:16px;padding-top:14px;border-top:2px solid var(--line)}
+.dx-result.ok{border-top-color:var(--ok)}
+.dx-result.no{border-top-color:var(--bad)}
+.dx-verdict{margin:0;font-size:.85rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.dx-result.ok .dx-verdict{color:var(--ok)}
+.dx-result.no .dx-verdict{color:var(--bad)}
+.dx-result h2{font-family:var(--serif);font-size:1.6rem;margin:2px 0 10px}
+.dx-result p{line-height:1.5;margin:0 0 8px}
+.dx-links a{color:var(--acc-t);font-weight:600}
+.dx-after{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.dx-come{color:var(--mute);font-size:.9rem;margin-top:10px!important}
+.dx footer{margin-top:22px;color:var(--mute);font-size:.9rem}
+.dx .reset{background:none;border:0;padding:0;color:var(--mute);text-decoration:underline;cursor:pointer}
+.dx .notefilter .nf-weeks .chip{padding:10px 14px 9px}
+/* the suggestions under the guess box: only once something is typed, a few at a time */
+.dx-sug{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:20;list-style:none;margin:0;padding:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.dx-sug li{padding:9px 12px;border-radius:8px;cursor:pointer;line-height:1.3}
+.dx-sug li:hover,.dx-sug li[aria-selected=true]{background:var(--q-accent-soft);color:var(--q-accent-ink)}
+[data-theme=dark] .dx-sug li:hover,[data-theme=dark] .dx-sug li[aria-selected=true]{color:var(--ink)}
+/* .dx button{color:inherit} above outranks .dx-btn, which left the Guess text purple on purple */
+.dx .dx-btn{color:var(--on-q-accent,#fff)}
+.dx .dx-btn.ghost{color:var(--ink)}
+/* Practice: the course row, then that course's blocks */
+.dx .dx-blocks{margin-top:-10px}

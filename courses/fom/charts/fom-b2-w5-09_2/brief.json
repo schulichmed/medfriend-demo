@@ -1,0 +1,97 @@
+{
+ "cols": {
+  "no": {
+   "head": "A normal reaction, not a disorder",
+   "clue": [
+    "t",
+    "**Fits** the stressor, not excessive",
+    "**Function** not disrupted"
+   ],
+   "tool": [
+    "w",
+    "**GAD-7 + PHQ-9:** 0-4 minimal"
+   ],
+   "act": [
+    "ok",
+    "**No treatment**",
+    "**Build** on protective factors"
+   ]
+  },
+  "md": {
+   "head": "Depressive symptoms, excessive and interfering",
+   "clue": [
+    "t",
+    "**2 weeks or more**",
+    "**Sad**, hopeless, lost interest",
+    "**Sleep**, fatigue, suicidal thoughts"
+   ],
+   "tool": [
+    "w",
+    "**PHQ-9:** last 2 weeks"
+   ],
+   "act": [
+    "warn",
+    "**5-9:** watchful waiting",
+    "**10-14:** consider meds or CBT",
+    "**15-19:** meds + CBT",
+    "**20+:** add psychiatry referral"
+   ]
+  },
+  "an": {
+   "head": "Excessive worry that interferes",
+   "clue": [
+    "t",
+    "**Usually 6 months or more**",
+    "**Worry**, avoidance, palpitations",
+    "**Many topics:** generalized anxiety"
+   ],
+   "tool": [
+    "w",
+    "**GAD-7:** last 2 weeks"
+   ],
+   "act": [
+    "warn",
+    "**10+:** further evaluation",
+    "**Also flags** panic, social anxiety, PTSD"
+   ]
+  },
+  "al": {
+   "head": "Harmful alcohol use",
+   "clue": [
+    "t",
+    "**Ask** drinks in an average week",
+    "**Ask** if anyone is concerned"
+   ],
+   "tool": [
+    "w",
+    "**CAGE:** 2-3 high suspicion",
+    "**AUDIT:** 10 items"
+   ],
+   "act": [
+    "warn",
+    "**AUDIT 0-7:** moderate or abstain",
+    "**8-19:** cut down or stop",
+    "**20+:** medication + counselling",
+    "**Dependent:** never stop unaided"
+   ]
+  },
+  "dr": {
+   "head": "Other drug use",
+   "clue": [
+    "t",
+    "**Ask** about any other drugs",
+    "**Cannabis** is common"
+   ],
+   "tool": [
+    "w",
+    "**DAST-10:** last 12 months"
+   ],
+   "act": [
+    "warn",
+    "**0-2:** education, advice",
+    "**3-5:** feedback + counselling",
+    "**6-8:** intensive assessment + referral"
+   ]
+  }
+ }
+}

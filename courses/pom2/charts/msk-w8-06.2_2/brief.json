@@ -1,0 +1,67 @@
+{
+ "cols": {
+  "lat": {
+   "head": "Tennis elbow: ECRB tendon",
+   "pres": [
+    "t",
+    "Just distal to **lateral** epicondyle",
+    "Worse **gripping** and supinating"
+   ],
+   "inv": [
+    "w",
+    "Tender common **extensor** origin",
+    "**Resisted middle finger** extension"
+   ]
+  },
+  "med": {
+   "head": "Golfer's elbow: flexor tendon",
+   "pres": [
+    "t",
+    "**Medial** elbow pain"
+   ],
+   "inv": [
+    "w",
+    "Common **flexor** origin",
+    "**Resisted wrist flexion, pronation**"
+   ]
+  },
+  "bic": {
+   "head": "Distal biceps tendinopathy",
+   "pres": [
+    "t",
+    "**Anterior** elbow pain, insidious"
+   ],
+   "inv": [
+    "w",
+    "**Resisted** movement hurts",
+    "**Stretch** hurts"
+   ]
+  },
+  "rup": {
+   "head": "Torn distal biceps tendon: rare, serious",
+   "pres": [
+    "t",
+    "**Pop**, bruise, contour change",
+    "Weakness"
+   ],
+   "inv": [
+    "w",
+    "**Poor supination**",
+    "Weak elbow flexion"
+   ],
+   "tx": [
+    "bad",
+    "**Urgent** ortho referral",
+    "Repair window is limited"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "ok",
+   "**Tendinitis:** inflamed: RICE, NSAIDs",
+   "**Tendinosis** (more common): degeneration",
+   "Eccentric loading 12 weeks, relative rest"
+  ]
+ ]
+}

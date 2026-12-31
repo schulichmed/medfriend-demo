@@ -1,0 +1,86 @@
+{
+ "style": "tree",
+ "cols": {
+  "st": {
+   "head": "Nasal tube: short-term feeding",
+   "who": [
+    "w",
+    "**NG:** stroke, topping up intake",
+    "**Nasojejunal:** if aspiration risk"
+   ],
+   "how": [
+    "warn",
+    "**Watch:** aspiration",
+    "**Watch:** sinusitis, food aversion"
+   ]
+  },
+  "lt": {
+   "head": "Tube through the skin: long term",
+   "who": [
+    "w",
+    "**G tube:** low aspiration risk",
+    "**GJ tube:** aspiration risk",
+    "**GJ:** feeds 12-16 h a day"
+   ],
+   "how": [
+    "warn",
+    "**Insertion:** bleeding, peritonitis",
+    "**Tube:** pulled out, blocked"
+   ]
+  },
+  "pn": {
+   "head": "Into a vein: gut does not work",
+   "who": [
+    "w",
+    "**Gut fails** or falls short",
+    "**Cannot eat** by 5-7 days"
+   ],
+   "how": [
+    "bad",
+    "**Line:** pneumothorax, clot, sepsis",
+    "**Watch:** electrolytes, liver disease"
+   ],
+   "feed": [
+    "w",
+    "**PPN:** mostly fat + 10% glucose",
+    "**TPN:** central line, 25% glucose"
+   ]
+  },
+  "rf": {
+   "head": "Refeeding: food back too fast",
+   "who": [
+    "w",
+    "**Anorexia**, alcoholism, long fasting",
+    "**Massive weight loss**"
+   ],
+   "how": [
+    "bad",
+    "**Low phosphate**, low Mg",
+    "**High glucose**, fluid retention",
+    "**Cardiac arrest**"
+   ],
+   "feed": [
+    "ok",
+    "**Low dextrose** load",
+    "**Replace electrolytes** IV",
+    "**Go slow**, watch for fluid retention"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "w",
+   "**Bolus:** 150-400 mL; **continuous:** 8-24 h",
+   "**Elemental:** IBD, short bowel",
+   "**Semi-elemental:** Crohn, pancreatitis",
+   "**High nitrogen:** burns, fistulae, sepsis"
+  ]
+ ],
+ "tiers": [
+  [
+   "t",
+   "**Well nourished:** NPO ≥ 7 days",
+   "**Malnourished:** NPO ≥ 5 days"
+  ]
+ ]
+}

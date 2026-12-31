@@ -1,0 +1,54 @@
+{
+ "cols": {
+  "bmd": {
+   "head": "Screen for bone density",
+   "who": [
+    "t",
+    "**Women 65+**"
+   ],
+   "how": [
+    "ok",
+    "**Every 1-5 years**",
+    "**Risk factors:** earlier, more often"
+   ]
+  },
+  "aaa": {
+   "head": "Screen for aortic aneurysm",
+   "who": [
+    "t",
+    "**Men 65-80**"
+   ],
+   "how": [
+    "ok",
+    "**Ultrasound once**"
+   ]
+  },
+  "vac": {
+   "head": "Vaccines to add",
+   "who": [
+    "t",
+    "**Pneumococcal:** 65+",
+    "**Shingrix:** 65-70",
+    "**Tetanus**"
+   ],
+   "how": [
+    "ok",
+    "**Shingrix:** 2 doses, 2-6 months apart",
+    "**Tetanus:** every 10 years"
+   ]
+  },
+  "no": {
+   "head": "Do not screen if no symptoms",
+   "who": [
+    "t",
+    "**Cognitive impairment**",
+    "**Thyroid disease**"
+   ],
+   "how": [
+    "bad",
+    "**No routine** X-ray, CBC, ECG",
+    "**No routine** heart, lung, breast, rectal exam"
+   ]
+  }
+ }
+}

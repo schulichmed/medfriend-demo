@@ -1,0 +1,74 @@
+{
+ "cols": {
+  "con": {
+   "head": "Spread by touch",
+   "ex": [
+    "t",
+    "**C. difficile**, MRSA",
+    "**Gastroenteritis**, RSV"
+   ],
+   "tx": [
+    "ok",
+    "**Gloves + gown**",
+    "**Dedicated** or disinfected equipment"
+   ]
+  },
+  "dro": {
+   "head": "Large droplets, within 2 m",
+   "ex": [
+    "t",
+    "**Meningitis**, pertussis, rubella"
+   ],
+   "tx": [
+    "ok",
+    "**Mask + eye protection**",
+    "**Patient masked** for transport"
+   ]
+  },
+  "dc": {
+   "head": "Droplet and touch",
+   "ex": [
+    "t",
+    "**Unknown pneumonia**, influenza"
+   ],
+   "tx": [
+    "ok",
+    "**Gloves, gown, mask**, eye protection"
+   ]
+  },
+  "enh": {
+   "head": "Aerosol-generating procedure",
+   "ex": [
+    "t",
+    "**COVID-19** during intubation, CPR, CPAP"
+   ],
+   "tx": [
+    "warn",
+    "**Gown, gloves, N95**, visor",
+    "**Door closed**"
+   ]
+  },
+  "air": {
+   "head": "Tiny particles carried far",
+   "ex": [
+    "t",
+    "**Chickenpox, measles, TB**",
+    "**Viral hemorrhagic** fevers"
+   ],
+   "tx": [
+    "bad",
+    "**Negative-pressure** room, door closed",
+    "**Fit-tested N95**",
+    "**Patient masked** for transport"
+   ]
+  }
+ },
+ "spans": [
+  [
+   "w",
+   "**Don:** hands, gown, mask, eyes, gloves",
+   "**Doff:** gloves, gown, hands",
+   "**Then:** eyes, mask, hands"
+  ]
+ ]
+}

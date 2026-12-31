@@ -1,0 +1,146 @@
+{
+ "cols": {
+  "to": {
+   "head": "Twisted ovary: surgical emergency",
+   "pres": [
+    "t",
+    "**Sudden sharp one-sided** pain, vomiting",
+    "**Tender adnexal mass**, after activity"
+   ],
+   "inv": [
+    "w",
+    "**Hemoglobin stable**, β-hCG under 1",
+    "**Ultrasound:** enlarged ovary"
+   ],
+   "tx": [
+    "bad",
+    "**Surgery now:** untwist",
+    "**Then** treat the mass behind it"
+   ]
+  },
+  "cy": {
+   "head": "Bleeding from a ruptured cyst",
+   "pres": [
+    "t",
+    "**Sudden** pain mid-cycle or after sex",
+    "**Orthostatic**, shoulder pain"
+   ],
+   "inv": [
+    "w",
+    "**Hemoglobin falling:** repeat CBC",
+    "**Ultrasound**, group and screen"
+   ],
+   "tx": [
+    "ok",
+    "**Stable:** observe, self-limited",
+    "**Unstable:** surgery",
+    "**Prevent:** oral contraceptive"
+   ]
+  },
+  "dy": {
+   "head": "Painful periods, no structural cause",
+   "pres": [
+    "t",
+    "**Cramps days 1-2** of flow, then ease",
+    "**Starts with** the flow"
+   ],
+   "inv": [
+    "w",
+    "**Clinical:** normal exam, no lab changes"
+   ],
+   "tx": [
+    "ok",
+    "**NSAIDs**",
+    "**Ovulation suppression** (OCP)"
+   ]
+  },
+  "en": {
+   "head": "Endometrium outside the uterus",
+   "pres": [
+    "t",
+    "**Pain starting before** menses",
+    "**Deep dyspareunia**, dyschezia, infertility",
+    "**Nodular uterosacrals**, fixed uterus"
+   ],
+   "inv": [
+    "w",
+    "**Confirm:** laparoscopy and biopsy",
+    "**Normal exam** does not rule it out"
+   ],
+   "tx": [
+    "ok",
+    "**NSAIDs** plus ovulation suppression",
+    "**Refractory, wants fertility:** excision",
+    "**Hysterectomy:** not first line"
+   ]
+  },
+  "ad": {
+   "head": "Endometrium deep in the myometrium",
+   "pres": [
+    "t",
+    "**Heavy painful** periods, parous, 40s-50s",
+    "**Boggy**, enlarged, tender uterus"
+   ],
+   "inv": [
+    "w",
+    "**Clinical**, ultrasound or MRI",
+    "**Not** diagnosed by biopsy"
+   ],
+   "tx": [
+    "ok",
+    "**Ovulation suppression**",
+    "Uterine artery embolization",
+    "**Definitive:** hysterectomy"
+   ]
+  },
+  "le": {
+   "head": "Benign smooth-muscle tumour",
+   "pres": [
+    "t",
+    "**Heavy bleeding** and pressure",
+    "**Enlarged mobile** uterus",
+    "**Rapid growth:** think sarcoma"
+   ],
+   "inv": [
+    "w",
+    "**Ultrasound:** site decides treatment"
+   ],
+   "tx": [
+    "ok",
+    "**Hormonal suppression** first",
+    "**Submucosal:** hysteroscopic resection",
+    "**Wants pregnancy:** myomectomy, not UAE"
+   ]
+  },
+  "po": {
+   "head": "Benign endometrial overgrowth",
+   "pres": [
+    "t",
+    "**Bleeding between** periods",
+    "**Fleshy mass** at the os"
+   ],
+   "inv": [
+    "w",
+    "**Remove whole** polyp for pathology"
+   ],
+   "tx": [
+    "ok",
+    "**Removal** is the treatment"
+   ]
+  }
+ },
+ "tiers": [
+  [
+   "t",
+   "**β-hCG negative, afebrile:** hemoglobin stable?"
+  ],
+  [
+   "t",
+   "**Primary:** late teens and 20s"
+  ],
+  [
+   "t",
+   "**Structural:** the exam points the way"
+  ]
+ ]
+}

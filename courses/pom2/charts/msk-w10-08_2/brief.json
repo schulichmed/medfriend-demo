@@ -1,0 +1,126 @@
+{
+ "cols": {
+  "frac": {
+   "head": "Buckle, greenstick or plastic fracture",
+   "pres": [
+    "t",
+    "**Bone bends or buckles**"
+   ],
+   "inv": [
+    "w",
+    "**Remodels well:** metaphyseal, in plane",
+    "**Poorly:** mid-shaft, displaced into joint"
+   ],
+   "tx": [
+    "ok",
+    "**Closed reduction and cast**",
+    "**Always** post-reduction films"
+   ]
+  },
+  "sh": {
+   "head": "Growth plate fracture, may stop growth",
+   "pres": [
+    "t",
+    "**Child's 'sprain':** think type I"
+   ],
+   "inv": [
+    "w",
+    "**I-II:** good prognosis, II commonest",
+    "**III-IV:** into joint, anatomic reduction",
+    "**V:** crush, missed until growth stops"
+   ],
+   "tx": [
+    "bad",
+    "**Follow every one** at least 1 year",
+    "Warn the family"
+   ]
+  },
+  "apo": {
+   "head": "Tendon pull on growing bone",
+   "pres": [
+    "t",
+    "**Sudden:** avulsion, such as pelvis",
+    "**Gradual:** Osgood-Schlatter, Sever's"
+   ],
+   "inv": [
+    "w",
+    "**Apophysitis:** clinical diagnosis"
+   ],
+   "tx": [
+    "ok",
+    "**Non-surgical:** RICE, activity",
+    "Settles within 2 years"
+   ]
+  },
+  "ddh": {
+   "head": "Shallow hip socket",
+   "pres": [
+    "t",
+    "**First-born girl, breech**, family history"
+   ],
+   "inv": [
+    "w",
+    "**Young:** Barlow out, Ortolani back in",
+    "**Older:** limited abduction, Galeazzi"
+   ],
+   "tx": [
+    "ok",
+    "**Up to 6 months:** Pavlik harness",
+    "**Older:** closed reduction, spica"
+   ]
+  },
+  "club": {
+   "head": "Clubfoot present at birth",
+   "pres": [
+    "t",
+    "**At birth**, ±spina bifida"
+   ],
+   "inv": [
+    "w",
+    "**Untreated:** progressive and stiff"
+   ],
+   "tx": [
+    "ok",
+    "**Ponseti** casts from first weeks",
+    "Achilles lengthening, then brace",
+    "**Resistant:** surgical release"
+   ]
+  },
+  "leg": {
+   "head": "In-toeing, bow legs, knock knees",
+   "pres": [
+    "t",
+    "**Bow legs:** normal birth to 2",
+    "**Knock knees:** normal 3 to 7"
+   ],
+   "inv": [
+    "bad",
+    "**Asymmetric or progressive**",
+    "Past 7-8 years, short stature"
+   ],
+   "tx": [
+    "ok",
+    "**Normal variant:** reassure"
+   ]
+  },
+  "sco": {
+   "head": "Lateral curve with rotation",
+   "pres": [
+    "t",
+    "**Rib hump**, rarely pain",
+    "Adolescent girls"
+   ],
+   "inv": [
+    "w",
+    "**Adams bend:** no hump means postural",
+    "**Cobb:** over 10° is scoliosis",
+    "**Over 50°:** consider surgery"
+   ],
+   "tx": [
+    "ok",
+    "**Monitor ± Boston brace**",
+    "**Fusion:** stops progression"
+   ]
+  }
+ }
+}

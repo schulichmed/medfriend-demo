@@ -1,0 +1,93 @@
+{
+ "cols": {
+  "fb": {
+   "head": "Metal foreign body",
+   "pres": [
+    "t",
+    "**Metal on metal**",
+    "**Foreign-body** feeling"
+   ],
+   "inv": [
+    "w",
+    "**Rust ring**, Seidel",
+    "**Evert** the lid"
+   ],
+   "tx": [
+    "warn",
+    "**High speed:** X-ray or CT",
+    "**Remove**, antibiotic drops",
+    "**Refer:** deep or in visual axis"
+   ]
+  },
+  "lid": {
+   "head": "Lid laceration",
+   "pres": [
+    "t",
+    "**Dog bite** or punch",
+    "**Tearing**"
+   ],
+   "inv": [
+    "w",
+    "**Medial lower cut:** canaliculus"
+   ],
+   "tx": [
+    "warn",
+    "**Refer:** margin or canaliculus"
+   ]
+  },
+  "hy": {
+   "head": "Hyphema: blood in the chamber",
+   "pres": [
+    "t",
+    "**Blow** to the globe",
+    "**Pain**, photophobia"
+   ],
+   "inv": [
+    "w",
+    "**Blood** in anterior chamber",
+    "**Pressure** normal or high"
+   ],
+   "tx": [
+    "bad",
+    "**Shield**, refer fast",
+    "**Avoid** blood thinners"
+   ]
+  },
+  "ti": {
+   "head": "Traumatic iritis",
+   "pres": [
+    "t",
+    "**Red eye** after a blow",
+    "**Photophobia**"
+   ],
+   "inv": [
+    "w",
+    "**Cells** in chamber",
+    "**Sluggish** or irregular pupil"
+   ],
+   "tx": [
+    "warn",
+    "**Refer**",
+    "**Steroid drops**, cycloplegic"
+   ]
+  },
+  "cl": {
+   "head": "Corneal laceration: open globe",
+   "pres": [
+    "t",
+    "**Stab or poke**",
+    "**Painful**"
+   ],
+   "inv": [
+    "w",
+    "**Peaked pupil**",
+    "**Seidel positive**"
+   ],
+   "tx": [
+    "bad",
+    "**Shield**, refer now",
+    "**Sutures or glue**"
+   ]
+  }
+ }
+}

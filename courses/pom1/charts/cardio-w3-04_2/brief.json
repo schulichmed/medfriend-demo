@@ -1,0 +1,132 @@
+{
+ "cols": {
+  "st": {
+   "head": "Occlusive clot: reperfuse now",
+   "clue": [
+    "t",
+    "**V1–V3:** anterior, LAD",
+    "**II, III, aVF:** inferior, RCA",
+    "**ST down V1–V4:** posterior"
+   ],
+   "inv": [
+    "bad",
+    "**Never wait for troponin**",
+    "History + exam + ECG"
+   ],
+   "tx": [
+    "bad",
+    "**Primary PCI**, best within 1 h",
+    "**No timely PCI:** fibrinolysis (< 12 h)",
+    "**No nitro:** low BP or RV infarct"
+   ]
+  },
+  "ns": {
+   "head": "Non-occlusive clot: no ST elevation",
+   "clue": [
+    "t",
+    "**ST down** or T inversion",
+    "ECG may be **normal**"
+   ],
+   "inv": [
+    "t",
+    "**NSTEMI:** troponin rises and falls"
+   ],
+   "tx": [
+    "ok",
+    "Nitrates, beta blocker, morphine",
+    "**ASA + P2Y12** + heparin",
+    "**Angiogram** 24–48 h, sooner if unstable"
+   ]
+  },
+  "rv": {
+   "head": "RV infarct with an inferior MI",
+   "clue": [
+    "bad",
+    "**Low BP, high JVP, clear lungs**"
+   ],
+   "inv": [
+    "t",
+    "**V4R** ST elevation"
+   ],
+   "tx": [
+    "bad",
+    "**IV fluids** + PCI of RCA",
+    "**Avoid** nitroglycerin"
+   ]
+  },
+  "pf": {
+   "head": "Big MI: pump fails or wall ruptures",
+   "clue": [
+    "bad",
+    "**Shock**, pulmonary edema",
+    "**Soft apex murmur:** papillary rupture, MR",
+    "**Harsh LSB:** septal rupture",
+    "**Tamponade:** free wall rupture"
+   ],
+   "inv": [
+    "t",
+    "**Echo + right heart cath**",
+    "**O2 step-up in RV:** septal rupture",
+    "**Large V wave:** acute MR"
+   ],
+   "tx": [
+    "bad",
+    "**Edema:** furosemide, nitro",
+    "**Rupture:** balloon pump, urgent surgery"
+   ]
+  },
+  "ar": {
+   "head": "Rhythm or block after MI",
+   "clue": [
+    "t",
+    "**Inferior:** brady, reversible AV block",
+    "**Anterior:** Mobitz II, irreversible"
+   ],
+   "inv": [
+    "t",
+    "**Monitor**",
+    "**Commonest:** accelerated idioventricular"
+   ],
+   "tx": [
+    "bad",
+    "**VT or VF:** cardiovert",
+    "**Anterior Mobitz II:** pacing",
+    "**Inferior block:** rarely paced"
+   ]
+  },
+  "pc": {
+   "head": "Pleuritic pain and rub after MI",
+   "clue": [
+    "t",
+    "**Early:** < 5 days, transmural",
+    "**Dressler:** weeks later, immune"
+   ],
+   "inv": [
+    "t",
+    "**Rub** more than 24 h after MI"
+   ],
+   "tx": [
+    "ok",
+    "**Early:** high-dose ASA + colchicine",
+    "**Dressler:** ASA or NSAID + colchicine"
+   ]
+  },
+  "an": {
+   "head": "LV bulge: true or false aneurysm",
+   "clue": [
+    "t",
+    "**Pseudo:** early, narrow neck, ruptures",
+    "**True:** late, wide neck, clot, HF"
+   ],
+   "inv": [
+    "t",
+    "Echo or MRI"
+   ],
+   "tx": [
+    "warn",
+    "**Pseudo:** surgical repair",
+    "**True:** warfarin 3–6 months"
+   ]
+  }
+ }
+}

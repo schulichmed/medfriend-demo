@@ -1,0 +1,85 @@
+{
+ "cols": {
+  "as": {
+   "head": "Variable, reversible airway spasm",
+   "pres": [
+    "t",
+    "**Wheeze that comes and goes**",
+    "**Triggers:** virus, allergens, pets",
+    "**Atopy:** eczema, rhinitis"
+   ],
+   "inv": [
+    "w",
+    "**FEV1 up ≥ 12%** and 200 mL",
+    "**If normal:** methacholine, FEV1 falls 20%"
+   ],
+   "tx": [
+    "ok",
+    "**Reliever:** salbutamol",
+    "**Everyone:** inhaled steroid",
+    "**Add:** LABA in same inhaler, or LTRA",
+    "**Never LABA alone**"
+   ]
+  },
+  "sv": {
+   "head": "Asthma not controlled on treatment",
+   "pres": [
+    "t",
+    "**Frequent reliever**, night symptoms",
+    "**Check:** diagnosis, adherence, technique"
+   ],
+   "inv": [
+    "w",
+    "**Phenotype:** eosinophils, IgE",
+    "**Non-Th2:** neutrophils, no biologic"
+   ],
+   "tx": [
+    "ok",
+    "**High IgE:** omalizumab",
+    "**Anti-IL-5:** mepolizumab, reslizumab",
+    "**IL-5 receptor:** benralizumab"
+   ]
+  },
+  "co": {
+   "head": "Fixed obstruction, mostly smoking",
+   "pres": [
+    "t",
+    "**Emphysema:** thin, pursed lips",
+    "**Bronchitis:** cough > 3 months, 2 years",
+    "**Or:** α1-antitrypsin deficiency"
+   ],
+   "inv": [
+    "w",
+    "**FEV1/FVC < 0.7** after bronchodilator",
+    "**Stage** by FEV1 % predicted"
+   ],
+   "tx": [
+    "ok",
+    "**Stop smoking:** lowers mortality",
+    "**LAMA or LABA**, then both",
+    "**Add steroid:** frequent flares, asthma",
+    "**Oxygen:** target 88-92%"
+   ]
+  },
+  "ae": {
+   "head": "COPD flare",
+   "pres": [
+    "bad",
+    "**More dyspnea**",
+    "**More sputum**",
+    "**More purulent** sputum"
+   ],
+   "inv": [
+    "w",
+    "**All 3:** likely bacterial"
+   ],
+   "tx": [
+    "bad",
+    "**Salbutamol + ipratropium**",
+    "**Prednisone**",
+    "**All 3:** ceftriaxone + azithromycin",
+    "**Oxygen, BiPAP** as needed"
+   ]
+  }
+ }
+}

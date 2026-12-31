@@ -1,0 +1,77 @@
+{
+ "cols": {
+  "cmp": {
+   "head": "Up to 30% blood lost: pressure holds",
+   "one": [
+    "t",
+    "**Pulse rises first** (up to 120)",
+    "**BP still normal**"
+   ],
+   "two": [
+    "warn",
+    "**Post-partum** patient can look well"
+   ]
+  },
+  "dec": {
+   "head": "Over 30% lost: pressure falls",
+   "one": [
+    "t",
+    "**Pulse > 120**, BP falls",
+    "**Urine** drops, confused or lethargic"
+   ],
+   "two": [
+    "bad",
+    "**Low BP is late:** 30–40% already lost"
+   ]
+  },
+  "abc": {
+   "head": "Airway, breathing, circulation, call help",
+   "one": [
+    "w",
+    "**Monitor:** HR, BP, sats, gas, urine"
+   ],
+   "two": [
+    "w",
+    "**Bloods:** CBC, group and screen",
+    "**Clotting**, fibrinogen, creatinine"
+   ]
+  },
+  "res": {
+   "head": "Replace what was lost",
+   "one": [
+    "ok",
+    "**2 large IVs** + oxygen",
+    "**Crystalloid** or colloid"
+   ],
+   "two": [
+    "ok",
+    "**Red cells**, platelets, plasma, cryo",
+    "**Massive transfusion** protocol"
+   ]
+  },
+  "cau": {
+   "head": "Find and stop the source",
+   "one": [
+    "ok",
+    "**Treat** the cause"
+   ],
+   "two": [
+    "warn",
+    "**ICU** if needed: inotropes, central lines"
+   ]
+  },
+  "tri": {
+   "head": "Acidosis, hypothermia, coagulopathy",
+   "one": [
+    "t",
+    "**Acidosis:** clotting fails, perfuse",
+    "**< 35 °C:** warm fluids and blanket"
+   ],
+   "two": [
+    "t",
+    "**Dilution** causes coagulopathy",
+    "**Limit** the blood loss"
+   ]
+  }
+ }
+}

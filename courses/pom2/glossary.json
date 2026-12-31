@@ -1,0 +1,286 @@
+{
+ "about": "Terms glossary.js defines on hover or tap. Extracted entries are the notes' own definition tables, word for word; add an entry without 'from' to write one by hand. Rebuild with tools/glossary.py.",
+ "terms": [
+  {
+   "term": "Advance care planning",
+   "def": "Wishes voiced ahead of time to guide a future SDM",
+   "from": {
+    "id": "neuro-w15-12",
+    "title": "The dying patient and medical assistance in dying (MAiD)"
+   }
+  },
+  {
+   "term": "Agenesis of the corpus callosum",
+   "def": "Corpus callosum partly or completely absent · alone or with other malformations",
+   "from": {
+    "id": "neuro-w13-11",
+    "title": "Neuroembryology"
+   }
+  },
+  {
+   "term": "Aphasia",
+   "def": "Trouble producing or understanding language · expressive (producing) · receptive (understanding)",
+   "from": {
+    "id": "neuro-w12-04",
+    "title": "Introduction to neurology"
+   }
+  },
+  {
+   "term": "Arachnoid mater",
+   "def": "Delicate, no blood vessels · held against the dura by cerebrospinal fluid (CSF) pressure",
+   "from": {
+    "id": "msk-w7-03.1",
+    "title": "Anatomy of the back and spinal cord"
+   }
+  },
+  {
+   "term": "atypical femoral fracture",
+   "def": "rare with bisphosphonates and denosumab. Warning sign: dull or aching pain in the groin or thigh, present in 70% of patients",
+   "from": {
+    "id": "endo-w2-06",
+    "title": "Osteoporosis: Diagnosis, Risk and Treatment"
+   }
+  },
+  {
+   "term": "Avascular necrosis",
+   "def": "Bone cell death from lost blood supply",
+   "from": {
+    "id": "msk-w10-05",
+    "title": "Fracture management"
+   }
+  },
+  {
+   "term": "Code status",
+   "def": "Which resuscitation (if any) to give if the heart stops or breathing stops",
+   "from": {
+    "id": "neuro-w15-12",
+    "title": "The dying patient and medical assistance in dying (MAiD)"
+   }
+  },
+  {
+   "term": "Dura mater",
+   "def": "Tough outer layer · forms the dural sac down to S2 · anchored to the coccyx (filum terminale externum) · continuous with the cranial dura",
+   "heading": "Dura mater (\"tough mother\")",
+   "from": {
+    "id": "msk-w7-03.1",
+    "title": "Anatomy of the back and spinal cord"
+   }
+  },
+  {
+   "term": "Dysarthria",
+   "def": "Trouble articulating",
+   "from": {
+    "id": "neuro-w12-04",
+    "title": "Introduction to neurology"
+   }
+  },
+  {
+   "term": "Dysmetria",
+   "def": "Trouble reaching a specific target",
+   "from": {
+    "id": "neuro-w12-04",
+    "title": "Introduction to neurology"
+   }
+  },
+  {
+   "term": "Dysphagia",
+   "def": "Trouble swallowing",
+   "from": {
+    "id": "neuro-w12-04",
+    "title": "Introduction to neurology"
+   }
+  },
+  {
+   "term": "Epidural space",
+   "def": "Real space outside the dura · fat + internal venous plexus",
+   "from": {
+    "id": "msk-w7-03.1",
+    "title": "Anatomy of the back and spinal cord"
+   }
+  },
+  {
+   "term": "Goals of care",
+   "def": "Discussions that prepare for consent: who the patient is, how their values shape their goals, and how those fit the clinical picture and the treatments on offer",
+   "from": {
+    "id": "neuro-w15-12",
+    "title": "The dying patient and medical assistance in dying (MAiD)"
+   }
+  },
+  {
+   "term": "Heterotopic ossification",
+   "def": "Excessive ectopic bone, often after trauma",
+   "from": {
+    "id": "msk-w10-05",
+    "title": "Fracture management"
+   }
+  },
+  {
+   "term": "Lissencephaly",
+   "def": "\"Smooth brain\": no normal convolutions · gene-linked · small head (head size is usually normal at birth; small at birth = microlissencephaly)",
+   "from": {
+    "id": "neuro-w13-11",
+    "title": "Neuroembryology"
+   }
+  },
+  {
+   "term": "Malunion",
+   "def": "Healed in an abnormal position",
+   "from": {
+    "id": "msk-w10-05",
+    "title": "Fracture management"
+   }
+  },
+  {
+   "term": "Menopause",
+   "def": "Amenorrhea x 12 months · average age 51-52 in Canada",
+   "from": {
+    "id": "repro-w5-03",
+    "title": "Clinical approach to menopause"
+   }
+  },
+  {
+   "term": "NILM",
+   "def": "Negative for intraepithelial lesion or malignancy — 95% of results",
+   "from": {
+    "id": "repro-w4-06",
+    "title": "Cervical Cancer Screening"
+   }
+  },
+  {
+   "term": "Non-union",
+   "def": "Not healed in twice the expected time",
+   "from": {
+    "id": "msk-w10-05",
+    "title": "Fracture management"
+   }
+  },
+  {
+   "term": "Obtunded",
+   "def": "Reduced level of awareness, cannot be fully roused",
+   "from": {
+    "id": "neuro-w12-04",
+    "title": "Introduction to neurology"
+   }
+  },
+  {
+   "term": "osteonecrosis of the jaw",
+   "def": "rare with bisphosphonates and denosumab. A lesion in the oral cavity with exposed bone where mucosa should be, not healed after appropriate care by 8 weeks, with no prior head, face, or mouth radiation. Risk factors: cancer, obesity, diabetes, oral infection, dental extractions, comorbidities. Between 1 in 10,000 and 1 in 100,000 patient-treatment years. Complete dental work BEFORE starting therapy",
+   "from": {
+    "id": "endo-w2-06",
+    "title": "Osteoporosis: Diagnosis, Risk and Treatment"
+   }
+  },
+  {
+   "term": "Perimenopause",
+   "def": "The transition; symptoms begin, possibly years before the last menstrual period · cycles shorten, then lengthen, then cease",
+   "from": {
+    "id": "repro-w5-03",
+    "title": "Clinical approach to menopause"
+   }
+  },
+  {
+   "term": "Pia mater",
+   "def": "Directly on the cord, roots and vessels · denticulate ligaments anchor the cord in the dural sac · continues as the filum terminale",
+   "from": {
+    "id": "msk-w7-03.1",
+    "title": "Anatomy of the back and spinal cord"
+   }
+  },
+  {
+   "term": "Polymicrogyria",
+   "def": "Too many, unusually small folds · cortex simplified from 6 layers to 2-3",
+   "from": {
+    "id": "neuro-w13-11",
+    "title": "Neuroembryology"
+   }
+  },
+  {
+   "term": "Post-traumatic arthritis",
+   "def": "Arthritis after a peri-articular fracture",
+   "from": {
+    "id": "msk-w10-05",
+    "title": "Fracture management"
+   }
+  },
+  {
+   "term": "Preterm labour",
+   "def": "Spontaneous labour contractions leading to cervical dilatation",
+   "from": {
+    "id": "repro-w6-03",
+    "title": "Approach to preterm labour"
+   }
+  },
+  {
+   "term": "Preterm prelabour rupture of membranes",
+   "def": "Membrane rupture before 37 weeks, before labour",
+   "aka": [
+    "PPROM"
+   ],
+   "heading": "Preterm prelabour rupture of membranes (PPROM)",
+   "from": {
+    "id": "repro-w6-03",
+    "title": "Approach to preterm labour"
+   }
+  },
+  {
+   "term": "Spondylolisthesis",
+   "def": "Slip of one vertebra on the next (degenerative, or from a spondylolysis)",
+   "from": {
+    "id": "msk-w7-03.2",
+    "title": "Clinical approach to non-mechanical back and neck pain"
+   }
+  },
+  {
+   "term": "Spondylolysis",
+   "def": "Fracture of the pars interarticularis",
+   "from": {
+    "id": "msk-w7-03.2",
+    "title": "Clinical approach to non-mechanical back and neck pain"
+   }
+  },
+  {
+   "term": "Spondylosis",
+   "def": "Degeneration - disc + facet arthritis",
+   "from": {
+    "id": "msk-w7-03.2",
+    "title": "Clinical approach to non-mechanical back and neck pain"
+   }
+  },
+  {
+   "term": "Subarachnoid space",
+   "def": "Real space with CSF and the cord's vessels · enlarges below the cord as the lumbar cistern (L2 to S2), holding the cauda equina",
+   "from": {
+    "id": "msk-w7-03.1",
+    "title": "Anatomy of the back and spinal cord"
+   }
+  },
+  {
+   "term": "Subdural space",
+   "def": "Potential space",
+   "from": {
+    "id": "msk-w7-03.1",
+    "title": "Anatomy of the back and spinal cord"
+   }
+  },
+  {
+   "term": "Threatened preterm labour",
+   "def": "Signs or symptoms of labour, cervical change not required",
+   "aka": [
+    "TPTL"
+   ],
+   "heading": "Threatened preterm labour (TPTL)",
+   "from": {
+    "id": "repro-w6-03",
+    "title": "Approach to preterm labour"
+   }
+  },
+  {
+   "term": "Venous thromboembolism",
+   "def": "Clots from Virchow's triad: endothelial injury, stasis, hypercoagulability",
+   "from": {
+    "id": "msk-w10-05",
+    "title": "Fracture management"
+   }
+  }
+ ]
+}

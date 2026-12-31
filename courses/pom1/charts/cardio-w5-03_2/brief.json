@@ -1,0 +1,85 @@
+{
+ "cols": {
+  "vv": {
+   "head": "Reflex faint, normal heart",
+   "clue": [
+    "t",
+    "**Trigger:** standing, heat, pain, cough",
+    "**Prodrome:** sweat, nausea, vision dims",
+    "**Slow recovery**"
+   ],
+   "inv": [
+    "w",
+    "**History** first",
+    "**Tilt table** if unsure"
+   ],
+   "tx": [
+    "ok",
+    "**Reassure**, salt, water, lie down",
+    "**Drugs:** midodrine, fludrocortisone, BB",
+    "**Pacemaker** rarely"
+   ]
+  },
+  "ob": {
+   "head": "Blocked outflow: AS, HCM, tumor, PE",
+   "clue": [
+    "bad",
+    "**Faints during exercise**",
+    "**HCM:** young sudden death"
+   ],
+   "inv": [
+    "t",
+    "**Echo**",
+    "**Cardiac MRI or CT** if still suspected"
+   ],
+   "tx": [
+    "warn",
+    "**Surgery** for the obstruction"
+   ]
+  },
+  "br": {
+   "head": "Heart too slow",
+   "clue": [
+    "t",
+    "**Sudden**, no warning, injured",
+    "Normal straight after"
+   ],
+   "inv": [
+    "t",
+    "**ECG:** bundle branch or AV block",
+    "**Monitor:** brady with symptoms"
+   ],
+   "tx": [
+    "warn",
+    "**Pacemaker**"
+   ]
+  },
+  "ta": {
+   "head": "Heart too fast: inherited or scar",
+   "clue": [
+    "t",
+    "**Long QT:** alarm clocks, swimming",
+    "**CPVT:** exercise",
+    "**Prior MI**, poor EF"
+   ],
+   "inv": [
+    "t",
+    "**ECG:** Q waves, long QT, delta, Brugada",
+    "**Monitor**, then EP study"
+   ],
+   "tx": [
+    "bad",
+    "**Drugs or ablation**",
+    "**Implantable defibrillator**"
+   ]
+  }
+ },
+ "pres": [
+  [
+   "t",
+   "**Bloods, ECG, echo** first",
+   "Then monitor to match rhythm",
+   "Then tilt, stress or EP study"
+  ]
+ ]
+}

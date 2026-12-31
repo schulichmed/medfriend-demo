@@ -1,0 +1,74 @@
+{
+ "cols": {
+  "ma": {
+   "head": "Low pH, low HCO3",
+   "cause": [
+    "t",
+    "**Low HCO3**, e.g. DKA"
+   ],
+   "comp": [
+    "w",
+    "**Hyperventilate:** PaCO2 falls (Kussmaul)",
+    "**PaCO2 ↓ 1** per HCO3 ↓ 1",
+    "**Fast:** 10-15 min"
+   ],
+   "next": [
+    "w",
+    "**High anion gap:** AGMA",
+    "**Normal gap:** NAGMA"
+   ]
+  },
+  "ra": {
+   "head": "Low pH, high CO2",
+   "cause": [
+    "t",
+    "**Hypoventilation:** CO2 builds up"
+   ],
+   "comp": [
+    "w",
+    "**Kidneys keep** HCO3",
+    "**Slow:** about 24 h"
+   ],
+   "next": [
+    "w",
+    "**Acute:** HCO3 ↑ 1 per PaCO2 ↑ 10",
+    "**Chronic:** HCO3 ↑ 3 per PaCO2 ↑ 10"
+   ]
+  },
+  "rl": {
+   "head": "High pH, low CO2",
+   "cause": [
+    "t",
+    "**Hyperventilation:** CO2 blown off"
+   ],
+   "comp": [
+    "w",
+    "**Kidneys excrete** HCO3",
+    "**Slow:** about 24 h"
+   ],
+   "next": [
+    "w",
+    "**Acute:** HCO3 ↓ 2 per PaCO2 ↓ 10",
+    "**Chronic:** HCO3 ↓ 5 per PaCO2 ↓ 10"
+   ]
+  },
+  "ml": {
+   "head": "High pH, high HCO3",
+   "cause": [
+    "t",
+    "**High HCO3**"
+   ],
+   "comp": [
+    "w",
+    "**Hypoventilate:** PaCO2 rises",
+    "**PaCO2 ↑ 0.5** per HCO3 ↑ 1",
+    "**Fast:** 10-15 min"
+   ],
+   "next": [
+    "w",
+    "**ECF up:** primary aldosteronism",
+    "**ECF down:** secondary aldosteronism"
+   ]
+  }
+ }
+}
